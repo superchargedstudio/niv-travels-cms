@@ -2,7 +2,7 @@
 
 Plain Node.js, no dependencies. Posts are edited on the laptop (`node server.js`: editor at /admin plus a local preview of
 the site). The live site is static files: `scripts/build.js` renders every public page with the same template
-functions into `dist/`, and Cloudflare Pages serves them. `npm run publish` checks, builds, commits and pushes.
+functions into `dist/`, and Cloudflare serves them (`wrangler.jsonc`). `npm run publish` checks, builds, commits and pushes.
 See README.md for how the pieces fit together.
 
 ## Keep the local server and the static build in step
@@ -30,7 +30,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 - The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
   env var for staging). Every canonical, `og:url`, sitemap `<loc>` and JSON-LD URL is built with `seo.absUrl()`
   from it, never from the request host.
-- No trailing slashes. Live: Cloudflare Pages serves `posts/<slug>.html` at `/posts/<slug>` and redirects
+- No trailing slashes. Live: Cloudflare serves `posts/<slug>.html` at `/posts/<slug>` and redirects
   `/posts/<slug>/` there. Pages are always written as `<path>.html`, never `<path>/index.html` (that would add a
   trailing slash). `niv.travel` → `https://www.niv.travel` is a Cloudflare redirect rule. Locally, `server.js`
   imitates all of this in `canonicalRedirect()`.

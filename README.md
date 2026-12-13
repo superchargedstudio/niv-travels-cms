@@ -19,7 +19,7 @@ The editor runs on your laptop only. Set `ADMIN_PASSWORD=...` to put it behind a
 ## Publishing (static site on Cloudflare Pages)
 
 The editor only runs on this laptop. The live site is plain HTML files, built from the same templates and
-served free by Cloudflare Pages.
+served free by Cloudflare.
 
 1. Edit and save posts at `http://localhost:4400/admin`, and preview them at `http://localhost:4400`.
 2. Publish everything with:
@@ -33,16 +33,18 @@ served free by Cloudflare Pages.
 `latest-posts.html`, `404.html`, `sitemap.xml`, `robots.txt`, `_redirects` (all 301s, including old URLs saved on
 posts) and `_headers`. Drafts are never built.
 
-### Cloudflare Pages settings
+### Cloudflare settings (Workers, static assets)
 
-Workers & Pages → Create → Pages → Connect to Git → this repository:
+Compute → Workers & Pages → Create → Import a repository → this repository. `wrangler.jsonc` tells Cloudflare to
+upload `dist/` as static files (the Worker's name in the dashboard must match `name` in it).
 
 | Setting | Value |
 | --- | --- |
-| Production branch | `main` |
+| Project name | `niv-travels-preview` |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Environment variables (staging) | `SITE_URL` = `https://preview.niv.travel`, `BLOCK_INDEXING` = `1` |
+| Deploy command | `npx wrangler deploy` |
+| Path | `/` |
+| Build variables (preview) | `SITE_URL` = `https://preview.niv.travel`, `BLOCK_INDEXING` = `1` |
 
 Then Custom domains → add `preview.niv.travel`. For the live site later: remove `BLOCK_INDEXING`, set `SITE_URL` to
 `https://www.niv.travel` (or leave it out), add `www.niv.travel`, and redirect `niv.travel` to

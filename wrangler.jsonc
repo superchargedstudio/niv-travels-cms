@@ -1,0 +1,15 @@
+// Cloudflare settings for the static site. Cloudflare runs `npm run build` (writes dist/), then
+// `npx wrangler deploy` uploads dist/ as a Worker with static assets. No server code runs: every page is a file.
+{
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "niv-travels-preview",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // posts/x.html is served at /posts/x, and /posts/x/ and /posts/x.html redirect there (no trailing slashes).
+    "html_handling": "auto-trailing-slash",
+    // Missing pages get dist/404.html with a 404 status.
+    "not_found_handling": "404-page"
+  }
+  // dist/_redirects (301s) and dist/_headers (noindex for previews, caching) are read automatically.
+}
