@@ -33,6 +33,7 @@ html:has(.lib) { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; backgro
 .lib-trip li:first-child .trip__name { font-size: 48px; }
 .trip__go { position: absolute; bottom: 14px; right: 12px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 16px; transition: rotate .3s var(--ease); }
 .lib-trip li:first-child .trip__go { background: var(--paper); color: var(--clay); }
+.trip__go svg { width: 14px; height: 14px; }
 .trip__tag { position: absolute; top: 14px; right: 14px; padding: 4px 8px 3px; border: 1.5px solid currentColor; border-radius: 999px; font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; rotate: -4deg; }
 .lib-trip li:not(:first-child) .trip__tag { display: none; }
 @media (max-width: 360px) { .trip__name { font-size: 28px; } .trip__do { font-size: 17px; } }
