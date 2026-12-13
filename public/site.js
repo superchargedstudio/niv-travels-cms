@@ -1,8 +1,9 @@
 // Shared behaviour: nav theme switching, reveal on scroll.
-// Screen height, locked: --vh is 1% of the tallest the window can get (toolbars hidden), measured when the page
-// opens and again only when the width changes (rotating the phone). In-app browsers like DuckDuckGo resize the
-// whole page as their toolbars slide in and out; tall sections sized with --vh don't move when that happens, and
-// because they are sized for the tallest window they always reach the bottom of the screen.
+// Screen height, locked: --vh is 1% of the window height when the page opens, and changes only when the width
+// does (rotating the phone). In-app browsers like DuckDuckGo resize the whole page as their toolbars slide in and
+// out, which changes vh, lvh and innerHeight alike; tall sections sized with --vh don't move when that happens.
+// window.nivTallest is the tallest the window can get (toolbars hidden), for animations that should reach the
+// real bottom of the screen even when it is below the locked height.
 (function () {
   let w = 0;
   const probe = document.createElement('div');
@@ -10,15 +11,15 @@
   const lock = () => {
     if (innerWidth === w) return;
     w = innerWidth;
+    document.documentElement.style.setProperty('--vh', innerHeight / 100 + 'px');
     document.body.appendChild(probe);
     let h = Math.max(innerHeight, probe.offsetHeight);
     probe.remove();
-    // Phones: the window can never be taller than the screen, so the screen height covers every toolbar state.
     if (matchMedia('(pointer: coarse)').matches && screen.height && screen.width) {
       const sh = innerWidth > innerHeight ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
       if (sh > h && sh < h * 1.4) h = sh;
     }
-    document.documentElement.style.setProperty('--vh', h / 100 + 'px');
+    window.nivTallest = h;
   };
   lock();
   addEventListener('resize', lock);

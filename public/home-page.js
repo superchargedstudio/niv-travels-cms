@@ -84,10 +84,12 @@
     open.style.transform = `translateY(${-u * (vh / 2 + Hh / 2 + 80)}px) rotate(${-u * 3}deg)`;
 
     // 3. the rest of the photos fly through the headline
+    // They start below the real bottom of the screen, which can be lower than the stage when the toolbars hide.
+    const flyH = 2 * Math.max(window.nivTallest || 0, innerHeight, vh) - vh;
     flies.forEach((el, i) => {
       const t = (p - (i * 0.055 + 0.22)) / 0.3;
       if (t <= 0 || t >= 1) { el.style.visibility = 'hidden'; return; }
-      const y = (0.5 - t) * (vh + el.offsetHeight) * 1.04;
+      const y = (0.5 - t) * (flyH + el.offsetHeight) * 1.04;
       el.style.visibility = 'visible';
       el.style.transform = `translate(calc(-50% + var(--x)), calc(-50% + ${y}px)) rotate(var(--r))`;
     });
