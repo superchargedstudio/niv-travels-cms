@@ -829,11 +829,11 @@
       const tl = h('label', { for: 'seo-t' });
       const upd = () => { const title = post.title || ''; fill(tl, 'Title (SEO title)', h('em', {}, ' *'), count(title.length, 70)); };
       upd(); sideHooks.push(upd);
-      // Everything else in post.seo is optional and falls back like Webflow's post template (lib/seo.js).
       return panel('SEO', 'Search and sharing',
-        h('div', { class: 'f' }, tl, t, h('span', { class: 'hint' }, 'Shown in search results as "<title> | Niv Travels", like Webflow.')),
-        field({ ...P.seo, flat: true }, post, 'seo', ctx));
+        h('div', { class: 'f' }, tl, t, h('span', { class: 'hint' }, 'Shown in search results as "<title> | Niv Travels", like Webflow.')));
     }
+    // Everything in post.seo is optional and falls back like Webflow's post template (lib/seo.js), so it sits below the post.
+    const seoExtraPanel = () => panel('More SEO', 'Optional. Meta description, canonical, sharing and indexing', field({ ...P.seo, flat: true }, post, 'seo', ctx));
     function tocPanel() {
       const box = h('div', { class: 'pn__body' });
       drawToc = () => {
@@ -850,7 +850,7 @@
       uid = 0; sideHooks.length = 0;
       const f = k => field(P[k], post, k, ctx);
       const flat = k => pairUp(field({ ...P[k], flat: true }, post, k, ctx));
-      fill(sideBottom, panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
+      fill(sideBottom, seoExtraPanel(), panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
       fill(sideTop, 
         panel('Post', null, pairUp(['name', 'slug', 'category', 'author', 'city'].map(f)), f('countries'),
           // read-only: set by the CMS (or carried over from Webflow)
