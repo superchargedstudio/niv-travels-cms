@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-01-28T01:14:07.367Z",
   "publishedAt": "2024-01-28T01:14:07.367Z",
-  "updatedAt": "2026-12-13T16:47:24.217Z",
+  "updatedAt": "2026-12-13T21:02:11.636Z",
   "title": "Georgia Food Travel: 11 Mouthwatering Local Dishes",
   "intro": "Embark on a culinary adventure with this guide to 11 must-try Georgian dishes! From Khinkali to Khachapuri, explore the flavours of Georgia.",
   "header": "Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia",
@@ -41,12 +41,8 @@
       "text": "11 Georgian Dishes You Must Try"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "1. Khinkali"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Khinkali",
       "text": "Khinkalis are Georgia’s version of dumplings *(btw dumplings are one of my favourite types of food in the world!)*. These generously sized dumplings, as large as your palm, are distinctive for being filled with soup, adding a fun twist to this dish."
     },
     {
@@ -67,12 +63,8 @@
       "html": "<div align=\"center\">\n\n<iframe width=\"366\" height=\"651\" src=\"https://www.youtube.com/embed/NfIE4t7EM78\" title=\"How do you eat Georgian soup dumplings?  ხინკალი\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n\n</div>"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "2. Khachapuri Adjarian"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Khachapuri Adjarian",
       "text": "Khachapuri Adjarian is a boat-shaped bread loaded with a mix of feta and sulguni cheeses. A raw egg is cracked into the center before baking, and the bread is topped with butter."
     },
     {
@@ -93,12 +85,8 @@
       "html": "<iframe width=\"100%\" height=\"563\" src=\"https://www.youtube.com/embed/7fdDknHJHCA\" title=\"Как Правильно Есть Хачапури По-Аджарски (Совет от Местных Грузин!)\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "3. Khachapuri Imeretian"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Khachapuri Imeretian",
       "text": "A variation of a khachapuri which is rounded and covered and filled with a different type of a salty Imeretian cheese. It’s a delicious rich cheesy and doughy experience!"
     },
     {
@@ -107,12 +95,8 @@
       "caption": "Khachapuri Imeretian"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "4. Kharcho"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Kharcho",
       "text": "Kharcho is a delicious, hearty Georgian soup which is a delightful combination of beef, rice, cherry plum purée, and walnuts. Kharcho uses a unique spice blend that varies across different regions of Georgia. Try this!"
     },
     {
@@ -121,12 +105,8 @@
       "caption": "Kharcho"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "5. Chanakhi"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Chanakhi",
       "text": "Chanakhi is a lamb stew loaded with veggies and herbs, cooked up in these cute little clay pots, also named chanakhi – a single pot equals one serving. Chanakhis are usually layered, with a base of meat chunks at the bottom."
     },
     {
@@ -135,12 +115,8 @@
       "caption": "Chanakhi"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "6. Satsebeli"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Satsebeli",
       "text": "Satsebeli is a traditional Mengrelian dish with chicken, chestnuts, spiced tomato sauce, ghomi, and sulguni cheese. The key ingredient here is the walnut sauce or paste used. It is a flavourful condiment made with walnuts, garlic, herbs, and sometimes vinegar"
     },
     {
@@ -149,12 +125,8 @@
       "caption": "Satsebeli"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "7. Ojakhuri"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Ojakhuri",
       "text": "Ojakhuri is a simple, yet very delicious and popular dish in Georgian families. The name itself means family meal and it is made with fried meat, potatoes and onions. It’s pretty much Georgia’s take on a sizzler. It is tasty, but it's a little too fried and oily for my preference."
     },
     {
@@ -163,12 +135,8 @@
       "caption": "Ojakhuri"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "8. Chashushuli"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Chashushuli",
       "text": "Chashushuli is one of the main dishes in Georgia. It’s a rich and heavily spiced stew primarily containing meat and tomatoes, resembling European goulash. It’s full of flavour and worth trying!"
     },
     {
@@ -177,31 +145,24 @@
       "caption": "Chashushuli"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "9. Georgian Bakery Goods"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Georgian Bakery Goods",
       "text": "Georgian sweets & bakery goods tend to get lost in the wide variety of cuisine this country offers. Don’t forget to explore the bakeries of Georgia and try all the various breads, pastries, and desserts available."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6725677206388229472257fa-65b5ac171e9d621bd91d12bd-bakery-goods.jpg",
-      "caption": "Georgia Bakery Goods"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/6725677206388229472257fa-65b5ac171e9d621bd91d12bd-bakery-goods.jpg",
+        "caption": "Georgia Bakery Goods"
+      },
+      "right": {
+        "src": "/uploads/webflow/67256772063882294722580d-65b5ac29fc4c59f7f26e1a26-sweets.jpg",
+        "caption": "Georgian Sweets"
+      }
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67256772063882294722580d-65b5ac29fc4c59f7f26e1a26-sweets.jpg",
-      "caption": "Georgian Sweets"
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "10. Nigvziani Badrijani"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Nigvziani Badrijani",
       "text": "Nigvziani Badrijani is a classic starter in Georgian cuisine that pairs excellently with wine. It consists of thinly sliced eggplants rolled with pomegranates and a walnut paste. It’s a delicious combination of flavours and textures."
     },
     {
@@ -210,12 +171,8 @@
       "caption": "Nigvziani Badrijani"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "11. Chkmeruli"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Chkmeruli",
       "text": "Chkmeruli is a simple Georgian chicken dish that is served in creamy garlic sauce — which is really rich and heavy. The ingredients are typically baked in a traditional Georgian red clay cooking vessel known as a ketsi."
     },
     {

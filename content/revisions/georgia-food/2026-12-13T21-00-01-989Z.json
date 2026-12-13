@@ -1,0 +1,246 @@
+{
+  "name": "Georgia Food",
+  "slug": "georgia-food",
+  "status": "published",
+  "createdAt": "2024-01-28T01:14:07.367Z",
+  "publishedAt": "2024-01-28T01:14:07.367Z",
+  "updatedAt": "2026-12-13T21:00:01.989Z",
+  "title": "Georgia Food Travel: 11 Mouthwatering Local Dishes",
+  "intro": "Embark on a culinary adventure with this guide to 11 must-try Georgian dishes! From Khinkali to Khachapuri, explore the flavours of Georgia.",
+  "header": "Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia",
+  "hero": {
+    "src": "/uploads/webflow/65b5a782fe1ff665b83e4c2c-cover-compressify-io.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "georgia"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Georgian khinkalis and wine. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Ready To Get A Taste Of Georgian Cuisine?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Georgian cuisine is one of the most underrated cuisines in the whole world and undoubtedly deserves more global recognition! I had the pleasure of spending two weeks in Tbilisi and Batumi exploring the depths of Georgian cuisine across hole-in-the-wall eateries to high-end traditional Georgian restaurants. From my experience, I can confidently say that a trip to Georgia is incomplete without diving into its diverse cuisine."
+    },
+    {
+      "type": "paragraph",
+      "text": "From traditional Khinkalis to cheese-filled Khachapuris, Georgian dishes promise a mouthwatering experience. Additionally, as the inventors of wine, the artistry of Georgia’s winemaking enhances every meal, guaranteeing a satiating dining experience."
+    },
+    {
+      "type": "paragraph",
+      "text": "In this post, let’s explore 11 Georgian foods that you must try during your travels in Georgia."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "11 Georgian Dishes You Must Try"
+    },
+    {
+      "type": "dish",
+      "name": "Khinkali",
+      "text": "Khinkalis are Georgia’s version of dumplings *(btw dumplings are one of my favourite types of food in the world!)*. These generously sized dumplings, as large as your palm, are distinctive for being filled with soup, adding a fun twist to this dish."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257cd-65b5a86733df825a1068ad73-khinkali.jpg",
+      "caption": "Khinkalis"
+    },
+    {
+      "type": "paragraph",
+      "text": "What makes Khinkalis even more special is that there is a very unique way to eat them: khinkalis are meant to be eaten upside down. You flip it over and hold it like a flower from the stem, then you take a small bite to create a hole. From that hole, you drink up the soup and then start eating it bite by bite."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's a quick YouTube Short explaining how to eat a Khinkali 👇"
+    },
+    {
+      "type": "embed",
+      "html": "<div align=\"center\">\n\n<iframe width=\"366\" height=\"651\" src=\"https://www.youtube.com/embed/NfIE4t7EM78\" title=\"How do you eat Georgian soup dumplings?  ხინკალი\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n\n</div>"
+    },
+    {
+      "type": "dish",
+      "name": "Khachapuri Adjarian",
+      "text": "Khachapuri Adjarian is a boat-shaped bread loaded with a mix of feta and sulguni cheeses. A raw egg is cracked into the center before baking, and the bread is topped with butter."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257d4-65b5aa746b27b84f06197ebf-khachapuri.jpg",
+      "caption": "Khachapuri Adjarian"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before you begin eating it, you must mix that egg, cheese, and butter into a creamy goo. Then you must break off the crust and dip it into the mixture and eat it. It's messy, it's delicious, it's the good stuff!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's a YouTube video explaining how to eat a Khachapuri Adjarian 👇"
+    },
+    {
+      "type": "embed",
+      "html": "<iframe width=\"100%\" height=\"563\" src=\"https://www.youtube.com/embed/7fdDknHJHCA\" title=\"Как Правильно Есть Хачапури По-Аджарски (Совет от Местных Грузин!)\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>"
+    },
+    {
+      "type": "dish",
+      "name": "Khachapuri Imeretian",
+      "text": "A variation of a khachapuri which is rounded and covered and filled with a different type of a salty Imeretian cheese. It’s a delicious rich cheesy and doughy experience!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257d7-65b5ab29272e384cb98957ee-khachapuri-imeretian.jpg",
+      "caption": "Khachapuri Imeretian"
+    },
+    {
+      "type": "dish",
+      "name": "Kharcho",
+      "text": "Kharcho is a delicious, hearty Georgian soup which is a delightful combination of beef, rice, cherry plum purée, and walnuts. Kharcho uses a unique spice blend that varies across different regions of Georgia. Try this!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257ca-65b5ab3eacecf90e74f71067-kharcho.jpg",
+      "caption": "Kharcho"
+    },
+    {
+      "type": "dish",
+      "name": "Chanakhi",
+      "text": "Chanakhi is a lamb stew loaded with veggies and herbs, cooked up in these cute little clay pots, also named chanakhi – a single pot equals one serving. Chanakhis are usually layered, with a base of meat chunks at the bottom."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257db-65b5ab7d2a2c4afdf8591f74-chanakhi.jpg",
+      "caption": "Chanakhi"
+    },
+    {
+      "type": "dish",
+      "name": "Satsebeli",
+      "text": "Satsebeli is a traditional Mengrelian dish with chicken, chestnuts, spiced tomato sauce, ghomi, and sulguni cheese. The key ingredient here is the walnut sauce or paste used. It is a flavourful condiment made with walnuts, garlic, herbs, and sometimes vinegar"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257fd-65b5ab9580c184325aadd0f4-img-9520-compressify-io.jpg",
+      "caption": "Satsebeli"
+    },
+    {
+      "type": "dish",
+      "name": "Ojakhuri",
+      "text": "Ojakhuri is a simple, yet very delicious and popular dish in Georgian families. The name itself means family meal and it is made with fried meat, potatoes and onions. It’s pretty much Georgia’s take on a sizzler. It is tasty, but it's a little too fried and oily for my preference."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257f4-65b5abfb812fbc6fb32cde09-ojakhuri.jpg",
+      "caption": "Ojakhuri"
+    },
+    {
+      "type": "dish",
+      "name": "Chashushuli",
+      "text": "Chashushuli is one of the main dishes in Georgia. It’s a rich and heavily spiced stew primarily containing meat and tomatoes, resembling European goulash. It’s full of flavour and worth trying!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257f7-65b5ac09cebba152b54c971d-chashushuli.jpg",
+      "caption": "Chashushuli"
+    },
+    {
+      "type": "dish",
+      "name": "Georgian Bakery Goods",
+      "text": "Georgian sweets & bakery goods tend to get lost in the wide variety of cuisine this country offers. Don’t forget to explore the bakeries of Georgia and try all the various breads, pastries, and desserts available."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257fa-65b5ac171e9d621bd91d12bd-bakery-goods.jpg",
+      "caption": "Georgia Bakery Goods"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67256772063882294722580d-65b5ac29fc4c59f7f26e1a26-sweets.jpg",
+      "caption": "Georgian Sweets"
+    },
+    {
+      "type": "dish",
+      "name": "Nigvziani Badrijani",
+      "text": "Nigvziani Badrijani is a classic starter in Georgian cuisine that pairs excellently with wine. It consists of thinly sliced eggplants rolled with pomegranates and a walnut paste. It’s a delicious combination of flavours and textures."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672567720638822947225802-65b5ac412534316ee1a28aaa-nigvziani-badrijani.jpg",
+      "caption": "Nigvziani Badrijani"
+    },
+    {
+      "type": "dish",
+      "name": "Chkmeruli",
+      "text": "Chkmeruli is a simple Georgian chicken dish that is served in creamy garlic sauce — which is really rich and heavy. The ingredients are typically baked in a traditional Georgian red clay cooking vessel known as a ketsi."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677206388229472257f1-65b5ab5183424289c1585234-chanakhi.jpg",
+      "caption": "Chkmeruli"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "As someone who cherishes the joy of exploring new flavours across borders, I encourage you to visit Georgia if you’re a foodie! Georgia's culinary landscape is a call out to the country's rich history and hospitality, which leaves every traveler with flavourful memories! Are you ready for it?"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently Asked Questions About Georgian Food"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is the famous food of Georgia? What is authentic Georgian food?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Khinkalis and Khachapuris stand as the undisputed stars of Georgian cuisine, celebrated globally for their authenticity and rich flavours. Other famous dishes in authentic Georgian cuisine include Chashushuli, Kharcho, and Ojakhuri. Georgia is also known for its wines which go along excellently with the rich culinary array offered."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Georgian food healthy?"
+    },
+    {
+      "type": "paragraph",
+      "text": "How healthy your meal is in Georgian cuisine largely depends on the dish you choose. Heavy options like Ojakhuri feature fried meats, while extremely doughy and creamy dishes like Khachapuri may not be considered particularly healthy. However, it's worth noting that many Georgian dishes are rich in healthy fats because of the nuts used in cuisine. Also, Georgian dishes tend to be low in sugar and relatively light, offering a diverse range of options to suit various preferences."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Georgian food heavy?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Georgian food is quite heavy with the copious amounts of meats, cheeses, and creamy sauces used in their dishes. Though you will be able to find lighter dishes such as Nigvziani Badrijani in Georgian cuisine."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What are the vegetarian options in Georgian food?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Georgian cuisine has plenty of options for vegetarians such as Khachapuris and Nigvziani Badrijani. Though the meat dishes are extremely popular, you will have vegetarian options available in most Georgian restaurants."
+    }
+  ],
+  "related": [
+    "tbilisi-travel-guide",
+    "batumi"
+  ],
+  "legacy": {
+    "webflowId": "65b5aa5ffe1ff665b83f6f0b",
+    "webflowDates": {
+      "createdOn": "2024-01-28T01:14:07.367Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:09.687Z"
+    },
+    "oldUrls": []
+  }
+}
