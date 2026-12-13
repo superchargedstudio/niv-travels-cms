@@ -185,6 +185,7 @@
       }
       case 'list': return listField(def, obj, key, ctx);
       case 'refs': return refsField(def, obj, key, ctx);
+      case 'blocks': return blocksField(def, obj, key, ctx);
       case 'code':
         return h('div', { class: 'f' }, labelEl(def, id), h('textarea', { id, class: 'code', rows: 6, spellcheck: 'false', value: obj[key] || '', oninput: e => set(e.target.value) }), hint);
       default: // text, slug, url, date, number
@@ -212,6 +213,26 @@
           h('option', { value: '' }, '+ Add'), all.filter(([v]) => !arr.includes(v)).map(([v, t]) => h('option', { value: v }, t))));
     };
     draw();
+    wrap.append(box);
+    return wrap;
+  }
+
+  // Content blocks outside the post canvas (a country's write-up): one form per block, reorderable, with a type picker.
+  function blocksField(def, obj, key, ctx) {
+    if (!Array.isArray(obj[key])) obj[key] = [];
+    const arr = obj[key], BL = SCHEMA.blocks, types = def.blocks || Object.keys(BL);
+    const wrap = h('div', { class: 'f' }, h('span', { class: 'lab' }, def.label), def.hint ? h('span', { class: 'hint' }, def.hint) : null);
+    const box = h('div', { class: 'list' });
+    const sync = () => { if (!arr.length) delete obj[key]; else obj[key] = arr; };
+    const changed = () => { sync(); ctx.changed(); };
+    const redraw = () => {
+      fill(box, ...arr.map((b, i) => h('div', { class: 'item' },
+        h('div', { class: 'item__head' }, h('span', {}, h('b', {}, BL[b.type]?.label || b.type), ' ', summaryOf(b)), itemControls(arr, i, redraw, changed)),
+        h('div', { class: 'item__body' }, BL[b.type] ? pairUp(Object.entries(BL[b.type].fields).map(([k, f]) => field(f, b, k, { ...ctx, changed }))) : h('p', { class: 'hint' }, 'Unknown block')))),
+        h('select', { class: 'add', onchange: e => { const t = e.target.value; if (!t) return; arr.push({ type: t, ...defaults(BL[t].fields) }); changed(); redraw(); } },
+          h('option', { value: '' }, '+ Add a block'), types.map(t => h('option', { value: t }, BL[t].label))));
+    };
+    redraw();
     wrap.append(box);
     return wrap;
   }
@@ -947,11 +968,10 @@
     const rows = h('div', { class: 'rows rows--plain' });
     const used = id => POSTS.filter(p => (p.countries || []).includes(id)).length;
     const input = h('input', { type: 'text', placeholder: 'Add a country, e.g. Mexico', onkeydown: e => { if (e.key === 'Enter') add(); } });
-    async function add() {
+    // A new country needs a subheading and an image (as in Webflow), so adding opens its page with the name filled in.
+    function add() {
       const name = input.value.trim(); if (!name) return input.focus();
-      try { await api('POST', '/api/collections/countries', { id: slugify(name), name }); input.value = ''; COLS.countries = await api('GET', '/api/collections/countries'); draw(); toast(`Added ${name}`); }
-      catch (e) { toast((e.details || [e.message]).join(' · '), true); }
-      input.focus();
+      location.hash = '#/countries/new?name=' + encodeURIComponent(name);
     }
     // Only countries with no posts can be deleted (the server checks too), and only after confirming.
     function confirmRemove(c) {
@@ -967,15 +987,47 @@
     const draw = () => fill(rows, ...(COLS.countries.length ? [...COLS.countries].sort((a, b) => a.name.localeCompare(b.name)).map(c => {
       const n = used(c.id);
       return h('div', { class: 'row row--country' },
-        h('b', {}, c.name),
+        h('a', { href: '#/countries/' + encodeURIComponent(c.id) }, c.image?.src ? h('img', { src: c.image.src, alt: '', loading: 'lazy', class: 'row__thumb' }) : null, h('b', {}, c.name)),
         h('span', { class: 'meta' }, n ? `${n} post${n === 1 ? '' : 's'}` : 'Not used yet'),
         h('button', { class: 'icon danger', type: 'button', title: n ? 'Remove it from its posts first' : `Delete ${c.name}`, disabled: !!n, onclick: () => confirmRemove(c) }, '✕'));
     }) : [h('div', { class: 'empty' }, 'No countries yet.')]));
     fill(app, h('div', { class: 'page', style: 'max-width:720px' },
-      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Countries'), h('p', {}, 'The countries posts can be tagged with. Changes save straight away.'))),
+      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Countries'), h('p', {}, "The countries posts can be tagged with (Webflow's Destinations). Click one to edit it."))),
       h('div', { class: 'addrow' }, input, h('button', { class: 'btn btn--ink', type: 'button', onclick: add }, 'Add')),
       rows));
     draw();
+  }
+
+  // One country: every field from the schema, saved on its own.
+  async function countryView(param) {
+    markNav('countries');
+    const [rawId, query] = param.split('?');
+    const orig = rawId === 'new' ? null : decodeURIComponent(rawId);
+    [COLS.countries, POSTS] = await Promise.all([api('GET', '/api/collections/countries'), api('GET', '/api/posts')]);
+    const found = orig && COLS.countries.find(c => c.id === orig);
+    if (orig && !found) { fill(app, h('div', { class: 'page' }, 'No country "' + orig + '". ', h('a', { href: '#/countries' }, 'Back'))); return; }
+    const item = found ? JSON.parse(JSON.stringify(found)) : { name: new URLSearchParams(query || '').get('name') || '' };
+    if (!orig) item.id = slugify(item.name);
+    const def = SCHEMA.collections.countries;
+    let idTouched = false, errors = null;
+    const errHost = h('div');
+    const ctx = { changed: () => { if (!dirty) setDirty(true); } };
+    const idIn = h('input', { type: 'text', value: item.id || '', spellcheck: 'false', oninput: e => { item.id = e.target.value.toLowerCase(); idTouched = true; ctx.changed(); } });
+    const sub = { ...ctx, onInput: (k, v) => { if (k === 'name' && !orig && !idTouched) { item.id = slugify(v); idIn.value = item.id; } } };
+    uid = 0;
+    const form = h('div', { class: 'item__body' }, pairUp([...Object.entries(def.fields).map(([k, f]) => field(f, item, k, sub)),
+      h('div', { class: 'f' }, h('label', {}, 'ID (used in URLs and references)'), idIn, orig ? h('span', { class: 'hint' }, 'Changing it updates every post tagged with this country.') : null)]));
+    const save = async () => {
+      try {
+        const saved = orig ? await api('PUT', '/api/collections/countries/' + encodeURIComponent(orig), item) : await api('POST', '/api/collections/countries', item);
+        setDirty(false); toast('Saved');
+        if (saved.id !== orig) location.hash = '#/countries/' + encodeURIComponent(saved.id);
+      } catch (e) { fill(errHost, errorsBox(e)); toast('Some fields need fixing', true); }
+    };
+    fill(app, h('div', { class: 'page', style: 'max-width:820px' },
+      h('div', { class: 'head' }, h('div', {}, h('a', { href: '#/countries' }, '← Countries'), h('h1', {}, orig ? item.name || orig : 'New country')),
+        h('div', { style: 'display:flex;gap:10px;align-items:center' }, stateEl(), h('button', { class: 'btn btn--ink', type: 'button', onclick: save }, 'Save'))),
+      errHost, h('div', { class: 'item' }, form)));
   }
 
   async function collectionView(name) {
@@ -1025,6 +1077,7 @@
     const [, view, id] = (location.hash.replace(/^#\/?/, '') || 'posts').split('/').reduce((a, x) => (a.push(x), a), ['']);
     try {
       if (view === 'posts' && id) await editorView(decodeURIComponent(id)); // 'new' opens a blank post
+      else if (view === 'countries' && id) await countryView(id);
       else if (view === 'countries' || (view === 'collections' && id === 'countries')) await countriesView();
       else if (view === 'collections' && id) await collectionView(id);
       else await listView();

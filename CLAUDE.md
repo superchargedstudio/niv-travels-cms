@@ -120,6 +120,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 
 ## Not built yet (Webflow pages the CMS does not serve)
 `/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`,
-`/newsletter`, `/recommended-blogs`, and the other 54 Webflow posts that are not migrated yet.
+`/newsletter` and `/recommended-blogs`. All 66 Webflow posts and all 22 Destinations are migrated (Destinations live in
+the Countries collection: subheading, image, content blocks and top posts), but country pages are not rendered yet.
 Before switching the domain to this CMS, each of these needs a page here or a 301 to the closest page. Otherwise
 it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.

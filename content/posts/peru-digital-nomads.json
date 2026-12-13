@@ -1,0 +1,580 @@
+{
+  "name": "Peru Digital Nomads",
+  "slug": "peru-digital-nomads",
+  "status": "published",
+  "createdAt": "2024-09-29T19:05:17.922Z",
+  "publishedAt": "2025-04-18T22:42:11.417Z",
+  "updatedAt": "2025-04-18T22:42:11.417Z",
+  "title": "What Are The Best Cities In Peru For Digital Nomads?",
+  "intro": "Discover what it's like to travel and work remotely as a digital nomad in Peru across cities like Lima, Cusco, Arequipa, Puno, and Huacachina.",
+  "header": "Explore The Digital Nomad Dream In Peru: What Are The Best Cities For The 'Llamas & Laptops' Life?",
+  "hero": {
+    "src": "/uploads/webflow/66f9b40fe811e2d3069c63f5-66f9b144e14c68996f671d24-arequipa-streets.jpg",
+    "alt": "A man walking down a street with a white hat."
+  },
+  "author": "niv",
+  "category": "destinations",
+  "city": "Peru",
+  "countries": [
+    "peru"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to spend it on some delicious Peruvian chilcanos. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Page Contents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Why Peru Is A Great Destination For Digital Nomads"
+        },
+        {
+          "text": "Lima: The Heartbeat Of Peru's Digital Nomad Scene"
+        },
+        {
+          "text": "Cusco: For Creative Nomads, Adventurers, And Culture Buffs"
+        },
+        {
+          "text": "Arequipa: A Hidden Gem for Digital Nomads"
+        },
+        {
+          "text": "Puno: A Beautiful But Challenging Spot for Nomads"
+        },
+        {
+          "text": "Huacachina: A Fun Getaway, But Not a Nomad Base"
+        },
+        {
+          "text": "Peru's Digital Nomad Visa"
+        },
+        {
+          "text": "Getting A SIM Card In Peru"
+        },
+        {
+          "text": "Getting To Peru By Flight"
+        },
+        {
+          "text": "Safety In Peru For Digital Nomads"
+        },
+        {
+          "text": "And That’s A Wrap!"
+        },
+        {
+          "text": "Frequently Asked Questions About Peru For Digital Nomads"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Why Peru Is A Great Destination For Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steeped in culture, mystery, and a bit of llama drama, Peru is a captivating destination in South America that is attracting digital nomads by the dozens. With its magical blend of ancient history, jaw-dropping nature, epic hikes, and, of course, mind-blowing cuisine (yes, the ceviche is as good as they say), it’s no wonder remote workers are flocking here faster than you can say “Machu Picchu.” After spending a month exploring Peru, I can confidently say this country is a captivating destination for digital nomads."
+    },
+    {
+      "type": "paragraph",
+      "text": "Peru has a diverse mix of traditional and modern across its different cities, and it stands out for its exceptional safety compared to other Latin American nations. Additionally, Peru offers excellent value for money compared to places like the USA or Western Europe, with living costs estimated to be around 50% lower than in the United States – meaning you’ll have more cash for adventures, alpaca sweaters, and maybe even a few pisco sours."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c3708341d-66f9b04b635e3fc5c91f0ad6-alpacas.jpg",
+      "caption": "Feeding Alpacas In Cusco, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "You're guaranteed to find top-notch digital resources, reliable internet, and high-quality amenities across the big cities in Peru. But in smaller towns, things might get a bit... rustic, shall we say?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Oh, and while Peru is primarily a Spanish-speaking country, in the touristy areas you’ll find plenty of English speakers to help you out. That said, learning a few basic Spanish phrases won’t just make you more popular – it’ll also save you from accidentally ordering something strange at a local restaurant, trust me on this one."
+    },
+    {
+      "type": "paragraph",
+      "text": "In this guide, we’ll break down the digital nomad life in Peru and spill the beans on what it’s like to be a digital nomad in Lima, Cusco, Arequipa, Puno, and Huacachina."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Lima"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "The Heartbeat of Peru’s Digital Nomad Scene"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lima is the kind of city that leaves a lasting impression, no matter how long you stay. Even after spending 8 days there, it feels like I barely scratched the surface of everything this urban gem has to offer. What really stood out for me was Lima’s unique mix of urban charm and coastal vibe, a combination that gives the city a laid-back, relaxed energy. And, of course, the food scene is next-level — you’re in one of the world’s top culinary destinations, after all. From cheap street eats to luxurious fine dining, Lima’s Peruvian cuisine will blow your mind."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3751eebf91c370833de-66f9b1791eebf91c370636ae-lima-surfing.jpg",
+      "caption": "Surfing In Lima"
+    },
+    {
+      "type": "paragraph",
+      "text": "The weather, though, can be a bit of a letdown, especially in the winter months. During our stay, the sky remained stubbornly grey, with not a single day of sun. But that didn’t dampen the city’s charm, nor did it slow down the constant buzz of activity. Lima is incredibly welcoming and one of the safest cities in Latin America and making friends here can be easy with all the events and activities Lima has to offer."
+    },
+    {
+      "type": "paragraph",
+      "text": "The city has fast internet, tons of cozy cafés, and plenty of co-working spaces, especially in trendy areas like Miraflores and Barranco. It’s also affordable, offering a range of accommodation options from budget hostels to high-end rentals, so you can tailor your stay to fit your needs. Adventurers will love Lima’s endless list of outdoor activities like surfing along the coast and paragliding over the cliffs of Costa Verde. You can even take a boat out to swim with sea lions if you’re looking for a more offbeat experience."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c3708340f-66f9b18d34f28b9083f00433-lima-workstation.jpg",
+      "caption": "Working Remotely From Deosma In Lima, Peru",
+      "link": "https://www.deosma.com/?source=nivtravels"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lima also knows how to party. The nightlife scene is classic Latin American, full of energy and excitement, but with a safer feel than the rest of Latin America. The city has plenty of bars, clubs, and spots to enjoy a night out, although it’s not quite as wild as other destinations like Mexico or Colombia."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Verdict: Is Lima A Suitable Destination For Digital Nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Overall, I was super impressed with Lima. It’s hands down the top pick for digital nomads in Peru, offering everything from modern amenities to vibrant culture, all at a reasonable cost. Whether you're here to work, explore, or simply enjoy the food, Lima’s got you covered. It’s a big yes from me for any digital nomads looking for a modern, global hub with an easygoing vibe!"
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/lima-digital-nomads\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/676c977fcfaea2da550d5c4e-miraflores-lima.jpg);\n\" href=\"/posts/lima-digital-nomads\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">All You Need To Know About The Digital Nomad Life In Lima, Peru: A Travel Guide</h4>\n\n<p class=\"body-base font-white\" hidden=\"true\"><strong>This digital nomad guide to Lima, Peru has you covered from things to do, coworking spaces, cuisine, nightlife, safe neighbourhoods, and more.</strong></p>\n\n</div>\n\n<a href=\"/posts/lima-digital-nomads\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Lima</a></div>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tours & Experiences In Lima"
+    },
+    {
+      "type": "paragraph",
+      "text": "To get a sense of what Lima has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"39\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/lima-l39/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Cusco"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "For Creative Nomads, Adventurers, And Culture Buffs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peru’s most loved city, Cusco is an ancient treasure that has mystery and mysticism tucked away around every corner of its winding cobbled streets. As the gateway to Machu Picchu, every traveller passes through Cusco, but trust me, it’s so much more than just a stopover – it’s a destination that grabs hold of your heart."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083415-66f9b1d04ea4ef5671540b01-cusco.jpg",
+      "caption": "Cusco, Lima"
+    },
+    {
+      "type": "paragraph",
+      "text": "From the moment I arrived, everyone I met – both locals and travellers – said the same thing: \"You’re going to fall in love with Cusco.\" They weren’t wrong. Cusco’s thriving art and culture scene adds to its charm, with ancient buildings transformed into trendy cafés, boutique hotels, and art galleries, creating a vibe that’s really bohemian and hip."
+    },
+    {
+      "type": "paragraph",
+      "text": "Of course, Machu Picchu is the headliner, but the real beauty of Cusco lies in its access to countless other breathtaking adventures. Rainbow Mountain, Humantay Lake, and the Sacred Valley of the Incas are just a few of the unforgettable day trips you can take from here. For nature lovers, the options are endless, making Cusco a haven for hikers, explorers, and those craving a connection with Peru’s natural wonders."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3751eebf91c370833ec-66f9b2fb90ac5e26bedda168-machu-picchu.jpg",
+      "caption": "Machu Picchu, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a digital nomad, Cusco’s work scene is more low-key compared to Lima. The only co-working space I found was at Selina in Plaza de Armas, but there’s no shortage of cozy, atmospheric cafés where you can set up shop with your laptop. The internet is reliable enough for most tasks, but the city’s real magic lies outside your screen – in the streets, the mountains, and the culture all around you."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083418-66f9b1dc319410829f11b5d8-cusco-selina.jpg",
+      "caption": "Working Remotely From Selina in Cusco, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "One thing to be aware of: the altitude is no joke. Sitting at over 3,400 metres, Cusco’s thin air can hit hard, especially in the first couple of days. Altitude sickness varies from person to person, but it’s common to feel a bit rough at first. Once you’ve acclimatized, though, you’ll truly start to feel the city’s magic."
+    },
+    {
+      "type": "paragraph",
+      "text": "As a creative nomad, Cusco has something special for me. The blend of history, access to nature, and bohemian atmosphere make it a unique place to work and explore."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Verdict: Is Cusco A Suitable Destination For Digital Nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even after all my time in Peru, I’m still torn between Lima and Cusco – each city offers unique and captivating experiences. For digital nomads, Lima has a slight edge because of better access, but Cusco is a strong second. Splitting your time between the two cities is definitely what I’d recommend as a digital nomad."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tours & Experiences In Cusco"
+    },
+    {
+      "type": "paragraph",
+      "text": "To get a sense of what Cusco has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"359\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/cusco-l359/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Arequipa"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "A Hidden Gem for Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arequipa, arguably the most visually striking city I visited in Peru, truly stands out with its stunning white volcanic stone architecture and grand arches that give the city a larger-than-life feel. This “White City” blends European and native design influences in a way that’s both unique and fascinating. As you stroll through its historic streets, you can’t help but notice how the architecture feels both majestic and functional—a result of being in a region surrounded by three towering volcanoes and prone to frequent earthquakes. Interestingly, the tremors actually help prevent the volcanoes from erupting, which explains the city’s signature domes and arches designed to withstand them."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083412-66f9b327e811e2d3069b8486-arequipa.jpg",
+      "caption": "Arequipa, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arequipa also boasts its own distinct twist on Peruvian cuisine. From its old-school ‘picanterias’ to its famous spicy dishes like rocoto relleno and the quirky local dessert, queso helado (which isn’t actually cheese, but you’ll have to find out for yourself), the food here packs a punch. As they say, “everything is spicier in Arequipa,” and I can surely vouch for that!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b40fe811e2d3069c63f5-66f9b144e14c68996f671d24-arequipa-streets.jpg",
+      "caption": "The Streets Of Arequipa, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "During our short two-night stay in Arequipa, we found an absolute gem of a place for digital nomads at Selina. This location had a beautiful garden with plenty of spaces to work, including a full-fledged treehouse equipped with charging points, making it feel like a playground for remote workers. With good internet and plenty of cozy spots to work from, Selina made the stay all the more enjoyable."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c370833fe-66f9b213beecda0cc7445124-arequipa-selina.jpg",
+      "caption": "Working From Selina In Arequipa, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unfortunately, with just two days, we didn’t get to explore the region outside the city, but if I had more time, I’d definitely check out Arequipa’s famous hiking trails, like the stunning Colca Canyon. There’s so much more to the area than meets the eye, and I left feeling like there was still plenty to uncover."
+    },
+    {
+      "type": "paragraph",
+      "text": "Arequipa pleasantly surprised me. It’s a quirky, visually captivating city with modern amenities and a unique cultural flair. While it might not have the same draw as Lima or Cusco for digital nomads, it’s worth a visit if you have the time. Especially if you’ve already explored the bigger cities, Arequipa offers a refreshing change of pace and plenty of character."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Verdict: Is Arequipa A Suitable Destination For Digital Nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arequipa is a fun city with lots to offer, especially for travellers who want to experience a more laid-back yet vibrant slice of Peru. In theory, it’s a great spot for digital nomads, but with everything that Lima and Cusco offer, it’s tough for Arequipa to compete. That said, if you’ve got the time, do make a trip out to Arequipa – you won’t regret it!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Things To Do In Arequipa"
+    },
+    {
+      "type": "paragraph",
+      "text": "To get a sense of what Arequipa has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"2859\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/arequipa-l2859/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Puno"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "A Beautiful But Challenging Spot for Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puno, while charming in its own right, offers a far more rustic experience compared to other cities in Peru. Located on the shores of Lake Titicaca, the highest navigable lake in the world, Puno is a destination known for its incredible natural beauty and unique cultural experiences. However, for digital nomads, Puno poses some serious challenges."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083426-66f9b22406c7344f4b0d2af1-puno.jpg",
+      "caption": "Puno, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "During our stay, we struggled with weak internet connections and a lack of reliable Wi-Fi, making it difficult to stay productive. Combined with the biting cold and the effects of high altitude, the environment was tough on both our work routine and our overall comfort. For those prone to altitude sickness, Puno can be particularly unforgiving, sitting at over 3,800 metres above sea level. While acclimatisation helps, the initial adjustment period can be rough."
+    },
+    {
+      "type": "paragraph",
+      "text": "That said, there is something undeniably special about Puno’s proximity to Lake Titicaca. The floating islands of the Uros people, the tranquil waters, and the overall mystique of the area make it worth a visit, especially for travellers seeking a deeper connection to Peru’s indigenous culture and natural landscapes. But as a digital nomad base, it falls short due to the lack of modern infrastructure and reliable connectivity."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Verdict: Is Puno A Suitable Destination For Digital Nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puno is a beautiful place to visit once you’re acclimatized, but it’s not suited to be a long-term base for digital nomads. If you’re passing through, take in the sights and culture, but don’t expect to get much remote work done here."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tours & Experiences In Puno"
+    },
+    {
+      "type": "paragraph",
+      "text": "To get a sense of what Puno has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32157\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/puno-l32157/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Huacachina"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "A Fun Getaway, But Not A Good Nomad Base"
+    },
+    {
+      "type": "paragraph",
+      "text": "Huacachina is one of those must-visit places in Peru, but it’s definitely more of a day trip or weekend getaway than a spot for digital nomads to settle down and work. Known for its surreal desert oasis, massive sand dunes, and thrilling activities like dune buggy rides and sandboarding, Huacachina is designed to give tourists a short, unforgettable experience."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083420-66f9b2bd620bbf250b33cf44-huachachina.jpg",
+      "caption": "Huacachina, Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "While there are places with decent Wi-Fi, the area is small, packed with tourists, and always buzzing with noise and music. It’s a fun place to explore, but the constant activity makes it far from ideal for remote work. Instead, I’d recommend making a day trip or weekend trip here from Lima—enjoy the adventures, take in the unique atmosphere, and then head back to a more stable digital nomad base."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Verdict: Is Huacachina A Suitable Destination For Digital Nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Huacachina is an unforgettable destination for adventure, but not a place to set up your remote office. Make a short trip out of it, but keep your productivity in cities like Lima or Cusco."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66f9b3761eebf91c37083423-66f9b2ce1991028f6aab5e46-huachachina-flag.jpg",
+      "caption": "Huacachina, Peru"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tours & Experiences In Huacachina"
+    },
+    {
+      "type": "paragraph",
+      "text": "To get a sense of what Puno has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"112067\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/huacachina-l112067/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Peru’s Digital Nomad Visa"
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2023, the Peruvian government stated plans to launch a digital nomad visa that would allow remote workers to get a resident visa in Peru for up to 365 days as long as they can support themselves from income generated from abroad."
+    },
+    {
+      "type": "paragraph",
+      "text": "At the time of writing this article, nothing official has been launched and this program is not official. As soon as there is news, we will update this article."
+    },
+    {
+      "type": "paragraph",
+      "text": "Source: [Perú's Official Digital Nomad Press Release (November 20, 2023) →](https://www.gob.pe/institucion/migraciones/noticias/868954)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting A SIM Card In Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you arrive in Peru, I highly recommend purchasing a local SIM card to stay connected as a digital nomad. Getting a local SIM is usually more cost-effective than relying on your provider’s roaming plan."
+    },
+    {
+      "type": "paragraph",
+      "text": "As a digital nomad, staying connected to the internet is essential to keep work running smoothly. Plus, with long bus and train journeys between cities, being able to use your phone's hotspot can turn those hours into productive time."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Local SIM Providers In Peru"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main telecom providers in Peru are Claro, Movistar, Entel, and Bitel. All offer competitive pricing, but I decided to go with Claro. It’s important to note that you’ll need to visit a Claro store to activate your SIM with your passport as a tourist. Don’t bother buying a SIM from supermarkets – you won’t be able to activate it without local Peruvian documentation."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Getting An eSIM In Peru With Airalo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rather than hunting down a local SIM card or dealing with expensive roaming plans, I highly recommend using an eSIM from [Airalo](https://airalo.pxf.io/niv). It’s a quick, hassle-free solution that gets you online the moment you land."
+    },
+    {
+      "type": "paragraph",
+      "text": "For the easiest option, I recommend checking out for an eSIM while travelling in Peru. I’ve used it several times during my travels, and it’s been a gamechanger. You can skip the hassle of searching for SIM cards at airports or local shops – simply purchase it on your phone, and you’re ready to go, all at a similar cost!"
+    },
+    {
+      "type": "paragraph",
+      "text": "📱 [Get An Airalo eSIM For Peru Today →](https://airalo.pxf.io/q45JNL)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting To Peru By Flight"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jorge Chávez International Airport in Lima will likely be your main entry point to Peru. It’s well-connected, with flights to many international destinations. While there is another international airport in Cusco, it’s much smaller and only serves six international cities."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re still in the planning phase for your Peru trip, feel free to use our [Skyscanner](https://skyscanner.pxf.io/niv) widget below to explore flight options and prices. Who knows, you might just stumble upon a fantastic deal to make this trip a reality."
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"MultiVerticalWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-hide-powered-by=\"true\" data-destination-name=\"Lima\" data-flights-max-children-number=\"0\" data-button-colour=\"#000\" data-origin-geo-lookup=\"true\" data-flights-max-adults-number=\"0\" data-flights-cabin-classes=\"false\" data-verticals=\"flights\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Safety In Peru For Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to safety as a digital nomad in Peru, you’ll generally feel secure, especially in the cities I visited, where tourism is common and locals are welcoming. While these cities offer a comfortable base with modern amenities and a growing expat community, it's still important to stay aware of your surroundings. Like anywhere, petty theft can happen, so keep an eye on your belongings in crowded areas and avoid walking alone at night in less busy spots. The locals are friendly and always willing to help, so if you ever feel unsure, don’t hesitate to ask for advice. Overall, Peru is a really safe and rewarding destination for digital nomads."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Travel Insurance For Digital Nomads With Genki"
+    },
+    {
+      "type": "paragraph",
+      "text": "While in Peru, I engaged in injury-prone adventures such as surfing, sandboarding, and hiking. At different points on my trip, I experienced uneasy conditions such as seasickness and altitude sickness. However, knowing that Genki had me covered made me feel more secure."
+    },
+    {
+      "type": "paragraph",
+      "text": "Genki is an insurance company that is literally dedicated to digital nomad. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Your digital nomad journey deserves the added security that Genki provides, so that you can fully immerse yourself in the wonders of Peru. Genki has your back across the sandboarding in Huacachina to the altitude sickness in Cusco. Knowing that Genki has me covered makes life a little less stressful or me."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "While cities like Lima are ideal for remote work with their modern amenities and fast internet, others like Cusco and Arequipa provide a more adventurous and cultural atmosphere that’s perfect for balancing work with exploration. The overall digital nomad experience in Peru is rich, rewarding, and absolutely worth it for any remote worker seeking adventure and cultural immersion."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently Asked Questions About Peru For Digital Nomads"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Peru good for digital nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Absolutely. Peru combines breathtaking landscapes, rich culture, and reasonable living costs, making it an awesome spot for digital nomads seeking both work-friendly cities and adventure. Lima, especially, offers great amenities, while Cusco and Arequipa bring a creative, cultural vibe."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is the best city in Peru for digital nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "From my experience, Lima is the best city in Peru for digital nomads. It offers a perfect balance of modern amenities, fast and reliable internet, plenty of co-working spaces, and a vibrant digital nomad community. Neighbourhoods like Miraflores and Barranco are especially popular for their work-friendly cafés and scenic ocean views. However, Cusco is a close second. While it may not have as many co-working spaces as Lima, it offers a unique mix of history, culture, and stunning landscapes that make it an inspiring place to live and work. Both cities provide affordable living, but Lima’s infrastructure gives it the edge for remote work."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is there a digital nomad visa for Peru?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Not yet, but Peru has announced plans for a digital nomad visa allowing remote workers to stay for up to a year. It’s not officially launched yet, but I’ll update my guide once it’s live!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "How long should I spend in Peru?"
+    },
+    {
+      "type": "paragraph",
+      "text": "I spent almost a month in Peru and had a wonderful time. Though it is a very comfortable amount of time to see the country, you can feel free to allocate more time to this trip if you're working remotely or would like to explore more. As digital nomads we felt 3 weeks is a minimum and could see ourselves spending a week longer in Lima and Cusco each in order to balance out exploration and productivity. We know nomads who have made Lima their base for a month and spent all their time there. That's an option to consider if you’d like to stay in one spot for a longer time."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Peru safe for digital nomads?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, Peru is generally safe for digital nomads. Peru has a safe infrastructure and is well-frequented by tourists and expats, so you’ll feel relatively secure. As with any destination, it’s important to stay aware of your surroundings and take basic precautions, such as avoiding isolated areas at night and keeping an eye on your belongings. I found the locals to be friendly, and as a digital nomad, I felt comfortable throughout my journey."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is WiFi in Peru good?"
+    },
+    {
+      "type": "paragraph",
+      "text": "WiFi in Peru varies, but in major cities like Lima, Cusco, and Arequipa, it's generally reliable and fast enough for most remote work tasks, including video calls. However, in more remote areas like Puno, the connection can be spotty. It’s always a good idea to check reviews of your accommodations to confirm the WiFi quality before you book."
+    }
+  ],
+  "related": [
+    "spain-digital-nomad-cities",
+    "morocco-digital-nomads"
+  ],
+  "legacy": {
+    "webflowId": "66f9a4ed9b4261bdf92f5043",
+    "webflowDates": {
+      "createdOn": "2024-09-29T19:05:17.922Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:08.947Z"
+    },
+    "oldUrls": []
+  }
+}

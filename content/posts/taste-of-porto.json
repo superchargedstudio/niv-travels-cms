@@ -1,0 +1,423 @@
+{
+  "name": "Taste of Porto",
+  "slug": "taste-of-porto",
+  "status": "published",
+  "createdAt": "2023-08-25T04:57:02.816Z",
+  "publishedAt": "2025-04-18T22:42:11.417Z",
+  "updatedAt": "2025-04-18T22:42:11.417Z",
+  "title": "Local Food, Wine, Restaurants, Cafes For Travellers In Porto",
+  "intro": "Embark on a delicious journey through Porto's vibrant food scene, from mouthwatering local dishes to port wines to renowned restaurants.",
+  "header": "The Taste of Porto: Local Food, Drinks, Wine, Restaurants, and Cafes For Travellers",
+  "hero": {
+    "src": "/uploads/webflow/64e8342e43656941abaed004-wine-tasting-in-porto.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "city": "Porto",
+  "countries": [
+    "portugal"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Pastel de Natas. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Page Contents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Welcome To Porto’s Gastronomy Scene"
+        },
+        {
+          "text": "Local Dishes Of Porto"
+        },
+        {
+          "text": "Quench That Thirst & Get A Buzz"
+        },
+        {
+          "text": "Restaurants in Porto"
+        },
+        {
+          "text": "Cafes in Porto"
+        },
+        {
+          "text": "And That's A Wrap"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Porto’s Gastronomy Scene"
+    },
+    {
+      "type": "paragraph",
+      "text": "Porto is truly a delicious city of taste! Though Portugal is renowned for its exceptional flavours, Porto’s vibrant foodie subculture hits the bullseye. Porto’s palette ranges from famous wines to succulent seafood to the intriguing local delicacy *Francesinha*."
+    },
+    {
+      "type": "paragraph",
+      "text": "Read on below to add some dishes, pastries, drinks, restaurants, and cafes to your Porto bucket list — you’re bound to have a mouthwatering time in Porto!"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you'd like to learn more about what Porto offers as a destination before delving into its flavours, take a look at my [Porto Travel Guide](http://www.niv.travel/posts/porto-travel-guide) first."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Local Dishes Of Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Porto's culinary scene offers a mouthwatering collection of local dishes that capture the essence of Portuguese cuisine. Let's take a look at some of Porto's local delicacies."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Francesinha"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Francesinha* is a special guilty pleasure local food of Porto. It's a breaded meat sandwich that's served in a bowl of gravy. Yes, you heard right: it’s a sandwhich that is submerged in gravy."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66b0723cf4aaff0f53a5f92c-64e82ded3d07a12f35febdd1-francesinha.jpg",
+      "caption": "Francesinha at Francesinhas Al Forno da Baixa in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "People who try a *francesinha* usually have some strong opinions about it — some embrace it wholeheartedly while others despise it. However, it’s something you must try when you’re here for truly authentic local experience!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Admittedly, I didn’t love it, but I can see why people can rally behind this quirky sandwich. But I can appreciate all the noise around it so I’ll let you be the real judge of this one."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Seafood Seafood Seafood"
+    },
+    {
+      "type": "paragraph",
+      "text": "Thanks to its coastal location, Porto boasts some of the finest seafood you'll find anywhere. When it comes to iconic oceanic flavours, this city truly delivers."
+    },
+    {
+      "type": "paragraph",
+      "text": "My personal top pick for seafood in Portugal is the classic *octopus & rice*. The combination of flavours and textures in this dish is simply outstanding."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66b0723cf4aaff0f53a5f917-64e82e34a9432f9989dfdbdf-octopus-rice.jpg",
+      "caption": "Octopus Rice with a Porto Tonico in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "For some amazing seafood, you should pay a visit to Matosinhos Beach and Afurada, a magical fisherman's village. These spots are renowned for serving some of the freshest and most delicious seafood in the city."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Pastries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Portuguese pastry shops, locally known as *pastelarias*, are a true delight known far and wide. Portugal has a rich culture for its pastries and you’re bound to find pastry shops almost around every corner."
+    },
+    {
+      "type": "paragraph",
+      "text": "For an exceptional pastry experience in Porto, a visit to Pastry Ribeiro is a must. Meanwhile, if you happen to be in Gaia, don't miss out on the highly recommended Pastelaria Soares."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of Portugal’s famous pastries include sweet bean tarts known as *pastel de feijão* and sweet buns known as *pão de deus*. And then, reigning supreme over them all, is the celebrated *Pastel de Nata*, the queen of Portuguese pastries."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Pastel de Nata"
+    },
+    {
+      "type": "paragraph",
+      "text": "The traditional Portuguese *Pastel de Nata* is arguably the best pastry I have ever had around the world. Ever. I consider *Pastel de Nata* as a gift from the heavens."
+    },
+    {
+      "type": "paragraph",
+      "text": "The *Pastel de Nata* is a simple custard tart that is best served with a sprinkle of cinnamon. In spirit, it is a gift from the heavens. When you're in Porto, make sure you eat at least one a day. It’s an unsaid rule."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f2f-64e82ea631cc23753bb44ff3-pastel-de-nata.jpg",
+      "caption": "Pastel De Nata from Manteigaria in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "For a great *Pastel de Nata*, I recommend grabbing one from [Manteigaria](https://goo.gl/maps/cwGb9vgPqSRjZZGD6) in central Porto."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Bifana Sandwiches"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Bifanas* are like the real deal when it comes to Portuguese pork sandwiches. Imagine this: thin marinaded pork slices served up on cozy bread rolls, partnered with a generous smear of mustard and a sassy piri-piri sauce."
+    },
+    {
+      "type": "paragraph",
+      "text": "You'll find these *bifana* sandwiches scattered all over Portugal, each with its own twist because, you know, iconic recipes are like personal signatures."
+    },
+    {
+      "type": "paragraph",
+      "text": "For some primo Bifanas in the city, the locals give the nod to [Conga](https://congacasadasbifanas.negocio.site/) as their favourite."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Quench That Thirst & Get A Buzz"
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to its selection of local foods, Porto offers a variety of local speciality drinks to explore as well!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Try a Porto Tonico"
+    },
+    {
+      "type": "paragraph",
+      "text": "A Porto Tonico is a classic Porto cocktail that’s a mix of white port wine and tonic. It’s so refreshing and delicious. *Porto Tonico* was 100% my go-to cocktail during my week spent in Porto."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Port Wine Tasting by The River"
+    },
+    {
+      "type": "paragraph",
+      "text": "Let me tell you about port wine, also known as \"port.\" It's a special type of fortified wine that comes from the beautiful Douro Valley in northern Portugal. What makes it stand out is its deliciously rich and sweet flavor, along with a bit of a higher alcohol content."
+    },
+    {
+      "type": "paragraph",
+      "text": "People love to enjoy port wine as a dessert treat, and it's a perfect match with cheeses, chocolates, and even nuts. Beyond that, it's woven into the fabric of Portuguese culture, showing up in all sorts of dishes and cocktails. It's like a sip of Portugal's charm and flavor in every glass!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Walk across the Porto Ribeira to find some age-old port wine cellars that offer port wine-tasting experiences. Porto is known for port wine so you must do this. It’s an essential part of the Porto experience."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f5d-64e82f396a23d6071a8b51cf-wine-tasting.jpg",
+      "caption": "Port Wine Tasting at Porto Cruz in Gaia, Portugal"
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Port Wine Tasting at Espaço Porto Cruz</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>For the perfect introduction to Porto's famous port wine, I highly recommend this wine tasting experience at Espaço Porto Cruz! Tried &amp; tested, I had a great time sipping these wines by the riverside.</p>\n\n<a href=\"https://www.viator.com/en-CA/tours/Porto/Porto-Cruz-Wine-Tasting-at-Espaco-Porto-Cruz/d26879-66671P2?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=Taste-Of-Porto\" target=\"_blank\" class=\"rich-text-button\">Book It Today</a>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Wine"
+    },
+    {
+      "type": "paragraph",
+      "text": "With whatever meal you’re having, remember to get some wine with it. Porto is known for wines of all kinds, not just port wines. There are plenty of amazing wines from the Douro Valley served by restaurants around the city."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you have time for a day trip, consider taking a tour of the Douro Valley to see how these wines are made. There are a handful of wine tours available every single day through GetYourGuide."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Taste Of Porto\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"From%20Porto%20Douro%20valley\"></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Restaurants in Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Up till this point in the blog, we've shared what to eat in Porto. Now, let's explore where you can savour the best of Porto's culinary delights."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tascö"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f45-64e8328d43656941abacaae8-tasco.jpg",
+      "caption": "Tascö in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "No matter where you go, the food in Porto will leave a mark! However, Tasco was the one that left the strongest mark for me. Tasco is a wonderful restaurant in Porto serving up some of the most delicious Portuguese fusion food. If there’s one restaurant you must try in Porto, it’s this one."
+    },
+    {
+      "type": "paragraph",
+      "text": "This spot’s busy so make sure you get a reservation!"
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [Visit Tascö's Website](https://otasco.pt/en/home)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Zenith"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f54-64e8329c8c74f4adb98458ca-zenith.jpg",
+      "caption": "Zenith in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Zenith is a beloved local brunch spot originated in Porto. People loved this location so much that Zenith has since opened 3 more locations in Lisbon, Madrid, and Barcelona. I’ve been to Zenith and I can vouch for how good the food is!"
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [Visit Zenith's Website](https://www.zenithcaffe.pt/en/)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Museu d'Avó"
+    },
+    {
+      "type": "paragraph",
+      "text": "Locals hold Museu da Avo in high regard, thanks to its delectable small dishes and authentic Portuguese tapas. The ambiance is fantastic, and the intriguing variety of food selections adds to the experience. Plus, it offers excellent value for the quality you receive."
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [See Museu d'Avó On Google Maps](https://goo.gl/maps/rE6FV6qfxiv4MkKs6)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Concept 31"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f4d-64e832cff4507a268c8471f3-concept-31.jpg",
+      "caption": "Concept 31 in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Discover this charming Portuguese restaurant that starts serving at 5pm. The food here is as fresh as can be, featuring delightful local dishes from Portugal. My personal choice was the squid ink pasta adorned with succulent tiger shrimp. To complement the flavors, I went for a refreshing glass of crisp white wine. The experience was nothing short of divine!"
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [Visit Concept 31's Website](https://concept31.business.site/)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Flor de Bragança"
+    },
+    {
+      "type": "paragraph",
+      "text": "Experience authentic traditional cuisine at Flor de Bragança. With a variety of tempting dishes including tender octopus, flavorful codfish, and rich feijoada, this restaurant embodies culinary excellence while providing a glimpse into cherished culinary traditions."
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [See Flor de Bragança On Google Maps](https://goo.gl/maps/Wbex5bynMcWJCJTRA)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Vagas"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725670f470de81c704d3f49-64e832ec0c88780c1668ab2c-vagas.jpg",
+      "caption": "Vagas in Porto, Portugal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vagas is a chill beachside restaurant in Matosinhos! After a great surf session at the beach, I treated myself to a satisfying post-surf meal that was both hearty and delicious. This establishment truly shines as an solid beachside pick."
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [Visit Vagas' Website](https://www.vagasrestaurante.pt/en)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tito 2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Allow me to introduce another gem in Matosinhos! This restaurant exudes a local and homestyle charm, offering the freshest seafood in the area."
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [See Tito 2 On Google Maps](https://goo.gl/maps/wxUhx1YYEgxJ295X9)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Cafes in Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Porto's cafe scene is a blend of tradition and modern charm, with cosy and cute spots perfect for enjoying a cup of coffee, local snacks, and good vibes."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Nicolau Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nicolau is a charming and delightful cafe that's perfect for socializing with friends or tackling some work tasks. It truly checks all the boxes of a great cafe experience!"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [Visit Nicolau Porto's Website](https://www.ilovenicolau.com/en/our-locations/nicolau-porto/)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Cafe Vitoria"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cafe Vitoria is a stylish and modern cafe with a welcoming vibe. It's an ideal spot for enjoying an afternoon coffee or grabbing a drink as the sun sets."
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [Visit Cafe Vitoria's Website](http://www.cafevitoria.com/)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap"
+    },
+    {
+      "type": "paragraph",
+      "text": "Exploring Porto's gastronomy scene has been a delightful journey! From unique dishes like Francesinha to the beloved Pastel de Nata, the city's flavors showcase tradition and creativity. The seafood, influenced by its coastal location, is a highlight, and the Porto Tonico cocktail offers a refreshing twist. This culinary exploration has truly captured the essence of Porto's vibrant food culture and will surely leave a lasting impression."
+    },
+    {
+      "type": "paragraph",
+      "text": "I hope you enjoy the taste of Porto!"
+    }
+  ],
+  "related": [
+    "porto-travel-guide",
+    "things-to-do-in-lisbon"
+  ],
+  "legacy": {
+    "webflowId": "64e8349e3f5f37f9bec8c398",
+    "webflowDates": {
+      "createdOn": "2023-08-25T04:57:02.816Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:07.261Z"
+    },
+    "oldUrls": []
+  }
+}

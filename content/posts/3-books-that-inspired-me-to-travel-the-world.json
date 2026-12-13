@@ -1,0 +1,101 @@
+{
+  "name": "3 Books That Inspired Me To Travel The World",
+  "slug": "3-books-that-inspired-me-to-travel-the-world",
+  "status": "published",
+  "createdAt": "2023-02-26T16:01:16.624Z",
+  "publishedAt": "2024-11-02T01:17:13.851Z",
+  "updatedAt": "2024-11-02T01:17:13.851Z",
+  "title": "3 Books That Inspired Me To Travel The World",
+  "intro": "In order to prepare for my work travels, I made a list of 3 books to revisit: The Alchemist, Tuesdays With Morrie, and Hippie.",
+  "header": "3 Books That Inspired Me To Travel The World",
+  "hero": {
+    "src": "/uploads/webflow/640470d0a05a6b4c7c584435-reading-books-at-airports.jpg"
+  },
+  "author": "niv",
+  "category": "essay",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Years ago, when I had just begun dreaming of a life as a digital nomad, I created a reading list of 3 inspiring books that I wanted to revisit before I took the plunge."
+    },
+    {
+      "type": "paragraph",
+      "text": "These books are all motivational, educational, relatable, and inspiring in their own unique ways."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I first read these books, I just knew I had to read them again before a major life decision."
+    },
+    {
+      "type": "paragraph",
+      "text": "And so I did right before I took off on my world tour."
+    },
+    {
+      "type": "paragraph",
+      "text": "I named this reading list \"Takeoff\"."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "1. The Alchemist by Paulo Coelho"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672565f1397941a52c23e758-640470a77d01f7ecdb329417-img-5945.jpg",
+      "caption": "The Alchemist by Paulo Coelho"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Alchemist is a mystical story about a young shepherd who leaves his hometown to travel the world in search of a worldly treasure. The story emphasizes the importance of the the journey, not the destination. All in all, a very optimistic read with an uplifting message narrated as a folk tale."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "2. Tuesdays with Morrie by Mitch Albom"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672565f1397941a52c23e753-63fbcd897685315abe345b3d-img-5947.jpg",
+      "caption": "Tuesdays with Morrie by Mitch Albom"
+    },
+    {
+      "type": "paragraph",
+      "text": "This book is a recollection of the author's “final class” with his dying college professor, whom the author has reconnected with decades later."
+    },
+    {
+      "type": "paragraph",
+      "text": "The book dives into the bare essence of life and makes you focus on the bigger picture rather than the everyday rut people are usually stuck in."
+    },
+    {
+      "type": "paragraph",
+      "text": "It has no direct connection with travel, but it helped me re-centre my life towards what truly matters to me."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "3. Hippie by Paulo Coelho"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672565f1397941a52c23e75b-63fbcdbb303f20b256447351-img-5946.png",
+      "caption": "Hippie by Paulo Coelho"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hippie is a story about a young Paulo Coelho wandering the world and meeting other inspiring travellers along the way."
+    },
+    {
+      "type": "paragraph",
+      "text": "As the title suggests, this story is set in the hippie days when the calls for peace and love were at their peak. By nature, the characters are constantly questioning the norm and challenging social expectations — young free souls going where the wind takes them."
+    }
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb53b",
+    "webflowDates": {
+      "createdOn": "2023-02-26T16:01:16.624Z",
+      "lastPublished": "2024-11-02T01:17:13.851Z",
+      "lastUpdated": "2024-11-01T23:36:17.393Z"
+    },
+    "oldUrls": []
+  }
+}

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2026-08-05T03:43:33.276Z",
-  "updatedAt": "2026-12-13T01:59:47.980Z",
+  "updatedAt": "2026-12-13T12:27:58.101Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -191,6 +191,30 @@
     {
       "type": "embed",
       "html": "<div class='linkhighlight no-top-margin'>\n\n<h3>Recommended Stays in Tashkent</h3>\n\n<p>Looking for the perfect base? Here are the most popular choices for a comfortable stay in the city.</p>\n\n<p>🏨 <b>The Popular Choice:</b> <a href='https://booking.tp.st/avgewoRg' target='_blank'>Mercure Tashkent</a> – A top-rated favorite for many travelers, offering reliable comfort and a central location.</p>\n\n<p>🏨 <b>Residence Style:</b> <a href='https://booking.tp.st/LGdZdXlP' target='_blank'>STYLO Residences</a> – The ideal \"opt-in\" if you prefer high-end apartment living over a traditional hotel room.</p>\n\n<p>🏨 <b>More Options:</b> <a href='https://booking.tp.st/iHtSGaWL' target='_blank'>Explore Tashkent Accommodations →</a></p>\n\n</div>"
+    },
+    {
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "for": "The Popular Choice",
+          "text": "A top-rated favorite for many travelers, offering reliable comfort and a central location.",
+          "url": "https://booking.tp.st/avgewoRg",
+          "title": "Mercure Tashkent",
+          "pick": true
+        },
+        {
+          "for": "Residence Style",
+          "url": "https://booking.tp.st/LGdZdXlP",
+          "title": "Stylo Residences",
+          "text": "The ideal \"opt-in\" if you prefer high-end apartment living over a traditional hotel room."
+        },
+        {
+          "for": "More Options",
+          "title": "Explore More Tashkent Accommodations",
+          "url": "https://booking.tp.st/iHtSGaWL"
+        }
+      ]
     },
     {
       "type": "heading",

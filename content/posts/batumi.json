@@ -1,0 +1,291 @@
+{
+  "name": "Batumi",
+  "slug": "batumi",
+  "status": "published",
+  "createdAt": "2024-01-29T00:09:38.090Z",
+  "publishedAt": "2025-04-18T22:42:11.417Z",
+  "updatedAt": "2025-04-18T22:42:11.417Z",
+  "title": "A Traveller's Raw & Honest Take On Batumi, Georgia",
+  "intro": "Batumi, Georgia's wacky & entertaining seaside city, was designed to be a tourist hotspot but it falls short of meeting expectations. Why?",
+  "header": "Unveiling The Quirks Of Batumi, Georgia’s Seaside Hub: A Traveller's Raw & Honest Take",
+  "hero": {
+    "src": "/uploads/webflow/65b6ecbc67fd9e592006b94c-cover-skyline-batumi-compressify-io.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "city": "Batumi",
+  "countries": [
+    "georgia"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Georgian khinkalis and wine. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Page Contents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Welcome To Batumi, Georgia’s Abandoned Seaside Dream"
+        },
+        {
+          "text": "What Makes Batumi Questionable: Abandoned Building, Sleazy Streets, and Cultural Mismatch"
+        },
+        {
+          "text": "The Good Parts Of Batumi: Nature, Weather, Nightlife, and Cuisine"
+        },
+        {
+          "text": "Activities In Batumi"
+        },
+        {
+          "text": "Getting To Batumi"
+        },
+        {
+          "text": "And That's A Wrap!"
+        },
+        {
+          "text": "Related Blog Posts: Tbilisi Travel Guide and Georgian Cuisine"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Welcome To Batumi, Georgia’s Abandoned Seaside Dream"
+    },
+    {
+      "type": "paragraph",
+      "text": "Batumi, the wacky and entertaining city of Georgia, was designed to be the Las Vegas of the Black Sea but it fell short of meeting my expectations as a solo traveller and a digital nomad. As a blogger, I must be honest about my travels and post about destinations that impress as well as ones that disappoint."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb426-65b6f180c78b959ebd5ca7fa-botanical-garden-compressify-io.jpg",
+      "caption": "Batumi Botanical Gardens"
+    },
+    {
+      "type": "paragraph",
+      "text": "Batumi is a lively place, but it hasn’t quite attracted as many people as it could. It has all the ingredients to become a buzzing entertainment hotspot, but there’s something holding it back and I can’t seem to figure out exactly what that is."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb41d-65b6ed3667fd9e592006f658-ali-et-nino-compressify-io.jpg",
+      "caption": "Batumi's Famous Statue 'Ali & Nino'"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "What Makes Batumi Questionable"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Eclectic Architectural & Abandonment Extravaganza"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Batumi, you’ll find all sorts of visually bizarre buildings and a mishmash of bright colours sprinkled throughout the city. Unfortunately, many of these buildings have been abandoned because the previous and current governments couldn’t agree on a lot of the infrastructural investments."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb42d-65b6ed7621078c5d2722ad4a-batumi-skyline-compressify-io.jpg",
+      "caption": "Batumi's From The Rooftops"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Suspicious Streets"
+    },
+    {
+      "type": "paragraph",
+      "text": "Even though Batumi is surrounded by breathtaking natural beauty, it seems to have a questionable energy in some areas. Maybe it has something to do with all the casinos and questionable after-hours massage parlours scattered around town. This definitely gave the city a sleazy vibe."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb429-65b6edbf1c3ea7472229a6d4-night-skyline-compressify-io.jpg",
+      "caption": "Batumi at Night"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Cultural Melting Pot Or Mismatch?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Batumi seems to grapple with a lack of distinct character in certain pockets. Culturally, you can observe Georgian, Russian, and Turkish communities throughout the city. However amidst this blend, you also notice a lack of cohesion and distinct differences between these communities in daily interactions."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "The Good Parts Of Batumi"
+    },
+    {
+      "type": "paragraph",
+      "text": "But hey, let’s not forget the good stuff. Though my experience in Batumi was disappointing overall, it wouldn't be fair for me not to highlight the bits I enjoyed."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Nature Surrounding Batumi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Batumi has some beautiful pockets of nature outside the city which will leave you awestruck. Batumi’s botanical garden is one place you must visit. It’s extremely lush and has some truly breathtaking sights of the Black Sea."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb423-65b6edee0ee72a952f69ec42-botanical-garden-black-sea-compressify-i.jpg",
+      "caption": "View Of The Black Sea from Batumi's Botanical Garden"
+    },
+    {
+      "type": "paragraph",
+      "text": "Just two hours outside of Batumi, there’s Mtirala National Park which makes for a wonderful day adventure filled with options like hiking and riding ATVs."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb432-65b6ee1b13bba4915a5eeac5-mtirala-national-park-compressify-io.jpg",
+      "caption": "Mtirala National Park"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's a link to a tour you can book of Mritala National Park from Batumi via [GetYourGuide](https://www.getyourguide.com/batumi-l32542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi) 👇"
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"574286,627492\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/batumi-l32542/\">GetYourGuide</a></span></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Coastal Weather"
+    },
+    {
+      "type": "paragraph",
+      "text": "The weather here is really nice, the sea is right at your doorstep. I had gone to Batumi in May and had enjoyed some wonderful weather. May people treat Batumi as an escape from the winter. Though it’s not necessarily warm in the winter, may people tend to use Batumi as a winter escape to deal with better weather compared to the rest of Georgia."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb44c-65b6ee29b053347dc83edf29-black-sea-compressify-io.jpg",
+      "caption": "The Black Sea At Sunset"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Weekend Nightlife"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re in the mood for a night out, there are select pockets in the city that know how to keep the party going with electric bars and bumping nightclubs. The nightlife offers a good dose of fun, though it's predominantly confined to the weekends, with weeknights mostly being eerily silent."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725677e7ad05427969bb45a-65b6ee3923169546f95f6c25-iconic-ferris-wheel-compressify-io.jpg",
+      "caption": "Batumi's Iconic Ferris Wheel"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Georgian Cuisine"
+    },
+    {
+      "type": "paragraph",
+      "text": "Georgian food in general is worth dying for! It's one of my top 5 cuisines I've ever tried. Sure enough, as the second biggest city in Georgia, Batumi’s food scene is great with its wide variety of restaurants."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67256756397941a52c24e6a3-66a9cde9d3e41c129a052bd0-65af092b65de06c1af626ce6-georgian-food-i.jpg",
+      "caption": "Georgian Food"
+    },
+    {
+      "type": "paragraph",
+      "text": "Read more on Georgia’s mouthwatering food scene here 👇"
+    },
+    {
+      "type": "paragraph",
+      "text": "🍴 [Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia](https://www.niv.travel/posts/georgia-food)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Activities In Batumi"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re planning on visiting Batumi, here some activities you can book through [GetYourGuide](https://www.getyourguide.com/batumi-l32542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi) to enjoy what the area has to offer."
+    },
+    {
+      "type": "embed",
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32542\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"6\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\"></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting To Batumi"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Getting To Batumi By Train"
+    },
+    {
+      "type": "paragraph",
+      "text": "The train from Tbilisi to Batumi is extremely comfortable! I wholeheartedly recommend this option as it’s way more comfortable than taking a flight. The trains in Georgia are very high quality and affordable, making even 1st class tickets an accessible and worthwhile choice."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here’s the link to the official website for Georgian Railway tickets 👇"
+    },
+    {
+      "type": "paragraph",
+      "text": "🚆 [Georgia Railway Tickets](https://tickets.railway.ge/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "(You will need to switch the language from Georgian to English)"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Getting To Batumi By Flight"
+    },
+    {
+      "type": "paragraph",
+      "text": "The flight from Tbilisi to Batumi is a swift one-hour journey, providing a quick and convenient travel option. Alternatively, international travelers have the option to fly directly into Batumi from cities like Istanbul."
+    },
+    {
+      "type": "paragraph",
+      "text": "Check out some of your flights options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"MultiVerticalWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-hide-powered-by=\"true\" data-destination-name=\"Batumi\" data-flights-max-children-number=\"0\" data-button-colour=\"#000\" data-origin-geo-lookup=\"true\" data-flights-max-adults-number=\"0\" data-flights-cabin-classes=\"false\" data-verticals=\"flights\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "I visited Batumi as a solo travelling digital nomad and I found it okay at best. Based of Batumi’s hype, I had expected a seaside wonder but it came up short. Batumi unfortunately did not pass the vibe check for me. In my opinion, skip Batumi — save that time to visit other parts of Georgia or the world."
+    },
+    {
+      "type": "paragraph",
+      "text": "That being said, I was totally thrilled to visit Tbilisi in Georgia! Tbilisi is a beautiful beautiful city (yes, I said beautiful twice) with a lively art, culture, lifestyle, food, and nightlife scene."
+    }
+  ],
+  "related": [
+    "tbilisi-travel-guide",
+    "georgia-food"
+  ],
+  "legacy": {
+    "webflowId": "65b6ecc2c5c203af17712990",
+    "webflowDates": {
+      "createdOn": "2024-01-29T00:09:38.090Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:11.854Z"
+    },
+    "oldUrls": []
+  }
+}

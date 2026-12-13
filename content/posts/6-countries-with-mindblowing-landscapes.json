@@ -1,0 +1,126 @@
+{
+  "name": "6 Countries With Mindblowing Landscapes",
+  "slug": "6-countries-with-mindblowing-landscapes",
+  "status": "published",
+  "createdAt": "2023-03-04T11:58:41.629Z",
+  "publishedAt": "2025-04-18T22:42:11.417Z",
+  "updatedAt": "2025-04-18T22:42:11.417Z",
+  "title": "6 Countries With Mindblowing Landscapes You Must Visit",
+  "intro": "Explore some of the best landscapes around the world! From Thailand to Mexico, Here are 6 countries with mindblowing scenery.",
+  "header": "Unforgettable Landscapes: 6 Countries You Must Visit That Redefine Natural Beauty",
+  "hero": {
+    "src": "/uploads/webflow/64046e32bac136396683c020-cliffs-of-moher-ireland.jpg"
+  },
+  "author": "niv",
+  "category": "travel-guide",
+  "countries": [
+    "mexico",
+    "thailand",
+    "ireland",
+    "colombia",
+    "scotland"
+  ],
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "From the rolling hills of Ireland to the snow-capped alps of Switzerland, the world is filled with some of the most breathtaking landscapes imaginable. If you're looking for the perfect getaway to experience some truly incredible sights, then you've come to the right place. In this blog post, we'll be exploring 6 countries with mindblowing landscapes that will take your breath away! From Thailand to Mexico, these places offer a wealth of natural beauty and awe-inspiring views. So, let's get started!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "1. Thailand"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab0915a4-64046e984b57264db98b7e52-krabi-thailand.jpg",
+      "caption": "Krabi, Thailand"
+    },
+    {
+      "type": "paragraph",
+      "text": "If a journey to Thailand is on your bucket list, then there's no better time than now. With beautiful jungles, stunning beaches, and lush mountains, Thailand is home to a wealth of natural wonders. And with so many islands to explore, there's no better way to experience the country than by hopping between them. Whether you're looking for a relaxing getaway or an adventure of a lifetime, Thailand has something for everyone."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "2. Ireland"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab0915bc-64046e32bac136396683c020-cliffs-of-moher-ireland.jpg",
+      "caption": "Cliffs of Moher, Ireland"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ireland is such a special place. It's filled with incredible natural beauty, and it's there for everyone to enjoy. Whether you're hiking through rolling hills, or exploring hidden caves, the sights here are unlike anywhere else. So grab your camera and make some memories! Don't forget to check out The Giant's Causeway and Cliffs of Moher."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "3. Switzerland"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab09159d-64046ec64b5726f8b78b8148-luzern-switzerland.jpg",
+      "caption": "Luzern, Switzerland"
+    },
+    {
+      "type": "paragraph",
+      "text": "Switzerland is a stunning country known for its picturesque landscapes, snow-capped mountain peaks, and crystal-clear lakes. From the breathtaking Swiss Alps to the rolling hills of the Swiss Plateau, Switzerland's landscapes offer a plethora of beauty and awe. The lakes and the snow covered peaks paired together make a beautiful unforgettable sight!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "4. Colombia"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab0915a1-64046ee15098485cf0690fc6-piedra-del-penol-guatape-colombia.jpg",
+      "caption": "Piedra del Peñol, Guatape, Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Colombia is a breathtakingly beautiful country with a variety of landscapes ranging from the Caribbean coastal lowlands to the snow-capped peaks of the Andes Mountains. The Caribbean coast is known for its vibrant culture, lush rainforests and white-sand beaches. The Amazon rainforest is one of the most biodiverse areas in the world, with thousands of plant and animal species. The country’s savannas, grasslands, and wetlands are home to a variety of birds, fish, and mammals. Colombia's landscapes offer endless opportunities for exploration and adventure."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "5. Scotland"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab09159a-64046f0a401121030d896f8c-inveraray-scotland.jpg",
+      "caption": "Inveraray, Scotland"
+    },
+    {
+      "type": "paragraph",
+      "text": "Scotland is one of the most beautiful countries I've ever visited. From the rugged landscapes to the quaint villages, there's so much beauty to take in. And with so much to see and do, you could spend a lifetime exploring. If you're looking to explore this incredible country, there's no better way to do it than by walking, hiking, or biking through its stunning natural landscapes."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "6. Mexico"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725660617a38866ab0915aa-64046f1cbac136429c83ca25-tulum-mexico.jpg",
+      "caption": "Tulum, Mexico"
+    },
+    {
+      "type": "paragraph",
+      "text": "Visiting Mexico is an incredible experience. Whether you're exploring ancient ruins, hiking through stunning scenery, or soaking up the sun on a beautiful beach, you're bound to have an amazing time. Whether you're traveling with your partner, friends or family, there's something magical about spending time in nature. So, get out there and start exploring!"
+    },
+    {
+      "type": "paragraph",
+      "text": "What are some countries you've visited with mindblowing landscapes?"
+    }
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb57a",
+    "webflowDates": {
+      "createdOn": "2023-03-04T11:58:41.629Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:05.665Z"
+    },
+    "oldUrls": []
+  }
+}

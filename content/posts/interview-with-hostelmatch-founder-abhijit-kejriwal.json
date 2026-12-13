@@ -1,0 +1,322 @@
+{
+  "name": "Interview With Hostelmatch Founder Abhijit Kejriwal",
+  "slug": "interview-with-hostelmatch-founder-abhijit-kejriwal",
+  "status": "published",
+  "createdAt": "2024-10-30T19:34:26.562Z",
+  "publishedAt": "2025-04-17T00:39:02.857Z",
+  "updatedAt": "2025-04-17T00:39:02.857Z",
+  "title": "Shaping Hostel Discovery With Hostelmatch: A Chat With Abhijit Kejriwal",
+  "intro": "Discover Hostelmatch, a newly launched app for travellers to find the perfect hostel for their vibe in this interview with the founder, Abhijit Kejriwal.",
+  "header": "Solo Travel, Community & Remote Work: How Abhijit Kejriwal Is Reshaping Hostel Discovery With Hostelmatch",
+  "hero": {
+    "src": "/uploads/webflow/6726305fce4a14e2438a1a38-hostelmatch-cover-2.jpg"
+  },
+  "author": "niv",
+  "category": "essay",
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to book my next Hostelmatch experience. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Meet Abhijit Kejriwal: Founder of Hostelmatch and Passionate Solo Traveller"
+    },
+    {
+      "type": "paragraph",
+      "text": "In today’s interview, we sit down with Abhijit Kejriwal, the founder of [Hostelmatch](https://www.hostelmatch.com/?source=nivtravels) and a passionate solo traveller with a background in marketing and technology. Abhijit shares the inspiration behind creating Hostelmatch, a platform designed to help solo travellers and digital nomads find the best hostels for their adventures."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255318ee3bfda7077fcb22-67254c7a398bd9ac16622e23-img-4022-2-compressify-io.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Throughout the conversation, Abhijit opens up about his travel experiences, favourite destinations, and the challenges he’s faced as a solo traveller. He also offers valuable advice for those wanting to explore the world on a budget and highlights how Hostelmatch is uniquely designed to foster community and connection while ensuring a safe and productive environment for remote workers."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re curious about navigating the world of hostels as a solo adventurer or digital nomad, this interview will provide insights, inspiration, and practical tips straight from the source. Let's kick things off!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Abhijit Kejriwal Shares His Personal & Entrepreneurial Journey With Hostelmatch"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Hey Abhijit, great to have you here! I’ve been really excited to chat with you about Hostelmatch and all things travel. Let’s start with a quick intro about yourself and Hostelmatch."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hey, I’m Abhijit, a solo traveller and entrepreneur. I started solo travelling in 2019 and after my first solo trip, I was hooked on the thought of backpacking, so much so that I built Hostelmatch, a hostel aggregator that helps backpackers find the best hostels based on their preferences."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255318ee3bfda7077fcb28-67254cad05fa1343bf8e396b-hostelmatch-png-compressify-io.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The process of finding the right hostel is challenging. Backpackers want to find a hostel that matches their vibe but are spending over 2+ hours per city across various platforms to do so. The hostel search experience is fragmented and painful. Son Hostelmatch solves this by helping backpackers understand the vibe of a hostel, compare prices between different booking providers and book hostels at the cheapest rates online."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "What inspired you to create Hostelmatch? Was there a particular trip or moment when you thought, “This is something I need to do”?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In 2022-23, I was working for a company in Belgium and I was commuting to Belgium 5-6 times a year from Canada. Every time I went to Belgium, I would take a couple of days off after the trip and explore Europe and stay at hostels."
+    },
+    {
+      "type": "paragraph",
+      "text": "As you’re aware, the right hostels can significantly change your trip. A good hostel can make the trip more memorable and vice versa. The process of finding a hostel was extremely challenging and I’ve often found it painful to select a good hostel in a limited time."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255317ee3bfda7077fcb15-67254cde43fe719f3efd1365-img-3433-compressify-io.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "It happened once, twice, thrice and the more it happened, the more apparent the problem became. I went to hostels, spoke to backpackers, spoke to hostel owners to validate my hypothesis and that’s how the idea of Hostelmatch came about."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "You come from a marketing and tech background, right? How did you make the leap into the travel industry? Was it something you always wanted, or did it just sort of happen along the way?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It honestly just happened! I have always been passionate about travel, having a strong inclination for aviation, tourism in general but the problem presented itself and I felt strongly about it and the need to solve it. I also started solo travelling in 2019 and hostels have been my go-to for anywhere I travel to - looking back it seems to have all fallen in place."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Hostelmatch is such a great tool for solo travellers. What do you think sets it apart from other hostel booking platforms out there?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostelmatch is literally designed for solo travellers! What really sets it apart from other platforms is that it's not just about booking a hostel – it's more like “Skyscanner for hostels,” helping you find the best one to suit your vibe."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of the standout features are things like getting direct, discounted bookings with hostels, being able to compare prices across different sites, and the cool backpacker-hostel matching that helps you find hostels based on your preferences. Plus, they’ve got proper social proof, so you can actually see how the hostel looks and feels before you book. It’s all about making the whole hostel discovery process super smooth!"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "We all know hostels are about more than just a place to sleep – they’re about the community. How does Hostelmatch help people find not just a bed, but a social atmosphere and connections too?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostels are definitely all about the community, not just a place to crash. That’s where Hostelmatch really shines. They’ve built the platform around helping people find more than just a bed – it’s all about connecting with others and finding the right social vibe."
+    },
+    {
+      "type": "paragraph",
+      "text": "A lot of their recommendations come from reviews and ratings left by other backpackers who’ve actually stayed there, so you get a real sense of the atmosphere. Plus, they’ve partnered with global communities like Yes Fam, One Travel Nation, and Polartern, which gives travellers a chance to meet locals as well as fellow backpackers, making the whole experience much richer."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255317ee3bfda7077fcb11-6725516c7083bc09178e3127-screenshots-hostelmatch.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostelmatch also has a podcast called \"[Globe & Grind](https://www.youtube.com/playlist?list=PL7Ig7F51qPYjTzvZMPnpdGbSQDB62RXF6)\" where they dive into the challenges and opportunities of backpacker life, like how to make the most of these communities and even create content and make money from it. And with their social proof features, you can quickly get a feel for the vibe of a hostel and see if it’s the right fit for your type of trip."
+    },
+    {
+      "type": "paragraph",
+      "text": "In just a few clicks, you can figure out whether a hostel matches your style and if it’s the kind of place where you’ll make the connections that make travel so memorable."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "With digital nomads being such a big part of travel now, how do you make sure that hostels on Hostelmatch cater to their needs – like good Wi-Fi and places to work?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostelmatch understands the needs and preferences of backpackers. For digital nomads, one of the biggest considerations is the availability of coworking spaces and good wifi connectivity to get work done. We aggregate data from multiple sources and understand how effective a hostel would be for a digital nomad and would it be a good fit for them to be productive and get their remote work done."
+    },
+    {
+      "type": "paragraph",
+      "text": "We've also partnered specifically with coworking spaces around the world to offer discounts to digital nomads through our subscription plan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostelmatch is truly a personalized platform allowing backpackers to choose the vibe and the traveller they are and Hostelmatch matches you to the hostel that fits your needs."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "You’ve probably been to some incredible places. Do you have a favourite destination that really made an impact on you? Did it shape how you think about Hostelmatch?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spain is one of my favourite destinations to date. The country has everything: from mouth watering local cuisines, stunning views, to local festivals and most importantly the fiesta. Spain is a country of culture and fun, very much like my home country - India. The south of Spain has had a profound impact on me with gorgeous architecture, great food and cheap sangria."
+    },
+    {
+      "type": "paragraph",
+      "text": "I did my market validation in Spain and Portugal. For first-time travellers, Spain is a great starting point. A lot of our initial customers are first-time backpackers, so for travellers travelling to Spain, the platform has been built keeping their preferences and way of life in mind. That being said, the platform does provide hostel recommendations across Europe & the Americas."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "I saw you’re into aviation – that’s so cool! Have any of your travel experiences involved flying to remote or unique locations? Has your passion for aviation influenced how you approach travel?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most definitely! My love for aviation is old. I have been fascinated by aviation since I can remember. I love travelling to destinations where I can sit on different commercial jets - I am a nerd like that! I have flown to some extremely unique destinations - recently I took a 24 seater flight to Bocas Del Toro in Panama and in contrast a 540 seater flight to Dubai."
+    },
+    {
+      "type": "paragraph",
+      "text": "This passion for aviation is what got me into travel and kept me interested long before I even started Hostelmatch. I used to create shorts and videos of my flight reviews, and since starting Hostelmatch, I have built my aviation content into a Youtube & TikTok channel."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "What’s been the toughest challenge you’ve faced as a solo traveller? Did that experience shape any of the features on Hostelmatch to make life easier for other travellers?"
+    },
+    {
+      "type": "paragraph",
+      "text": "The toughest challenge for me has been connecting with like-minded people when I travel. A lot comes down to the people I meet at hostels. At hostels, a lot of people seem like misfits for that hostel. If you are staying at a party hostel and your goal is to meet people who are digital nomads wanting to see landmarks, finding such people becomes tough."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255318ee3bfda7077fcb1e-67254dad220640b3615bfce6-hostelmatch-friends.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "At Hostelmatch, we provide personalized recommendations that help backpackers find hostels that match their vibe. This significantly increases the chances that backpackers will find like-minded people at their hostel shaping a solid experience for them."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "When you travel, are you more of a planner or do you like to keep things spontaneous? Do you think that reflects in how Hostelmatch is set up for its users?"
+    },
+    {
+      "type": "paragraph",
+      "text": "I am actually a mix of being a planner and spontaneous. When it comes to booking planes. Accommodation and travel plans. I like to plan and find the best deals, using Hostelmatch of course, but I like to be spontaneous when I am at a location planning what to do during my trip."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hostelmatch is built for both planners and impulse travellers. Our matchmaker feature that pairs backpackers with the best hostels is great for planners who like to take time, to review and book their accommodation while our price comparison feature allows impulse travellers to get the best last-minute deals to score the best prices."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "What’s coming up next for Hostelmatch? Anything new that solo travellers or digital nomads should get excited about?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Absolutely! We have some really exciting things coming up for Hostelmatch. We have partnered with community partners like Yes Theory, One Travel Nation & Polartern to provide a community aspect of meeting other travellers and locals when travelling to other cities. This will give them access to locals and travellers and a community that is hard to get access to living at hostels as budget travellers."
+    },
+    {
+      "type": "paragraph",
+      "text": "In early 2025 we are also launching some really interesting partnerships with hostels in Europe & North America where backpackers will get the cheapest prices online. Stay tuned!"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Are you looking into any collaborations or partnerships? How do you think teaming up with other platforms or brands could take Hostelmatch to the next level?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most definitely, we are always looking to evaluate partnerships with solo travel apps, hostel chains and other platforms to see how we can help them grow their customer base and provide our backpackers more value through the Hostelmatch platform."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255318ee3bfda7077fcb2b-67254d32401e4659ccbca506-pinned-post-combined-no-text-1-compressi.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "We’ve already partnered with hostel chains like OneFam and solo travel apps like One Travel Nation and with community groups like Yes Fam and are always open to more in the future to create a better experience for backpackers on our platform."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "You’ve got some cool hobbies – sculpture and aviation! How do you balance those creative interests with running a business? Do they help you see things from a different perspective?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Having hobbies that differ from your business is important. It gives you a different perspective on business. Sculpting has helped me with design sense and precision which is always beneficial when building out the website. Aviation instilled my love for travel so that has been wonderful."
+    },
+    {
+      "type": "paragraph",
+      "text": "I have also made a TikTok account for my aviation content so I enjoy working on it in parallel to my business. Taking time out for things that you love is fantastic for your mental health and gives you a much-needed release of pressure from the stress of running a business, so my recommendation to founders - always do what you love on the side while building your business."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "If you could work remotely from anywhere in the world for a month, where would you go? Is it more about the location or the vibe of the community for you?"
+    },
+    {
+      "type": "paragraph",
+      "text": "I’d love to work from Costa Rica! It's actually a mix of both, vibe & community. Costa Rica has been on my bucket list for a while - enjoying the sun and beach vibe is what I love, living in Canada - we don’t see that as frequently."
+    },
+    {
+      "type": "paragraph",
+      "text": "I choose a place so I can experience something new, learn more about the culture, eat great food and most importantly vibe with the community. I believe Costa Rica fits that description well. The jungle, beach, vibes and food are all supposed to be awesome!"
+    },
+    {
+      "type": "paragraph",
+      "text": "And adding a second one, maybe even Vietnam - it looks amazing!"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "What’s been the most rewarding part of creating Hostelmatch? Have you received any feedback from users that made you feel like, “Yeah, this is why I started this”?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It's gotta be helping first-time backpackers. I recently helped a previous colleague - Mo travel to Spain and Portugal for his birthday. He had never done a solo trip before so I set up time with him and guided him through how to build a travel itinerary, book hostels and execute his trip."
+    },
+    {
+      "type": "paragraph",
+      "text": "He used our travel consulting service where he put forward his questions and concerns and we were able to provide him with all the support and resources he would need to do this trip tension free. He recently returned and left us the sweetest testimonial where he is thankful for making this trip the best trip of his life."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Big thanks to Abhijit! It’s been amazing learning about his journey with Hostelmatch and hearing his personal travel stories. He's built something really special for solo travellers and digital nomads, and it’s inspiring to see how much thought he's put into creating a platform that focuses on community and connection. I’m sure our readers will take a lot from his insights, whether they’re experienced adventurers or just starting out. Can’t wait to see where Abhijit and Hostelmatch go next!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67255318ee3bfda7077fcb19-67254d831b14682d3ca8ad17-abhijit-in-lisbon.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "I hope you enjoyed getting to know Abhijit and his journey so far with Hostelmatch. To stay updated with Abhijit and Hostelmatch, check out the links below."
+    },
+    {
+      "type": "paragraph",
+      "text": "🛌 [Hostelmatch Website →](https://www.hostelmatch.com/?source=nivtravels)"
+    },
+    {
+      "type": "paragraph",
+      "text": "📷 [Hostelmatch Instagram →](https://www.instagram.com/hostelmatch/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "🎥 [Hostelmatch TikTok →](https://www.tiktok.com/@hostelmatch)"
+    },
+    {
+      "type": "paragraph",
+      "text": "📺 [Hostelmatch Youtube →](https://www.youtube.com/@hostelmatch)"
+    }
+  ],
+  "related": [
+    "first-time-solo-travel-tips",
+    "how-to-make-friends-while-travelling-solo"
+  ],
+  "legacy": {
+    "webflowId": "67228a420a7c3e04d8720866",
+    "webflowDates": {
+      "createdOn": "2024-10-30T19:34:26.562Z",
+      "lastPublished": "2025-04-17T00:39:02.857Z",
+      "lastUpdated": "2025-04-17T00:39:02.857Z"
+    },
+    "oldUrls": []
+  }
+}

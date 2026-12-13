@@ -1,0 +1,550 @@
+{
+  "name": "Explore Morocco",
+  "slug": "explore-morocco",
+  "status": "draft",
+  "createdAt": "2023-03-04T00:24:55.124Z",
+  "updatedAt": "2024-07-18T06:30:19.517Z",
+  "title": "Exploring Mystical Morocco Through The Eyes Of A Solo Traveller",
+  "intro": "A solo travelling digital nomad's month-long journey through Marrakech, Essaouira, Fez, Chefchaouen, Tangier, & Casablanca.",
+  "header": "",
+  "hero": {
+    "src": "/uploads/webflow/64043345bac136d8e0807c47-chefchaouen-morocco.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "morocco"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Moroccan mint tea. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Page Contents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Introducing Morocco"
+        },
+        {
+          "text": "Itinerary"
+        },
+        {
+          "text": "Marrakesh"
+        },
+        {
+          "text": "Essaouira"
+        },
+        {
+          "text": "Fez"
+        },
+        {
+          "text": "Chefchaouen"
+        },
+        {
+          "text": "Tangier"
+        },
+        {
+          "text": "Casablanca"
+        },
+        {
+          "text": "Moroccan Food"
+        },
+        {
+          "text": "Safety, Scams, and Insurance"
+        },
+        {
+          "text": "Morocco For Digital Nomads"
+        },
+        {
+          "text": "And That's A Wrap"
+        }
+      ]
+    },
+    {
+      "type": "embed",
+      "html": "<div id=\"Intro\"></div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Welcome To Morocco!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Morocco is very tourist-friendly, with plenty of things to do for travellers. It has a postcard-perfect look with deserts, mountains, beaches, big cities, and charming villages. For history buffs, there are many cultural tours and museums to explore. If you're a thrill seeker like me, there are outdoor activities such as surfing, horseback riding, ATV driving, and skiing."
+    },
+    {
+      "type": "paragraph",
+      "text": "The colours, scents, and flavours of Morocco were intense and extraordinary! Morocco was dominated by shades of red, sand, and indigo blue. The cuisine was mouthwatering! I made an effort to eat Moroccan food most of the time, and yet I couldn't taste the full array of dishes they had to offer."
+    },
+    {
+      "type": "paragraph",
+      "text": "In most cities, there was a healthy presence of conservative and liberal ideologies. Old versus new was a strong theme in everyday life. In global hubs such as Marrakech, Casablanca, and Tangier, the nightlife was booming, with alcohol flowing until 5AM. However, in more traditional places like Fez and Chefchaouen, there was no sight of alcohol anywhere and most places closed by 10PM."
+    },
+    {
+      "type": "paragraph",
+      "text": "What I personally loved about Morocco was the blend of French, Spanish, Arab, and African cultures present throughout the country."
+    },
+    {
+      "type": "embed",
+      "html": "<div align=\"center\">\n\n<blockquote class=\"instagram-media\" data-instgrm-permalink=\"https://www.instagram.com/reel/CpX3Su6gxyd/?utm_source=ig_embed&amp;utm_campaign=loading\" data-instgrm-version=\"14\" style=\" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:16px;\"> <a href=\"https://www.instagram.com/reel/CpX3Su6gxyd/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;\" target=\"_blank\"> <div style=\" display: flex; flex-direction: row; align-items: center;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display:block; height:50px; margin:0 auto 12px; width:50px;\"><svg width=\"50px\" height=\"50px\" viewbox=\"0 0 60 60\" version=\"1.1\" xmlns=\"https://www.w3.org/2000/svg\" xmlns:xlink=\"https://www.w3.org/1999/xlink\"><g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\"><g transform=\"translate(-511.000000, -20.000000)\" fill=\"#000000\"><g><path d=\"M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631\"></path></g></g></g></svg></div><div style=\"padding-top: 8px;\"> <div style=\" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;\">View this post on Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;\"><div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);\"></div> <div style=\"background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);\"></div></div><div style=\"margin-left: 8px;\"> <div style=\" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;\"></div> <div style=\" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)\"></div></div><div style=\"margin-left: auto;\"> <div style=\" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);\"></div> <div style=\" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);\"></div> <div style=\" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);\"></div></div></div> <div style=\"display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;\"> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;\"></div></div></a><p style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;\"><a href=\"https://www.instagram.com/reel/CpX3Su6gxyd/?utm_source=ig_embed&amp;utm_campaign=loading\" style=\" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;\" target=\"_blank\">A post shared by Niv | Solo Traveller x Digital Nomad (@nivzk)</a></p></div></blockquote> <script async src=\"//www.instagram.com/embed.js\"></script>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "My Itinerary"
+    },
+    {
+      "type": "paragraph",
+      "text": "I dedicated a month to unraveling the enigma of Morocco, a captivating North African country. Here's a streamlined breakdown of my travel itinerary:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Marrakech: 5 nights"
+        },
+        {
+          "text": "Essaouira: 3 nights"
+        },
+        {
+          "text": "Marrakech: 2 nights"
+        },
+        {
+          "text": "Fez: 5 nights"
+        },
+        {
+          "text": "Chefchaouen: 2 nights"
+        },
+        {
+          "text": "Tangier: 5 nights"
+        },
+        {
+          "text": "Casablanca: 3 nights"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "City Overview"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Marrakesh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Marrakesh is the 4th largest city in Morocco, and it is the most popular city amongst tourists. Marrakesh blends old traditional culture well with a modern outlook."
+    },
+    {
+      "type": "paragraph",
+      "text": "Marrakesh is an extremely busy and chaotic city bustling with energy. It has plenty to see and do from the Old Medina to the picturesque Jardin Majorelle to the Yves Saint Laurent museum. Marrakesh offers day trips to locations in the desert and into the Atlas Mountain range for those looking to get away from the city. Marrakesh is also a great place to experience the country’s culture, with its numerous mosques, palaces, and gardens."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/640433699d734191a0a8535d-jardin-majorelle-marrakech.jpg",
+      "caption": "Jardin Majorelle in Marrakesh, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "If, for whatever reason, you only have the time to see one city in Morocco, Marrakesh is the place to go. It encapsulated Morocco's culture extremely well and will leave you satisfied as a traveller."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Essaouira"
+    },
+    {
+      "type": "paragraph",
+      "text": "Essaouira is a perfect little bohemian seaside paradise, straight out of a fever dream. Exploring Essaouira solo for 4 days was one of the best times I have ever had in my travels. The city has so much to offer and its relaxed vibe made it the perfect place to escape from the hustle & bustle of city life in Marrakech."
+    },
+    {
+      "type": "paragraph",
+      "text": "Essaouira can provide you with some unforgettable beach experiences such as surfing and horseback riding on the beach. My life legit felt like a movie when I was in Essaouira!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/640433a67ad4e02583c49f57-horse-riding-in-essaouira-morocco.jpg",
+      "caption": "Horse Riding in Essaouira, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "The food in Essaouira is something else altogether — traditional Moroccan cuisine meets fresh seafood. Each meal was a mouthwatering experience. The calamari tajine was undoubtedly my foodie highlight. For those who appreciate art, there are plenty of galleries to check out. I visited a few and was amazed at the talent of the local artists. I used a local coworking and coliving hub, NOQTA Space, as my base in Essaouira. It’s a great place to meet other like-minded people and get some work done in a relaxed setting. It was perfect for a digital nomad like me."
+    },
+    {
+      "type": "paragraph",
+      "text": "Overall, I had an amazing experience in Essaouira. It’s a beautiful little town and I would definitely recommend it to anyone looking for a chill solo getaway. Though to truly experience the vibe of Essaouira, I suggest you get a taste of the contrasting hustle & bustle of Marrakech first."
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Featured Blog: My Adventures in Essaouria</h3>\n\n<p>Explore Essaouira from the eyes of a solo traveller &amp; digital nomad: surfing, seafood, art, and galloping into the sunset on horseback!</p>\n\n<p>🐎 <a href=\"https://www.niv.travel/posts/explore-essaouira\" target=\"blank\">Travelling Solo In Essaouira, Morocco’s Hipster Bohemian Paradise</a></p>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Fez"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fez is an extremely traditional and chaotic city that is often referred to as Morocco's cultural capital."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fez embodies the old Moroccan way of living in a bustling maze-like city. Fez is home to Fez El Bali, the largest car free urban area in the world. It's a warren of twisting lanes and centuries-old monuments and mosques. Exploring the maze of little streets leaves you wondering where you are. It's charming and old-school but it can also be described as \"intense”. The Medina of Fez is listed as a World Heritage Site by UNESCO."
+    },
+    {
+      "type": "paragraph",
+      "text": "Another popular site in Fez is The Chouara Tannery, one of the oldest and largest tanneries in the world. This place has been in operation for over 1000 years and produces leather for the whole world. The tannery is a testament to the artistry and craftsmanship of Morocco's past, and thanks to its high-quality leather, it is also a vital part of the country's present and future."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/640433d4156eb166f4b9c55d-chouara-tannery-in-fez-morocco.jpg",
+      "caption": "Chouara Tannery in Fez, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "One thing to note here is that the tannery has an extremely foul scent. Personally, I wasn’t too put off by it, but I met plenty of other travelers who found the scent unbearable. Not to worry, the local shopkeepers at the tannery entrance will hand you mint leaves to mask the intense scent (for a $ tip of course)."
+    },
+    {
+      "type": "paragraph",
+      "text": "That being said, people either love Fez for the culture or dislike it for its intensity. Personally, I found it to be very intense and chaotic, but I also felt it was important to see Morocco through the eyes of Fezys."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Chefchaouen"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chefchaouen is a picturesque mountain town with perfect blue-washed buildings. Also know as the 'Blue Pearl' of Morocco, Chefchaouen is a small & stunning mountain city in the north known for being the bluest damn thing in the country -- and maybe even the world."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/640433f0156eb1d28db9c5e4-chefchaouen-morocco-2.jpg",
+      "caption": "The Blue Pearl, Chefchaouen, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "The blue alleyways of Chefchaouen make you feel like you’re stepping into an oil painting. It feels kinda euphoric to aimlessly wander the streets and take in the dreamy vibe of this small town. Chefchaouen is overflowing with bright blue emotion. Warm waves of colour inside every alley, around every corner, and atop every staircase."
+    },
+    {
+      "type": "paragraph",
+      "text": "The blue roots of Chefchaouen are still a mystery. According to legend, the blue colour symbolizes the sky and heaven, and was introduced to the city in the 15th century by Jewish refugees. The blue is also said to symbolize the Mediterranean Sea, or to provide protection from mosquitoes."
+    },
+    {
+      "type": "paragraph",
+      "text": "It's a must-visit dreamland nestled inside Morocco."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tangier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tangier is a super relaxed port city across Europe, known for its exotic mix of African, Spanish, French, Portuguese, and Middle Eastern influences. It is an important port city located on the Straight of Gibraltar. It has been a strategic gateway between Africa and Europe since forever."
+    },
+    {
+      "type": "paragraph",
+      "text": "What baffled me was that you could literally see Europe from Africa when you're in Tangier. Gibraltar and Tarifa (Spain) are visible from Tangier on a clear day!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/64043412bdf9c665bf940413-seeing-europe-from-africa-in-tangier-morocco.jpg",
+      "caption": "Seeing Europe from Africa in Tangier, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tangier is a unique blend of cultures, with a vibe that isn't quite fully Mediterranean, North African, or Middle Eastern vibe. Because of its long history of colonization, it's a mix of North Africa, Spain, Portugal, and France."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tangier overall has a very chill seaside vibe and the accessibility and facilities of a big city. The food was amazing with all the European influences, the people were welcoming, the nightlife was energetic. I absolutely loved it!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though there's not much to do there as a tourist, and Tangier is not a \"must see\" in any way, the vibe of it was exactly what I needed after a crazy busy time in Fez and Chefchaouen."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Casablanca"
+    },
+    {
+      "type": "paragraph",
+      "text": "Casablanca is the largest city in the country which doesn't get the praise it deserves for its cosmopolitan atmosphere and city life."
+    },
+    {
+      "type": "paragraph",
+      "text": "Casablanca is a bustling, vibrant city, known for its modern infrastructure, its lively culture, and its beautiful architecture. It is a major economic hub for the region and home to a variety of industries, from finance and technology to tourism and hospitality."
+    },
+    {
+      "type": "paragraph",
+      "text": "Casablanca is known for its famous landmark, the Hassan II Mosque, which is the largest mosque in Africa and the fifth largest in the world. Like Marrakesh, Casablanca is a city of contrasts, where modern and traditional elements come together to create a unique atmosphere."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/64043432e2cfd9358fede797-hassan-ii-mosque-in-casablanca-morocco.jpg",
+      "caption": "Hassan II Mosque in Casablanca, Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "Out of all the cities I visited, Casablanca and Tangier were the most modern. Despite the fact that many Moroccans expressed unfavourable opinions of Casablanca, describing it as a dull and concrete industrial jungle, I was pleasantly surprised by what I experienced. The city was well-equipped with all the modern amenities you'd find in a large metropolis. Even though it may not possess the same cultural richness as other cities, it certainly doesn't deserve the negative reputation it has gained."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Moroccan Food"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moroccan cuisine has tons of dishes rich in flavour! Here's a run down of some iconic Moroccan plates that left a mark on my palette."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tajine"
+    },
+    {
+      "type": "paragraph",
+      "text": "A tajine is a type of slow-cooked stew or casserole that originated in North Africa. It is made by combining meat and vegetables with spices, then simmering slowly in a shallow, terracotta pot with a conical lid. Traditionally, tajines are cooked over an open flame, but they can also be made in a slow cooker or oven."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6404346a472efb64a8fbb904-beef-prunes-tajine.jpg",
+      "caption": "Beef & Prunes Tajine"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tajines are available in a diverse range of styles, including beef and prunes, chicken and lime, fish, lamb, calamari, kefta, and vegetable varieties, among others. Each option is undoubtedly worth trying!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Moroccan Mint Tea"
+    },
+    {
+      "type": "paragraph",
+      "text": "This one is a classic Moroccan beverage! Mint is an integral part of Moroccan culture and you can see people sipping Moroccan mint tea at restaurants and cafes everywhere. It's extremely delicious!"
+    },
+    {
+      "type": "paragraph",
+      "text": "During my time in Fez, I stumbled upon a game-changer: a refreshing shaken mint lemonade, tailor-made for those sunny afternoons. The experience was nothing short of perfection."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6404344de2cfd96acbede9b7-mint-lemonade.jpg",
+      "caption": "Moroccan Mint Lemonade"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Pastilla"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastilla is a traditional Moroccan dish that consists of a savory pie made with thin layers of dough. I tried the chicken variation and the seafood variation when I was there. I was not a fan of the chicken flavour as it had a sweet taste to it, however, the seafood pastilla was one of the best things I ate during my trip."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6404348aa2b653597e5b2bb3-pastilla.jpg",
+      "caption": "Pastilla"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Batbout"
+    },
+    {
+      "type": "paragraph",
+      "text": "Interestingly, the locals didn't tip me off about this culinary gem. It was by pure chance that I discovered it at a café, and let me tell you, I became an instant fan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Batbout is essentially Morocco's charming twist on the classic pita. Batbouts are traditionally served stuffed with ingredients such as chicken, aubergines, or kefta."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/640434bed39581000ee4a8d1-aubergine-batbout-moroccan-mint-tea.jpg",
+      "caption": "Aubergine Batbout & Moroccan Mint Tea"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Safety, Scams, And Insurance In Morocco"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Safety in Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a guy travelling solo, I felt pretty safe travelling solo in Morocco. For a safe experience, I'd ask you to keep it simple and remember the basics:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Don't trust strangers"
+        },
+        {
+          "text": "Don't wander into shady alleys"
+        },
+        {
+          "text": "Avoid walking home alone at night"
+        },
+        {
+          "text": "Beware of your belongings to avoid being pickpocketed"
+        },
+        {
+          "text": "Use common sense and avoid risky behaviour"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "These safety tips aren't vastly different from what you'd consider in other developing countries. I was advised to be particularly mindful of my surroundings in major cities like Casablanca and Marrakesh. However, in places like Chefchaouen and Essaouira, I felt completely at ease – even walking home after a late night out."
+    },
+    {
+      "type": "paragraph",
+      "text": "For solo female travelers, the experiences vary. Some women I spoke to felt entirely secure and encountered no issues, while others had reservations about the forward and pushy behaviour of some men."
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Blog: What It's Like Travelling As A Woman In Morocco</h3>\n\n<p>If you'd like to get a woman's perspective on safety in Morocco, check out this blog post by The Blonde Abroad.</p>\n\n<p>👩 <a href=\"https://www.theblondeabroad.com/what-its-like-traveling-as-a-woman-in-morocco?source=niv.travel\" target=\"blank\">The Blonde Abroad: Is Morocco Safe for Female Travelers?</a></p>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Local Scams In Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "The locals are super friendly as well -- unless they're trying to sell something."
+    },
+    {
+      "type": "paragraph",
+      "text": "You will come across locals on the street who will try to give you something for free, show you a sale in the local market, or take you to their father's shop that is only 2 minutes away (spoiler: it's never 2 mins away). It becomes pretty obvious when a local is trying to sell you something or coax you in to a travel scam. If someone asks you to follow them, just don't. If someone says something is for free, it isn't -- there are always strings attached."
+    },
+    {
+      "type": "paragraph",
+      "text": "Always remember to research the prices of things before you plan to buy them. The shopkeepers will overcharge you for literally everything. Do remember to haggle for everything if you're at a local shop."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you ask a local for directions in a touristy area, it is common for them to ask for a tip in return. If you're ever lost in a medina, don't ask a local on the street, ask a shopkeeper as they won't expect a tip in return. I always had Google Maps on my phone so I never really got lost -- but I could see myself getting lost without GPS."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Travel Insurance"
+    },
+    {
+      "type": "paragraph",
+      "text": "During my trip, I went galloping on a horse, riding an ATV, and surfing in the ocean. I'm always taking part in adventurous activities throughout my travels -- and these activities come with a certain degree of risk. And since I’m travelling solo, I usually don’t have someone looking out for me."
+    },
+    {
+      "type": "paragraph",
+      "text": "To stay protected, I always make sure I’m covered by insurance. For my last couple of travels, I’ve been using [Genki](http://www.genki.world/with/niv) for my insurance. [Genki](http://www.genki.world/with/niv) is an insurance company that is literally dedicated to Backpackers and Digital Nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/646fec06e4e99c79c609598b-genki-banner.png",
+      "caption": "Genki Travel Insurance for Backpackers, Solo Travellers, Digital Nomads, and World Travellers",
+      "link": "http://www.genki.world/with/niv"
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<p>🏥 <a href=\"http://www.genki.world/with/niv\" target=\"blank\">Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads</a></p>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Tips For Digital Nomads In Morocco"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Internet in Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "The internet connectivity in the country is good for the most part! Most of my video calls went smoothly without any hitches. When the internet seemed sluggish, I seamlessly switched to 4G using my local Moroccan SIM card, encountering no problems."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Longers Stays vs Shorter Stays"
+    },
+    {
+      "type": "paragraph",
+      "text": "For extended nomadic stays, Marrakesh, Casablanca, and Tangier are prime choices. These urban centers align well with a global digital nomad lifestyle."
+    },
+    {
+      "type": "paragraph",
+      "text": "On the flip side, Fez, Chefchaouen, and Essaouira are more suitable for briefer nomadic visits, ideally up to a week each."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Coworking Spaces in Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "During my time in Marrakesh, I primarily worked from my cozy Airbnb. However, some days, I'd venture over to Coworking L'BLASSA – a chic coffee shop-connected coworking space – to both work and connect with fellow remote professionals. It's got that modern vibe and quiet atmosphere. So, if you're on the hunt for a work spot, I totally give it a thumbs up!"
+    },
+    {
+      "type": "paragraph",
+      "text": "🔗 [You can visit L'BLASSA's website here](https://lblassa.com/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Essaouira, I stayed in a coworking / coliving space called NOQTA Space that was perfect for my needs. The coworking coliving space was a traditional Moroccan riad with extremely fast internet and a hip cafe on the ground floor to work from. Even if you weren't staying here, the coworking space was open to the public to use. 10/10 recommended."
+    },
+    {
+      "type": "paragraph",
+      "text": "🔗 [You can visit NOQTA's website here](https://noqtaspace.com/)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "I had a blast on my Morocco trip! Covering six cities in just four weeks while handling remote work was a bit of a whirlwind though."
+    },
+    {
+      "type": "paragraph",
+      "text": "Should you think about Morocco for a solo adventure with remote work? If you're no stranger to solo travel or working remotely, absolutely go ahead and book those flights – you're in for an amazing time in this magical country!"
+    },
+    {
+      "type": "paragraph",
+      "text": "But if solo trips or remote work are new territory for you, maybe start with another part of the world before you take on Morocco."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's a blog post which you might find helpful as a good starting point 👇"
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Blog: 5 Thriving Digital Nomad Hubs</h3>\n\n<p>Discover the digital nomad hubs across the globe! Uncover 5 top cities for globetrotters who want to work remotely &amp; travel internationally.</p>\n\n<p>💻 <a href=\"https://www.niv.travel/posts/digital-nomad-cities\" target=\"blank\">5 Thriving Digital Nomad Cities You Must Visit</a></p>\n\n</div>"
+    }
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb576",
+    "webflowDates": {
+      "createdOn": "2023-03-04T00:24:55.124Z",
+      "lastPublished": null,
+      "lastUpdated": "2024-07-18T06:30:19.517Z"
+    },
+    "oldUrls": [],
+    "webflowArchived": true
+  }
+}

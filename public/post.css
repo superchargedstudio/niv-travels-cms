@@ -58,6 +58,14 @@
 /* photos: framed like prints, handwritten captions */
 .fig { margin: 2.4em 0; }
 .fig img { display: block; width: 100%; height: auto; } /* always the whole photo, never cropped */
+/* Photos sit slightly askew and raised off the page, like prints laid down by hand. The tilt cycles through
+   uneven steps so neighbouring photos never lean the same way. */
+.article > .fig img, .article > .fig > a img { rotate: var(--tilt, -.8deg); box-shadow: 0 22px 44px -24px rgba(11,42,46,.5), 0 2px 6px rgba(11,42,46,.08); transition: rotate .5s var(--ease); }
+.article > .fig:nth-of-type(5n+2) { --tilt: .9deg; }
+.article > .fig:nth-of-type(5n+3) { --tilt: -.4deg; }
+.article > .fig:nth-of-type(5n+4) { --tilt: 1.3deg; }
+.article > .fig:nth-of-type(5n) { --tilt: -1.2deg; }
+@media (hover: hover) { .article > .fig:hover img { rotate: 0deg; } }
 .fig figcaption { font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--ink); margin-top: 10px; rotate: -1deg; }
 .fig-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 14px; margin: 2.4em 0; }
 .fig-pair .fig { margin: 0; }

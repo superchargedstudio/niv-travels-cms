@@ -353,3 +353,9 @@ textarea.code:focus { border-color: var(--clay); }
 /* Body photos in the editor show whole, like on the site (the fixed shape is only for the empty drop zone) */
 .cv-fig .ph:not(.ph--empty) { aspect-ratio: auto !important; min-height: 0; }
 .cv-fig .ph:not(.ph--empty) img { position: static; display: block; width: 100%; height: auto; }
+
+/* Countries list: thumbnail + name link to the country page */
+.row--country a { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.row--country a:hover b { text-decoration: underline; }
+.row__thumb { width: 44px; height: 32px; object-fit: cover; border-radius: 4px; }
+select.add { width: 100%; }
