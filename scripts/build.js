@@ -56,27 +56,6 @@ for (const f of fs.readdirSync(PUBLIC)) if (/\.(css|js)$/.test(f)) fs.copyFileSy
 const uploads = path.join(store.ROOT, 'uploads');
 if (fs.existsSync(uploads)) fs.cpSync(uploads, path.join(OUT, 'uploads'), { recursive: true });
 
-// ---------- _redirects (all 301s, the same as server.js) ----------
-const redirects = [
-  ['/posts', seo.PATHS.posts],
-  ['/blog', seo.PATHS.posts],
-  ['/plan-your-trip', seo.PATHS.affiliates],
-  // old addresses saved on each post (renamed slugs, old Webflow URLs)
-  ...all.filter(p => p.status === 'published').flatMap(p => (p.legacy?.oldUrls || []).map(u => [u.path, seo.PATHS.post(p.slug)])),
-  // permanent (301) trailing-slash and .html redirects for every page; Cloudflare's own ones are temporary (307)
-  ...[seo.PATHS.posts, ...seo.PAGES, seo.PATHS.search, '/linkinbio', ...all.filter(p => p.status === 'published').map(p => seo.PATHS.post(p.slug))]
-    .flatMap(u => [[`${u}/`, u], [`${u}.html`, u]]),
-  // Wildcard rules go last: Cloudflare counts every rule from the first wildcard onward as "dynamic" and allows only
-  // 100 of those (plus 2,000 plain ones). A wildcard near the top made the deploy fail once there were 60+ posts.
-  ['/blog/*', '/posts/:splat']
-].filter(([from], i, a) => a.findIndex(x => x[0] === from) === i);
-{
-  const firstDynamic = redirects.findIndex(([from, to]) => /[*:]/.test(from + to));
-  const dynamic = firstDynamic < 0 ? 0 : redirects.length - firstDynamic, plain = redirects.length - dynamic;
-  if (dynamic > 100 || plain > 2000) { console.error(`_redirects is over Cloudflare's limits: ${plain} plain (max 2,000), ${dynamic} dynamic (max 100).`); process.exit(1); }
-}
-write('_redirects', redirects.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n');
-
 // ---------- _headers ----------
 write('_headers', [
   // Staging: keep every URL out of search engines, files included.
@@ -97,4 +76,4 @@ const missing = [...seo.sitemapXml(all).matchAll(/<loc>([^<]+)<\/loc>/g)]
 if (missing.length) { console.error('Sitemap URLs with no page:', missing.join(', ')); process.exit(1); }
 
 console.log(`Built ${published.length} posts, the homepage, /latest-posts and 404 into dist/ for ${seo.SITE_URL}` +
-  `${seo.BLOCK_INDEXING ? ' (BLOCK_INDEXING: hidden from search engines)' : ''}. ${redirects.length} redirects.`);
+  `${seo.BLOCK_INDEXING ? ' (BLOCK_INDEXING: hidden from search engines)' : ''}.`);

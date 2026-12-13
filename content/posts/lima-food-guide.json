@@ -528,11 +528,7 @@
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to spend it on some delicious Peruvian chilcanos. Cheers!",
   "legacy": {
     "webflowId": "6a56cbb7c0036e8781b4d275",
-    "oldUrls": [
-      {
-        "path": "/posts/lima-food-guide-webflow"
-      }
-    ],
+    "oldUrls": [],
     "webflowDates": {
       "createdOn": "2026-07-14T23:52:23.005Z",
       "lastPublished": "2026-08-05T03:43:33.276Z",

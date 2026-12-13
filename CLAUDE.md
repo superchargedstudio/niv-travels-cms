@@ -6,11 +6,12 @@ functions into `dist/`, and Cloudflare serves them (`wrangler.jsonc`). `npm run 
 See README.md for how the pieces fit together.
 
 ## Keep the local server and the static build in step
-- Every public page, redirect and header exists in both: `server.js` (local) and `scripts/build.js` (live).
-  A new public route, redirect or header goes in both, or the live site will not have it.
+- Every public page and header exists in both: `server.js` (local) and `scripts/build.js` (live).
+  A new public route or header goes in both, or the live site will not have it.
 - Pages must render from content alone, with no request data (no cookies, query strings or per-visitor output):
   the live site is pre-built files.
-- Redirects on the live site come from `dist/_redirects`, headers from `dist/_headers`, both written by build.js.
+- There is no redirects file (the owner decided against one): slugs match Webflow exactly instead. Headers come
+  from `dist/_headers`, written by build.js.
 - Never ship the editor: build.js copies only `public/*.css` and `public/*.js`, never `public/admin/`.
 
 ## SEO rules (do not break these)
@@ -38,7 +39,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   imitates all of this in `canonicalRedirect()`.
 - URLs match Webflow exactly. Paths live in `seo.PATHS`: `/` (home), `/latest-posts` (all posts),
   `/posts/<slug>` (each post), `/about`, `/affiliates` (travel resources, replaces affiliate.niv.travel;
-  `/plan-your-trip` 301s there) and `/search`. Standalone pages are rendered by `lib/pages.js` from
+  no redirect from `/plan-your-trip`) and `/search`. Standalone pages are rendered by `lib/pages.js` from
   `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap).
 - `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: noindex, not in the sitemap,
   not linked from the site. It shows the newest post, then 5 favourites (the `featured` slugs that are published,
@@ -46,10 +47,11 @@ continue otherwise). Warnings are content to tidy in the editor.
   It is built for in-app browsers (Instagram, TikTok): its post photos use the 800px copies in
   `content/uploads/thumbs/` (`lib/thumbs.js`; `npm run publish` makes them on a Mac with `scripts/thumbs.js`).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
-  `head()` in `lib/render.js`. Never add it again inside a post or template. `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
-  from the old one.
-- A post's slug is its Webflow slug. Renaming a slug in the editor stores the old path in `legacy.oldUrls`, which
-  301s to the new one. Never delete those entries.
+  `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
+- A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
+  address, since there are no redirects. `legacy.oldUrls` is kept for reference only.
+- A post tagged with more than 3 countries shows "Worldwide" instead (`countryLabel()` in `lib/render.js`). Use it
+  wherever country tags are shown.
 
 ### 3. Every `<head>` comes from `seo.headTags()`
 - Templates describe the page (`title`, `description`, `canonical`, `image`, `type`, `noindex`, `ld`...) and call
@@ -122,5 +124,4 @@ continue otherwise). Warnings are content to tidy in the editor.
 `/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`,
 `/newsletter` and `/recommended-blogs`. All 66 Webflow posts and all 22 Destinations are migrated (Destinations live in
 the Countries collection: subheading, image, content blocks and top posts), but country pages are not rendered yet.
-Before switching the domain to this CMS, each of these needs a page here or a 301 to the closest page. Otherwise
-it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.
+Before switching the domain to this CMS, each of these needs a page here. Otherwise it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.

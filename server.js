@@ -217,10 +217,6 @@ const server = http.createServer(async (req, res) => {
     if (p === '/') { const ctx = context(); return send(res, 200, renderHome(publishedPosts(ctx), ctx, JSON.parse(fs.readFileSync(HOME_DATA, 'utf8')))); }
     if (p === '/sitemap.xml') return send(res, 200, seo.sitemapXml(store.listPosts()), 'application/xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
     if (p === '/robots.txt') return send(res, 200, seo.robotsTxt(), 'text/plain; charset=utf-8', { 'Cache-Control': 'no-cache' });
-    // Webflow's list of all posts lives at /latest-posts. /posts on its own (and the old /blog) lead there.
-    if (p === '/posts' || p === '/blog') return redirect(res, seo.PATHS.posts + url.search);
-    // Earlier builds of this CMS used /blog/<slug>. Those links move to /posts/<slug>.
-    if (parts[1] === 'blog') return redirect(res, '/posts' + p.slice(5) + url.search);
     if (parts[1] === 'assets') return serveFile(res, PUBLIC, parts.slice(2).join('/'));
     if (parts[1] === 'uploads') return serveFile(res, UPLOADS, parts.slice(2).join('/'));
 
@@ -240,21 +236,15 @@ const server = http.createServer(async (req, res) => {
     if (p === '/linkinbio') return send(res, 200, renderLinkInBio(context(), pageData('linkinbio'), pageData('affiliates')), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
     if (p === seo.PATHS.search) return send(res, 200, renderSearch(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
     if (p === '/search.json') { const ctx = context(); return send(res, 200, JSON.stringify(searchIndex(Object.values(ctx.posts), ctx)), 'application/json; charset=utf-8', { 'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex' }); }
-    // Webflow's old travel-resources page and the affiliate subdomain's replacement
-    if (p === '/plan-your-trip') return redirect(res, seo.PATHS.affiliates);
     if (parts[1] === 'posts' && parts.length === 3) {
       const preview = url.searchParams.has('preview');
       if (preview && !authorized(req)) return askLogin(res);
       let post = null;
       try { post = store.getPost(parts[2]); } catch (e) { if (e.status !== 404 && e.status !== 400) throw e; }
       if (post && (post.status === 'published' || preview)) return send(res, 200, renderPost(post, context(preview)), 'text/html; charset=utf-8', preview ? { 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' } : {});
-      if (!post) { const moved = store.findByOldUrl(p); if (moved) return send(res, 301, '', 'text/plain', { Location: `/posts/${moved.slug}` }); }
       return send(res, 404, renderNotFound(context()));
     }
 
-    // Old Webflow addresses keep working once listed on a post.
-    const moved = store.findByOldUrl(p);
-    if (moved) return send(res, 301, '', 'text/plain', { Location: `/posts/${moved.slug}` });
     send(res, 404, renderNotFound(context()));
   } catch (e) {
     const status = e.status || 500;
