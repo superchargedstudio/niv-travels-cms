@@ -14,6 +14,10 @@
     {
       "name": "TikTok",
       "url": "https://www.tiktok.com/@nivtravels"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@nivtravels"
     }
   ],
   "seo": {
@@ -21,11 +25,11 @@
     "defaultImage": "/uploads/webflow/63fb6d0f3efb7248be457e47-dsc05761-min.jpg",
     "home": {
       "title": "Niv Travels | Life Of A Solo Traveller & Digital Nomad",
-      "description": "Get advice on travel and life as a solo traveller & digital nomad from Niv as he explored the world. Pack your bags and your laptop and catch that flight!"
+      "description": "Get advice on travel and life as a solo traveller & digital nomad from Niv as he explores 45+ countries with his designer's eye. Come along!"
     },
     "posts": {
-      "title": "All Posts | Niv Travels | Solo Travel & Digital Nomad",
-      "description": "Explore all the posts of this travel blog that focuses on life as a digital nomad and solo traveller."
+      "title": "Every Travel Guide, Story & Hack | Niv Travels",
+      "description": "Every guide, story and travel hack on Niv Travels, from 45+ countries: where to stay, what to eat and what is actually worth your time."
     },
     "googleSiteVerification": "7DlaA5G354TAAKQ-rmD1wfydYHD8lonBr5LUlvCPaXw",
     "googleAnalyticsId": "G-LRR2M5D5LQ",

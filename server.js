@@ -3,7 +3,7 @@
 //   /, /latest-posts, /posts/<slug>   public site, rendered on the server from content/ (Webflow's exact URLs)
 //   /sitemap.xml, /robots.txt         built from the published posts (lib/seo.js)
 //   /posts/rss.xml                    RSS feed of published posts, at Webflow's old feed address (lib/seo.js)
-//   /about, /affiliates, /search      standalone pages (lib/pages.js); /search.json feeds the search box
+//   /about, /affiliates, /search      standalone pages (lib/pages.js); /media-kit (lib/media-kit.js); /search.json feeds the search box
 //   /admin                the editor
 //   /api/...              JSON API the editor uses
 // Set ADMIN_PASSWORD to put the editor, API and draft previews behind a login.
@@ -29,6 +29,7 @@ const { generate } = require('./lib/generate');
 const { renderDesignSystem, DESIGN_PATH } = require('./lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('./lib/home');
+const { renderMediaKit } = require('./lib/media-kit');
 const seo = require('./lib/seo');
 
 const PORT = +process.env.PORT || 4400;
@@ -288,9 +289,10 @@ const server = http.createServer(async (req, res) => {
     if (p === seo.PATHS.destinations) return send(res, 200, renderDestinations(context()));
     if (/^\/destinations\/[a-z0-9-]+$/.test(p)) { const html = renderDestination(context(), p.split('/')[2]); if (html) return send(res, 200, html); }
     if (p === seo.PATHS.affiliates) return send(res, 200, renderAffiliates(context(), pageData('affiliates')));
+    if (p === seo.PATHS.mediaKit) return send(res, 200, renderMediaKit(context(), pageData('media-kit')));
     // internal reference page: never indexed or followed
     if (p === DESIGN_PATH) return send(res, 200, renderDesignSystem(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, nofollow' });
-    if (p === '/linkinbio') return send(res, 200, renderLinkInBio(context(), pageData('linkinbio'), pageData('affiliates')), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
+    if (p === seo.PATHS.linkinbio) return send(res, 200, renderLinkInBio(context(), pageData('linkinbio'), pageData('affiliates')));
     if (p === seo.PATHS.search) return send(res, 200, renderSearch(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
     if (p === '/search.json') { const ctx = context(); return send(res, 200, JSON.stringify(searchIndex(Object.values(ctx.posts), ctx)), 'application/json; charset=utf-8', { 'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex' }); }
     if (parts[1] === 'posts' && parts.length === 3) {

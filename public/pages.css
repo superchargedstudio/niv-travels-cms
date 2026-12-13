@@ -1,5 +1,6 @@
 /* About and travel resources (affiliates) pages */
-.page .nav { color: var(--ink); }
+/* Light pages start with dark nav text; over a dark section (data-nav="dark") it switches to light like everywhere else */
+.page .nav:not(.is-dark) { color: var(--ink); }
 .pg-hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-top: clamp(130px, 16vw, 200px); padding-bottom: clamp(40px, 6vw, 80px); }
 .pg-hero h1 { margin: 12px 0 18px; font-size: clamp(72px, 9vw, 160px); }
 .pg-hero .kick { color: var(--clay); }

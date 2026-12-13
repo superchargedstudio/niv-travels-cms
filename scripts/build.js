@@ -15,6 +15,7 @@ const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDest
 const { renderDesignSystem, DESIGN_PATH } = require('../lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('../lib/home');
+const { renderMediaKit } = require('../lib/media-kit');
 const seo = require('../lib/seo');
 
 const ROOT = path.join(__dirname, '..');
@@ -44,11 +45,12 @@ for (const p of published) write(seo.PATHS.post(p.slug).slice(1) + '.html', rend
 write('404.html', renderNotFound(ctx));
 write(seo.PATHS.about.slice(1) + '.html', renderAbout(ctx, pageData('about')));
 write(seo.PATHS.affiliates.slice(1) + '.html', renderAffiliates(ctx, pageData('affiliates')));
+write(seo.PATHS.mediaKit.slice(1) + '.html', renderMediaKit(ctx, pageData('media-kit')));
 write(seo.PATHS.search.slice(1) + '.html', renderSearch(ctx));
 const dests = destinationPages(ctx);
 for (const [p, , id] of dests) write(p.slice(1) + '.html', id ? renderDestination(ctx, id) : renderDestinations(ctx));
 write(DESIGN_PATH.slice(1) + '.html', renderDesignSystem(ctx));
-write('linkinbio.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
+write(seo.PATHS.linkinbio.slice(1) + '.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
 write('search.json', JSON.stringify(searchIndex(published, ctx)));
 write('sitemap.xml', seo.sitemapXml(all, dests));
 write(seo.RSS_PATH.slice(1), seo.rssXml(all, ctx.settings));
@@ -75,7 +77,6 @@ write('_headers', [
   '/search.json\n  X-Robots-Tag: noindex',
   `${seo.RSS_PATH}\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: no-cache`,
   '/manifest.webmanifest\n  Content-Type: application/manifest+json',
-  '/linkinbio\n  X-Robots-Tag: noindex, follow',
   // internal reference page (lib/design.js)
   `${DESIGN_PATH}\n  X-Robots-Tag: noindex, nofollow`,
   '/*\n  X-Content-Type-Options: nosniff'

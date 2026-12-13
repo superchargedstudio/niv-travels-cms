@@ -1,0 +1,254 @@
+{
+  "seo": {
+    "title": "Media Kit | Niv Travels: Content Creator & Designer",
+    "description": "Work with Niv: 500K monthly Instagram views and 1.56M search impressions. Design-led travel stories people save, share and actually book."
+  },
+  "year": "2026",
+  "name": "Nivit Kochhar",
+  "roles": "Travel content creator & website and brand designer",
+  "lead": "Full-time solo traveller and digital nomad. I turn destinations into stories people save, share and actually book: 500K Instagram views a month, 1.56M search impressions a year and a blog read by 14,000+ travellers.",
+  "email": "hello@niv.travel",
+  "instagram": {
+    "handle": "@nivtravels",
+    "url": "https://www.instagram.com/nivtravels/"
+  },
+  "portrait": {
+    "src": "/uploads/media-kit/niv-portrait.jpg",
+    "alt": "Nivit Kochhar standing on the shoreline at sunset"
+  },
+  "ticker": [
+    "Solo travel",
+    "Digital nomad",
+    "500K monthly views",
+    "Real stories, real bookings",
+    "Written, shot & edited by Niv"
+  ],
+  "board": {
+    "h": "The numbers",
+    "intro": "Two engines, one trip. Instagram sparks the idea. The blog is there when they search for it, right before they book.",
+    "rows": [
+      {
+        "value": "500K",
+        "label": "Instagram views",
+        "note": "Last 30 days",
+        "gate": "IG"
+      },
+      {
+        "value": "6.6K",
+        "label": "Instagram followers",
+        "note": "@nivtravels",
+        "gate": "IG"
+      },
+      {
+        "value": "1.56M",
+        "label": "Search impressions",
+        "note": "Blog · last 12 months",
+        "gate": "WEB"
+      },
+      {
+        "value": "18K+",
+        "label": "Blog views",
+        "note": "Last 12 months",
+        "gate": "WEB"
+      }
+    ]
+  },
+  "about": {
+    "kick": "Check-in",
+    "h": "Hi, I'm Niv",
+    "p": [
+      "I'm a solo traveller and digital nomad, and I've been living out of one suitcase since 2021. On Instagram I keep it fast, funny and honest. On the blog I go deep: full guides, real budgets, day trips and exactly where to stay.",
+      "Brands work with me when they want a destination shown the way it actually feels. I write, shoot and edit everything myself, and I only partner with places and products I'd recommend to a friend. That's the whole reason people trust the recommendation."
+    ],
+    "photo": {
+      "src": "/uploads/media-kit/niv-horse.jpg",
+      "alt": "Niv riding a horse along the beach at sunset in Essaouira, Morocco",
+      "caption": "Essaouira, Morocco"
+    },
+    "tags": [
+      "Solo travel",
+      "Digital nomad",
+      "Destination guides",
+      "Remote work"
+    ]
+  },
+  "work": {
+    "kick": "In-flight entertainment",
+    "h": "Work that travels",
+    "intro": "Brand collaborations, reels that broke out of the algorithm, and guides that keep ranking long after the trip.",
+    "collabs": {
+      "h": "Brand collaborations",
+      "items": [
+        {
+          "title": "Japan's Thickest Katsu Sandwich",
+          "url": "https://www.instagram.com/reel/DdrqOcFSWbm/",
+          "src": "/uploads/media-kit/reel-DdrqOcFSWbm.jpg"
+        },
+        {
+          "title": "A Week at Sea with 300 Digital Nomads",
+          "url": "https://www.instagram.com/reel/DLhvh-pMnI8/",
+          "src": "/uploads/media-kit/reel-DLhvh-pMnI8.jpg"
+        },
+        {
+          "title": "Artsiest Hotel Ever",
+          "url": "https://www.instagram.com/reel/Dc8N-ViyEgc/",
+          "src": "/uploads/media-kit/reel-Dc8N-ViyEgc.jpg"
+        }
+      ]
+    },
+    "viral": {
+      "h": "Breakout reels",
+      "items": [
+        {
+          "title": "Delicious Views",
+          "url": "https://www.instagram.com/reel/DdGlU-9SKh2/",
+          "src": "/uploads/media-kit/reel-DdGlU-9SKh2.jpg"
+        },
+        {
+          "title": "Travelling with a Taurus Be Like…",
+          "url": "https://www.instagram.com/reel/DZwePQLzINA/",
+          "src": "/uploads/media-kit/reel-DZwePQLzINA.jpg"
+        },
+        {
+          "title": "Scared of Dating… What About Solo Travel?",
+          "url": "https://www.instagram.com/reel/DQvhOCzDS1p/",
+          "src": "/uploads/media-kit/reel-DQvhOCzDS1p.jpg"
+        },
+        {
+          "title": "Partying in Different Time Zones",
+          "url": "https://www.instagram.com/reel/DRlICfADB0N/",
+          "src": "/uploads/media-kit/reel-DRlICfADB0N.jpg"
+        }
+      ]
+    },
+    "guides": {
+      "h": "Top performing guides",
+      "items": [
+        {
+          "slug": "bali-base-canggu-ubud-uluwatu",
+          "title": "Best Digital Nomad Base in Bali",
+          "sub": "Canggu, Ubud or Uluwatu?"
+        },
+        {
+          "slug": "uzbekistan-itinerary-travel-guide",
+          "title": "Uzbekistan Uncovered",
+          "sub": "A 7–10 day itinerary & travel guide"
+        },
+        {
+          "slug": "shiba-park-hotel-tokyo-review",
+          "title": "Sleeping in a Library in Tokyo",
+          "sub": "Shiba Park Hotel, an honest review"
+        }
+      ]
+    }
+  },
+  "audience": {
+    "kick": "Passenger manifest",
+    "h": "Who is listening",
+    "intro": "Young, mobile and mostly North American, with the next trip already open in another tab.",
+    "split": {
+      "women": 65,
+      "men": 35,
+      "note": "Instagram audience"
+    },
+    "stats": [
+      {
+        "value": "25–34",
+        "label": "Core age group"
+      },
+      {
+        "value": "28.5%",
+        "label": "Canada & US"
+      },
+      {
+        "value": "5%",
+        "label": "Toronto alone"
+      },
+      {
+        "value": "14K+",
+        "label": "Blog visitors, last 12 months"
+      }
+    ],
+    "people": [
+      {
+        "h": "Solo adventurers",
+        "p": "Planning their first solo trip or their fiftieth. They act on honest recommendations because that's all they have to go on."
+      },
+      {
+        "h": "Digital nomads",
+        "p": "Remote workers picking their next base by wifi, cost and vibe. Long stays, repeat bookings, high intent."
+      },
+      {
+        "h": "Culture seekers",
+        "p": "Armchair travellers who save the post, send the guide to a friend and turn up a year later."
+      },
+      {
+        "h": "Gen Z & millennials",
+        "p": "Experience first. They want the off-the-beaten-path version of a place, not the brochure."
+      }
+    ]
+  },
+  "services": {
+    "kick": "Choose your route",
+    "h": "How we can work together",
+    "intro": "Pick one format or bundle a full campaign. I script, shoot and edit everything myself, and you see drafts before anything goes live.",
+    "steps": [
+      "Brief",
+      "Script",
+      "Shoot",
+      "Edit",
+      "Your review",
+      "Go live"
+    ],
+    "content": {
+      "h": "Content creation",
+      "items": [
+        {
+          "h": "Blog guides",
+          "p": "Long-form destination guides that rank on Google and keep working for years. Your brand sits inside the itinerary, where the decisions get made."
+        },
+        {
+          "h": "Reels",
+          "p": "Short video built for reach, saves and shares. Funny when it should be, useful always."
+        },
+        {
+          "h": "Stories",
+          "p": "Real-time, behind-the-scenes coverage from the trip, with link stickers and polls."
+        },
+        {
+          "h": "Photo posts",
+          "p": "Feed posts shot on location and edited to your palette. Full usage rights on request."
+        }
+      ]
+    },
+    "design": {
+      "h": "Design services",
+      "p": "Since 2021 I've run [Supercharged](https://www.supercharged.studio/), a remote design studio for small businesses. It's the other half of how I work from anywhere.",
+      "items": [
+        {
+          "h": "Website design",
+          "p": "Sleek interfaces and clear user journeys for small businesses, built with the Supercharged team."
+        },
+        {
+          "h": "Brand & logo design",
+          "p": "Logos and identity systems that look good on a storefront and on a phone. Packages on request."
+        }
+      ]
+    }
+  },
+  "road": {
+    "src": "/uploads/media-kit/niv-road.jpg",
+    "alt": "Niv walking a winding road through lush green forest",
+    "caption": "Always en route"
+  },
+  "contact": {
+    "kick": "Arrivals",
+    "h": "Tell me about your destination",
+    "p": "Send your dates, your goals and a rough budget. I reply to every serious enquiry within two working days, from whatever time zone I'm in.",
+    "photo": {
+      "src": "/uploads/media-kit/niv-stairs.jpg",
+      "alt": "Niv walking up blue painted stairs in a plant-filled courtyard",
+      "caption": "Next stop: yours"
+    }
+  }
+}

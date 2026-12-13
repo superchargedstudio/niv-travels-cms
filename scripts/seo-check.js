@@ -8,7 +8,8 @@ const store = require('../lib/store');
 const { COLLECTIONS } = require('../lib/schema');
 const { renderPost, renderIndex } = require('../lib/render');
 const { renderHome } = require('../lib/home');
-const { renderAbout, renderAffiliates, renderDestination, renderDestinations, destinationPages } = require('../lib/pages');
+const { renderMediaKit } = require('../lib/media-kit');
+const { renderAbout, renderAffiliates, renderDestination, renderDestinations, destinationPages, renderLinkInBio } = require('../lib/pages');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const seo = require('../lib/seo');
 
@@ -24,6 +25,8 @@ const pages = [
   [seo.PATHS.posts, renderIndex(published, ctx), { type: 'index' }],
   [seo.PATHS.about, renderAbout(ctx, pageData('about')), { type: 'about' }],
   [seo.PATHS.affiliates, renderAffiliates(ctx, pageData('affiliates')), { type: 'affiliates' }],
+  [seo.PATHS.linkinbio, renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')), { type: 'linkinbio' }],
+  [seo.PATHS.mediaKit, renderMediaKit(ctx, pageData('media-kit')), { type: 'mediaKit' }],
   ...destinationPages(ctx).map(([p, , id]) => [p, id ? renderDestination(ctx, id) : renderDestinations(ctx), { type: 'destination' }]),
   ...published.map(p => [seo.PATHS.post(p.slug), renderPost(p, ctx), { type: 'post', post: p }])
 ];
@@ -65,7 +68,7 @@ for (const [url, html, { type, post }] of pages) {
     try { const d = JSON.parse(m[1]); [].concat(d['@graph'] || d).forEach(x => types.push(x['@type'])); }
     catch (err) { e.push('JSON-LD does not parse: ' + err.message); }
   }
-  const need = { home: ['WebSite', 'Person'], index: ['BreadcrumbList'], post: ['BlogPosting', 'BreadcrumbList'], about: ['AboutPage', 'Person', 'BreadcrumbList'], affiliates: ['CollectionPage', 'BreadcrumbList'], destination: ['CollectionPage', 'BreadcrumbList'] }[type];
+  const need = { home: ['WebSite', 'Person'], index: ['BreadcrumbList'], post: ['BlogPosting', 'BreadcrumbList'], about: ['AboutPage', 'Person', 'BreadcrumbList'], affiliates: ['CollectionPage', 'BreadcrumbList'], destination: ['CollectionPage', 'BreadcrumbList'], mediaKit: ['ProfilePage', 'Person', 'BreadcrumbList'], linkinbio: [] }[type];
   need.filter(t => !types.includes(t)).forEach(t => e.push(`JSON-LD has no ${t}`));
   if (type === 'post') {
     const ld = JSON.parse(attr(headHtml, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/))['@graph'].find(x => x['@type'] === 'BlogPosting');

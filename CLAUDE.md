@@ -44,7 +44,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   `/posts/<slug>` (each post), `/about`, `/affiliates` (travel resources, replaces affiliate.niv.travel;
   no redirect from `/plan-your-trip`) and `/search`. Standalone pages are rendered by `lib/pages.js` from
   `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap).
-- `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: noindex, not in the sitemap,
+- `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: public (indexable, in the sitemap via `seo.PAGES`),
   not linked from the site. It shows the newest post, then 5 favourites (the `featured` slugs that are published,
   topped up with recent posts). Its booking links come from `content/affiliates.json` by tool name.
   It is built for in-app browsers (Instagram, TikTok): its post photos use the 800px copies in
@@ -66,6 +66,8 @@ continue otherwise). Warnings are content to tidy in the editor.
   `lib/render.js`: the post's Location tag field (stored as `city`) if filled, else 1 city → the city, else 1 country →
   the country, else Worldwide. The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
 - A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
+- Country page title: `Explore {Country}: Travel Guides, Facts, & Tips {build year}` ("the" before United Kingdom etc.).
+  Meta description: `{Subheading}. {n} travel posts featuring {Country}, including {top 3 cities}.`, dropping cities until it fits 158 characters.
 - `/destinations` (`renderDestinations` in `lib/pages.js`) shows every country with published posts as a postcard: up to 3
   stories (starred top picks first, topped up with the newest) and an Explore button. It and every country page
   (`/destinations/<id>`, all but Worldwide) are built and in the sitemap; `destinationPages()` lists them for both.
@@ -80,7 +82,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 
   | Output | Field | Fallback |
   | --- | --- | --- |
-  | `<title>` | `title` (the SEO title, required as in Webflow) | `header`, then `name`. `" \| Niv Travels"` is appended unless the title already names the site |
+  | `<title>` | `title` (the SEO title, required as in Webflow) | `header`, then `name`. Used as is: posts get no `" \| Niv Travels"` (other pages still do) |
   | meta description | `seo.description` | `intro` |
   | canonical | `seo.canonical` (optional override) | `https://www.niv.travel/posts/<slug>` |
   | `og:title` / `og:description` | `seo.ogTitle` / `seo.ogDescription` | the full title / the meta description |

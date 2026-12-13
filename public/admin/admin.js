@@ -1122,7 +1122,8 @@
       if (isC) return drawCountrySettings();
       const f = k => field(P[k], post, k, ctx);
       const flat = k => pairUp(field({ ...P[k], flat: true }, post, k, ctx));
-      fill(sideBottom, seoExtraPanel(), panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
+      // Recommended posts sit right under the sign-off, where they show on the page
+      fill(sideBottom, panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), seoExtraPanel(), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
       fill(sideTop, 
         panel('Post', null, pairUp(['name', 'slug', 'category', 'author'].map(f)), f('countries'), f('cities'),
           field({ ...P.city, placeholder: o => autoLocation(o) ? `Automatic: ${autoLocation(o)}` : 'Automatic' }, post, 'city', ctx),
@@ -1261,9 +1262,11 @@
         mode === 'preview' ? tabs([['desktop', 'Desktop'], ['mobile', 'Mobile']], device, d => { device = d; localStorage.setItem('cms.device', d); drawBar(); fit(); }) : null,
         orig ? [h('button', { class: 'btn btn--ghost', type: 'button', onclick: history }, 'History'),
           h('a', { class: 'btn btn--ghost', href: `/posts/${orig}${pub ? '' : '?preview'}`, target: '_blank', rel: 'noopener' }, pub ? 'View live' : 'Open draft'),
+          // Unpublish is a quiet secondary action; Publish (for drafts) stays the main button at the end
+          pub ? h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => save('draft') }, 'Unpublish') : null,
           h('button', { class: 'icon danger', type: 'button', title: 'Move to trash', onclick: remove }, '🗑')] : null,
         h('button', { class: 'btn btn--ink', type: 'button', onclick: () => save() }, 'Save'),
-        h('button', { class: 'btn', type: 'button', onclick: () => save(pub ? 'draft' : 'published') }, pub ? 'Unpublish' : 'Publish'));
+        pub ? null : h('button', { class: 'btn', type: 'button', onclick: () => save('published') }, 'Publish'));
     }
 
     fill(app, h('div', { class: 'ed' }, bar, work));

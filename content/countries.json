@@ -2,7 +2,7 @@
   {
     "name": "Peru",
     "id": "peru",
-    "subheading": "From Machu Picchu To The Amazon, Adventure And History Fill Every Corner",
+    "subheading": "From Machu Picchu to the Amazon, adventure and history fill every corner",
     "image": {
       "src": "/uploads/webflow/680034a5e9bbdafdea7c1aba-arequipa-streets.jpg"
     },
@@ -97,7 +97,7 @@
   {
     "name": "Japan",
     "id": "japan",
-    "subheading": "Mindblowing blend of modern technology and ancient culture",
+    "subheading": "A mindblowing blend of modern technology and ancient culture",
     "image": {
       "src": "/uploads/webflow/6b1c5038e938b17d16e0bcb9-11-img-6479.jpg"
     },
@@ -165,7 +165,7 @@
   {
     "name": "Colombia",
     "id": "colombia",
-    "subheading": "Lively Cities, Coffee Country, And Caribbean Shores With Colourful Flair",
+    "subheading": "Lively cities, coffee country, and Caribbean shores with colourful flair",
     "image": {
       "src": "/uploads/webflow/67862b1ba715e6163734dd8c-medellin-cover.jpg"
     },
@@ -254,7 +254,7 @@
   {
     "name": "Vietnam",
     "id": "vietnam",
-    "subheading": "Vietnam Is A Vibrant And Affordable Experience With A Friendly Culture & Stunning Natural Beauty",
+    "subheading": "Vibrant cities, friendly culture, and stunning natural beauty on a budget",
     "image": {
       "src": "/uploads/webflow/64bad188b64ab7c1fa788544-lantern-festival-in-hoi-an.jpg"
     },
@@ -348,7 +348,7 @@
   {
     "name": "Portugal",
     "id": "portugal",
-    "subheading": "Portugal Embodies Timeless European Beauty With A Dreamlike Old World Charm",
+    "subheading": "Timeless European beauty, dreamlike Old World charm, and coastal cities",
     "image": {
       "src": "/uploads/webflow/648265a3ed95587521a3d79b-header.jpg"
     },
@@ -444,7 +444,7 @@
   {
     "name": "Albania",
     "id": "albania",
-    "subheading": "Unspoiled Beaches, Mountain Drives, And A Rising Star On Europe’s Radar",
+    "subheading": "Unspoiled beaches, mountain drives, and a rising star on Europe’s radar",
     "image": {
       "src": "/uploads/webflow/6800358e3f895423cf09873b-ksamil-albania-cover-min.jpg"
     },
@@ -529,7 +529,7 @@
   {
     "name": "Ireland",
     "id": "ireland",
-    "subheading": "Green Hills, Coastal Drives, And Folklore Steeped In Charm And Rainy Romance",
+    "subheading": "Green hills, coastal drives, and folklore steeped in charm and rainy romance",
     "image": {
       "src": "/uploads/webflow/680108a52881c62e8bc95f5e-cliffs-of-moher-ireland.jpg"
     },
@@ -625,7 +625,7 @@
   {
     "id": "georgia",
     "name": "Georgia",
-    "subheading": "Cobbled Streets, Underrated Cuisine, Mountain Views, And Warm Hospitality",
+    "subheading": "Cobbled streets, underrated cuisine, mountain views, and warm hospitality",
     "image": {
       "src": "/uploads/webflow/6548a2d36be433c6e246db9e-cover.jpg"
     },
@@ -711,7 +711,7 @@
   {
     "id": "malaysia",
     "name": "Malaysia",
-    "subheading": "Multicultural Charm, Lush Jungles, And Futuristic Cities Blend With Ease",
+    "subheading": "Multicultural charm, lush jungles, and futuristic cities blend with ease",
     "image": {
       "src": "/uploads/webflow/67b36ee86a56bf9264897cd0-cover.jpg"
     },
@@ -778,7 +778,7 @@
   {
     "id": "united-kingdom",
     "name": "United Kingdom",
-    "subheading": "Royal History, Modern Cities, And Countryside Charm Across Four Diverse Nations",
+    "subheading": "Royal history, modern cities, and countryside charm across four diverse nations",
     "image": {
       "src": "/uploads/webflow/680036405c43b5bd4af3fa51-titanic-building-in-belfast-northern-ireland-2.jpg"
     },
@@ -858,7 +858,7 @@
   {
     "id": "indonesia",
     "name": "Indonesia",
-    "subheading": "A Thousand Islands Of Temples, Volcanoes, Surf, And Deep Cultural Roots",
+    "subheading": "A thousand islands of temples, volcanoes, surf, and deep cultural roots",
     "image": {
       "src": "/uploads/webflow/67afc0e320d4f92fc22d4684-canggu-ubud-ulu-cover.jpg"
     },
@@ -945,7 +945,7 @@
   {
     "id": "spain",
     "name": "Spain",
-    "subheading": "Tapas Trails, Seaside Escapes, And Lively Cities Bursting With Energy And Art",
+    "subheading": "Tapas trails, seaside escapes, and lively cities bursting with energy and art",
     "image": {
       "src": "/uploads/webflow/64640420ec7378b8a1a909d8-city.jpg"
     },
@@ -1021,7 +1021,7 @@
   {
     "id": "greece",
     "name": "Greece",
-    "subheading": "Sun-Drenched Islands, Ancient Ruins, And Warm, Welcoming Village Life",
+    "subheading": "Sun-drenched islands, ancient ruins, and warm, welcoming village life",
     "image": {
       "src": "/uploads/webflow/680035df9d4b2083aaf9d899-greece.jpg"
     },
@@ -1085,7 +1085,7 @@
   {
     "id": "thailand",
     "name": "Thailand",
-    "subheading": "Street Food, Temples, And Island Life In A Traveller’s Southeast Asia Dream",
+    "subheading": "Street food, temples, and island life in a traveller’s Southeast Asia dream",
     "image": {
       "src": "/uploads/webflow/67383f6e9b4c89bda55dd809-chiang-mai-temple.jpg"
     },
@@ -1165,7 +1165,7 @@
   {
     "id": "uzbekistan",
     "name": "Uzbekistan",
-    "subheading": "Majestic Mosques, Silk Road Tales, And Turquoise Tiles In Ancient Cities",
+    "subheading": "Majestic mosques, Silk Road tales, and turquoise tiles in ancient cities",
     "image": {
       "src": "/uploads/webflow/680035c84ec3177b509f40b7-manti-cover.jpg"
     },
@@ -1245,7 +1245,7 @@
   {
     "id": "mexico",
     "name": "Mexico",
-    "subheading": "Ancient Pyramids, Beach Escapes, And Streets Alive With Colour And Flavour",
+    "subheading": "Ancient pyramids, beach escapes, and streets alive with colour and flavour",
     "image": {
       "src": "/uploads/webflow/680036e8ef52407f798dc8de-cover.jpg"
     },
@@ -1325,7 +1325,7 @@
   {
     "id": "turkey",
     "name": "Turkey",
-    "subheading": "Bazaars To Beaches: Where Ancient Wonders Meet Modern Vibrance",
+    "subheading": "Bazaars to beaches: where ancient wonders meet modern vibrance",
     "image": {
       "src": "/uploads/webflow/6800369f388a333a54143519-turkey.jpg"
     },
@@ -1389,7 +1389,7 @@
   {
     "id": "morocco",
     "name": "Morocco",
-    "subheading": "A Charming Country With A Mystical Blend Of African, Arabic, & French Cultures",
+    "subheading": "A mystical blend of African, Arabic, and French cultures",
     "image": {
       "src": "/uploads/webflow/64043345bac136d8e0807c47-chefchaouen-morocco.jpg"
     },
@@ -1471,7 +1471,7 @@
   {
     "id": "scotland",
     "name": "Scotland",
-    "subheading": "Highland Hikes, Misty Lochs, And Whisky-Soaked Tales Of Clan And Castle",
+    "subheading": "Highland hikes, misty lochs, and whisky-soaked tales of clan and castle",
     "image": {
       "src": "/uploads/webflow/680035f3d11d918880d98001-inveraray-scotland.jpg"
     },
@@ -1526,7 +1526,7 @@
   {
     "id": "kazakhstan",
     "name": "Kazakhstan",
-    "subheading": "Vast Steppes, Modern Cities, Breathtaking Landscapes, And Nomadic Roots",
+    "subheading": "Vast steppes, modern cities, breathtaking landscapes, and nomadic roots",
     "image": {
       "src": "/uploads/webflow/6510c49f3755a26882e87b6f-big-almaty-lake-in-almaty-kazakhstan.jpg"
     },
@@ -1593,7 +1593,7 @@
   {
     "id": "serbia",
     "name": "Serbia",
-    "subheading": "Electric Nightlife, Scenic Escapes, And Rich Culture In The Heart Of The Balkans",
+    "subheading": "Electric nightlife, scenic escapes, and rich culture in the heart of the Balkans",
     "image": {
       "src": "/uploads/webflow/680034ec4ec3177b509eaec9-belgrade.jpg"
     },
@@ -1660,7 +1660,7 @@
   {
     "id": "montenegro",
     "name": "Montenegro",
-    "subheading": "Adriatic Beaches, Medieval Towns, And Rugged Mountains All In One",
+    "subheading": "Adriatic beaches, medieval towns, and rugged mountains all in one",
     "image": {
       "src": "/uploads/webflow/673127eed50845d52d09c8ad-cover-budva-beaches.jpg"
     },
@@ -1727,7 +1727,7 @@
   {
     "name": "India",
     "id": "india",
-    "subheading": "Ancient Cultures, Endless Flavours, And A Growing Home For Nomads And Creatives",
+    "subheading": "Ancient cultures, endless flavours, and a growing home for nomads and creatives",
     "image": {
       "src": "/uploads/webflow/67e6dfbbe598a4af6067e16e-divi-music-cover.jpg",
       "alt": ""
@@ -1770,7 +1770,7 @@
   {
     "name": "Italy",
     "id": "italy",
-    "subheading": "Renaissance Cities, Handmade Pasta, And Craftsmanship Passed Down Through Generations",
+    "subheading": "Renaissance cities, handmade pasta, and craftsmanship passed down through generations",
     "image": {
       "src": "/uploads/webflow/68d8f0f80f9d2f7196d92284-italy.jpg",
       "alt": "Italy"
@@ -1832,7 +1832,7 @@
   {
     "name": "France",
     "id": "france",
-    "subheading": "Wine Country, Timeless Art, And A Love Of Life Worth Celebrating",
+    "subheading": "Wine country, timeless art, and a love of life worth celebrating",
     "image": {
       "src": "/uploads/webflow/68d8f100acbd5ce33766b80e-france.jpg",
       "alt": "France"
@@ -1894,7 +1894,7 @@
   {
     "name": "Malta",
     "id": "malta",
-    "subheading": "Honey-Coloured Cities, Clear Blue Water, And Permission To Simply Exist",
+    "subheading": "Honey-coloured cities, clear blue water, and permission to simply exist",
     "image": {
       "src": "/uploads/webflow/68d8f115c8aac7e6c231a702-malta.jpg",
       "alt": "Malta"
@@ -1956,7 +1956,7 @@
   {
     "name": "Singapore",
     "id": "singapore",
-    "subheading": "Hawker Feasts, Garden City Views, And Everything Done Properly",
+    "subheading": "Hawker feasts, Garden City views, and everything done properly",
     "image": {
       "src": "/uploads/webflow/672566e79b5ca75c00b6d9b9-648265de384ca6d4fab01e48-singapore.jpg",
       "alt": "Singapore"
@@ -2014,7 +2014,7 @@
   {
     "name": "Switzerland",
     "id": "switzerland",
-    "subheading": "Snow-Capped Alps, Crystal-Clear Lakes, And Trains That Run On Time",
+    "subheading": "Snow-capped Alps, crystal-clear lakes, and trains that run on time",
     "image": {
       "src": "/uploads/webflow/6725660617a38866ab09159d-64046ec64b5726f8b78b8148-luzern-switzerland.jpg",
       "alt": "Luzern, Switzerland"
@@ -2072,7 +2072,7 @@
   {
     "name": "Panama",
     "id": "panama",
-    "subheading": "An Underrated Gem Of Modern City Life, Island Escapes, And Latin Culture",
+    "subheading": "An underrated gem of modern city life, island escapes, and Latin culture",
     "image": {
       "src": "/uploads/webflow/6722b027df5e655319c8b377-660a22424810c2bdac0a52df-panama-city-panama.jpg",
       "alt": "Panama City, Panama"
