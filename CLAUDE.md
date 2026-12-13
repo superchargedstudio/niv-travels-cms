@@ -67,8 +67,9 @@ continue otherwise). Warnings are content to tidy in the editor.
   the country, else Worldwide. The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
 - A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
 - `/destinations` (`renderDestinations` in `lib/pages.js`) shows every country with published posts as a postcard: up to 3
-  stories (starred top picks first, topped up with the newest) and an Explore button. Like the country pages it is local
-  preview only until it is added to `build.js`, `seo.PATHS` and the sitemap.
+  stories (starred top picks first, topped up with the newest) and an Explore button. It and every country page
+  (`/destinations/<id>`, all but Worldwide) are built and in the sitemap; `destinationPages()` lists them for both.
+  The navbar links Destinations after All posts.
 - In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
   and a country's cities are linked, unlinked and created from its Cities panel. City IDs are hidden: set once from the name.
 
@@ -156,7 +157,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   overridden.
 
 ## Not built yet (Webflow pages the CMS does not serve)
-`/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`,
+`/category/<slug>`, `/tags/<slug>`,
 `/newsletter` and `/recommended-blogs`. All 66 Webflow posts and all 22 Destinations are migrated (Destinations live in
-the Countries collection: subheading, image, content blocks and top posts), but country pages are not rendered yet.
+the Countries collection: subheading, image, content blocks and top posts), and `/destinations` plus every country page are built.
 Before switching the domain to this CMS, each of these needs a page here. Otherwise it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.

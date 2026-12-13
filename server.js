@@ -24,7 +24,7 @@ const { localizeImages } = require('./lib/localize');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
-const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDestination, renderDestinations } = require('./lib/pages');
+const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDestination, renderDestinations, destinationPages } = require('./lib/pages');
 const { generate } = require('./lib/generate');
 const { renderDesignSystem, DESIGN_PATH } = require('./lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
@@ -261,7 +261,7 @@ const server = http.createServer(async (req, res) => {
     p = decodeURIComponent(url.pathname) || '/';
     parts = p.split('/');
     if (p === '/') { const ctx = context(); return send(res, 200, renderHome(publishedPosts(ctx), ctx, JSON.parse(fs.readFileSync(HOME_DATA, 'utf8')))); }
-    if (p === '/sitemap.xml') return send(res, 200, seo.sitemapXml(store.listPosts()), 'application/xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
+    if (p === '/sitemap.xml') return send(res, 200, seo.sitemapXml(store.listPosts(), destinationPages(context())), 'application/xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
     if (p === seo.RSS_PATH) return send(res, 200, seo.rssXml(store.listPosts(), store.getSettings()), 'application/rss+xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
     // site-root files (icons, web manifest): public/root/, copied to the root of dist/ by the build
     if (/^\/[\w.-]+\.(ico|svg|png|webmanifest)$/.test(p) && fs.existsSync(path.join(__dirname, 'public', 'root', p.slice(1)))) {
@@ -284,8 +284,8 @@ const server = http.createServer(async (req, res) => {
 
     if (p === seo.PATHS.posts) { const ctx = context(); return send(res, 200, renderIndex(publishedPosts(ctx), ctx)); }
     if (p === seo.PATHS.about) return send(res, 200, renderAbout(context(), pageData('about')));
-    // SAMPLE: destination pages, local preview only (not built or in the sitemap yet)
-    if (p === '/destinations') return send(res, 200, renderDestinations(context()));
+    // destination pages (also built by scripts/build.js and listed in the sitemap)
+    if (p === seo.PATHS.destinations) return send(res, 200, renderDestinations(context()));
     if (/^\/destinations\/[a-z0-9-]+$/.test(p)) { const html = renderDestination(context(), p.split('/')[2]); if (html) return send(res, 200, html); }
     if (p === seo.PATHS.affiliates) return send(res, 200, renderAffiliates(context(), pageData('affiliates')));
     // internal reference page: never indexed or followed

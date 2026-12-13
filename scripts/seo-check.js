@@ -8,7 +8,7 @@ const store = require('../lib/store');
 const { COLLECTIONS } = require('../lib/schema');
 const { renderPost, renderIndex } = require('../lib/render');
 const { renderHome } = require('../lib/home');
-const { renderAbout, renderAffiliates } = require('../lib/pages');
+const { renderAbout, renderAffiliates, renderDestination, renderDestinations, destinationPages } = require('../lib/pages');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const seo = require('../lib/seo');
 
@@ -24,6 +24,7 @@ const pages = [
   [seo.PATHS.posts, renderIndex(published, ctx), { type: 'index' }],
   [seo.PATHS.about, renderAbout(ctx, pageData('about')), { type: 'about' }],
   [seo.PATHS.affiliates, renderAffiliates(ctx, pageData('affiliates')), { type: 'affiliates' }],
+  ...destinationPages(ctx).map(([p, , id]) => [p, id ? renderDestination(ctx, id) : renderDestinations(ctx), { type: 'destination' }]),
   ...published.map(p => [seo.PATHS.post(p.slug), renderPost(p, ctx), { type: 'post', post: p }])
 ];
 
@@ -64,7 +65,7 @@ for (const [url, html, { type, post }] of pages) {
     try { const d = JSON.parse(m[1]); [].concat(d['@graph'] || d).forEach(x => types.push(x['@type'])); }
     catch (err) { e.push('JSON-LD does not parse: ' + err.message); }
   }
-  const need = { home: ['WebSite', 'Person'], index: ['BreadcrumbList'], post: ['BlogPosting', 'BreadcrumbList'], about: ['AboutPage', 'Person', 'BreadcrumbList'], affiliates: ['CollectionPage', 'BreadcrumbList'] }[type];
+  const need = { home: ['WebSite', 'Person'], index: ['BreadcrumbList'], post: ['BlogPosting', 'BreadcrumbList'], about: ['AboutPage', 'Person', 'BreadcrumbList'], affiliates: ['CollectionPage', 'BreadcrumbList'], destination: ['CollectionPage', 'BreadcrumbList'] }[type];
   need.filter(t => !types.includes(t)).forEach(t => e.push(`JSON-LD has no ${t}`));
   if (type === 'post') {
     const ld = JSON.parse(attr(headHtml, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/))['@graph'].find(x => x['@type'] === 'BlogPosting');
@@ -86,7 +87,7 @@ for (const [url, html, { type, post }] of pages) {
 }
 
 // sitemap: published, indexable posts only, no drafts, no admin
-const sitemap = seo.sitemapXml(all);
+const sitemap = seo.sitemapXml(all, destinationPages(ctx));
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 const sitemapErrors = [];
 for (const p of all) {
@@ -94,7 +95,7 @@ for (const p of all) {
   if (seo.isIndexable(p) && !inMap) sitemapErrors.push(`${p.slug} is published and indexable but missing`);
   if (!seo.isIndexable(p) && inMap) sitemapErrors.push(`${p.slug} is ${p.status !== 'published' ? 'a draft' : 'noindex or canonicalised elsewhere'} but listed`);
 }
-seo.PAGES.filter(p => !locs.includes(seo.absUrl(p))).forEach(p => sitemapErrors.push(`${p} is missing`));
+[...seo.PAGES, ...destinationPages(ctx).map(d => d[0])].filter(p => !locs.includes(seo.absUrl(p))).forEach(p => sitemapErrors.push(`${p} is missing`));
 locs.filter(u => /\/(admin|api|search)\b/.test(u)).forEach(u => sitemapErrors.push(`lists ${u}`));
 report('/sitemap.xml', sitemapErrors, 'error');
 

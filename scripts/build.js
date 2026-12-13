@@ -11,7 +11,7 @@ const path = require('path');
 const store = require('../lib/store');
 const { COLLECTIONS } = require('../lib/schema');
 const { renderPost, renderIndex, renderNotFound, searchIndex } = require('../lib/render');
-const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio } = require('../lib/pages');
+const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDestination, renderDestinations, destinationPages } = require('../lib/pages');
 const { renderDesignSystem, DESIGN_PATH } = require('../lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('../lib/home');
@@ -45,10 +45,12 @@ write('404.html', renderNotFound(ctx));
 write(seo.PATHS.about.slice(1) + '.html', renderAbout(ctx, pageData('about')));
 write(seo.PATHS.affiliates.slice(1) + '.html', renderAffiliates(ctx, pageData('affiliates')));
 write(seo.PATHS.search.slice(1) + '.html', renderSearch(ctx));
+const dests = destinationPages(ctx);
+for (const [p, , id] of dests) write(p.slice(1) + '.html', id ? renderDestination(ctx, id) : renderDestinations(ctx));
 write(DESIGN_PATH.slice(1) + '.html', renderDesignSystem(ctx));
 write('linkinbio.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
 write('search.json', JSON.stringify(searchIndex(published, ctx)));
-write('sitemap.xml', seo.sitemapXml(all));
+write('sitemap.xml', seo.sitemapXml(all, dests));
 write(seo.RSS_PATH.slice(1), seo.rssXml(all, ctx.settings));
 write('robots.txt', seo.robotsTxt());
 
@@ -80,10 +82,10 @@ write('_headers', [
 ].filter(Boolean).join('\n') + '\n');
 
 // ---------- self-check: every URL in the sitemap has a page ----------
-const missing = [...seo.sitemapXml(all).matchAll(/<loc>([^<]+)<\/loc>/g)]
+const missing = [...seo.sitemapXml(all, dests).matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map(m => m[1].slice(seo.SITE_URL.length) || '/')
   .filter(u => !fs.existsSync(path.join(OUT, u === '/' ? 'index.html' : u.slice(1) + '.html')));
 if (missing.length) { console.error('Sitemap URLs with no page:', missing.join(', ')); process.exit(1); }
 
-console.log(`Built ${published.length} posts, the homepage, /latest-posts and 404 into dist/ for ${seo.SITE_URL}` +
+console.log(`Built ${published.length} posts, ${dests.length} destination pages, the homepage, /latest-posts and 404 into dist/ for ${seo.SITE_URL}` +
   `${seo.BLOCK_INDEXING ? ' (BLOCK_INDEXING: hidden from search engines)' : ''}.`);
