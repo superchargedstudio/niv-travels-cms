@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-12-11T19:41:04.335Z",
   "publishedAt": "2026-12-11T19:41:04.335Z",
-  "updatedAt": "2026-12-13T22:22:32.120Z",
+  "updatedAt": "2026-12-13T22:24:50.279Z",
   "title": "Shiba Park Hotel Tokyo Review: An Art Deco Library Escape",
   "intro": "My honest review of Shiba Park Hotel, a concept library hotel in quiet Minato City, Tokyo. Thousands of books, inspiring design, and a calm rest.",
   "header": "Shiba Park Hotel Tokyo Review: A Library-Themed Designer Hotel",
@@ -41,13 +41,13 @@
       "text": "Before I arrived, the designer in me was already hooked. [Shiba Park Hotel](https://agoda.tpk.lv/Go6fWylS) is a concept library hotel, thousands of books gathered across 12 floors, all wrapped in a clean Japanese aesthetic. I love books and I love clean design, so this felt like a place built for me before I walked through the door."
     },
     {
-      "type": "paragraph",
-      "text": "It's a boutique stay in Minato City, one of the quieter, more polished corners of Tokyo, and the whole concept was curated with Ginza Tsutaya Books, so you can feel the intention behind every shelf."
-    },
-    {
       "type": "image",
       "src": "/uploads/webflow/6b1c5479cae1dbfbc9c3cc3f-shiba-park-hotel-staircase.jpg",
       "caption": "Walls of books in Shiba Park Hotel"
+    },
+    {
+      "type": "paragraph",
+      "text": "It's a boutique stay in Minato City, one of the quieter, more polished corners of Tokyo, and the whole concept was curated with Ginza Tsutaya Books, so you can feel the intention behind every shelf."
     },
     {
       "type": "embed",
