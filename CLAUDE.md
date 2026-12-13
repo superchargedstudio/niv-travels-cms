@@ -43,6 +43,8 @@ continue otherwise). Warnings are content to tidy in the editor.
 - `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: noindex, not in the sitemap,
   not linked from the site. It shows the newest post, then 5 favourites (the `featured` slugs that are published,
   topped up with recent posts). Its booking links come from `content/affiliates.json` by tool name.
+  It is built for in-app browsers (Instagram, TikTok): its post photos use the 800px copies in
+  `content/uploads/thumbs/` (`lib/thumbs.js`; `npm run publish` makes them on a Mac with `scripts/thumbs.js`).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
   from the old one.

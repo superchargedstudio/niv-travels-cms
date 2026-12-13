@@ -10,6 +10,7 @@ const run = (cmd, args, opts = {}) => execFileSync(cmd, args, { cwd: ROOT, stdio
 const out = (cmd, args) => execFileSync(cmd, args, { cwd: ROOT, encoding: 'utf8' }).trim();
 
 try {
+  run('node', ['scripts/thumbs.js']);
   console.log('1/3 Checking SEO rules...');
   run('node', ['scripts/seo-check.js']);
   console.log('2/3 Building the site...');

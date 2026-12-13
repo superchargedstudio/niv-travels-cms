@@ -1,20 +1,21 @@
 /* /linkinbio: phone-first link page for social bios */
-.lib { background: var(--ink); color: var(--paper); min-height: 100vh; }
-.lib__in { position: relative; width: min(520px, 100%); margin: 0 auto; padding: 0 16px 40px; }
+/* Built for in-app browsers (Instagram, TikTok): no text inflation, no stuck hover states on touch, small-viewport units */
+html:has(.lib) { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--ink); }
+.lib { background: var(--ink); color: var(--paper); min-height: 100vh; min-height: 100svh; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+.lib a { touch-action: manipulation; }
+.lib__in { position: relative; width: min(520px, 100%); margin: 0 auto; padding: 0 16px calc(40px + env(safe-area-inset-bottom)); }
 .lib__socs { display: flex; justify-content: center; gap: 12px; }
 .lib__socs .soc { width: 48px; height: 48px; }
 .lib__socs .soc svg { width: 21px; height: 21px; }
 .lib__sec { margin-top: 34px; }
 .lib__h { margin: 0 0 12px; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--sand); text-transform: none; }
 .lib-new { display: block; background: var(--paper); color: var(--ink); padding: 10px 10px 16px; box-shadow: 0 24px 40px -24px rgba(0,0,0,.7); rotate: -1deg; transition: rotate .3s var(--ease); }
-.lib-new:hover { rotate: 0deg; }
 .lib-new__img { position: relative; display: block; aspect-ratio: 16/10; overflow: hidden; background: var(--paper-2); }
 .lib-new__img img { width: 100%; height: 100%; object-fit: cover; }
 .lib-new__badge { position: absolute; top: 10px; left: 10px; padding: 6px 10px 4px; background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 18px; line-height: 1; letter-spacing: .06em; text-transform: uppercase; }
 .lib-new__meta { display: block; margin: 12px 4px 4px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); }
 .lib-new__t { display: block; margin: 0 4px; font-family: var(--f-display); font-size: 30px; line-height: 1; text-transform: uppercase; }
 .lib-cta { display: block; margin-top: 26px; padding: 18px 20px 15px; text-align: center; background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 26px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; transition: background .25s; }
-.lib-cta:hover { background: #b83d1a; }
 .lib__note { margin: 12px 2px 0; font-size: 12.5px; line-height: 1.5; color: rgba(242,236,226,.6); }
 .lib__foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 10px 20px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(242,236,226,.12); font-size: 13px; color: rgba(242,236,226,.7); }
 .lib__foot .logo { color: var(--paper); font-size: 22px; }
@@ -25,21 +26,19 @@
 .lib-trip li:first-child { grid-column: 1 / -1; }
 .trip { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; height: 100%; min-height: 120px; padding: 16px 14px 15px; background: var(--paper); color: var(--ink); border-radius: 14px; overflow: hidden; rotate: -.6deg; transition: rotate .3s var(--ease), translate .3s var(--ease); }
 .lib-trip li:nth-child(even) .trip { rotate: .6deg; }
-.trip:hover { rotate: 0deg; translate: 0 -3px; }
 .lib-trip li:nth-child(4n+2) .trip, .lib-trip li:nth-child(4n+5) .trip { background: var(--sand); }
 .lib-trip li:first-child .trip { min-height: 150px; background: var(--clay); color: var(--paper); }
 .trip__do { font-family: var(--f-serif); font-size: 19px; line-height: 1.05; color: inherit; opacity: .8; }
 .trip__name { font-family: var(--f-display); font-size: 34px; line-height: 1; text-transform: uppercase; padding-right: 38px; }
 .lib-trip li:first-child .trip__name { font-size: 48px; }
 .trip__go { position: absolute; bottom: 14px; right: 12px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 16px; transition: rotate .3s var(--ease); }
-.trip:hover .trip__go { rotate: 45deg; }
 .lib-trip li:first-child .trip__go { background: var(--paper); color: var(--clay); }
 .trip__tag { position: absolute; top: 14px; right: 14px; padding: 4px 8px 3px; border: 1.5px solid currentColor; border-radius: 999px; font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; rotate: -4deg; }
 .lib-trip li:not(:first-child) .trip__tag { display: none; }
 @media (max-width: 360px) { .trip__name { font-size: 28px; } .trip__do { font-size: 17px; } }
 
 /* Poster header: full-bleed photo, rotating stamp around the avatar, giant stacked name */
-.lib-hero { position: relative; min-height: min(88svh, 820px); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; color: var(--paper); text-align: center; }
+.lib-hero { position: relative; min-height: min(88vh, 820px); min-height: min(88svh, 820px); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; color: var(--paper); text-align: center; }
 .lib-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); animation: lib-zoom 14s ease-out forwards; }
 .lib-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.4) 30%, rgba(14,22,21,.8) 62%, var(--ink) 99%); bottom: -2px; }
 .lib-hero__in { position: relative; z-index: 1; width: min(520px, 100%); padding: 90px 16px 34px; }
@@ -48,7 +47,7 @@
 .lib-hero__ring text { fill: currentColor; font-family: var(--f-display); font-size: 18px; letter-spacing: 2px; text-transform: uppercase; }
 .lib-hero__avatar { position: absolute; inset: 27px; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 3px solid var(--paper); box-shadow: 0 14px 30px -10px rgba(0,0,0,.7); }
 .lib-hero__hey { margin: 0; font-family: var(--f-serif); font-size: 32px; line-height: 1; color: var(--clay); rotate: -4deg; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
-.lib-hero h1 { margin: 4px 0 8px; font-size: clamp(104px, 33vw, 170px); line-height: .86; }
+.lib-hero h1 { margin: 4px 0 8px; font-size: clamp(88px, 31vw, 170px); line-height: .86; }
 .lib-hero h1 span { display: block; }
 .lib-hero h1 span + span { color: transparent; -webkit-text-stroke: 2px var(--paper); }
 .lib-hero__bio { margin: 0 0 20px; font-family: var(--f-serif); font-size: 24px; line-height: 1.1; color: var(--sand); }
@@ -63,10 +62,20 @@
 .lib-favs li { scroll-snap-align: start; }
 .fav-card { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 14px; background: var(--ink-2); }
 .fav-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
-.fav-card:hover img { transform: scale(1.05); }
 .fav-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(14,22,21,.92)); }
 .fav-card__txt { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 16px; display: grid; gap: 6px; }
 .fav-card__k { justify-self: start; padding: 4px 8px 3px; background: var(--clay); font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .fav-card__t { font-family: var(--f-display); font-size: 27px; line-height: 1; text-transform: uppercase; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 @media (min-width: 560px) { .lib-favs { grid-auto-columns: 46%; } }
 @media (prefers-reduced-motion: reduce) { .lib-hero__ring, .lib-hero__bg { animation: none; } }
+
+/* Hover only where there is a mouse; on phones a tap would leave cards stuck mid-animation */
+@media (hover: hover) {
+  .lib-new:hover { rotate: 0deg; }
+  .lib-cta:hover { background: #b83d1a; }
+  .trip:hover { rotate: 0deg; translate: 0 -3px; }
+  .trip:hover .trip__go { rotate: 45deg; }
+  .fav-card:hover img { transform: scale(1.05); }
+}
+/* Taps get a quick press instead */
+.lib-new:active, .fav-card:active, .trip:active, .lib-cta:active { scale: .98; transition: scale .1s; }
