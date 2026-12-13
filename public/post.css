@@ -57,13 +57,13 @@
 
 /* photos: framed like prints, handwritten captions */
 .fig { margin: 2.4em 0; }
-.fig img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; }
+.fig img { display: block; width: 100%; height: auto; } /* always the whole photo, never cropped */
 .fig figcaption { font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--ink); margin-top: 10px; rotate: -1deg; }
-.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 2.4em 0; }
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 14px; margin: 2.4em 0; }
 .fig-pair .fig { margin: 0; }
 .fig-pair .fig:first-child { rotate: -1.2deg; }
 .fig-pair .fig:last-child { rotate: 1.2deg; margin-top: 28px; }
-.fig-pair img { aspect-ratio: 4/5; box-shadow: 0 24px 48px -26px rgba(11,42,46,.55); }
+.fig-pair img { box-shadow: 0 24px 48px -26px rgba(11,42,46,.55); }
 
 
 /* dishes */

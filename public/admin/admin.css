@@ -349,3 +349,7 @@ textarea.code:focus { border-color: var(--clay); }
 .pub__list { margin: 6px 0 14px; padding-left: 18px; max-height: 220px; overflow: auto; font-size: 14px; line-height: 1.6; }
 .pub__err { color: #b83d1a; font-weight: 600; }
 .pub__log { max-height: 260px; overflow: auto; padding: 10px; background: #f4efe6; font-size: 12px; white-space: pre-wrap; }
+
+/* Body photos in the editor show whole, like on the site (the fixed shape is only for the empty drop zone) */
+.cv-fig .ph:not(.ph--empty) { aspect-ratio: auto !important; min-height: 0; }
+.cv-fig .ph:not(.ph--empty) img { position: static; display: block; width: 100%; height: auto; }
