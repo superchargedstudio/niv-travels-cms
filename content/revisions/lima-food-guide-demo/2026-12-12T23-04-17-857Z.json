@@ -7,7 +7,7 @@
   "intro": "Chifa, Nikkei and Incan cuisines, from street eats to high-end restaurants like Maido and Central. A foodie's guide to Lima, Peru.",
   "header": "The Best Lima Food Guide: Local Dishes, Delicacies, Cuisines & Restaurants",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c94888db3381edce6f70_lima-arroz-tapado.webp",
+    "src": "/uploads/webflow/6a56c94888db3381edce6f70-lima-arroz-tapado.webp",
     "alt": "Arroz tapado at Isolina, Barranco",
     "caption": "Arroz tapado at Isolina, Barranco"
   },
@@ -38,7 +38,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95996d_676c9040b094bc3085869030_IMG_0196-(Compressify.io).jpeg",
+      "src": "/uploads/webflow/676c98da8d6d7f73da95996d-676c9040b094bc3085869030-img-0196-compressify-io.jpg",
       "alt": "Eating in Lima",
       "caption": "First night in Lima, already full"
     },
@@ -86,12 +86,12 @@
     {
       "type": "imagePair",
       "left": {
-        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95997e_676c939358379c65138a5f09_Tomo.jpeg",
+        "src": "/uploads/webflow/676c98da8d6d7f73da95997e-676c939358379c65138a5f09-tomo.jpg",
         "alt": "Nikkei cuisine at Tomo",
         "caption": "Nikkei at Tomo"
       },
       "right": {
-        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca5287192427cc8de083_lima-arroz-chaufa-chifa.webp",
+        "src": "/uploads/webflow/6a56ca5287192427cc8de083-lima-arroz-chaufa-chifa.webp",
         "alt": "Chifa cuisine",
         "caption": "Chifa, arroz chaufa"
       }
@@ -181,7 +181,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9399f469d1a255bff19_lima-ceviche-peruvian-national-dish.webp",
+      "src": "/uploads/webflow/6a56c9399f469d1a255bff19-lima-ceviche-peruvian-national-dish.webp",
       "alt": "Ceviche",
       "caption": "Ceviche, Peru's national dish"
     },
@@ -208,12 +208,12 @@
     {
       "type": "imagePair",
       "left": {
-        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca3790621c7a06e80476_lima-anticucho-beef-heart-skewers.webp",
+        "src": "/uploads/webflow/6a56ca3790621c7a06e80476-lima-anticucho-beef-heart-skewers.webp",
         "alt": "Anticucho",
         "caption": "Anticucho, trust the process"
       },
       "right": {
-        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca25f0bd2b109f9761d4_lima-lomo-saltado-stir-fry.webp",
+        "src": "/uploads/webflow/6a56ca25f0bd2b109f9761d4-lima-lomo-saltado-stir-fry.webp",
         "alt": "Lomo saltado",
         "caption": "Lomo saltado"
       }
@@ -353,7 +353,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c99383757f87840dea5f_lima-la-lucha-pan-con-chicharron.webp",
+      "src": "/uploads/webflow/6a56c99383757f87840dea5f-lima-la-lucha-pan-con-chicharron.webp",
       "alt": "La Lucha Sanguchería",
       "caption": "Pan con chicharrón at La Lucha"
     },

@@ -9,7 +9,7 @@
   "intro": "Plan an unforgettable day trip to Nusa Penida from Bali with highlights like T-Rex Beach and Diamond Beach. Includes tour links, vlog, ferry info, and more.",
   "header": "Plan A Day Trip to Nusa Penida from Bali: Itinerary, Tips, Tours, Vlog, And More!",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/681808c7a0eccda45f446056_Cover.jpg"
+    "src": "/uploads/webflow/681808c7a0eccda45f446056-cover.jpg"
   },
   "author": "niv",
   "category": "destinations",
@@ -63,7 +63,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6818090bc4875295646f5574_Angels%20Billabong.jpg",
+      "src": "/uploads/webflow/6818090bc4875295646f5574-angels-billabong.jpg",
       "caption": "Angel's Billabong"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/681809273edba4f99a318387_T-Rex%20Beach.jpg",
+      "src": "/uploads/webflow/681809273edba4f99a318387-t-rex-beach.jpg",
       "caption": "T-Rex Beach"
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/681809386690f3cac9ce422d_Angels%20Billabong%20Glow.jpg",
+      "src": "/uploads/webflow/681809386690f3cac9ce422d-angels-billabong-glow.jpg",
       "caption": "Angel's Billabong"
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6818094ad684fbb44fe5dfd9_Broken%20Beach.jpg"
+      "src": "/uploads/webflow/6818094ad684fbb44fe5dfd9-broken-beach.jpg"
     },
     {
       "type": "heading",
@@ -217,7 +217,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6818095aba19dd766dd7c9f7_Diamond%20Beach.jpg"
+      "src": "/uploads/webflow/6818095aba19dd766dd7c9f7-diamond-beach.jpg"
     },
     {
       "type": "heading",
@@ -311,7 +311,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/681809af883fd2092358a49f_Lush%20Greenery.jpg"
+      "src": "/uploads/webflow/681809af883fd2092358a49f-lush-greenery.jpg"
     },
     {
       "type": "paragraph",

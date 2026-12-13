@@ -9,7 +9,7 @@
   "intro": "Find the best city in Albania for your vacation across Saranda's coastal charm, Tirana's urban vibrancy, and more hidden gems.",
   "header": "Travelling in Albania: Exploring 7 Cities & Their Unique Vibes",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64dfed9043a19b1d32f48d5c_Ksamil%2C%20Albania%20cover.jpg"
+    "src": "/uploads/webflow/64dfed9043a19b1d32f48d5c-ksamil-albania-cover.jpg"
   },
   "author": "niv",
   "category": "destinations",
@@ -60,7 +60,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff2165816515_660a242adcbe8e8216578569_Saranda.jpeg",
+      "src": "/uploads/webflow/66adde128210ff2165816515-660a242adcbe8e8216578569-saranda.jpg",
       "caption": "Saranda, Albania"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff216581652b_64dfedf813e6510b1c06197f_Tirana%252C%2520Albania-min.jpeg",
+      "src": "/uploads/webflow/66adde128210ff216581652b-64dfedf813e6510b1c06197f-tirana-albania-min.jpg",
       "caption": "Tirana, Albania"
     },
     {
@@ -132,7 +132,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff216581651d_64dfeddf13e6510b1c05e58f_Ksamil%252C%2520Albania%2520cover-min.jpeg",
+      "src": "/uploads/webflow/66adde128210ff216581651d-64dfeddf13e6510b1c05e58f-ksamil-albania-cover-min.jpg",
       "caption": "Ksamil, Albania"
     },
     {
@@ -176,7 +176,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff2165816526_64e398ac9f8f8b3e458ab754_Himare%252C%2520Albania.jpeg",
+      "src": "/uploads/webflow/66adde128210ff2165816526-64e398ac9f8f8b3e458ab754-himare-albania.jpg",
       "caption": "Himarë, Albania | Photos by Sierra ([@belletropics](http://www.instagram.com/belletropics))"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff2165816521_64dfee3d829fe440243ddf53_Durres%252C%2520Albania-min.jpeg",
+      "src": "/uploads/webflow/66adde128210ff2165816521-64dfee3d829fe440243ddf53-durres-albania-min.jpg",
       "caption": "Dürres, Albania"
     },
     {
@@ -256,7 +256,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66adde128210ff216581651a_66160cb5b23c0e13463f1e64_Shkoder%252C%2520Albania%25202-(Compressify.io).jpeg",
+      "src": "/uploads/webflow/66adde128210ff216581651a-66160cb5b23c0e13463f1e64-shkoder-albania-2-compressify-io.jpg",
       "caption": "Shkodër, Albania"
     },
     {

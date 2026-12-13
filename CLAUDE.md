@@ -92,6 +92,10 @@ continue otherwise). Warnings are content to tidy in the editor.
   `fetchpriority="high"` and is never lazy. Every other image gets `loading="lazy"`.
 
 ## Content rules carried over from Webflow
+- Images live in `content/uploads/` and are published with the site. Never link to Webflow's image hosts
+  (`*.website-files.com`, `*.webflow.com`): they stop working when the site leaves Webflow. Every save runs
+  `lib/localize.js`, which downloads such links into `content/uploads/webflow/` and swaps them for the local path.
+  Imports must do the same; run `npm run localize-images` after any bulk import.
 - A field is required in the CMS only if it is required in Webflow. Everything else is optional, and the page leaves
   it out when it is empty.
 - `name` is internal. `title` is the SEO title. `header` is the H1. The slug auto-fills from the name and can be

@@ -9,7 +9,7 @@
   "intro": "Discover 12 profound travel lessons from a solo travelling digital nomad's third world tour across Peru, Portugal, Spain, Indonesia, and more.",
   "header": "12 Lessons, 12 Countries, 12 Months: Everything I Learnt From My Third Trip Around The World",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f22f92c75a0a4ae7ca1d_Monsters.jpg"
+    "src": "/uploads/webflow/68d8f22f92c75a0a4ae7ca1d-monsters.jpg"
   },
   "author": "niv",
   "category": "essay",
@@ -57,7 +57,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0a025275c9ae4cfbf49_Peru.jpg"
+      "src": "/uploads/webflow/68d8f0a025275c9ae4cfbf49-peru.jpg"
     },
     {
       "type": "paragraph",
@@ -82,7 +82,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0ab7b9bfa48461a4227_Portugal.jpg"
+      "src": "/uploads/webflow/68d8f0ab7b9bfa48461a4227-portugal.jpg"
     },
     {
       "type": "paragraph",
@@ -107,7 +107,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0b2637f8b6b83dccd94_UK.jpg"
+      "src": "/uploads/webflow/68d8f0b2637f8b6b83dccd94-uk.jpg"
     },
     {
       "type": "paragraph",
@@ -128,7 +128,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0c171fc36b84459b991_Spain.jpg"
+      "src": "/uploads/webflow/68d8f0c171fc36b84459b991-spain.jpg"
     },
     {
       "type": "paragraph",
@@ -157,7 +157,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0cfdb5f05043bbd4889_Ubud.jpg"
+      "src": "/uploads/webflow/68d8f0cfdb5f05043bbd4889-ubud.jpg"
     },
     {
       "type": "paragraph",
@@ -186,7 +186,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0dbf00831a48d78e3fe_Malaysia.jpg"
+      "src": "/uploads/webflow/68d8f0dbf00831a48d78e3fe-malaysia.jpg"
     },
     {
       "type": "paragraph",
@@ -219,7 +219,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0e5a727895531de7093_Vietnam.jpg"
+      "src": "/uploads/webflow/68d8f0e5a727895531de7093-vietnam.jpg"
     },
     {
       "type": "paragraph",
@@ -244,7 +244,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0ec7043925d3b1353c4_THailand.jpg"
+      "src": "/uploads/webflow/68d8f0ec7043925d3b1353c4-thailand.jpg"
     },
     {
       "type": "paragraph",
@@ -269,7 +269,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f0f80f9d2f7196d92284_Italy.jpg"
+      "src": "/uploads/webflow/68d8f0f80f9d2f7196d92284-italy.jpg"
     },
     {
       "type": "paragraph",
@@ -290,7 +290,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f100acbd5ce33766b80e_France.jpg"
+      "src": "/uploads/webflow/68d8f100acbd5ce33766b80e-france.jpg"
     },
     {
       "type": "paragraph",
@@ -311,7 +311,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f115c8aac7e6c231a702_Malta.jpg"
+      "src": "/uploads/webflow/68d8f115c8aac7e6c231a702-malta.jpg"
     },
     {
       "type": "paragraph",
@@ -332,7 +332,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f11dc2936843e81b39ea_Greece.jpg"
+      "src": "/uploads/webflow/68d8f11dc2936843e81b39ea-greece.jpg"
     },
     {
       "type": "paragraph",

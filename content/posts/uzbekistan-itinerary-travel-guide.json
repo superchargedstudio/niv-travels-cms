@@ -9,7 +9,7 @@
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e3112889cec6ec06c64cc_Cover.jpeg"
+    "src": "/uploads/webflow/682e3112889cec6ec06c64cc-cover.jpg"
   },
   "author": "niv",
   "category": "destinations",
@@ -71,7 +71,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e312efdcb3eb422a6300f_Tashkent.jpeg",
+      "src": "/uploads/webflow/682e312efdcb3eb422a6300f-tashkent.jpg",
       "caption": "Hazrati Imam Complex, Tashkent"
     },
     {
@@ -93,7 +93,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e314b1ef894b9b18ae089_Minor%20Mosque.jpeg",
+      "src": "/uploads/webflow/682e314b1ef894b9b18ae089-minor-mosque.jpg",
       "caption": "Minor Mosque, Tashkent"
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e2e0d2789d21639d58ea6_Shashliks.jpg",
+      "src": "/uploads/webflow/682e2e0d2789d21639d58ea6-shashliks.jpg",
       "caption": "Shashliks"
     },
     {
@@ -185,7 +185,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/699103940de1f0345fede6f6_753152650.jpeg",
+      "src": "/uploads/webflow/699103940de1f0345fede6f6-753152650.jpg",
       "alt": "a hotel room with a large bed and a television at Mercure Tashkent South in Tashkent"
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e317745cb3841d63dc861_Reigstan.jpeg",
+      "src": "/uploads/webflow/682e317745cb3841d63dc861-reigstan.jpg",
       "caption": "Registan, Samarkand"
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e319c0c5768ce18614248_Shah%20I%20Zinda.jpeg",
+      "src": "/uploads/webflow/682e319c0c5768ce18614248-shah-i-zinda.jpg",
       "caption": "Shah I Zinda, Samarkand"
     },
     {
@@ -266,7 +266,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e31b7be5a50e5307c940f_Gur%20E%20Amir.jpeg",
+      "src": "/uploads/webflow/682e31b7be5a50e5307c940f-gur-e-amir.jpg",
       "caption": "Gur E Amir, Samarkand"
     },
     {
@@ -287,7 +287,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e2da6357b268eba8e7cb8_Manti.jpg",
+      "src": "/uploads/webflow/682e2da6357b268eba8e7cb8-manti.jpg",
       "caption": "Manti Dumplings"
     },
     {
@@ -301,7 +301,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6991042a8c56555d86d57eda_398612166.jpeg",
+      "src": "/uploads/webflow/6991042a8c56555d86d57eda-398612166.jpg",
       "alt": "a bedroom with a large bed with two pillows on it at Continental Hotel Samarkand in Samarkand"
     },
     {
@@ -327,7 +327,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e31e77e52665c8cbcb8e3_Bukhara%20.jpeg",
+      "src": "/uploads/webflow/682e31e77e52665c8cbcb8e3-bukhara.jpg",
       "caption": "Ulugbek Madrasah, Bukhara"
     },
     {
@@ -420,7 +420,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e323ec78d56d0c4c20fe2_Bukhara%20At%20Night.jpeg",
+      "src": "/uploads/webflow/682e323ec78d56d0c4c20fe2-bukhara-at-night.jpg",
       "caption": "Bukhara At Night"
     },
     {
@@ -434,7 +434,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6991047a8dc2e14e437af9a9_766268708.jpeg",
+      "src": "/uploads/webflow/6991047a8dc2e14e437af9a9-766268708.jpg",
       "alt": "a lobby of a hotel with tables and chairs at Mercure Bukhara Old Town in Bukhara"
     },
     {
@@ -540,7 +540,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/699104d762b93aa58e399a3e_380039590.jpeg",
+      "src": "/uploads/webflow/699104d762b93aa58e399a3e-380039590.jpg",
       "alt": "a hotel lobby with a pool with chairs and windows at Farovon Khiva Hotel in Khiva"
     },
     {
@@ -558,7 +558,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e2deec75962a8ea328463_Plov%202.jpg",
+      "src": "/uploads/webflow/682e2deec75962a8ea328463-plov-2.jpg",
       "caption": "Plov, A Rice Pilaf Dish"
     },
     {
@@ -588,7 +588,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/682e32bffa2382fb4129aefa_Interiors.jpeg",
+      "src": "/uploads/webflow/682e32bffa2382fb4129aefa-interiors.jpg",
       "caption": "Uzbek Interiors"
     },
     {

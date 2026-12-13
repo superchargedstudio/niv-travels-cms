@@ -10,6 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { execFile } = require('child_process');
+const { localizeImages } = require('./lib/localize');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime } = require('./lib/render');
@@ -110,6 +111,15 @@ function serveFile(res, root, rel) {
   send(res, 200, fs.readFileSync(f), TYPES[path.extname(f)] || 'application/octet-stream', { 'Cache-Control': 'no-cache' });
 }
 
+// Every save: Webflow image links are downloaded into content/uploads/webflow/ and swapped for the local copy,
+// so nothing on the site depends on Webflow. A link that fails to download is kept and logged.
+async function savedBody(req) {
+  const r = await localizeImages(await readBody(req));
+  if (r.changed) console.log(`Saved ${r.changed} Webflow image(s) locally`);
+  r.failed.forEach(f => console.warn(`Could not download ${f}`));
+  return r.value;
+}
+
 // ---------- publishing from the editor ----------
 let publishing = false;
 const git = args => new Promise(resolve => execFile('git', args, { cwd: __dirname }, (err, stdout) => resolve(err ? null : stdout)));
@@ -155,9 +165,9 @@ async function api(req, res, parts) {
 
   if (resource === 'collections') {
     if (m === 'GET') return json(res, 200, id ? store.getCollection(id) : Object.fromEntries(Object.keys(COLLECTIONS).map(n => [n, store.getCollection(n)])));
-    if (m === 'PUT' && id && !sub) return json(res, 200, store.saveCollection(id, await readBody(req)));
-    if (m === 'POST' && id && !sub) return json(res, 201, store.saveItem(id, null, await readBody(req)));
-    if (m === 'PUT' && id && sub) return json(res, 200, store.saveItem(id, sub, await readBody(req)));
+    if (m === 'PUT' && id && !sub) return json(res, 200, store.saveCollection(id, await savedBody(req)));
+    if (m === 'POST' && id && !sub) return json(res, 201, store.saveItem(id, null, await savedBody(req)));
+    if (m === 'PUT' && id && sub) return json(res, 200, store.saveItem(id, sub, await savedBody(req)));
     if (m === 'DELETE' && id && sub) { store.deleteItem(id, sub); return json(res, 200, { ok: true }); }
   }
 
@@ -180,12 +190,12 @@ async function api(req, res, parts) {
   if (resource === 'posts') {
     if (!id) {
       if (m === 'GET') return json(res, 200, store.listPosts().map(summary));
-      if (m === 'POST') { const body = await readBody(req); return json(res, 201, store.savePost(body.slug, body, { create: true })); }
+      if (m === 'POST') { const body = await savedBody(req); return json(res, 201, store.savePost(body.slug, body, { create: true })); }
     } else if (sub === 'revisions') {
       if (m === 'GET') return json(res, 200, subId ? store.getRevision(id, subId) : store.listRevisions(id));
     } else {
       if (m === 'GET') return json(res, 200, store.getPost(id));
-      if (m === 'PUT') return json(res, 200, store.savePost(id, await readBody(req)));
+      if (m === 'PUT') return json(res, 200, store.savePost(id, await savedBody(req)));
       if (m === 'DELETE') { store.trashPost(id); return json(res, 200, { ok: true }); }
     }
   }

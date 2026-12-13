@@ -7,7 +7,7 @@
   "intro": "A foodie's guide on the food scene in Lima. Explore Chifa, Nikkei, and Incan cuisines from street eats to high end restaurants like Maido and Central.",
   "header": "The Best Lima Food Guide: Local Dishes, Delicacies, Cuisines & Restaurants",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c94888db3381edce6f70_lima-arroz-tapado.webp"
+    "src": "/uploads/webflow/6a56c94888db3381edce6f70-lima-arroz-tapado.webp"
   },
   "author": "niv",
   "category": "destinations",
@@ -35,7 +35,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95996d_676c9040b094bc3085869030_IMG_0196-(Compressify.io).jpeg"
+      "src": "/uploads/webflow/676c98da8d6d7f73da95996d-676c9040b094bc3085869030-img-0196-compressify-io.jpg"
     },
     {
       "type": "paragraph",
@@ -78,7 +78,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95997e_676c939358379c65138a5f09_Tomo.jpeg",
+      "src": "/uploads/webflow/676c98da8d6d7f73da95997e-676c939358379c65138a5f09-tomo.jpg",
       "caption": "Nekkei Cuisine at Tomo in Lima"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca5287192427cc8de083_lima-arroz-chaufa-chifa.webp",
+      "src": "/uploads/webflow/6a56ca5287192427cc8de083-lima-arroz-chaufa-chifa.webp",
       "caption": "Chifa Cuisine"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c8f793ef4ffff99b7545_lima-alpaca-huancaina-pasta.webp",
+      "src": "/uploads/webflow/6a56c8f793ef4ffff99b7545-lima-alpaca-huancaina-pasta.webp",
       "caption": "Huancaina Pasta"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c926435677ab9f668e0e_lima-alpaca-steak.webp",
+      "src": "/uploads/webflow/6a56c926435677ab9f668e0e-lima-alpaca-steak.webp",
       "caption": "Alpaca Steak"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9399f469d1a255bff19_lima-ceviche-peruvian-national-dish.webp",
+      "src": "/uploads/webflow/6a56c9399f469d1a255bff19-lima-ceviche-peruvian-national-dish.webp",
       "caption": "Ceviche"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca3790621c7a06e80476_lima-anticucho-beef-heart-skewers.webp",
+      "src": "/uploads/webflow/6a56ca3790621c7a06e80476-lima-anticucho-beef-heart-skewers.webp",
       "caption": "Anticucho"
     },
     {
@@ -234,7 +234,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca25f0bd2b109f9761d4_lima-lomo-saltado-stir-fry.webp",
+      "src": "/uploads/webflow/6a56ca25f0bd2b109f9761d4-lima-lomo-saltado-stir-fry.webp",
       "caption": "Lomo Saltado"
     },
     {
@@ -257,7 +257,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca0367ebd502631c18cf_lima-cuy-guinea-pig.webp",
+      "src": "/uploads/webflow/6a56ca0367ebd502631c18cf-lima-cuy-guinea-pig.webp",
       "caption": "Cuy"
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c8dbfd89297c6f450b08_lima-alpaca-burger.webp",
+      "src": "/uploads/webflow/6a56c8dbfd89297c6f450b08-lima-alpaca-burger.webp",
       "caption": "Alpaca burger"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9caffbd00b4ad64a7b4_lima-inka-cola-peruvian-soda.webp",
+      "src": "/uploads/webflow/6a56c9caffbd00b4ad64a7b4-lima-inka-cola-peruvian-soda.webp",
       "caption": "Inca Kola"
     },
     {
@@ -383,7 +383,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c961f608ed59e6117343_Merito.webp",
+      "src": "/uploads/webflow/6a56c961f608ed59e6117343-merito.webp",
       "caption": "Fish at Merito"
     },
     {
@@ -392,7 +392,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9724f5535f5ce7c566c_lima-tomo-nikkei-restaurant.webp",
+      "src": "/uploads/webflow/6a56c9724f5535f5ce7c566c-lima-tomo-nikkei-restaurant.webp",
       "caption": "Sushi at Tomo"
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c94888db3381edce6f70_lima-arroz-tapado.webp",
+      "src": "/uploads/webflow/6a56c94888db3381edce6f70-lima-arroz-tapado.webp",
       "caption": "Arroz Tapado at Isolina"
     },
     {
@@ -436,7 +436,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c99383757f87840dea5f_lima-la-lucha-pan-con-chicharron.webp",
+      "src": "/uploads/webflow/6a56c99383757f87840dea5f-lima-la-lucha-pan-con-chicharron.webp",
       "caption": "La Lucha Sanguchería"
     },
     {
@@ -449,7 +449,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9b283f7f5b8dd1b2113_lima-tio-mario-picarones-barranco.webp",
+      "src": "/uploads/webflow/6a56c9b283f7f5b8dd1b2113-lima-tio-mario-picarones-barranco.webp",
       "caption": "Anticuchos at El Tio Mario"
     },
     {

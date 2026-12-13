@@ -9,7 +9,7 @@
   "intro": "Travel through Tbilisi with this detailed travel guide of things to do, which covers everything from wines to day trips to explorations in Georgia's capital.",
   "header": "16 Unmissable Things To Do In Tbilisi, Georgia",
   "hero": {
-    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/65af0cfa63e743038d7a89f9_Mother%20Of%20Georgia%20Cover.jpg"
+    "src": "/uploads/webflow/65af0cfa63e743038d7a89f9-mother-of-georgia-cover.jpg"
   },
   "author": "niv",
   "category": "destinations",
@@ -50,7 +50,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256755397941a52c24e679_66a9cde9d3e41c129a052bcd_65af0836f76824925ff3bf0f_Group%2525201-(Compressify.io).jpeg",
+      "src": "/uploads/webflow/67256755397941a52c24e679-66a9cde9d3e41c129a052bcd-65af0836f76824925ff3bf0f-group-1-compres.jpg",
       "caption": "Sculptures in Old Town Tbilisi"
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256755397941a52c24e670_66a9cde9d3e41c129a052be9_65af08fb232d5c779906c4bc_Meidan%252520Bazaar.jpeg",
+      "src": "/uploads/webflow/67256755397941a52c24e670-66a9cde9d3e41c129a052be9-65af08fb232d5c779906c4bc-meidan-bazaar.jpg",
       "caption": "Meidan Bazaar in Tbilisi"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256755397941a52c24e66d_66a9cde9d3e41c129a052be5_65af090b9a76640680ea1e72_Freedom%252520Square.jpeg",
+      "src": "/uploads/webflow/67256755397941a52c24e66d-66a9cde9d3e41c129a052be5-65af090b9a76640680ea1e72-freedom-square.jpg",
       "caption": "Liberty Square in Tbilisi"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e69a_66a9cde9d3e41c129a052bec_65af091aa5fe1a0db554d7be_The%252520Bridge%252520Of%252520Peace.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e69a-66a9cde9d3e41c129a052bec-65af091aa5fe1a0db554d7be-the-bridge-of-p.jpg",
       "caption": "The Bridge Of Peace in Tbilisi"
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e6a3_66a9cde9d3e41c129a052bd0_65af092b65de06c1af626ce6_Georgian%252520Food%252520in%252520Tbilisi.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e6a3-66a9cde9d3e41c129a052bd0-65af092b65de06c1af626ce6-georgian-food-i.jpg",
       "caption": "Georgian Cuisine in Tbilisi"
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "type": "embed",
-      "html": "<div class='rich-text-blog-post' href='/posts/georgia-food' target='_blank'>\n\n<a class='rich-text-blog-post-image' style=\"background-image: url(&quot;https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/65b5a782fe1ff665b83e4c2c_Cover-(Compressify.io).jpg&quot;);\" href='/posts/georgia-food' target='_blank'></a>\n\n<div class='rich-text-blog-post-right-side'>\n\n<div class='w-layout-vflex header-body-flex'>\n\n<h5 class='font-white'>Recommended Blog Post</h5>\n\n<h4 class='font-white'>Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia</h4>\n\n</div>\n\n<a href='/posts/georgia-food' class='rich-text-button w-button' target='_blank'>Explore Georgian Food</a></div>\n\n</div>"
+      "html": "<div class='rich-text-blog-post' href='/posts/georgia-food' target='_blank'>\n\n<a class='rich-text-blog-post-image' style=\"background-image: url(&quot;/uploads/webflow/65b5a782fe1ff665b83e4c2c-cover-compressify-io.jpg&quot;);\" href='/posts/georgia-food' target='_blank'></a>\n\n<div class='rich-text-blog-post-right-side'>\n\n<div class='w-layout-vflex header-body-flex'>\n\n<h5 class='font-white'>Recommended Blog Post</h5>\n\n<h4 class='font-white'>Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia</h4>\n\n</div>\n\n<a href='/posts/georgia-food' class='rich-text-button w-button' target='_blank'>Explore Georgian Food</a></div>\n\n</div>"
     },
     {
       "type": "heading",
@@ -141,7 +141,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e69d_66a9cde9d3e41c129a052bf9_65af093948da779c74f72684_Wine%252520Tasting.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e69d-66a9cde9d3e41c129a052bf9-65af093948da779c74f72684-wine-tasting.jpg",
       "caption": "Wine Tasting in Tbilisi"
     },
     {
@@ -172,7 +172,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e6a9_66a9cde9d3e41c129a052c01_65af09497115e1803dc5bf28_Leaning%252520Clock%252520Tower%252520Of%252520Tbilisi.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e6a9-66a9cde9d3e41c129a052c01-65af09497115e1803dc5bf28-leaning-clock-t.jpg",
       "caption": "The Leaning Clock Tower Of Tbilisi"
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256755397941a52c24e674_66a9cde9d3e41c129a052bfc_65af0958b4336590109f11fe_Sameba.jpeg",
+      "src": "/uploads/webflow/67256755397941a52c24e674-66a9cde9d3e41c129a052bfc-65af0958b4336590109f11fe-sameba.jpg",
       "alt": "A man wearing a black shirt and white pants is walking in front of a large church.",
       "caption": "The Holy Trinity Cathedral, Sameba in Tbilisi"
     },
@@ -201,7 +201,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/66a9cde9d3e41c129a052bf0_65799edf9101e0ddb456e518_Georgie%2520Stroyteller.jpeg",
+      "src": "/uploads/webflow/66a9cde9d3e41c129a052bf0-65799edf9101e0ddb456e518-georgie-stroyteller.jpg",
       "caption": "The Chronicle Of Georgia in Tbilisi"
     },
     {
@@ -245,7 +245,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e691_66a9cde9d3e41c129a052bd6_65af098a3416c344d9a5283d_Mother%252520of%252520Georgia.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e691-66a9cde9d3e41c129a052bd6-65af098a3416c344d9a5283d-mother-of-georg.jpg",
       "caption": "The Mother Of Georgia Statue in Tbilisi"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e697_66a9cde9d3e41c129a052be1_65af099cbab498849dcc6d5f_Bar%252520Sign%252520in%252520Tbilisi.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e697-66a9cde9d3e41c129a052be1-65af099cbab498849dcc6d5f-bar-sign-in-tbi.jpg",
       "caption": "Bar Sign in Tbilisi"
     },
     {
@@ -298,7 +298,7 @@
     },
     {
       "type": "image",
-      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/67256756397941a52c24e6a0_66a9cde9d3e41c129a052bda_65af09a85c942cf13fe058c2_Chacha%252520Street%252520Art.jpeg",
+      "src": "/uploads/webflow/67256756397941a52c24e6a0-66a9cde9d3e41c129a052bda-65af09a85c942cf13fe058c2-chacha-street-a.jpg",
       "caption": "Chacha Street Art in Tbilisi"
     },
     {
