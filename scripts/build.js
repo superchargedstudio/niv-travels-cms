@@ -11,7 +11,7 @@ const path = require('path');
 const store = require('../lib/store');
 const { COLLECTIONS } = require('../lib/schema');
 const { renderPost, renderIndex, renderNotFound, searchIndex } = require('../lib/render');
-const { renderAbout, renderAffiliates, renderSearch } = require('../lib/pages');
+const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio } = require('../lib/pages');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('../lib/home');
 const seo = require('../lib/seo');
@@ -44,6 +44,7 @@ write('404.html', renderNotFound(ctx));
 write(seo.PATHS.about.slice(1) + '.html', renderAbout(ctx, pageData('about')));
 write(seo.PATHS.affiliates.slice(1) + '.html', renderAffiliates(ctx, pageData('affiliates')));
 write(seo.PATHS.search.slice(1) + '.html', renderSearch(ctx));
+write('linkinbio.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
 write('search.json', JSON.stringify(searchIndex(published, ctx)));
 write('sitemap.xml', seo.sitemapXml(all));
 write('robots.txt', seo.robotsTxt());
@@ -64,7 +65,7 @@ const redirects = [
   // old addresses saved on each post (renamed slugs, old Webflow URLs)
   ...all.filter(p => p.status === 'published').flatMap(p => (p.legacy?.oldUrls || []).map(u => [u.path, seo.PATHS.post(p.slug)])),
   // permanent (301) trailing-slash and .html redirects for every page; Cloudflare's own ones are temporary (307)
-  ...[seo.PATHS.posts, ...seo.PAGES, seo.PATHS.search, ...all.filter(p => p.status === 'published').map(p => seo.PATHS.post(p.slug))]
+  ...[seo.PATHS.posts, ...seo.PAGES, seo.PATHS.search, '/linkinbio', ...all.filter(p => p.status === 'published').map(p => seo.PATHS.post(p.slug))]
     .flatMap(u => [[`${u}/`, u], [`${u}.html`, u]])
 ].filter(([from], i, a) => a.findIndex(x => x[0] === from) === i);
 write('_redirects', redirects.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n');
@@ -78,6 +79,7 @@ write('_headers', [
   // the search page and its data are for visitors, not search engines (same as server.js)
   '/search\n  X-Robots-Tag: noindex, follow',
   '/search.json\n  X-Robots-Tag: noindex',
+  '/linkinbio\n  X-Robots-Tag: noindex, follow',
   '/*\n  X-Content-Type-Options: nosniff'
 ].filter(Boolean).join('\n') + '\n');
 

@@ -98,10 +98,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .pill--ghost { background: transparent; border: 1px solid currentColor; color: inherit; }
 .pill--ink { background: var(--ink); color: var(--paper); }
 .nav__burger { display: none; }
+.nav__burger span { display: block; width: 14px; height: 1.5px; background: currentColor; transition: transform .3s var(--ease); }
+.nav__burger { align-content: center; gap: 4px; cursor: pointer; background: none; color: inherit; }
 
+/* Phones and tablets: the links fold into a menu under the nav */
 @media (max-width: 900px) {
-  .nav__links { display: none; }
   .nav__burger { display: grid; }
+  .nav__links { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; padding: 8px var(--gutter) 18px; background: var(--paper); color: var(--ink); border-bottom: 1px solid var(--line); box-shadow: 0 24px 40px -24px rgba(0,0,0,.4); }
+  .nav.is-open .nav__links { display: flex; }
+  .nav.is-open { background: var(--paper); color: var(--ink); }
+  .nav__links a { display: block; padding: 14px 0; font-family: var(--f-display); font-size: 30px; line-height: 1; text-transform: uppercase; border-bottom: 1px solid var(--line); }
+  .nav__links li:last-child a { border-bottom: 0; }
+  .nav__links a::after { display: none; }
+  .nav.is-open .nav__burger span:first-child { transform: translateY(2.75px) rotate(45deg); }
+  .nav.is-open .nav__burger span:last-child { transform: translateY(-2.75px) rotate(-45deg); }
 }
 
 /* ---------- Metadata bar (film-credit style) ---------- */

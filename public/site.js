@@ -97,3 +97,13 @@
     if (e.key === '/' && box.hidden && !/input|textarea|select/i.test(document.activeElement.tagName) && !document.activeElement.isContentEditable) { e.preventDefault(); open(); }
   });
 })();
+
+// Phone and tablet menu
+(function () {
+  const nav = document.querySelector('.nav'), btn = nav && nav.querySelector('.nav__burger');
+  if (!btn) return;
+  const set = open => { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!nav.classList.contains('is-open')));
+  nav.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+})();

@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Niv Travels | Links",
+    "description": "Niv's latest travel guides, favourite posts and the booking tools he uses on every trip."
+  },
+  "name": "Niv Travels",
+  "tagline": "Solo traveller · Digital nomad · Blogger",
+  "bio": "Honest guides from the road. Tap around!",
+  "avatar": {
+    "src": "/uploads/webflow/65f75ff532f5045d06ee1256-niv-travels-avatar.jpg",
+    "alt": "Niv with a beach and the sea behind him"
+  },
+  "cover": {
+    "src": "/uploads/webflow/6470ab1929b92d48d45dc406-train-street-in-hanoi.jpg",
+    "alt": ""
+  },
+  "featured": [
+    "shiba-park-hotel-tokyo-review",
+    "12-lessons-12-countries-12-months",
+    "airbnb-discount-template",
+    "taurus-travel-countries",
+    "how-to-make-friends-while-travelling-solo"
+  ],
+  "resources": [
+    {
+      "label": "Book tours & experiences",
+      "tool": "GetYourGuide"
+    },
+    {
+      "label": "Stay connected with an eSIM",
+      "tool": "Airalo"
+    },
+    {
+      "label": "Find cheap flights",
+      "tool": "Skyscanner"
+    },
+    {
+      "label": "Book a hotel or apartment",
+      "tool": "Expedia"
+    },
+    {
+      "label": "Find the best hostels",
+      "tool": "Hostelworld"
+    },
+    {
+      "label": "Get travel insurance",
+      "tool": "Genki"
+    },
+    {
+      "label": "Get a multi-currency card",
+      "tool": "Wise"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+/* /linkinbio: phone-first link page for social bios */
+.lib { background: var(--ink); color: var(--paper); min-height: 100vh; }
+.lib__in { width: min(520px, 100%); margin: 0 auto; padding: 0 16px 40px; }
+.lib__head { position: relative; text-align: center; padding-top: 150px; }
+.lib__cover { position: absolute; left: -16px; right: -16px; top: 0; width: calc(100% + 32px); height: 210px; object-fit: cover; -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); opacity: .85; }
+.lib__avatar { position: relative; display: block; margin: 0 auto; width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 4px solid var(--paper); box-shadow: 0 16px 30px -12px rgba(0,0,0,.6); rotate: -4deg; }
+.lib__head h1 { margin: 14px 0 6px; font-size: 58px; }
+.lib__tag { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--sand); }
+.lib__bio { margin: 10px 0 18px; font-family: var(--f-serif); font-size: 26px; line-height: 1.1; color: var(--paper); }
+.lib__socs { display: flex; justify-content: center; gap: 12px; }
+.lib__socs .soc { width: 48px; height: 48px; }
+.lib__socs .soc svg { width: 21px; height: 21px; }
+.lib__sec { margin-top: 34px; }
+.lib__h { margin: 0 0 12px; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--sand); text-transform: none; }
+.lib-new { display: block; background: var(--paper); color: var(--ink); padding: 10px 10px 16px; box-shadow: 0 24px 40px -24px rgba(0,0,0,.7); rotate: -1deg; transition: rotate .3s var(--ease); }
+.lib-new:hover { rotate: 0deg; }
+.lib-new__img { position: relative; display: block; aspect-ratio: 16/10; overflow: hidden; background: var(--paper-2); }
+.lib-new__img img { width: 100%; height: 100%; object-fit: cover; }
+.lib-new__badge { position: absolute; top: 10px; left: 10px; padding: 6px 10px 4px; background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 18px; line-height: 1; letter-spacing: .06em; text-transform: uppercase; }
+.lib-new__meta { display: block; margin: 12px 4px 4px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); }
+.lib-new__t { display: block; margin: 0 4px; font-family: var(--f-display); font-size: 30px; line-height: 1; text-transform: uppercase; }
+.lib-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lib-row, .lib-btn { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 16px 8px 8px; background: var(--ink-2); border: 1px solid rgba(242,236,226,.12); transition: background .25s, border-color .25s, translate .25s; }
+.lib-row:hover, .lib-btn:hover { border-color: var(--clay); translate: 0 -2px; }
+.lib-row__img { flex: none; width: 56px; height: 56px; overflow: hidden; background: rgba(242,236,226,.1); }
+.lib-row__img img { width: 100%; height: 100%; object-fit: cover; }
+.lib-row__t { flex: 1; font-family: var(--f-display); font-size: 21px; line-height: 1; text-transform: uppercase; }
+.lib-row__arr { flex: none; font-size: 18px; color: var(--clay); }
+.lib-btn { padding-left: 18px; background: var(--paper); color: var(--ink); border-color: transparent; }
+.lib-btn span:first-child { flex: 1; display: grid; gap: 3px; }
+.lib-btn b { font-family: var(--f-display); font-weight: 400; font-size: 23px; line-height: 1; text-transform: uppercase; }
+.lib-btn small { font-size: 13px; color: var(--muted); }
+.lib-cta { display: block; margin-top: 26px; padding: 18px 20px 15px; text-align: center; background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 26px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; transition: background .25s; }
+.lib-cta:hover { background: #b83d1a; }
+.lib__note { margin: 12px 2px 0; font-size: 12.5px; line-height: 1.5; color: rgba(242,236,226,.6); }
+.lib__foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 10px 20px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(242,236,226,.12); font-size: 13px; color: rgba(242,236,226,.7); }
+.lib__foot .logo { color: var(--paper); font-size: 22px; }
+.lib__foot .logo i { font-size: 20px; }

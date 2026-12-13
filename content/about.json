@@ -8,7 +8,8 @@
   "tagline": "Wandering with purpose, working across time zones, and finding home somewhere in between.",
   "photo": {
     "src": "/uploads/webflow/6632a449bb773ef5b344a4de-instagram-1.jpg",
-    "alt": "Niv, the solo traveller behind Niv Travels"
+    "alt": "Niv, the solo traveller behind Niv Travels",
+    "caption": "Me, mid-adventure"
   },
   "intro": [
     "I'm a solo traveller and digital nomad. I run two businesses from my laptop, which means my office is wherever the wifi is decent and the coffee is better.",
@@ -39,28 +40,48 @@
         "No trust fund, no lottery win. I run two remote businesses that travel with me.",
         "[Supercharged](https://supercharged.studio/?utm_source=nivtravels&utm_medium=referral&utm_campaign=website_referral) is the digital design studio I started in 2021. It's the reason I could go nomad in the first place: clients care about good work, not which time zone I'm sending it from.",
         "In early 2025 I launched [Nomad Wildheart](https://www.nomadwildheart.com/?utm_source=nivtravels&utm_medium=referral&utm_campaign=travel_blog), an apparel brand for people who'd rather be somewhere else. Both are less side projects and more extensions of how I live."
-      ]
+      ],
+      "photo": {
+        "src": "/uploads/webflow/6632a44a799d61621affb3d5-instagram-8.jpg",
+        "alt": "Niv sitting among colourful silk lanterns in Hoi An, Vietnam",
+        "caption": "Hoi An, Vietnam"
+      }
     },
     {
       "h": "Two homes, one suitcase",
       "p": [
         "I was born in India and moved to Canada more than a decade ago. These days I split the year: summers in Toronto, winters in New Delhi, and as much of the world in between as I can fit.",
         "Both places are home, just in different ways. One has my favourite patios, the other has my mum's cooking. You can guess which one wins in January."
-      ]
+      ],
+      "photo": {
+        "src": "/uploads/webflow/6632a449f6dc920c60f4e617-instagram-2.jpg",
+        "alt": "Niv standing on a beach at sunset",
+        "caption": "Beach office hours"
+      }
     },
     {
       "h": "Why I went nomad",
       "p": [
         "Travel was never a phase for me. My parents are travel nuts too, and every summer growing up meant a trip somewhere new.",
         "Then I moved to Canada, got a full-time job and met the classic three weeks of vacation a year. That wasn't enough to visit family in India, let alone see anything else. When I stumbled on the idea of working remotely from anywhere, I was hooked, and I spent the next few years building a career that let me do exactly that."
-      ]
+      ],
+      "photo": {
+        "src": "/uploads/webflow/6632a449799d61621affb348-instagram-3.jpg",
+        "alt": "Niv sitting on a rocky peak beside a Vietnamese flag above green valleys",
+        "caption": "Northern Vietnam"
+      }
     },
     {
       "h": "Why this blog exists",
       "p": [
         "I post on [Instagram](https://www.instagram.com/nivtravels) a lot, but a carousel and a caption can only say so much. The real stories, the mistakes, the useful details: those needed somewhere to live that wasn't gone in 24 hours.",
         "If something here nudges you into your first solo trip, gets you to a place I love, or makes remote work feel less like a fantasy, it's done its job. Even if that's just one person."
-      ]
+      ],
+      "photo": {
+        "src": "/uploads/webflow/6632a449b0c2b74bb56a4e75-instagram-5.jpg",
+        "alt": "Niv standing beside the carved stone Chronicles of Georgia monument in Tbilisi",
+        "caption": "Tbilisi, Georgia"
+      }
     }
   ],
   "rules": {
@@ -68,12 +89,11 @@
     "items": [
       "If it's scary and exciting, the answer is yes.",
       "Live a life that would make your 8-year-old self and your 80-year-old self proud."
-    ]
-  },
-  "photo2": {
-    "src": "/uploads/webflow/680168e9a426cb28ad82368a-street-art.jpg",
-    "alt": "Street art on a wall in George Town, Penang",
-    "caption": "Penang, Malaysia"
+    ],
+    "bg": {
+      "src": "/uploads/webflow/6632a4493adb6897d5225c9e-instagram-6.jpg",
+      "alt": ""
+    }
   },
   "rapid": {
     "h": "Rapid fire",
@@ -114,10 +134,30 @@
         "q": "Always in my bag",
         "a": "A book, a tripod, travel-size cologne, sunglasses and a Snickers."
       }
-    ]
+    ],
+    "photo": {
+      "src": "/uploads/webflow/6632a44af6dc920c60f4e6ab-instagram-7.jpg",
+      "alt": "Guacamole, chapulines and salsa on a table in Mexico",
+      "caption": "Mexico, obviously"
+    }
   },
   "contact": {
     "h": "Say hi",
     "p": "The fastest way to reach me is a DM. I read them all, even the ones asking which hostel in Lisbon has the best rooftop (I have opinions)."
+  },
+  "hello": "Hello,",
+  "h1rest": "I'm Niv.",
+  "photoBack": {
+    "src": "/uploads/webflow/6632a449583a2c49fbc1229b-instagram-4.jpg",
+    "alt": "Niv in a bamboo basket boat in a coconut forest in Vietnam"
+  },
+  "stamp": "Solo traveller · Digital nomad · Since 2021 · ",
+  "pass": {
+    "passenger": "Niv",
+    "from": "India",
+    "to": "Everywhere",
+    "flight": "NV 2021",
+    "seat": "Window under 4h",
+    "gate": "Wherever the wifi works"
   }
 }

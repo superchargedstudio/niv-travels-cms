@@ -39,7 +39,11 @@ continue otherwise). Warnings are content to tidy in the editor.
 - URLs match Webflow exactly. Paths live in `seo.PATHS`: `/` (home), `/latest-posts` (all posts),
   `/posts/<slug>` (each post), `/about`, `/affiliates` (travel resources, replaces affiliate.niv.travel;
   `/plan-your-trip` 301s there) and `/search`. Standalone pages are rendered by `lib/pages.js` from
-  `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap). `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
+  `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap).
+- `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: noindex, not in the sitemap,
+  not linked from the site. Its booking links come from `content/affiliates.json` by tool name.
+- Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
+  `head()` in `lib/render.js`. Never add it again inside a post or template. `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
   from the old one.
 - A post's slug is its Webflow slug. Renaming a slug in the editor stores the old path in `legacy.oldUrls`, which
   301s to the new one. Never delete those entries.
