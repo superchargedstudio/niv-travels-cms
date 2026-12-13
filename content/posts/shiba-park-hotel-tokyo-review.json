@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-12-11T19:41:04.335Z",
   "publishedAt": "2026-12-11T19:41:04.335Z",
-  "updatedAt": "2026-12-13T18:45:58.575Z",
+  "updatedAt": "2026-12-13T18:49:11.029Z",
   "title": "Shiba Park Hotel Tokyo Review: A Designer Library Dream",
   "intro": "My honest review of Shiba Park Hotel, a concept library hotel in quiet Minato City, Tokyo. Thousands of books, inspiring design, and a calm rest.",
   "header": "Shiba Park Hotel Tokyo Review: A Library-Themed Designer Hotel",
@@ -159,13 +159,13 @@
       "text": "This is a hotel for the traveller who wants a quiet, introverted retreat where they can fall into a world of books. If you read manga, love Japanese literature, or appreciate the art of the places you stay, it's going to feel designed around you. It rewards people who notice thoughtful design, true hospitality, and good architecture, and it's genuinely one of the most comfortable hotels I've stayed at. Ambiverts and introverts especially will find their pace here."
     },
     {
-      "type": "paragraph",
-      "text": "This is not the hotel for party animals. If you want to be in the middle of Tokyo's loudest pockets with unlimited energy, you'd be better served near Shibuya or Shinjuku. But if you want a quiet, tucked corner of Tokyo that still has everything within reach, this is a very good fit."
-    },
-    {
       "type": "image",
       "src": "/uploads/webflow/6b1c59e5d6be05c1e0719641-shiba-park-hotel-lobby.jpg",
       "caption": "BOnsai"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is not the hotel for party animals. If you want to be in the middle of Tokyo's loudest pockets with unlimited energy, you'd be better served near Shibuya or Shinjuku. But if you want a quiet, tucked corner of Tokyo that still has everything within reach, this is a very good fit."
     },
     {
       "type": "embed",
