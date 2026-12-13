@@ -99,7 +99,7 @@
 
 /* ===== COUNTRY HIGHLIGHT: postcard ===== */
 .card-wrap { background: var(--ink); padding: clamp(80px, 10vw, 140px) var(--gutter); color: var(--paper); }
-.card-wrap > .kick { color: var(--sand); margin-bottom: 26px; }
+.card-wrap > .kick { color: var(--sand); margin-bottom: 26px; font-size: clamp(48px, 12vw, 72px); line-height: 1; } /* 3x the usual label */
 .postcard { background: #fbf8f2; color: var(--text); display: grid; grid-template-columns: 1.15fr 1fr; box-shadow: 0 40px 80px -30px rgba(0,0,0,.55); rotate: -.6deg; }
 .postcard__img { position: relative; min-height: 560px; }
 .postcard__img img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: cover; }
@@ -135,7 +135,7 @@
 
 /* ===== TOOLS (dark) ===== */
 .tl { background: var(--ink); color: var(--paper); }
-.tl .kick { color: var(--sand); }
+.tl .kick { color: var(--sand); font-size: clamp(36px, 9vw, 48px); line-height: 1; margin-bottom: 4px; } /* 2x the usual label */
 .tl .s-head p { max-width: 50ch; color: rgba(242,236,226,.65); margin: 0; font-size: 15px; }
 .tl .tools { border-color: var(--line-inv); }
 .tl .tool { border-color: var(--line-inv); }

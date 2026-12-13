@@ -125,7 +125,7 @@
 
 /* ===== TOOLS (dark, as on Home 4) ===== */
 .tl { background: var(--ink); color: var(--paper); border-top: 1px solid var(--line-inv); }
-.tl .kick { color: var(--sand); }
+.tl .kick { color: var(--sand); font-size: clamp(36px, 9vw, 48px); line-height: 1; margin-bottom: 4px; } /* 2x the usual label */
 .tl .s-head p { max-width: 50ch; color: rgba(242,236,226,.65); margin: 0; font-size: 15px; }
 .tl .tools, .tl .tool { border-color: var(--line-inv); }
 .tl .tool:hover { background: var(--ink-2); }
