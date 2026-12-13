@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-12-11T19:41:04.335Z",
   "publishedAt": "2026-12-11T19:41:04.335Z",
-  "updatedAt": "2026-12-13T18:49:11.029Z",
+  "updatedAt": "2026-12-13T20:50:12.098Z",
   "title": "Shiba Park Hotel Tokyo Review: A Designer Library Dream",
   "intro": "My honest review of Shiba Park Hotel, a concept library hotel in quiet Minato City, Tokyo. Thousands of books, inspiring design, and a calm rest.",
   "header": "Shiba Park Hotel Tokyo Review: A Library-Themed Designer Hotel",
@@ -67,9 +67,15 @@
       "text": "The clever part is that the books are the art. The hotel's entire identity is built around them. You're walking into a new-age library that still holds the old-school warmth of printed pages, comfort and hospitality mixed with considered design. It's a genuinely unique aesthetic."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6b1c5575c94d8c8cfee15b5c-shiba-park-hotel-art.jpg",
-      "caption": "Hotel Art"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/6b1c59e5d6be05c1e0719641-shiba-park-hotel-lobby.jpg",
+        "caption": "BOnsai"
+      },
+      "right": {
+        "src": "/uploads/webflow/6b1c5575c94d8c8cfee15b5c-shiba-park-hotel-art.jpg",
+        "caption": "Hotel Art"
+      }
     },
     {
       "type": "paragraph",
@@ -132,9 +138,15 @@
       "text": "You picture Tokyo as this big, loud city, and it is, in places. But [Shiba Park Hotel](https://agoda.tpk.lv/Go6fWylS) sits in one of the quietest pockets I found anywhere, literal pin-drop silence just a short walk from Shiba Park, Zōjō-ji Temple, and Tokyo Tower."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6b1c5038e938b17d16e0bcb9-11-img-6479.jpg",
-      "caption": "Tokyo Tower at Night"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg",
+        "caption": "Tokyo Tower Daytime"
+      },
+      "right": {
+        "src": "/uploads/webflow/6b1c5038e938b17d16e0bcb9-11-img-6479.jpg",
+        "caption": "Tokyo Tower Nighttime"
+      }
     },
     {
       "type": "paragraph",
@@ -145,11 +157,6 @@
       "text": "And quiet doesn't mean remote. Onarimon is a short walk, Daimon a bit further, and Hamamatsuchō station about ten minutes on, feeding into the subway and JR lines that connect to Tokyo and beyond. Haneda is easy to reach for a flight home, which makes this a practical first or last stop. You can jump into the action whenever the mood strikes, then come back to calm."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg",
-      "caption": "Tokyo Tower Daytime"
-    },
-    {
       "type": "heading",
       "level": "h2",
       "text": "Who Should Book This Hotel"
@@ -157,11 +164,6 @@
     {
       "type": "paragraph",
       "text": "This is a hotel for the traveller who wants a quiet, introverted retreat where they can fall into a world of books. If you read manga, love Japanese literature, or appreciate the art of the places you stay, it's going to feel designed around you. It rewards people who notice thoughtful design, true hospitality, and good architecture, and it's genuinely one of the most comfortable hotels I've stayed at. Ambiverts and introverts especially will find their pace here."
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/6b1c59e5d6be05c1e0719641-shiba-park-hotel-lobby.jpg",
-      "caption": "BOnsai"
     },
     {
       "type": "paragraph",

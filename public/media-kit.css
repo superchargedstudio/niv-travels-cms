@@ -98,18 +98,20 @@
 .mk-reel__a:hover .mk-reel__img img { scale: 1.05; }
 .mk-reel__a:hover .mk-reel__play { scale: 1.1; background: var(--clay); }
 .mk-reel h4 { margin: 16px 0 6px; font-family: var(--f-display); font-weight: 400; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; text-transform: uppercase; }
-.mk-reel__cta { font-size: 13px; font-weight: 600; letter-spacing: .06em; color: var(--sand); }
+/* CTAs use the site's .link-arrow (display type, ↗ top right); the whole card is the link, so they react to its hover */
+.mk-reel__cta.link-arrow { font-size: 20px; color: var(--sand); }
+.mk-reel__a:hover .link-arrow { color: var(--clay); }
+.mk-reel__a:hover .link-arrow::after, .mk-guide a:hover .link-arrow::after { transform: translate(3px, -3px); }
 
 .mk-guides { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px); }
 .mk-guide a { display: flex; flex-direction: column; height: 100%; background: var(--paper); color: var(--ink); border-radius: 12px; overflow: hidden; padding-bottom: 22px; transition: translate .4s var(--ease); }
 .mk-guide a:hover { translate: 0 -6px; }
 .mk-guide__img { display: block; overflow: hidden; margin-bottom: 18px; }
 .mk-guide__img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.mk-guide__n, .mk-guide h4, .mk-guide__sub, .mk-guide__cta { padding: 0 22px; }
-.mk-guide__n { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--clay); }
-.mk-guide h4 { margin: 8px 0 6px; font-family: var(--f-display); font-weight: 400; font-size: 32px; line-height: 1; text-transform: uppercase; }
+.mk-guide h4, .mk-guide__sub, .mk-guide__cta { padding: 0 22px; }
+.mk-guide h4 { margin: 0 0 6px; font-family: var(--f-display); font-weight: 400; font-size: 32px; line-height: 1; text-transform: uppercase; }
 .mk-guide__sub { font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--muted); }
-.mk-guide__cta { margin-top: auto; padding-top: 18px; font-size: 14px; font-weight: 600; }
+.mk-guide__cta.link-arrow { align-self: flex-start; margin-top: auto; padding-top: 18px; font-size: 20px; }
 
 /* ---------- audience ---------- */
 .mk-aud { padding-top: 0; padding-bottom: clamp(90px, 11vw, 160px); max-width: 1320px; margin: 0 auto; }
@@ -190,11 +192,15 @@
   .mk-passport figcaption { font-size: 20px; }
   .mk-flaps { gap: 3px; }
   .mk-flap { width: 38px; height: 54px; font-size: 32px; border-radius: 4px; }
-  .mk-reels--n3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mk-reel__img { border-width: 4px; border-radius: 16px; }
   .mk-reel__play { width: 48px; height: 48px; }
   .mk-reel__play::after { left: 19px; top: 14px; border-left-width: 14px; border-top-width: 10px; border-bottom-width: 10px; }
-  .mk-guides, .mk-people { grid-template-columns: 1fr; }
+  .mk-people { grid-template-columns: 1fr; }
+  /* Work: each row swipes sideways, cards snap into place, the next one peeks in from the right */
+  .mk-reels, .mk-reels--n3, .mk-guides { display: flex; grid-template-columns: none; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter) 6px; scroll-padding: 0 var(--gutter); scrollbar-width: none; }
+  .mk-reels::-webkit-scrollbar, .mk-guides::-webkit-scrollbar { display: none; }
+  .mk-reel { flex: 0 0 62%; scroll-snap-align: start; }
+  .mk-guide { flex: 0 0 80%; scroll-snap-align: start; }
   /* the route becomes a vertical timeline: dashed line down the left, numbered stops beside it */
   .mk-route { flex-direction: column; justify-content: flex-start; gap: 0; max-width: 420px; }
   .mk-route::before { left: 11px; right: auto; top: 22px; bottom: 22px; width: 2px; height: auto; background: repeating-linear-gradient(180deg, var(--ink) 0 8px, transparent 8px 16px); }

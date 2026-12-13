@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-09-24T05:28:27.133Z",
   "publishedAt": "2023-09-24T05:28:27.133Z",
-  "updatedAt": "2025-05-25T14:07:54.147Z",
+  "updatedAt": "2026-12-13T20:56:47.828Z",
   "title": "Almaty Travel Guide: Top Attractions, Things To Do + More!",
   "intro": "Explore all Almaty, Kazakhstan has to offer in this travel guide that covers tourist attractions, things to do, day trips, and more!",
   "header": "The Ultimate Travel Guide To Almaty, Kazakhstan: The Metropolitan Hidden Gem Of Central Asia",
@@ -91,14 +91,15 @@
       "text": "Big Almaty Lake is a stunning lake amidst the mountains that is just a quick hour drive away from Almaty. I had made my way to the lake in early April when lake was completely frozen over giving it an icy natural beauty that made my trip!"
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6712678fbe4558dee383ebdc-6510c49f3755a26882e87b6f-big-almaty-lake-in-almaty-kazakhstan.jpg",
-      "caption": "Big Lake Almaty in Almaty Kazakhstan"
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/6712678fbe4558dee383ebe5-6510c46b256c06db0b479a11-big-almaty-lake-in-almaty-kazakhstan-2.jpg",
-      "caption": "Big Lake Almaty in Almaty, Kazakhstan"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/6712678fbe4558dee383ebdc-6510c49f3755a26882e87b6f-big-almaty-lake-in-almaty-kazakhstan.jpg",
+        "caption": "Big Lake Almaty"
+      },
+      "right": {
+        "src": "/uploads/webflow/6712678fbe4558dee383ebe5-6510c46b256c06db0b479a11-big-almaty-lake-in-almaty-kazakhstan-2.jpg",
+        "caption": "Freezing brrr..."
+      }
     },
     {
       "type": "paragraph",

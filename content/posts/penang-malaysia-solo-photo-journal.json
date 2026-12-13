@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-02-17T14:25:31.738Z",
   "publishedAt": "2025-02-17T14:25:31.738Z",
-  "updatedAt": "2025-04-18T22:41:11.858Z",
+  "updatedAt": "2026-12-13T20:55:56.246Z",
   "title": "Penang, Malaysia: A Solo Traveller’s Photo Journal",
   "intro": "Experience Penang through my lens in this photo journal as I explore George Town, street art, night markets, Thaipusam, Chap Goh Mei, and more.",
   "header": "Penang, Malaysia: A Solo Traveller’s Photo Journal",
@@ -73,12 +73,13 @@
       "text": "You could spend days getting lost in its murals, sculptures, and installations."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67b34c4fe362896dfae26557-street-art.jpg"
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/67b34c4037b188c7660b4665-street-dog.jpg"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/67b34c4fe362896dfae26557-street-art.jpg"
+      },
+      "right": {
+        "src": "/uploads/webflow/67b34c4037b188c7660b4665-street-dog.jpg"
+      }
     },
     {
       "type": "image",
@@ -89,12 +90,13 @@
       "text": "As a designer, I was constantly in awe – every corner, every wall, every alley had something visually striking. The streets of George Town felt like an open air gallery."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67b34c60997ded7b0d2cb2a8-umbrellas-2.jpg"
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/67b34c30d1344ce937758ef6-durian.jpg"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/67b34c60997ded7b0d2cb2a8-umbrellas-2.jpg"
+      },
+      "right": {
+        "src": "/uploads/webflow/67b34c30d1344ce937758ef6-durian.jpg"
+      }
     },
     {
       "type": "heading",
@@ -118,16 +120,17 @@
       "src": "/uploads/webflow/67b3702e33f64ff084c782b9-love-lane.jpg"
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67b36bf3761984bd48747130-nightlife.jpg"
+      "type": "imagePair",
+      "left": {
+        "src": "/uploads/webflow/67b36bf3761984bd48747130-nightlife.jpg"
+      },
+      "right": {
+        "src": "/uploads/webflow/67b371cd761984bd487a5fba-speakeasy.jpg"
+      }
     },
     {
       "type": "paragraph",
       "text": "Penang's rooftop bar and speakeasy scene is quite the bine as well with hidden cocktail bars and sky-high lounges to get a buzz going."
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/67b371cd761984bd487a5fba-speakeasy.jpg"
     },
     {
       "type": "image",

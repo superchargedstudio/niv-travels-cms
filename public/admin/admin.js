@@ -465,6 +465,10 @@
     const P = K.P, BL = SCHEMA.blocks;
     let mode = 'edit', device = localStorage.getItem('cms.device') || 'desktop', errors = null;
     let flow, islands = new Map(), bodyEls = [], plusAt = null, syncT, tocSig = '';
+    // Undo/redo (Cmd+Z, Cmd+Shift+Z) for the body: snapshots taken before every block change and at the start of each burst of typing.
+    let undoStack = [], redoStack = [], lastType = 0;
+    // The selected photo: a single photo island, one side of a pair, or a whole pair (side null).
+    let sel = null;
     const hooks = [], sideHooks = []; // small things that refresh on every change (SEO preview, header crumbs)
 
     // ----- shell -----
@@ -629,18 +633,41 @@
     }
 
     function island(b) {
-      const el = h('div', { class: 'isl', contenteditable: 'false', 'data-type': b.type });
+      const el = h('div', { class: 'isl', contenteditable: 'false', 'data-type': b.type, tabindex: b.type === 'image' || b.type === 'imagePair' ? '-1' : null });
       islands.set(el, b);
       drawIsland(el, b);
       return el;
     }
+    const sideOf = b => { const { type, ...rest } = b; return rest; };
+    const flash = el => { el.classList.remove('pulse'); void el.offsetWidth; el.classList.add('pulse'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+    // A photo moved onto the photo next to it becomes a pair with it (page order kept: the upper one on the left).
+    // Anything else, including a photo meeting a pair, just swaps places, so a pair never holds more than two.
     function moveIsland(el, dir) {
       const step = n => dir < 0 ? n.previousElementSibling : n.nextElementSibling;
       let t = step(el); while (t && isEmptyP(t)) t = step(t);
       if (!t) return;
+      remember();
+      const b = islands.get(el), tb = islands.get(t);
+      if (b?.type === 'image' && tb?.type === 'image') {
+        const [top, bottom] = dir < 0 ? [tb, b] : [b, tb];
+        const pair = island({ type: 'imagePair', left: sideOf(top), right: sideOf(bottom) });
+        t.replaceWith(pair); el.remove(); tidySpots(); ensureSpots(); sync(); flash(pair);
+        return;
+      }
       dir < 0 ? t.before(el) : t.after(el);
       ensureSpots(); sync(); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
+    // One photo out of a pair: up/down puts it above/below as a single photo, the other stays as a single photo too.
+    function photoOut(el, side, dir) {
+      remember(); clearSel();
+      const b = islands.get(el), other = side === 'left' ? 'right' : 'left';
+      const stay = island({ type: 'image', ...b[other] });
+      el.replaceWith(stay);
+      if (dir) { const out = island({ type: 'image', ...b[side] }); dir < 0 ? stay.before(out) : stay.after(out); ensureSpots(); sync(); flash(out); }
+      else { ensureSpots(); sync(); flash(stay); }
+    }
+    // Two empty lines in a row left behind by a merge: keep one.
+    function tidySpots() { [...flow.children].forEach(n => { if (isEmptyP(n) && isEmptyP(n.nextElementSibling) && n.nextElementSibling !== flow.lastElementChild) n.remove(); }); }
     function rows(arr, make, addLabel, redraw) {
       return [...arr.map((it, i) => h('div', { class: 'cv-row' }, make(it, i), h('div', { class: 'cv-row__ctl' }, itemControls(arr, i, redraw, changed)))),
         h('button', { class: 'cv-add', type: 'button', onclick: () => { arr.push({}); redraw(); } }, addLabel)];
@@ -670,7 +697,8 @@
               links ? h('input', { type: 'url', class: 'cv-url', value: t.url || '', placeholder: 'Link  https://', oninput: e => { const v = e.target.value.trim(); if (v) t.url = v; else delete t.url; changed(); } }) : null),
             links ? h('span', { class: 'arr' }, '→') : null), ph.add, redraw));
       }
-      const kill = () => { el.remove(); ensureSpots(); sync(); };
+      const kill = () => { remember(); if (sel?.el === el) clearSel(); el.remove(); ensureSpots(); sync(); };
+      const swap = () => { remember(); [b.left, b.right] = [b.right, b.left]; redraw(); };
       let body;
       switch (b.type) {
         case 'image': body = fig(b, '3 / 2', true); break;
@@ -693,7 +721,14 @@
             pv);
           break;
         }
-        case 'imagePair': b.left ||= {}; b.right ||= {}; body = h('div', { class: 'cv-pair' }, fig(b.left, '4 / 5'), fig(b.right, '4 / 5')); break;
+        case 'imagePair': b.left ||= {}; b.right ||= {};
+          body = h('div', { class: 'cv-pair' }, ['left', 'right'].map(sd => h('div', { class: 'cv-pair__side', 'data-side': sd },
+            h('div', { class: 'cv-pair__ctl' },
+              h('button', { class: 'icon', type: 'button', title: 'Move this photo out of the pair, above it', onclick: () => photoOut(el, sd, -1) }, '↑'),
+              h('button', { class: 'icon', type: 'button', title: 'Move this photo out of the pair, below it', onclick: () => photoOut(el, sd, 1) }, '↓'),
+              h('button', { class: 'icon danger', type: 'button', title: 'Remove this photo (the other one stays)', onclick: () => photoOut(el, sd, 0) }, '✕')),
+            fig(b[sd], '4 / 5', true))));
+          break;
         case 'highlight': body = h('div', { class: 'cv-tip cv-hl' },
           plainEdit('b', '', b, 'title', 'Title, e.g. Studio Santorini'),
           plainEdit('span', 'cv-hl__s', b, 'subtitle', 'Subtitle, e.g. Canggu rental recommendation'),
@@ -712,9 +747,10 @@
       }
       fill(el, 
         h('div', { class: 'isl__bar' }, h('span', { class: 'isl__tag' }, BL[b.type]?.label || b.type), h('span', { class: 'isl__sp' }),
-          h('button', { class: 'icon', type: 'button', title: 'Move up', onclick: () => moveIsland(el, -1) }, '↑'),
-          h('button', { class: 'icon', type: 'button', title: 'Move down', onclick: () => moveIsland(el, 1) }, '↓'),
-          h('button', { class: 'icon danger', type: 'button', title: 'Remove block', onclick: kill }, '✕')),
+          b.type === 'imagePair' ? h('button', { class: 'icon', type: 'button', title: 'Swap left and right', onclick: swap }, '⇄') : null,
+          h('button', { class: 'icon', type: 'button', title: b.type === 'imagePair' ? 'Move the pair up' : b.type === 'image' ? 'Move up (onto a photo: makes a pair)' : 'Move up', onclick: () => moveIsland(el, -1) }, '↑'),
+          h('button', { class: 'icon', type: 'button', title: b.type === 'imagePair' ? 'Move the pair down' : b.type === 'image' ? 'Move down (onto a photo: makes a pair)' : 'Move down', onclick: () => moveIsland(el, 1) }, '↓'),
+          b.type === 'imagePair' ? null : h('button', { class: 'icon danger', type: 'button', title: 'Remove block', onclick: kill }, '✕')),
         body);
     }
 
@@ -780,6 +816,7 @@
     const flush = () => { if (flow) { clearTimeout(syncT); post[K.bodyKey] = readFlow(); } };
 
     function insertBlock(type, at) {
+      remember();
       // `at` is an empty line: headings and lists format it, anything else replaces it.
       if (TEXT_TYPES.includes(type)) {
         flow.focus();
@@ -798,10 +835,22 @@
       if (type === 'image') el.querySelector('.ph').pick();
       else ([...el.querySelectorAll('.ed-t, textarea, input[type=url]')].find(n => !(n.value ?? n.textContent)) || el.querySelector('.ed-t'))?.focus();
     }
-    const MENU = () => [['Heading', 'H2, shows in the contents list', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t)).map(([t, s]) => [s.label, s.hint || '', t])];
+    const MENU = () => [['Heading', 'H2, shows in the contents list', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t) && t !== 'imagePair').map(([t, s]) => [s.label, s.hint || '', t])];
     const openInsert = (anchor, at) => popMenu(anchor, MENU().map(([l, hnt, t]) => [l, hnt, () => insertBlock(t, at)]));
 
     async function dropPhotos(files, after) {
+      remember();
+      if (files.length === 2) {
+        // Two photos dropped or pasted together make a pair.
+        const b = { type: 'imagePair', left: {}, right: {} }, el = island(b);
+        after ? after.after(el) : flow.append(el);
+        const locals = files.map(f => URL.createObjectURL(f));
+        el.querySelectorAll('.cv-pair__side .ph').forEach((ph, i) => ph.querySelector('img, .ph__empty')?.replaceWith(h('img', { src: locals[i], alt: '' })));
+        ensureSpots(); sync();
+        await Promise.all(files.map(async (f, i) => { try { b[i ? 'right' : 'left'].src = await uploadFile(f); } catch (e) { toast(e.message, true); } }));
+        locals.forEach(u => URL.revokeObjectURL(u)); drawIsland(el, b); sync();
+        return;
+      }
       for (const f of files) {
         const b = { type: 'image' }, el = island(b);
         after ? after.after(el) : flow.append(el);
@@ -814,11 +863,78 @@
       }
     }
 
+    // ----- undo / redo -----
+    function remember() {
+      if (!flow) return;
+      const s = JSON.stringify(readFlow());
+      if (undoStack.at(-1) !== s) undoStack.push(s);
+      if (undoStack.length > 200) undoStack.shift();
+      redoStack = [];
+    }
+    function restore(from, to) {
+      const cur = JSON.stringify(readFlow());
+      let s = from.pop(); while (s === cur && from.length) s = from.pop();
+      if (s === undefined || s === cur) return toast(from === undoStack ? 'Nothing to undo' : 'Nothing to redo');
+      to.push(cur); clearSel();
+      const y = cvwrap.scrollTop;
+      post[K.bodyKey] = JSON.parse(s); drawCanvas(); changed(); cvwrap.scrollTop = y;
+      lastType = 0;
+    }
+    const undo = () => restore(undoStack, redoStack), redo = () => restore(redoStack, undoStack);
+
+    // ----- selecting, copying, cutting and pasting photos -----
+    function clearSel() { document.querySelectorAll('.cv .is-sel').forEach(n => n.classList.remove('is-sel')); sel = null; }
+    function selectPhoto(el, side) {
+      clearSel();
+      sel = { el, side };
+      (side ? el.querySelector(`[data-side=${side}]`) : el).classList.add('is-sel');
+      getSelection().removeAllRanges(); hideTB(); hidePlus();
+      el.focus({ preventScroll: true });
+    }
+    // What the selected photo puts on the clipboard: its photo(s) with caption, alt text and link.
+    function selData() {
+      const b = islands.get(sel.el);
+      if (b.type === 'image') return { kind: 'image', photos: [sideOf(b)] };
+      return sel.side ? { kind: 'image', photos: [b[sel.side]] } : { kind: 'pair', photos: [b.left, b.right] };
+    }
+    // Kept in the browser (so it works across posts). The system clipboard gets the photo address,
+    // which is also what lands if it's pasted into a text field or another app.
+    function copySel() {
+      const d = selData(), marker = d.photos.map(p => p.src || '').join(' ').trim() || 'photo';
+      localStorage.setItem('cms.clip', JSON.stringify({ ...d, marker }));
+      navigator.clipboard?.writeText(marker).catch(() => {});
+      return d;
+    }
+    function removeSel() {
+      const { el, side } = sel;
+      if (side) return photoOut(el, side, 0);
+      remember(); clearSel(); el.remove(); ensureSpots(); sync();
+    }
+    function pastePhotos(e, after) {
+      let clip; try { clip = JSON.parse(localStorage.getItem('cms.clip') || 'null'); } catch { clip = null; }
+      if (!clip || (e.clipboardData.getData('text/plain') || '').trim() !== clip.marker) return false;
+      e.preventDefault(); remember();
+      const [a, b] = clip.photos.map(p => ({ ...p }));
+      const el = island(clip.kind === 'pair' ? { type: 'imagePair', left: a, right: b } : { type: 'image', ...a });
+      after ? after.after(el) : flow.append(el);
+      ensureSpots(); sync(); selectPhoto(el, null); flash(el);
+      return true;
+    }
+
     function buildFlow() {
       islands = new Map();
       flow = h('div', { class: 'cv-flow', contenteditable: 'true', 'data-rich': 'flow', spellcheck: 'true' });
       (post[K.bodyKey] || []).forEach(b => flow.append(TEXT_TYPES.includes(b.type) ? textEl(b) : island(b)));
       ensureSpots();
+      flow.addEventListener('beforeinput', () => { if (Date.now() - lastType > 1500) remember(); lastType = Date.now(); });
+      flow.addEventListener('mousedown', e => {
+        const isl = e.target.closest?.('.isl'), b = isl && islands.get(isl);
+        if (!b || (b.type !== 'image' && b.type !== 'imagePair')) return;
+        const own = e.target.closest('button, input, textarea, [contenteditable="true"], [contenteditable="plaintext-only"]');
+        if (own && isl.contains(own)) return;
+        e.preventDefault();
+        selectPhoto(isl, b.type === 'imagePair' ? e.target.closest('[data-side]')?.dataset.side || null : null);
+      });
       flow.addEventListener('input', e => { if (e.target !== flow) return; changed(); clearTimeout(syncT); syncT = setTimeout(() => { ensureSpots(); sync(); }, 250); });
       flow.addEventListener('keydown', e => {
         if (e.target !== flow) return;
@@ -846,13 +962,14 @@
         const nb = e.key === 'Backspace' ? blk.previousElementSibling : blk.nextElementSibling;
         if (r.toString() === '' && isIsl(nb)) {
           e.preventDefault();
-          if (isEmptyP(blk) && blk.previousElementSibling && blk.nextElementSibling && !isIsl(e.key === 'Backspace' ? blk.nextElementSibling : blk.previousElementSibling)) { blk.remove(); ensureSpots(); sync(); }
+          if (isEmptyP(blk) && blk.previousElementSibling && blk.nextElementSibling && !isIsl(e.key === 'Backspace' ? blk.nextElementSibling : blk.previousElementSibling)) { remember(); blk.remove(); ensureSpots(); sync(); }
           nb.classList.remove('pulse'); void nb.offsetWidth; nb.classList.add('pulse');
         }
       });
       flow.addEventListener('paste', e => {
         if (editHost(e.target) !== flow) return;
         e.preventDefault();
+        if (pastePhotos(e, topBlock(getSelection().anchorNode))) return;
         const files = filesOf(e);
         if (files.length) return dropPhotos(files, topBlock(getSelection().anchorNode));
         const html = e.clipboardData.getData('text/html');
@@ -945,13 +1062,28 @@
     }
     const onSel = () => requestAnimationFrame(() => { drawTB(); if (flow?.isConnected) drawPlus(); });
     const onKey = e => {
+      const mod = e.metaKey || e.ctrlKey, a = document.activeElement;
+      if (mod && e.key.toLowerCase() === 'z' && flow?.isConnected && !/^(INPUT|TEXTAREA|SELECT)$/.test(a?.tagName) && (flow.contains(a) || a === document.body || !a)) {
+        e.preventDefault(); return e.shiftKey ? redo() : undo();
+      }
+      if (sel && a === sel.el) {
+        const k = e.key.toLowerCase();
+        if (mod && k === 'c') { copySel(); toast(sel.side || islands.get(sel.el).type === 'image' ? 'Photo copied' : 'Pair copied'); return e.preventDefault(); }
+        if (mod && k === 'x') { const d = copySel(); removeSel(); toast(d.kind === 'pair' ? 'Pair cut. Paste it anywhere with ⌘V' : 'Photo cut. Paste it anywhere with ⌘V'); return e.preventDefault(); }
+        if (!mod && (e.key === 'Backspace' || e.key === 'Delete')) { removeSel(); return e.preventDefault(); }
+        if (e.key === 'Escape') { clearSel(); return; }
+      }
       if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); save(); }
       if ((e.metaKey || e.ctrlKey) && e.key === 'k' && editHost(getSelection().anchorNode)?.dataset.rich) { e.preventDefault(); openLink(); }
     };
+    const onPaste = e => { if (!e.defaultPrevented && sel && document.activeElement === sel.el) pastePhotos(e, sel.el); };
+    const onDown = e => { if (sel && !sel.el.contains(e.target)) clearSel(); };
     document.addEventListener('selectionchange', onSel);
+    document.addEventListener('paste', onPaste);
+    document.addEventListener('mousedown', onDown, true);
     addEventListener('keydown', onKey);
     cvwrap.addEventListener('scroll', () => { if (TB.classList.contains('link')) return; drawTB(); });
-    cleanup = () => { document.removeEventListener('selectionchange', onSel); removeEventListener('keydown', onKey); TB.remove(); document.querySelector('.menu')?.remove(); };
+    cleanup = () => { document.removeEventListener('selectionchange', onSel); document.removeEventListener('paste', onPaste); document.removeEventListener('mousedown', onDown, true); removeEventListener('keydown', onKey); TB.remove(); document.querySelector('.menu')?.remove(); };
 
     function drawCanvas() {
       hooks.length = 0; tocSig = '';
@@ -966,7 +1098,7 @@
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
           } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd,
           isC ? null : h('div', { class: 'cv-end' }, h('span', { class: 'cv-end__lab' }, 'Sign-off'), plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'))),
-        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body.')));
+        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();
     }

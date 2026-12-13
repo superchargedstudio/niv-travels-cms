@@ -72,6 +72,11 @@ continue otherwise). Warnings are content to tidy in the editor.
   stories (starred top picks first, topped up with the newest) and an Explore button. It and every country page
   (`/destinations/<id>`, all but Worldwide) are built and in the sitemap; `destinationPages()` lists them for both.
   The navbar links Destinations after All posts.
+- Photo pairs (`imagePair` block, rendered as `.fig-pair`) are not in the editor's insert menu: moving a photo onto the
+  photo next to it pairs them (upper one left), ↑/↓/✕ on a photo in a pair takes it out, ⇄ swaps sides, and dropping
+  or pasting exactly two photos makes a pair. Each photo keeps its own link. The editor body has its own undo/redo
+  (⌘Z / ⌘⇧Z, snapshots in `remember()`): call `remember()` before any new block change. Clicked photos can be
+  copied, cut, pasted and deleted (`cms.clip` in localStorage, so it works across posts).
 - In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
   and a country's cities are linked, unlinked and created from its Cities panel. City IDs are hidden: set once from the name.
 

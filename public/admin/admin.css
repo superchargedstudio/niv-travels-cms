@@ -236,6 +236,13 @@ input.need { border-color: var(--clay) !important; }
 .cv-fig { margin: 0; }
 .cv-fig figcaption { margin-top: 10px; font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--ink); rotate: -1deg; }
 .cv-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cv-pair__side { position: relative; }
+.cv-pair__ctl { position: absolute; top: 6px; right: 6px; z-index: 3; display: flex; gap: 2px; padding: 2px; border-radius: 4px; background: rgba(255,255,255,.92); box-shadow: 0 1px 4px rgba(11,42,46,.18); opacity: 0; transition: opacity .15s; }
+.cv-pair__side:hover .cv-pair__ctl, .cv-pair__side.is-sel .cv-pair__ctl { opacity: 1; }
+.cv-pair__ctl .icon { width: 24px; height: 24px; font-size: 12px; }
+.isl[data-type=image], .isl[data-type=imagePair] { outline: none; }
+.isl.is-sel, .cv-pair__side.is-sel { outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 4px; }
+.isl[data-type=image] .ph img, .cv-pair .ph img { cursor: pointer; }
 .cv-tip { background: #fbf8f2; padding: 20px 22px 18px; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); font-size: 17px; }
 .cv-tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
 .cv-tip p { margin: 0; }

@@ -1,0 +1,187 @@
+{
+  "name": "Food In Uzbekistan",
+  "slug": "food-in-uzbekistan",
+  "status": "published",
+  "createdAt": "2023-04-15T19:30:13.780Z",
+  "publishedAt": "2023-04-15T19:30:13.780Z",
+  "updatedAt": "2025-04-18T22:41:05.669Z",
+  "title": "7 Traditional Foods Travellers Have To Try In Uzbekistan",
+  "intro": "Discover the flavours of Uzbekistan! From meat-heavy dishes like Plov to savoury pastries like Samsa, preview these 7 must-try foods.",
+  "header": "Uzbekistan Cuisine Unveiled: 7 Mouthwatering Traditional Foods You Have to Taste",
+  "hero": {
+    "src": "/uploads/webflow/643b05d0777c7360df1d362c-manti-cover.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "uzbekistan"
+  ],
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "I recently returned from a 10-day trip in Uzbekistan where I tried to eat as much local food as possible. Uzbek cuisine originates from a blend of Central Asian, Persian, and Russian culinary traditions. The food in Uzbekistan is rich in flavour and extremely delicious. Their dishes are bound to leave a lasting impression on anyone who tries them."
+    },
+    {
+      "type": "paragraph",
+      "text": "Uzbek food is extremely meat heavy and occasionally contains local delicacies like horsemeat in some dishes. Vegetarians might have a hard time, whereas hardcore carnivores would thrive with the high-quality meat the country has to offer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Below is a list of 7 foods you must try if you visit Uzbekistan, along with some restaurant recommendations."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "1. Plov"
+    },
+    {
+      "type": "paragraph",
+      "text": "I’m going to start this list with the #1 Uzbek dish, Plov."
+    },
+    {
+      "type": "paragraph",
+      "text": "Plov is traditionally a spiced red meat rice pilaf dish. Lamb, beef, or horsemeat are traditionally used in cooking plov. Variations of the dish also included chickpeas, raisins, eggs, and wrapped vine leaves. Plov is usually served during weddings, special events, and family gatherings and is considered a symbol of hospitality."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447e7-643b05ef354c78068c6791b9-plov-2.jpg",
+      "caption": "Plov at The Plov in Bukhara"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447f3-643b060a354c78b0bd6791f4-plov.jpg",
+      "caption": "Plov at Besh Qozon in Tashkent"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can find amazing plov in Uzbekistan at [Plov Lounge](https://plovlounge.uz/) and [Besh Qozon](https://beshqozon.uz/) in Tashkent, and in at [The Plov](https://www.instagram.com/the_plov_bukhara/) in Bukhara."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "2. Shashlik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shashliks are grilled meat skewers originating from Central Asia. You can find shashliks literally everywhere in Uzbekistan! They are essentially the Central Asian version of kebabs. The meat is put on skewers and cooked over an open flame or charcoal fire. Shashliks are usually served with some veggies on the side, like onions and bell peppers. You can eat it on its own or with some bread or rice. Personally, I always paired it up with the local Uzbek bread 🤌"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447f0-643b06a6e7ee10378f78080e-shashliks.jpg",
+      "caption": "Streetside Shashliks in Tashkent"
+    },
+    {
+      "type": "paragraph",
+      "text": "They’re so popular that they even have shashlik flavoured lays available in their supermarket (which are pretty good tbh)."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447e4-643b06cc47b29d0a63e14171-shashlik-lays.jpg",
+      "caption": "Shashlik Flavoured Lays in Uzbekistan"
+    },
+    {
+      "type": "paragraph",
+      "text": "For great shashliks, I recommend visiting [Khan Chapan](https://quick.khanchapan.uz/) in Tashkent and [Shashlik.uz](https://www.instagram.com/shashlikuz/) in Samarkand."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "3. Manti"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manti is an Uzbek dumpling stuffed usually with lamb, beef, or veggies. It is traditionally served with sour cream. As someone who loves dumplings and momos, manti was the perfect starter before jumping into a main course."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447e1-643b07194581270914d765f5-manti.jpg",
+      "caption": "Manti at Platan in Samarkand"
+    },
+    {
+      "type": "paragraph",
+      "text": "For amazing Manti, I recommend going to [Platan](https://platan-hotel.uz/en/) in Samarkand."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "4. Lagman"
+    },
+    {
+      "type": "paragraph",
+      "text": "Another popular Uzbek dish is lagman, a soup made with handmade noodles, vegetables, and meat. Like fettuccini, the noodles are typically long and thick and are made by hand, adding a unique flavour and texture to the dish. Lagman is usually served hot and is a popular dish during the winter months."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447f9-643b076271c3d70af0256b09-lagman.jpg",
+      "caption": "Lagman / Shivit Osh at Plov Lounge in Tashkent"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "5. Mastava"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mastava is a soupy rice dish with minced beef, often accompanied by yogurt or sour cream. It also includes vegetables such as carrots, onions, and potatoes. The rice in this dish is served when it’s in a fluffy state creating a texture. Mastava is usually served with traditional Uzbek bread on the side. Mastava is known for its warm and comforting flavours and is a great option for those looking for a hearty and filling meal."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663ac9421257b57447eb-643b0787599bb8127fe20cff-mastava.jpg",
+      "caption": "Matava at Platan in Samarkand"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you would like to try some good mastava, I recommend visiting [Platan](https://platan-hotel.uz/en/) in Samarkand."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "6. Samsa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Samsa is a savoury pastry filled with meat or vegetables. Uzbek samsas aren't very different from the globally popular Indian samosas. The pastry is typically made with flaky dough and baked in a tandoor oven. The filling can vary, but it is usually made with ground lamb, onions, and various spices. Samsa is a popular snack or breakfast food in Uzbekistan and is often served with tea."
+    },
+    {
+      "type": "paragraph",
+      "text": "You can find samsa almost everywhere from street shops and cafes to upscale restaurants."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663bc9421257b5744805-643b07b2458127518fd77628-samsas.jpg",
+      "caption": "Samsa at Plov Lounge in Tashkent"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "7. Shurpa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shurpa is a traditional Central Asian soup. The soup is typically made with lamb, beef, or mutton, and is cooked with various vegetables, such as potatoes, carrots, onions, and tomatoes. Shurpa also includes herbs and spices such as cumin, coriander, parsley, and dill, which add flavour and aroma to the soup."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725663bc9421257b5744808-643b07f3777c73031b1d4f34-shurpa.jpg",
+      "caption": "Shurpa at Shashlik.uz in Samarkand"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "From the hearty plov to the savory samsa to the soupy mastava, Uzbekistan offers a range of flavors and textures that are sure to satisfy your taste buds. Whether you're a meat lover or a vegetarian, there's something for everyone in Uzbekistan's diverse cuisine. So, if you're planning a trip to this beautiful country, make sure to add these 7 must-try foods to your list and enjoy the culinary adventure that awaits you."
+    }
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb581",
+    "webflowDates": {
+      "createdOn": "2023-04-15T19:30:13.780Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:05.669Z"
+    },
+    "oldUrls": []
+  }
+}
