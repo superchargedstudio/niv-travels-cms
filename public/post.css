@@ -208,7 +208,8 @@
 /* Video cards (renderBlocks → videoCard): a cover in a photo frame, clay play button, label; the player loads on click */
 .vid { margin: 2.4em auto; }
 .vid--tall { max-width: 340px; }
-.vid .vid__frame { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 3px; background: #1d3a37; box-shadow: 0 24px 48px -26px rgba(11,42,46,.55); }
+.vid .vid__frame { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 3px; background: #1d3a37; box-shadow: 0 0 0 1px rgba(229,86,46,.08), 0 18px 70px -10px rgba(229,86,46,.42); transition: box-shadow .4s var(--ease); }
+.vid a.vid__frame:hover { box-shadow: 0 0 0 1px rgba(229,86,46,.12), 0 22px 80px -8px rgba(229,86,46,.55); }
 .vid--tall .vid__frame { aspect-ratio: 9 / 16; }
 .vid .vid__frame img { position: absolute; inset: -2%; width: 104%; height: 104%; max-width: none; object-fit: cover; transition: transform .8s var(--ease); }
 .vid a.vid__frame:hover img { transform: scale(1.035); }
