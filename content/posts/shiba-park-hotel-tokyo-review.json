@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-12-11T19:41:04.335Z",
   "publishedAt": "2026-12-11T19:41:04.335Z",
-  "updatedAt": "2026-12-13T14:08:44.176Z",
+  "updatedAt": "2026-12-13T18:45:58.575Z",
   "title": "Shiba Park Hotel Tokyo Review: A Designer Library Dream",
   "intro": "My honest review of Shiba Park Hotel, a concept library hotel in quiet Minato City, Tokyo. Thousands of books, inspiring design, and a calm rest.",
   "header": "Shiba Park Hotel Tokyo Review: A Library-Themed Designer Hotel",
@@ -28,7 +28,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c5402019d13cff25f0ab6-shiba-park-hotel-tokyo-ghoul-2.jpg"
+      "src": "/uploads/webflow/6b1c5402019d13cff25f0ab6-shiba-park-hotel-tokyo-ghoul-2.jpg",
+      "caption": "Reading Tokyo Ghoul"
     },
     {
       "type": "heading",
@@ -45,7 +46,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c5479cae1dbfbc9c3cc3f-shiba-park-hotel-staircase.jpg"
+      "src": "/uploads/webflow/6b1c5479cae1dbfbc9c3cc3f-shiba-park-hotel-staircase.jpg",
+      "caption": "Walls of books in Shiba Park Hotel"
     },
     {
       "type": "embed",
@@ -66,7 +68,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c5575c94d8c8cfee15b5c-shiba-park-hotel-art.jpg"
+      "src": "/uploads/webflow/6b1c5575c94d8c8cfee15b5c-shiba-park-hotel-art.jpg",
+      "caption": "Hotel Art"
     },
     {
       "type": "paragraph",
@@ -130,7 +133,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c5038e938b17d16e0bcb9-11-img-6479.jpg"
+      "src": "/uploads/webflow/6b1c5038e938b17d16e0bcb9-11-img-6479.jpg",
+      "caption": "Tokyo Tower at Night"
     },
     {
       "type": "paragraph",
@@ -142,7 +146,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg"
+      "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg",
+      "caption": "Tokyo Tower Daytime"
     },
     {
       "type": "heading",
@@ -159,7 +164,8 @@
     },
     {
       "type": "image",
-      "src": "/uploads/webflow/6b1c59e5d6be05c1e0719641-shiba-park-hotel-lobby.jpg"
+      "src": "/uploads/webflow/6b1c59e5d6be05c1e0719641-shiba-park-hotel-lobby.jpg",
+      "caption": "BOnsai"
     },
     {
       "type": "embed",
@@ -191,5 +197,6 @@
   },
   "cities": [
     "tokyo"
-  ]
+  ],
+  "signoff": "Arigatou gozaimasu!"
 }
