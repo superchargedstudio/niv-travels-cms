@@ -1,0 +1,202 @@
+{
+  "name": "Airbnb Discount Template",
+  "slug": "airbnb-discount-template",
+  "status": "published",
+  "createdAt": "2023-05-09T20:56:27.312Z",
+  "publishedAt": "2023-05-09T20:56:27.312Z",
+  "updatedAt": "2025-04-17T13:10:12.727Z",
+  "title": "Get A Discount On Airbnb With This Message Template",
+  "intro": "Are you looking to save money on your next Airbnb booking? Here’s a travel hack that will help you save hundreds of dollars over time.",
+  "header": "Travel Hack: Get A Discount On Your Next Airbnb Booking With This Message Template",
+  "hero": {
+    "src": "/uploads/webflow/645ab783463c77d4ca9c421d-airbnb-travel-hack-cover.jpg"
+  },
+  "author": "niv",
+  "category": "travel-hack",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "*Cover Image Credit:* [*Andrea Davis*](http://www.andreaedavis.com/) *via* [*Unsplash*](http://unsplash.com)"
+    },
+    {
+      "type": "embed",
+      "html": "<hr style=\"opacity:25%;\">"
+    },
+    {
+      "type": "paragraph",
+      "text": "Are you looking to save money on your next Airbnb booking? Well, here’s a trick that might help you out. I have saved hundreds of dollars on Airbnb bookings using this simple money-saving travel hack."
+    },
+    {
+      "type": "paragraph",
+      "text": "I’m going to jump straight into it. Here’s the travel hack:"
+    },
+    {
+      "type": "quote",
+      "text": "Before you book an Airbnb, directly contact the host and request a discount on the property using the template provided below."
+    },
+    {
+      "type": "paragraph",
+      "text": "This message doesn’t always work, but it only takes 2 minutes to send and can help you save money on all your future Airbnb bookings. Here’s how to do it:"
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Identify a property you like on Airbnb. Do not book it yet."
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Scroll down to the host’s profile and click on the \"Contact Host\" button."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67256685aa5f301b38bd824a-645b7df92e6d6f34bcfaa186-contact-host.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Customize the message template below and send it out to your host."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Airbnb Discount Message Template"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Hi [Host Name],*"
+    },
+    {
+      "type": "paragraph",
+      "text": "*I'm looking to stay for [X] nights in [City]. I'm a traveller on a budget, and I have 100% positive Airbnb reviews across 15+ stays. I don't plan on making any noise or creating a mess during my stay. I hope to experience your city's culture and work on some creative projects on my laptop during my stay.*"
+    },
+    {
+      "type": "paragraph",
+      "text": "*I really like your place, however, it is slightly out of my budget of [$Y/night]. Would it be possible for you to give me a 15% discount on your listing? I will book immediately if you allow me to do so. Please consider my request.*"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Thank you,*"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Niv*"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Make Your Case Stronger For A Special Offer"
+    },
+    {
+      "type": "paragraph",
+      "text": "To strengthen your case, you can call out a legitimate point of concern you notice such as:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "“Since your place has less than 3 reviews, would it be possible to give me a 15% discount?”"
+        },
+        {
+          "text": "“Since your place has had recent complaints about nearby construction noise, would it be possible to give me a 15% discount?”"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "You can also mention something special about your upcoming travel plans so that your host’s potential discount could help make you stay memorable:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "“I’m going to be travelling to Athens for the first time and I’d love to use your property as my home away from home to explore the city.”"
+        },
+        {
+          "text": "“I will be visiting Hanoi to celebrate my birthday with 2 close friends.”"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Another way to strengthen your case is to find something in common with your host from their host bio and include that in your message to be more relatable."
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "“Hi [Host Name], my name’s Niv and just like you I’m a fellow hiking enthusiast!”"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "I've Sent The Message. What Next?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If your host accepts your request, they will send you a special offer link in your Airbnb DMs. You can go ahead and book the property with the agreed discounted rate."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/67256685aa5f301b38bd824d-645ab966dda9c325771f1fb4-special-offer.png"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Why This Discount Message Template Works"
+    },
+    {
+      "type": "paragraph",
+      "text": "This message template has a chance of working because you position yourself as the ideal guest:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "You show your appreciation for the property because you’re going out of your way to book it."
+        },
+        {
+          "text": "You mention you have good reviews. It highlights that you’re trustworthy which reduces the risk of a bad guest for the host."
+        },
+        {
+          "text": "You mention you’re not noisy or messy. That’s every host’s dream guest."
+        },
+        {
+          "text": "You mention your exact budget and the discount you desire. This shows the host you have a plan and you’re responsible."
+        },
+        {
+          "text": "You make a promise to immediately book if the discount is given, guaranteeing income for the host (which is helpful in slow season)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "This technique may not work all the time, but it’s worth trying because it’s a big money saver that only takes a few extra minutes of your time. It’s especially useful when you’re strongly considering multiple Airbnb properties and you can’t decide between them. In such a scenario, you can send the respective hosts this message and book with the host who offers you the better deal."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep in mind that this template is unlikely to get you a discount if you’re going to an extremely touristy city and booking an Airbnb with a lot of excellent reviews. However, if you’re travelling off-season or booking a newly listed property, you’re more likely to get a discount."
+    },
+    {
+      "type": "paragraph",
+      "text": "So why not give it a try and see if you can save some money on your next Airbnb booking? Happy travels!"
+    }
+  ],
+  "related": [
+    "health-and-wellness-for-digital-nomads",
+    "first-time-digital-nomad-finances"
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb587",
+    "webflowDates": {
+      "createdOn": "2023-05-09T20:56:27.312Z",
+      "lastPublished": "2025-04-17T13:10:12.727Z",
+      "lastUpdated": "2025-04-17T13:10:12.727Z"
+    },
+    "oldUrls": []
+  }
+}
