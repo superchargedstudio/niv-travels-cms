@@ -24,7 +24,7 @@
     "Written, shot & edited by Niv"
   ],
   "board": {
-    "h": "The numbers",
+    "h": "The Stats",
     "intro": "Two engines, one trip. Instagram sparks the idea. The blog is there when they search for it, right before they book.",
     "rows": [
       {
@@ -54,7 +54,7 @@
     ]
   },
   "about": {
-    "kick": "Check-in",
+    "kick": "",
     "h": "Hi, I'm Niv",
     "p": [
       "I'm a solo traveller and digital nomad, and I've been living out of one suitcase since 2021. On Instagram I keep it fast, funny and honest. On the blog I go deep: full guides, real budgets, day trips and exactly where to stay.",
@@ -73,7 +73,7 @@
     ]
   },
   "work": {
-    "kick": "In-flight entertainment",
+    "kick": "See the work",
     "h": "Work that travels",
     "intro": "Brand collaborations, reels that broke out of the algorithm, and guides that keep ranking long after the trip.",
     "collabs": {
@@ -189,7 +189,7 @@
     ]
   },
   "services": {
-    "kick": "Choose your route",
+    "kick": "The Process",
     "h": "How we can work together",
     "intro": "Pick one format or bundle a full campaign. I script, shoot and edit everything myself, and you see drafts before anything goes live.",
     "steps": [
@@ -242,7 +242,7 @@
     "caption": "Always en route"
   },
   "contact": {
-    "kick": "Arrivals",
+    "kick": "",
     "h": "Tell me about your destination",
     "p": "Send your dates, your goals and a rough budget. I reply to every serious enquiry within two working days, from whatever time zone I'm in.",
     "photo": {

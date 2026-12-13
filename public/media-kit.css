@@ -213,3 +213,8 @@
 @media (prefers-reduced-motion: reduce) {
   .mk-passport, .mk-ticker__track, .mk-board__status::before { animation: none; }
 }
+
+/* Section labels on the work and services sections are twice the usual size */
+#work .mk-kick, #services .mk-kick { font-size: clamp(40px, 4.8vw, 64px); margin-bottom: 10px; }
+/* "Hi, I'm Niv": the name in clay */
+.mk-clay { color: var(--clay); }
