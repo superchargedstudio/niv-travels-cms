@@ -40,13 +40,13 @@ upload `dist/` as static files (the Worker's name in the dashboard must match `n
 
 | Setting | Value |
 | --- | --- |
-| Project name | `niv-travels-preview` |
+| Project name | `niv-travels` |
 | Build command | `npm run build` |
 | Deploy command | `npx wrangler deploy` |
 | Path | `/` |
-| Build variables (preview) | `SITE_URL` = `https://niv-travels-preview.supercharged.workers.dev`, `BLOCK_INDEXING` = `1` |
+| Build variables (preview) | `SITE_URL` = `https://niv-travels.supercharged.workers.dev`, `BLOCK_INDEXING` = `1` |
 
-The preview lives at https://niv-travels-preview.supercharged.workers.dev (no custom domain: niv.travel's DNS is
+The preview lives at https://niv-travels.supercharged.workers.dev (no custom domain: niv.travel's DNS is
 not on Cloudflare yet). For the live site later: move niv.travel's DNS to Cloudflare, remove `BLOCK_INDEXING`, set `SITE_URL` to
 `https://www.niv.travel` (or leave it out), add `www.niv.travel` as a custom domain, and redirect `niv.travel` to
 `https://www.niv.travel` with a Cloudflare redirect rule. Cloudflare already redirects trailing slashes and http.

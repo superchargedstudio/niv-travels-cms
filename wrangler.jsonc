@@ -2,7 +2,7 @@
 // `npx wrangler deploy` uploads dist/ as a Worker with static assets. No server code runs: every page is a file.
 {
   // Must match the Worker's name in the Cloudflare dashboard.
-  "name": "niv-travels-preview",
+  "name": "niv-travels",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
