@@ -30,6 +30,7 @@
     picImg.dataset.src = d.img;
     picImg.style.opacity = 0;
     setTimeout(() => { picImg.src = d.img; picImg.alt = title(d.city); picImg.style.opacity = 1; }, 220);
+    pic.href = d.url || '#';
     pic.querySelector('b').textContent = d.city;
     pic.querySelector('span').textContent = `${d.guide} · ${title(d.country)}`;
   }
@@ -37,6 +38,7 @@
     flip(row.querySelector('.d'), d.city, W1);
     flip(row.querySelector('.cty'), d.country, W2);
     row.querySelector('.guide').textContent = d.guide;
+    row.href = d.url || '#';  // the link follows the destination now showing in this row
     const st = row.querySelector('.status'); st.className = 'status ' + d.status; st.textContent = label[d.status];
     row.classList.toggle('on', on);
     row.onmouseenter = () => setPic(d);

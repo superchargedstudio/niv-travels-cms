@@ -554,6 +554,13 @@
           break;
         }
         case 'imagePair': b.left ||= {}; b.right ||= {}; body = h('div', { class: 'cv-pair' }, fig(b.left, '4 / 5'), fig(b.right, '4 / 5')); break;
+        case 'highlight': body = h('div', { class: 'cv-tip cv-hl' },
+          plainEdit('b', '', b, 'title', 'Title, e.g. Studio Santorini'),
+          plainEdit('span', 'cv-hl__s', b, 'subtitle', 'Subtitle, e.g. Canggu rental recommendation'),
+          richEdit('p', '', b, 'text', 'Why you recommend it'),
+          h('div', { class: 'cv-hl__btn' }, plainEdit('span', 'cv-hl__b', b, 'button', 'Button label'),
+            h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'Button link  https://', oninput: e => { const v = e.target.value.trim(); if (v) b.url = v; else delete b.url; changed(); } })));
+          break;
         case 'tip': body = h('div', { class: 'cv-tip' }, plainEdit('b', '', b, 'label', 'Pro tip'), richEdit('p', '', b, 'text', 'The tip itself')); break;
         case 'dish': body = h('div', { class: 'cv-dish' }, h('span', { class: 'n' }, '00'), h('span', { class: 'lvl', title: 'Heading level of the title, set by the heading above this list' }), plainEdit('h3', '', b, 'name', 'Name'), richEdit('p', '', b, 'text', 'What it is and where to get it')); break;
         case 'tours': b.items ||= []; body = cardsIsland(b, b.items, { title: 'title', sub: 'for' }, b.links !== false, null, { name: null, title: 'Name (optional)', sub: 'Best for…', text: 'One or two lines on why', add: '+ Add row' }); break;

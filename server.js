@@ -16,6 +16,7 @@ const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
 const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio } = require('./lib/pages');
+const { renderDesignSystem, DESIGN_PATH } = require('./lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('./lib/home');
 const seo = require('./lib/seo');
@@ -233,6 +234,8 @@ const server = http.createServer(async (req, res) => {
     if (p === seo.PATHS.posts) { const ctx = context(); return send(res, 200, renderIndex(publishedPosts(ctx), ctx)); }
     if (p === seo.PATHS.about) return send(res, 200, renderAbout(context(), pageData('about')));
     if (p === seo.PATHS.affiliates) return send(res, 200, renderAffiliates(context(), pageData('affiliates')));
+    // internal reference page: never indexed or followed
+    if (p === DESIGN_PATH) return send(res, 200, renderDesignSystem(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, nofollow' });
     if (p === '/linkinbio') return send(res, 200, renderLinkInBio(context(), pageData('linkinbio'), pageData('affiliates')), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
     if (p === seo.PATHS.search) return send(res, 200, renderSearch(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, follow' });
     if (p === '/search.json') { const ctx = context(); return send(res, 200, JSON.stringify(searchIndex(Object.values(ctx.posts), ctx)), 'application/json; charset=utf-8', { 'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex' }); }

@@ -1,0 +1,23 @@
+/* /design-system: internal reference page. Only the frame lives here; every specimen uses the site's own CSS. */
+.ds-hero { background: var(--ink); color: var(--paper); padding: 160px var(--gutter) 80px; }
+.ds-hero .kick { color: var(--sand); }
+.ds-hero h1 { margin: 8px 0 16px; font-size: clamp(72px, 11vw, 160px); line-height: 1; }
+.ds-hero p { max-width: 560px; margin: 0; font-size: 18px; color: rgba(242,236,226,.75); }
+.ds .layout { padding-top: 64px; }
+.ds-sec { margin-bottom: 96px; }
+.ds-sec > h2:first-child { margin-top: 0; }
+.ds-note { margin: 36px 0 12px !important; font-family: "Geist Mono", ui-monospace, monospace; font-size: 12px !important; letter-spacing: .04em; color: var(--muted); text-transform: uppercase; }
+.ds-sws { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.ds-sw { display: grid; gap: 3px; font-size: 13px; line-height: 1.3; }
+.ds-sw__c { height: 84px; margin-bottom: 8px; border: 1px solid var(--line); box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); }
+.ds-sw code { font-family: "Geist Mono", ui-monospace, monospace; font-size: 12px; color: var(--muted); }
+.ds-sw small { color: var(--muted); }
+.ds-font { border-top: 1px solid var(--line); }
+.ds-font__s { margin: 0 0 8px !important; font-size: clamp(40px, 5vw, 64px); line-height: 1; color: var(--ink); }
+.ds-h1 { margin: 0; font-size: clamp(56px, 7vw, 104px); line-height: 1; color: var(--ink); }
+.ds .article .kick { color: var(--clay); }
+.ds-rules { padding: 96px var(--gutter); }
+.ds-rules h2 { margin: 0 0 32px; font-size: clamp(48px, 5vw, 72px); line-height: 1; }
+.ds-rules dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px 40px; margin: 0; }
+.ds-rules dt { font-family: var(--f-display); font-size: 26px; line-height: 1; text-transform: uppercase; color: var(--clay); margin-bottom: 6px; }
+.ds-rules dd { margin: 0; font-size: 16px; line-height: 1.5; }

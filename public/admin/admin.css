@@ -239,6 +239,11 @@ input.need { border-color: var(--clay) !important; }
 .cv-tip { background: #fbf8f2; padding: 20px 22px 18px; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); font-size: 17px; }
 .cv-tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
 .cv-tip p { margin: 0; }
+.cv-hl__s { display: block; margin-bottom: 10px; font-family: var(--f-display); font-size: 24px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; color: #0b2a2e; }
+.cv-hl p { margin-bottom: 12px; }
+.cv-hl__btn { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cv-hl__b { display: inline-flex; padding: 12px 22px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: #fff; min-width: 80px; }
+.cv-hl__btn .cv-url { flex: 1; min-width: 200px; margin: 0; }
 .cv-dish { display: grid; grid-template-columns: 66px 1fr; gap: 4px 18px; }
 .cv-dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: 1; color: var(--clay); }
 .cv-dish h3 { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 34px; line-height: 1; text-transform: uppercase; color: var(--ink); }

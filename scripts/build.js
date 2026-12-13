@@ -12,6 +12,7 @@ const store = require('../lib/store');
 const { COLLECTIONS } = require('../lib/schema');
 const { renderPost, renderIndex, renderNotFound, searchIndex } = require('../lib/render');
 const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio } = require('../lib/pages');
+const { renderDesignSystem, DESIGN_PATH } = require('../lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('../lib/home');
 const seo = require('../lib/seo');
@@ -44,6 +45,7 @@ write('404.html', renderNotFound(ctx));
 write(seo.PATHS.about.slice(1) + '.html', renderAbout(ctx, pageData('about')));
 write(seo.PATHS.affiliates.slice(1) + '.html', renderAffiliates(ctx, pageData('affiliates')));
 write(seo.PATHS.search.slice(1) + '.html', renderSearch(ctx));
+write(DESIGN_PATH.slice(1) + '.html', renderDesignSystem(ctx));
 write('linkinbio.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
 write('search.json', JSON.stringify(searchIndex(published, ctx)));
 write('sitemap.xml', seo.sitemapXml(all));
@@ -66,6 +68,8 @@ write('_headers', [
   '/search\n  X-Robots-Tag: noindex, follow',
   '/search.json\n  X-Robots-Tag: noindex',
   '/linkinbio\n  X-Robots-Tag: noindex, follow',
+  // internal reference page (lib/design.js)
+  `${DESIGN_PATH}\n  X-Robots-Tag: noindex, nofollow`,
   '/*\n  X-Content-Type-Options: nosniff'
 ].filter(Boolean).join('\n') + '\n');
 

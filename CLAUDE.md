@@ -25,6 +25,8 @@ continue otherwise). Warnings are content to tidy in the editor.
   cards, homepage sections, tools, JSON-LD and all meta tags.
 - Browser scripts (`public/*.js`) only animate or enhance markup that is already there. Never build content with
   `innerHTML`, never fetch content client-side, and never leave an empty container for a script to fill.
+- Every link in `content/home.json` (boarding gates, Vietnam guides, city lists, the Airbnb hack) points to a published
+  post. Never leave `#`: ask the owner where it should go.
 - New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
 - The one exception is search: `public/site.js` reads `/search.json` (built from published posts by
   `searchIndex()` in `lib/render.js`) to show results. `/search` is noindex and stays out of the sitemap.
@@ -46,6 +48,12 @@ continue otherwise). Warnings are content to tidy in the editor.
   topped up with recent posts). Its booking links come from `content/affiliates.json` by tool name.
   It is built for in-app browsers (Instagram, TikTok): its post photos use the 800px copies in
   `content/uploads/thumbs/` (`lib/thumbs.js`; `npm run publish` makes them on a Mac with `scripts/thumbs.js`).
+- `/design-system` (`lib/design.js`, `public/design.css`) is an internal reference page: `noindex, nofollow` (meta via
+  `page.private`, plus an `X-Robots-Tag` header in server.js and `_headers`), not in the sitemap, never linked. It renders
+  the real components with the live CSS and reads colours from the stylesheets' `:root`. When you add a block type,
+  a colour or a style rule, add it there too.
+- The Link highlight block (`highlight`) renders with Webflow's `linkhighlight` markup and classes, so new boxes and
+  the imported HTML-embed boxes share one style in `post.css`.
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
 - A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
