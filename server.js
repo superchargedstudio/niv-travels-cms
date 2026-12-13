@@ -21,6 +21,7 @@ try {
 } catch { /* no .env: fine */ }
 const { execFile } = require('child_process');
 const { localizeImages } = require('./lib/localize');
+const { fillVideos } = require('./lib/videos');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
@@ -132,6 +133,8 @@ async function savedBody(req) {
   const r = await localizeImages(await readBody(req));
   if (r.changed) console.log(`Saved ${r.changed} Webflow image(s) locally`);
   r.failed.forEach(f => console.warn(`Could not download ${f}`));
+  const v = await fillVideos(r.value);
+  if (v) console.log(`Saved cover/title for ${v} video(s)`);
   return r.value;
 }
 

@@ -34,3 +34,16 @@
   addEventListener('resize', frame);
   frame();
 }
+
+// Video cards: the cover is a link to YouTube; a click plays the video here instead (privacy-friendly player).
+// Instagram cards have no player, so they just open the reel. Cmd/Ctrl-click still opens YouTube.
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a.vid__frame[data-embed]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  e.preventDefault();
+  const f = document.createElement('iframe');
+  f.src = a.dataset.embed; f.title = (a.getAttribute('aria-label') || 'Video').replace(/^Play video: /, '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  const box = document.createElement('div'); box.className = 'vid__frame is-playing'; box.append(f);
+  a.replaceWith(box);
+});

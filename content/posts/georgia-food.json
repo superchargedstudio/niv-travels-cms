@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-01-28T01:14:07.367Z",
   "publishedAt": "2024-01-28T01:14:07.367Z",
-  "updatedAt": "2026-12-13T21:02:11.636Z",
+  "updatedAt": "2026-12-13T21:20:05.378Z",
   "title": "Georgia Food Travel: 11 Mouthwatering Local Dishes",
   "intro": "Embark on a culinary adventure with this guide to 11 must-try Georgian dishes! From Khinkali to Khachapuri, explore the flavours of Georgia.",
   "header": "Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia",
@@ -59,8 +59,10 @@
       "text": "Here's a quick YouTube Short explaining how to eat a Khinkali 👇"
     },
     {
-      "type": "embed",
-      "html": "<div align=\"center\">\n\n<iframe width=\"366\" height=\"651\" src=\"https://www.youtube.com/embed/NfIE4t7EM78\" title=\"How do you eat Georgian soup dumplings?  ხინკალი\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>\n\n</div>"
+      "type": "video",
+      "url": "https://www.youtube.com/shorts/NfIE4t7EM78",
+      "cover": "/uploads/video/youtube-NfIE4t7EM78.jpg",
+      "title": "How do you eat Georgian soup dumplings?"
     },
     {
       "type": "dish",
@@ -81,8 +83,10 @@
       "text": "Here's a YouTube video explaining how to eat a Khachapuri Adjarian 👇"
     },
     {
-      "type": "embed",
-      "html": "<iframe width=\"100%\" height=\"563\" src=\"https://www.youtube.com/embed/7fdDknHJHCA\" title=\"Как Правильно Есть Хачапури По-Аджарски (Совет от Местных Грузин!)\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>"
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7fdDknHJHCA",
+      "cover": "/uploads/video/youtube-7fdDknHJHCA.jpg",
+      "title": "How to eat Khachapuri Adjarian"
     },
     {
       "type": "dish",

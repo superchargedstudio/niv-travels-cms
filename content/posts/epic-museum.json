@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-07-07T18:04:36.671Z",
   "publishedAt": "2026-07-07T18:04:36.671Z",
-  "updatedAt": "2026-12-13T01:35:05.445Z",
+  "updatedAt": "2026-12-13T21:10:47.216Z",
   "title": "Honest Review: Is EPIC Museum in Dublin Worth It?",
   "intro": "EPIC Irish Emigration Museum in Dublin is unlike any museum you've ever visited. Here's my honest review, what to expect, and how to book.",
   "header": "EPIC Museum Dublin Review: The Most Immersive Museum In Europe (And It's Not Even Close)",
@@ -52,8 +52,10 @@
       "text": "Here's a video I filmed about my experience at EPIC Emigration Museum in Dublin, Ireland. Check this out before you go to get a first hand feel of what to expect."
     },
     {
-      "type": "embed",
-      "html": "<div width=\"100%\" align=\"center\">\n<iframe style=\"max-width:100%; width:384px;\" height=\"682\" src=\"https://www.youtube.com/embed/-_3G_480RgQ\" title=\"Why Dublin’s EPIC Museum Wins Europe&#39;s Top Travel Awards! 🇮🇪\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n</div>"
+      "type": "video",
+      "url": "https://www.youtube.com/shorts/-_3G_480RgQ",
+      "cover": "/uploads/video/youtube--_3G_480RgQ.jpg",
+      "title": "Why Dublin’s EPIC Museum Wins Europe's Top Travel Awards! 🇮🇪"
     },
     {
       "type": "heading",

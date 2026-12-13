@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-05T00:09:36.644Z",
   "publishedAt": "2025-05-05T00:09:36.644Z",
-  "updatedAt": "2026-12-13T01:59:58.425Z",
+  "updatedAt": "2026-12-13T21:10:56.229Z",
   "title": "Nusa Penida Day Trip from Bali: Full Itinerary & Tips",
   "intro": "Plan an unforgettable day trip to Nusa Penida from Bali with highlights like T-Rex Beach and Diamond Beach. Includes tour links, vlog, ferry info, and more.",
   "header": "Plan A Day Trip to Nusa Penida from Bali: Itinerary, Tips, Tours, Vlog, And More!",
@@ -78,8 +78,10 @@
       "text": "Here’s a quick 1-minute video vlog of my day trip from Bali to Nusa Penida that I took with GetYourGuide. Press play to experience Nusa Penida from my POV and all the adventure that took place that day!"
     },
     {
-      "type": "embed",
-      "html": "<iframe width=\"100%\" height=\"600px\" src=\"https://www.youtube.com/embed/kpSWWAsz0-U\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe>"
+      "type": "video",
+      "url": "https://www.youtube.com/shorts/kpSWWAsz0-U",
+      "cover": "/uploads/video/youtube-kpSWWAsz0-U.jpg",
+      "title": "Nusa Penida: Day Trip From Bali With GetYourGuide"
     },
     {
       "type": "paragraph",

@@ -77,6 +77,11 @@ continue otherwise). Warnings are content to tidy in the editor.
   or pasting exactly two photos makes a pair. Each photo keeps its own link. The editor body has its own undo/redo
   (⌘Z / ⌘⇧Z, snapshots in `remember()`): call `remember()` before any new block change. Clicked photos can be
   copied, cut, pasted and deleted (`cms.clip` in localStorage, so it works across posts).
+- Videos (`video` block, `videoCard()` in `lib/render.js`): YouTube, Instagram and Vimeo links render as a cover in a photo
+  frame with a clay play button. The card is a real link; `public/post.js` swaps in the youtube-nocookie player on click
+  (Instagram has no player: it opens the reel). Shorts and reels are tall (9:16); two tall ones in a row sit side by side.
+  Covers are saved to `content/uploads/video/` and YouTube titles filled on every save (`lib/videos.js`); never hot-link them.
+  Don't paste YouTube or Instagram iframes into HTML embeds: paste the link on an empty line and it becomes a Video block.
 - In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
   and a country's cities are linked, unlinked and created from its Cities panel. City IDs are hidden: set once from the name.
 

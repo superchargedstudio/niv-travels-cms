@@ -609,6 +609,16 @@
       const id = (html.match(/data-gyg-partner-id="([A-Z0-9]+)"/i) || [])[1];
       return `<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"${id ? ` data-gyg-partner-id="${id}"` : ''}><\/script>`;
     }
+    // Mirrors videoInfo() in lib/render.js.
+    function vidInfo(b = {}) {
+      const u = String(b.url || '');
+      let m = u.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/);
+      if (m) { const tall = b.tall ?? /\/shorts\//.test(u); return { kind: 'youtube', tall, label: tall ? 'YouTube Short' : 'YouTube', thumb: `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg` }; }
+      if (/instagram\.com\/(?:[\w.]+\/)?(reel|reels|p|tv)\/[\w-]+/.test(u)) return { kind: 'instagram', tall: b.tall ?? true, label: 'Watch on Instagram' };
+      if (/vimeo\.com\/(?:video\/)?\d+/.test(u)) return { kind: 'vimeo', tall: !!b.tall, label: 'Vimeo' };
+      return null;
+    }
+    const isVideoLink = t => /^https?:\/\/\S+$/.test(t) && !!vidInfo({ url: t });
     function videoSrc(u = '') {
       let m = u.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})/);
       if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`;
@@ -703,11 +713,29 @@
       switch (b.type) {
         case 'image': body = fig(b, '3 / 2', true); break;
         case 'video': {
-          const frameBox = h('div', { class: 'cv-video' });
-          const drawVid = () => { const src = videoSrc(b.url); fill(frameBox, src ? h('iframe', { src, title: 'Video', allowfullscreen: true }) : h('div', { class: 'cv-video__empty' }, 'Paste a YouTube or Vimeo link below')); };
+          // Same card as the site (videoCard in lib/render.js): cover, play button, label. Covers and titles for YouTube
+          // (and Instagram when it allows) are saved automatically on Save (lib/videos.js); a cover set here wins.
+          const box = h('div', { class: 'cv-vidbox' });
+          const drawVid = () => {
+            const v = vidInfo(b), tall = v ? v.tall : !!b.tall;
+            const ph = photo(b, 'cover', () => { drawVid(); changed(); }, { ratio: tall ? '9 / 16' : '16 / 9' });
+            if (!b.cover && v?.thumb) { ph.style.backgroundImage = `url("${v.thumb}")`; ph.classList.add('ph--auto'); }
+            fill(box, h('div', { class: 'cv-vid' + (tall ? ' cv-vid--tall' : '') }, ph,
+              b.title ? h('span', { class: 'cv-vid__title' }, String(b.title).split(/\s+\|\s+/)[0]) : null,
+              h('span', { class: 'cv-vid__play', 'aria-hidden': 'true' }),
+              h('span', { class: 'cv-vid__tag' }, v ? v.label : 'Paste a YouTube, Instagram or Vimeo link below')),
+              v && !b.cover ? h('p', { class: 'hint' }, v.kind === 'youtube' ? "YouTube's cover is used and saved with the post. Upload a photo to use your own." : v.kind === 'instagram' ? 'The reel\'s cover is saved on Save when Instagram allows it. Otherwise upload a cover (a screenshot of the first frame works).' : 'Upload a cover photo.') : null);
+          };
           drawVid();
-          body = h('figure', { class: 'cv-fig' }, frameBox, plainEdit('figcaption', '', b, 'caption', 'Optional caption'),
-            h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'https://www.youtube.com/watch?v=...', oninput: e => { const v = e.target.value.trim(); if (v) b.url = v; else delete b.url; drawVid(); changed(); } }));
+          body = h('figure', { class: 'cv-fig' }, box, plainEdit('figcaption', '', b, 'caption', 'Optional handwritten caption'),
+            h('div', { class: 'cv-meta' },
+              h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'https://www.youtube.com/shorts/…  or an Instagram reel link', oninput: e => {
+                const v = e.target.value.trim(); if (v) b.url = v; else delete b.url;
+                delete b.tall; if (!vidInfo(b)) { delete b.title; } drawVid(); changed(); } }),
+              h('label', { class: 'cv-switch', title: 'Shorts and reels are tall. Set automatically from the link.' },
+                h('input', { type: 'checkbox', checked: !!vidInfo(b)?.tall, onchange: e => { b.tall = e.target.checked; drawVid(); changed(); } }),
+                h('span', { class: 'cv-switch__ui' }), 'Vertical'),
+              h('input', { type: 'text', class: 'cv-alt', value: b.title || '', placeholder: 'Video title (filled from YouTube, read out by screen readers)', oninput: e => { const v = e.target.value.trim(); if (v) b.title = v; else delete b.title; changed(); } })));
           break;
         }
         case 'embed': {
@@ -975,6 +1003,9 @@
         const html = e.clipboardData.getData('text/html');
         if (html) document.execCommand('insertHTML', false, cleanPaste(html));
         else {
+          const txt = e.clipboardData.getData('text/plain').trim(), at = topBlock(getSelection().anchorNode);
+          // A YouTube, Instagram or Vimeo link pasted on an empty line becomes a Video block.
+          if (isVideoLink(txt) && at && isEmptyP(at)) { remember(); const el = island({ type: 'video', url: txt }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           const parts = e.clipboardData.getData('text/plain').split(/\n\s*\n|\r\n\s*\r\n/).map(clean).filter(Boolean);
           if (parts.length > 1) document.execCommand('insertHTML', false, parts.map(p => `<p>${esc(p)}</p>`).join(''));
           else document.execCommand('insertText', false, parts[0] || '');
@@ -1098,7 +1129,7 @@
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
           } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd,
           isC ? null : h('div', { class: 'cv-end' }, h('span', { class: 'cv-end__lab' }, 'Sign-off'), plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'))),
-        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
+        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();
     }

@@ -1,0 +1,302 @@
+{
+  "name": "12 Lessons 12 Countries 12 Months",
+  "slug": "12-lessons-12-countries-12-months",
+  "status": "published",
+  "createdAt": "2023-06-03T13:52:06.489Z",
+  "publishedAt": "2023-06-03T13:52:06.489Z",
+  "updatedAt": "2026-12-13T21:23:42.951Z",
+  "title": "12 Lessons, 12 Countries, 12 Months: Lessons From Travelling For A Year",
+  "intro": "In an exhilarating 12-month journey visiting 12 countries, I discovered 12 invaluable lessons that I'm excited to share with you.",
+  "header": "12 Lessons, 12 Countries, 12 Months: Everything I Learnt From Travelling The World For A Year",
+  "hero": {
+    "src": "/uploads/webflow/648265a3ed95587521a3d79b-header.jpg"
+  },
+  "author": "niv",
+  "category": "essay",
+  "countries": [
+    "portugal",
+    "greece",
+    "turkey",
+    "united-kingdom",
+    "ireland",
+    "mexico",
+    "colombia",
+    "thailand",
+    "france",
+    "singapore",
+    "panama"
+  ],
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "On September 14 2021, I caught a flight to set off on a grand adventure to explore the world."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Fast forward 365 days…*"
+    },
+    {
+      "type": "paragraph",
+      "text": "On September 13, 2022, I boarded my return flight home, having successfully visited 12 countries."
+    },
+    {
+      "type": "paragraph",
+      "text": "Little did I know that this audacious journey would unfold into the most exhilarating 12 months of my life. Those 365 days of my life were arguably the most incredible ones of my life."
+    },
+    {
+      "type": "paragraph",
+      "text": "Each country I visited on my journey taught me a unique invaluable lesson, and I’d like to share these lessons with all you fellow world travellers."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are 12 lessons I learnt travelling to 12 countries in 12 months:"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "1. Portugal 🇵🇹"
+    },
+    {
+      "type": "quote",
+      "text": "\"Make your start memorable, unleash yourself.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9be-648265bd9eb42cb46d9d7448-portugal.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Landing to a beautiful sunrise at Lisbon’s International Airport, I discovered the power of beginnings. A remarkable start can set the tone for your entire journey. So, let your inhibitions loose, embrace the unknown, and watch the world unfold before your eyes. Make sure you make it memorable!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "2. France 🇫🇷"
+    },
+    {
+      "type": "quote",
+      "text": "\"Life is short, celebrate it.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9ae-648265c5c69784078a5c739d-france.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Amidst the romantic ambiance of France, I learned to seize the fleeting moments of life. From savouring exquisite cuisine to dancing under the moonlight, celebrate every joyous occasion and infuse your travels with an everlasting joie de vivre with the ones closest to you."
+    },
+    {
+      "type": "paragraph",
+      "text": "Every day is a gift and it can be taken away at any moment! Go out and have fun, try new things, and make memories that will last a lifetime."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "3. Greece 🇬🇷"
+    },
+    {
+      "type": "quote",
+      "text": "\"Travelling off season can be quite the treat.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9aa-648265d0760ea5a50d041d79-greece.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "While exploring the ancient wonders of Greece on a week-long December stopover, I stumbled upon a hidden secret – the magic of travelling off-season. Embrace the tranquillity, relish the uncrowded streets, and witness a quieter side of the world that only a few have experienced."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "4. Turkey 🇹🇷"
+    },
+    {
+      "type": "quote",
+      "text": "\"There’s always beauty in chaos.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9b5-648265d7626b46e39d412113-turkey.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Don't be afraid to explore the chaotic side of a city in all its vibrance. It's often where you'll find the most interesting things. In the middle of energetic markets and lively streets, be open to the chaos and let it guide you toward the most remarkable experiences. Get lost in the backstreets, talk to the locals, and experience a place in all its messy glory."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "5. Singapore 🇸🇬"
+    },
+    {
+      "type": "quote",
+      "text": "\"Open up to the world, and the world will open up to you.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9b9-648265de384ca6d4fab01e48-singapore.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Singapore wasn’t originally a strong contender when I was planning my travels, but the opportunity presented itself and I said yes. Singapore welcomed me with open arms and showed me a world one can only dream of. Open your heart to possibilities and witness how the world reciprocates by unfolding its wonders in unimaginable ways. Be open to new experiences and connections, and you'll make memories that will last a lifetime."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "6. Thailand 🇹🇭"
+    },
+    {
+      "type": "quote",
+      "text": "\"Traveling with a goal changes the way you experience your journey.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9b1-648265e52c119a16aa70a878-thailand.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "There’s a beauty in wandering aimlessly which I truly love, but there’s a fulfillment in travelling with intention. In Thailand, I set out on a journey with a clear goal in mind which led to meaningful encounters and a deeper connection with the places I visited. Discover your own purpose and allow it to shape your travel adventure."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "7. United Arab Emirates 🇦🇪"
+    },
+    {
+      "type": "quote",
+      "text": "\"You don’t always have to like the flavour of the month.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9c7-648265ed4a572e90867769c7-dubai.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each person's perspective is unique, and while some may find a place to be everything they dreamed of, it may not resonate with you in the same way. Don't be disappointed if you don’t see the value in a place that the world may love. It's important to manage your expectations when you're travelling. Instead of fixating on the grandeur or hype, surrender yourself to the flow of the journey and see what you can make of it."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "8. Mexico 🇲🇽"
+    },
+    {
+      "type": "quote",
+      "text": "\"It’s okay to go slow and take your time.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9df-648265f49a88f541a47c0e96-mexico.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you're travelling, it's important to slow down and take your time. Enjoy the journey, not just the destination. In Mexico’s fast-paced culture, I discovered the art of slowing down. Amidst bustling cities and breathtaking landscapes, I learned to savour every moment, to pause and appreciate the charm all around us. Take your time, and the world will reveal its hidden treasures. Don’t forget to stop and smell the flowers."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "9. Panama 🇵🇦"
+    },
+    {
+      "type": "quote",
+      "text": "\"Don’t expect it, but the next corner might just have a surprise for you.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9d5-648265fd623f5ece9ce3486d-panama.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Out of all the countries I visited, Panama caught me by surprise! I had zero expectations and plans when I arrived in Panama, and the country pleasantly unveiled itself to me as the most underrated destination I visited. I realized that the most remarkable surprises await us when we least expect them. Panama reminded me to stay open and curious, for the world is full of delightful surprises."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "10. Colombia 🇨🇴"
+    },
+    {
+      "type": "quote",
+      "text": "\"Live passionately.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9c2-6482660318c9e34f6b8958da-colombia.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The lively culture of Colombia taught me to embrace every moment and to live with more intensity. Every once in a while, you should turn up that flame in your life. Your travels are yet another opportunity to live passionately and feel a little bit more."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "11. United Kingdom 🇬🇧"
+    },
+    {
+      "type": "quote",
+      "text": "\"Travel to forge stronger bonds with those you love.\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9d1-6482660af003a1077b240fe5-united-kingdom.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Travelling doesn’t have to be all about yourself, it could be about building a deeper connection with the people you care about. Go visit your best friend who lives far far away or travel with a loved one to a place they’ve been dying to go. Seeing the happiness you can bring to their life is an awesome feeling."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "12. Ireland 🇮🇪"
+    },
+    {
+      "type": "quote",
+      "text": "\"Share a song, share a dance, share a laugh, live in the moment!\""
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/672566e79b5ca75c00b6d9e2-64826610f003a1077b241451-ireland.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Ireland, I experienced the joy of living in the present. Sharing songs, dancing with newfound friends, and sharing heartfelt laughter reminded me to cherish every moment. It is the simplest of pleasures that shape our most treasured memories – and making memories is what travelling is all about!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "These lessons from my 12-month world tour are quite open-ended, so take your liberty and find your own meaning in them. So, pack your bags, open your heart, and embark on your own unforgettable journey. Who knows, perhaps the countries you visit will whisper their own profound lessons in your ear."
+    },
+    {
+      "type": "paragraph",
+      "text": "My travels were an unforgettable experience that I will cherish forever. I learned so much about myself and the world, and I made memories that will last a lifetime. Here's a quick 15 second recap of what those 12 months looked like:"
+    },
+    {
+      "type": "video",
+      "url": "https://www.instagram.com/reel/CieFZR6rj6l/",
+      "cover": "/uploads/video/instagram-CieFZR6rj6l.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "How did I manage to travel so much? Well, I started a remote business and embraced the digital nomad life. Also, I quit caring about what other people thought and started travelling solo to fulfil my dreams and ambitions. It’s a fun challenge and it’s working out quite well for me so far. If you're thinking about becoming a digital nomad or solo traveller, I highly recommend it."
+    },
+    {
+      "type": "paragraph",
+      "text": "Let's embrace the world together and unlock the secrets that await us in every corner of this beautiful planet!"
+    }
+  ],
+  "related": [
+    "12-lessons-12-countries-12-months-part-2",
+    "12-lessons-12-countries-12-months-part-3"
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb58b",
+    "webflowDates": {
+      "createdOn": "2023-06-03T13:52:06.489Z",
+      "lastPublished": "2025-11-24T10:22:21.653Z",
+      "lastUpdated": "2025-09-29T07:26:33.656Z"
+    },
+    "oldUrls": []
+  }
+}
