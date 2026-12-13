@@ -20,19 +20,33 @@
 .lib-new__meta { display: block; margin: 12px 4px 4px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); }
 .lib-new__t { display: block; margin: 0 4px; font-family: var(--f-display); font-size: 30px; line-height: 1; text-transform: uppercase; }
 .lib-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.lib-row, .lib-btn { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 16px 8px 8px; background: var(--ink-2); border: 1px solid rgba(242,236,226,.12); transition: background .25s, border-color .25s, translate .25s; }
-.lib-row:hover, .lib-btn:hover { border-color: var(--clay); translate: 0 -2px; }
+.lib-row { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 16px 8px 8px; background: var(--ink-2); border: 1px solid rgba(242,236,226,.12); transition: background .25s, border-color .25s, translate .25s; }
+.lib-row:hover { border-color: var(--clay); translate: 0 -2px; }
 .lib-row__img { flex: none; width: 56px; height: 56px; overflow: hidden; background: rgba(242,236,226,.1); }
 .lib-row__img img { width: 100%; height: 100%; object-fit: cover; }
 .lib-row__t { flex: 1; font-family: var(--f-display); font-size: 21px; line-height: 1; text-transform: uppercase; }
 .lib-row__arr { flex: none; font-size: 18px; color: var(--clay); }
-.lib-btn { padding-left: 18px; background: var(--paper); color: var(--ink); border-color: transparent; }
-.lib-btn span:first-child { flex: 1; display: grid; gap: 3px; }
-.lib-btn b { font-family: var(--f-display); font-weight: 400; font-size: 23px; line-height: 1; text-transform: uppercase; }
-.lib-btn small { font-size: 13px; color: var(--muted); }
 .lib-cta { display: block; margin-top: 26px; padding: 18px 20px 15px; text-align: center; background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 26px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; transition: background .25s; }
 .lib-cta:hover { background: #b83d1a; }
 .lib__note { margin: 12px 2px 0; font-size: 12.5px; line-height: 1.5; color: rgba(242,236,226,.6); }
 .lib__foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 10px 20px; margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(242,236,226,.12); font-size: 13px; color: rgba(242,236,226,.7); }
 .lib__foot .logo { color: var(--paper); font-size: 22px; }
 .lib__foot .logo i { font-size: 20px; }
+
+/* Plan your trip: a two-up grid of coloured booking tiles, the first one wide */
+.lib-trip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.lib-trip li:first-child { grid-column: 1 / -1; }
+.trip { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; height: 100%; min-height: 120px; padding: 16px 14px 15px; background: var(--paper); color: var(--ink); border-radius: 14px; overflow: hidden; rotate: -.6deg; transition: rotate .3s var(--ease), translate .3s var(--ease); }
+.lib-trip li:nth-child(even) .trip { rotate: .6deg; }
+.trip:hover { rotate: 0deg; translate: 0 -3px; }
+.lib-trip li:nth-child(4n+2) .trip, .lib-trip li:nth-child(4n+5) .trip { background: var(--sand); }
+.lib-trip li:first-child .trip { min-height: 150px; background: var(--clay); color: var(--paper); }
+.trip__do { font-family: var(--f-serif); font-size: 19px; line-height: 1.05; color: inherit; opacity: .8; }
+.trip__name { font-family: var(--f-display); font-size: 34px; line-height: 1; text-transform: uppercase; padding-right: 38px; }
+.lib-trip li:first-child .trip__name { font-size: 48px; }
+.trip__go { position: absolute; bottom: 14px; right: 12px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 16px; transition: rotate .3s var(--ease); }
+.trip:hover .trip__go { rotate: 45deg; }
+.lib-trip li:first-child .trip__go { background: var(--paper); color: var(--clay); }
+.trip__tag { position: absolute; top: 14px; right: 14px; padding: 4px 8px 3px; border: 1.5px solid currentColor; border-radius: 999px; font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; rotate: -4deg; }
+.lib-trip li:not(:first-child) .trip__tag { display: none; }
+@media (max-width: 360px) { .trip__name { font-size: 28px; } .trip__do { font-size: 17px; } }

@@ -3,7 +3,6 @@
     "title": "About Niv | Solo Traveller, Digital Nomad & Founder | Niv Travels",
     "description": "Meet Niv: born in India, based between Toronto and New Delhi, and travelling full time since 2021 while running two remote businesses. The story behind Niv Travels."
   },
-  "kick": "About me",
   "h1": "Hello, I'm Niv.",
   "tagline": "Wandering with purpose, working across time zones, and finding home somewhere in between.",
   "photo": {
@@ -154,7 +153,7 @@
   "stamp": "Solo traveller · Digital nomad · Since 2021 · ",
   "pass": {
     "passenger": "Niv",
-    "from": "India",
+    "from": "Home",
     "to": "Everywhere",
     "flight": "NV 2021",
     "seat": "Window under 4h",

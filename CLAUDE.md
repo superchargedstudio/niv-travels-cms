@@ -41,7 +41,8 @@ continue otherwise). Warnings are content to tidy in the editor.
   `/plan-your-trip` 301s there) and `/search`. Standalone pages are rendered by `lib/pages.js` from
   `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap).
 - `/linkinbio` (`renderLinkInBio`, `content/linkinbio.json`) is the page for social bios: noindex, not in the sitemap,
-  not linked from the site. Its booking links come from `content/affiliates.json` by tool name.
+  not linked from the site. It shows the newest post, then 5 favourites (the `featured` slugs that are published,
+  topped up with recent posts). Its booking links come from `content/affiliates.json` by tool name.
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
   from the old one.
@@ -117,6 +118,6 @@ continue otherwise). Warnings are content to tidy in the editor.
 
 ## Not built yet (Webflow pages the CMS does not serve)
 `/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`,
-`/newsletter`, `/linkinbio`, `/recommended-blogs`, and the other 54 Webflow posts that are not migrated yet.
+`/newsletter`, `/recommended-blogs`, and the other 54 Webflow posts that are not migrated yet.
 Before switching the domain to this CMS, each of these needs a page here or a 301 to the closest page. Otherwise
 it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.
