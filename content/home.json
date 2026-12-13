@@ -1,0 +1,300 @@
+{
+  "_note": "Homepage sections that are not posts yet. Edited by hand for now; links left as # are placeholders until those pages exist in the CMS.",
+  "feature": {
+    "slug": "shiba-park-hotel-tokyo-review",
+    "headline": "Sleeping in a *library* in Tokyo",
+    "label": "Shiba Park Hotel"
+  },
+  "hero": {
+    "open": {
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f80c93056b58563b3eeb_Phu%20Quoc%20Cover.jpg",
+      "alt": "Palm trees at sunset in Phu Quoc, Vietnam"
+    },
+    "flies": [
+      {
+        "layer": "back",
+        "style": "--w:22vw;--x:-26vw;--r:-4deg",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449799d61621affb348_Instagram%203.jpg",
+        "alt": "Atop Hang Mua, Ninh Binh"
+      },
+      {
+        "layer": "front",
+        "style": "--w:17vw;--x:22vw;--r:3deg;--ar:4/5",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/641e30dd915522f5337455b3_Essaouira%20Harbour.jpg",
+        "alt": "Essaouira harbour"
+      },
+      {
+        "layer": "front",
+        "style": "--w:16vw;--x:-30vw;--r:5deg;--ar:4/5",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a4493adb6897d5225c9e_Instagram%206.jpg",
+        "alt": "Sunset on a boat in Budva"
+      },
+      {
+        "layer": "back",
+        "style": "--w:21vw;--x:28vw;--r:-3deg",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/640cf28eaa58d3758b4e8baa_Alfama%20in%20Lisbon.jpg",
+        "alt": "Alfama, Lisbon"
+      },
+      {
+        "layer": "front",
+        "style": "--w:18vw;--x:-8vw;--r:2deg;--ar:4/5",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449583a2c49fbc1229b_Instagram%204.jpg",
+        "alt": "Coconut boat in Hoi An"
+      },
+      {
+        "layer": "back",
+        "style": "--w:23vw;--x:-24vw;--r:-2deg",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/65af0cfa63e743038d7a89f9_Mother%20Of%20Georgia%20Cover.jpg",
+        "alt": "Mother of Georgia, Tbilisi"
+      },
+      {
+        "layer": "front",
+        "style": "--w:19vw;--x:20vw;--r:4deg",
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9399f469d1a255bff19_lima-ceviche-peruvian-national-dish.webp",
+        "alt": "Ceviche in Lima"
+      }
+    ],
+    "intro": "Hey, I'm Niv: solo traveller, digital nomad, collector of “back in my day” tales."
+  },
+  "about": {
+    "avatar": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449bb773ef5b344a4de_Instagram%201.jpg",
+    "avatarAlt": "Niv in Shkoder, Albania",
+    "quote": "**Hey, I'm Niv!** I've been on the road almost full-time since 2021, running my business from wherever the wifi lands. I write the honest guides I wish I'd had, so you can explore a bit more of this crazy, beautiful world."
+  },
+  "board": [
+    {
+      "city": "LISBON",
+      "country": "PORTUGAL",
+      "guide": "Things to do",
+      "status": "boarding",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/640cf28eaa58d3758b4e8baa_Alfama%20in%20Lisbon.jpg"
+    },
+    {
+      "city": "HANOI",
+      "country": "VIETNAM",
+      "guide": "City guide",
+      "status": "reading",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6470ab1929b92d48d45dc406_Train%20Street%20in%20Hanoi.jpg"
+    },
+    {
+      "city": "LIMA",
+      "country": "PERU",
+      "guide": "Food guide",
+      "status": "final",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9399f469d1a255bff19_lima-ceviche-peruvian-national-dish.webp"
+    },
+    {
+      "city": "TBILISI",
+      "country": "GEORGIA",
+      "guide": "16 things to do",
+      "status": "boarding",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/65af0cfa63e743038d7a89f9_Mother%20Of%20Georgia%20Cover.jpg"
+    },
+    {
+      "city": "ESSAOUIRA",
+      "country": "MOROCCO",
+      "guide": "Hidden gem",
+      "status": "reading",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/641e30dd915522f5337455b3_Essaouira%20Harbour.jpg"
+    },
+    {
+      "city": "ALMATY",
+      "country": "KAZAKHSTAN",
+      "guide": "City guide",
+      "status": "boarding",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6510c49f3755a26882e87b6f_Big%20Almaty%20Lake%20in%20Almaty%2C%20Kazakhstan.jpg"
+    },
+    {
+      "city": "MEDELLIN",
+      "country": "COLOMBIA",
+      "guide": "Travel guide",
+      "status": "reading",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6722b06b16a3e226c4a2e33b_65f774c138c4b8a09b6b50ef_Medellin%2520Cover.jpeg"
+    },
+    {
+      "city": "PORTO",
+      "country": "PORTUGAL",
+      "guide": "Travel guide",
+      "status": "boarding",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64ea7b8c3feded5cf7bf18f7_Luis%20Ponte%20I%20Bridge%2C%20Porto%20Ribiera%2C%20Portugal.jpg"
+    },
+    {
+      "city": "TOKYO",
+      "country": "JAPAN",
+      "guide": "Hotel review",
+      "status": "final",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6b1c5623e273404e2562864a_6b1c53ea86219b78ffc4db0e_Shiba%2520Park%2520Hotel%2520Atrium.jpeg"
+    },
+    {
+      "city": "DUBLIN",
+      "country": "IRELAND",
+      "guide": "Museum review",
+      "status": "final",
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a4d4a6421284aa34aed22bd_epic-museum-dublin-francis-bacon-irish-artists-gallery.jpeg"
+    }
+  ],
+  "highlight": {
+    "country": "Vietnam",
+    "hero": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449583a2c49fbc1229b_Instagram%204.jpg",
+    "heroAlt": "Niv in a coconut boat, Hoi An",
+    "postmark": "HOI AN<br>VIETNAM<br>★",
+    "greeting": "Greetings from Vietnam!",
+    "text": "Vietnam is a stunning nation with scenic nature, amazing food, a rich culture, and hospitable people. I spent about a month exploring the country and loved every moment of it.",
+    "guides": [
+      {
+        "city": "Hoi An",
+        "title": "The Hoi An Travel Guide For Solo Travellers, Backpackers, And Digital Nomads",
+        "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64bad17495f68d205551a3ed_Hoi%20An%20for%20Solo%20Travellers%20and%20Digital%20Nomads.jpg",
+        "url": "#"
+      },
+      {
+        "city": "Hanoi",
+        "title": "The Ultimate Hanoi Solo Travel Guide: Day Trips, Things To Do, Where To Stay",
+        "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6470ab1929b92d48d45dc406_Train%20Street%20in%20Hanoi.jpg",
+        "url": "#"
+      },
+      {
+        "city": "Ho Chi Minh City",
+        "title": "The Ultimate Ho Chi Minh City Travel Guide: 13 Must-See Attractions & Things To Do",
+        "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64510ebe248d634463a05acc_City%20Hall%20in%20Ho%20Chi%20Minh%20City.jpeg",
+        "url": "#"
+      }
+    ],
+    "cta": "Explore Vietnam",
+    "url": "#"
+  },
+  "cities": [
+    {
+      "title": "Popular solo travel cities",
+      "note": "Flying somewhere solo? These cities are some of the best solo travel spots.",
+      "list": [
+        {
+          "city": "Lisbon",
+          "country": "Portugal",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/640cf28eaa58d3758b4e8baa_Alfama%20in%20Lisbon.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Dublin",
+          "country": "Ireland",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64296f5df9d51a9ee596119f_Temple%20Bar%20in%20Dublin%20Ireland.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Hanoi",
+          "country": "Vietnam",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6470ab1929b92d48d45dc406_Train%20Street%20in%20Hanoi.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Porto",
+          "country": "Portugal",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64ea7b8c3feded5cf7bf18f7_Luis%20Ponte%20I%20Bridge%2C%20Porto%20Ribiera%2C%20Portugal.jpg",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "title": "My digital nomad picks",
+      "note": "In search of an inspiring, culturally-rich city to work remotely from?",
+      "list": [
+        {
+          "city": "Malaga",
+          "country": "Spain",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64640420ec7378b8a1a909d8_City.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Medellín",
+          "country": "Colombia",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6722b06b16a3e226c4a2e33b_65f774c138c4b8a09b6b50ef_Medellin%2520Cover.jpeg",
+          "url": "#"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/65af0cfa63e743038d7a89f9_Mother%20Of%20Georgia%20Cover.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Lisbon",
+          "country": "Portugal",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/640cf28eaa58d3758b4e8baa_Alfama%20in%20Lisbon.jpg",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "title": "Hidden gems to discover",
+      "note": "Places you may not have had on your radar that were a treat to visit.",
+      "list": [
+        {
+          "city": "Essaouira",
+          "country": "Morocco",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/641e30dd915522f5337455b3_Essaouira%20Harbour.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Saranda",
+          "country": "Albania",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/64dfed9043a19b1d32f48d5c_Ksamil%2C%20Albania%20cover.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Belfast",
+          "country": "United Kingdom",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6535f455d7d446708a76fcfb_Titanic%20Building%20in%20Belfast%2C%20Northern%20Ireland%202.jpg",
+          "url": "#"
+        },
+        {
+          "city": "Almaty",
+          "country": "Kazakhstan",
+          "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6510c49f3755a26882e87b6f_Big%20Almaty%20Lake%20in%20Almaty%2C%20Kazakhstan.jpg",
+          "url": "#"
+        }
+      ]
+    }
+  ],
+  "hack": {
+    "title": "Get a discount on your next Airbnb booking with this message template",
+    "text": "Are you looking to save money on your next Airbnb booking? Here's a travel hack that will help you save hundreds of dollars over time.",
+    "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/645ab783463c77d4ca9c421d_Airbnb%20Travel%20Hack%20Cover.jpg",
+    "imgAlt": "Airbnb travel hack",
+    "cta": "Get the template",
+    "url": "#"
+  },
+  "gram": [
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449bb773ef5b344a4de_Instagram%201.jpg",
+      "caption": "Shkoder, Albania"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a4493adb6897d5225c9e_Instagram%206.jpg",
+      "caption": "Sunset boat, Budva"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449799d61621affb348_Instagram%203.jpg",
+      "caption": "Atop Hang Mua, Ninh Binh"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a44af6dc920c60f4e6ab_Instagram%207.jpg",
+      "caption": "Eating through Mexico"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449f6dc920c60f4e617_Instagram%202.jpg",
+      "caption": "Beach day, Tulum"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449b0c2b74bb56a4e75_Instagram%205.jpg",
+      "caption": "Chronicle of Georgia, Tbilisi"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a449583a2c49fbc1229b_Instagram%204.jpg",
+      "caption": "Coconut boat, Hoi An"
+    },
+    {
+      "img": "https://cdn.prod.website-files.com/63fb5cfe76d6a37de069cb9f/6632a44a799d61621affb3d5_Instagram%208.jpg",
+      "caption": "Lantern night, Hoi An"
+    }
+  ]
+}

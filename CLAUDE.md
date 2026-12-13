@@ -1,0 +1,89 @@
+# Niv Travels CMS: rules for every change
+
+Plain Node.js, no dependencies, no build step (`node server.js`). Every page is rendered on the server as a
+complete HTML string. See README.md for how the pieces fit together.
+
+## SEO rules (do not break these)
+
+Run `npm run check:seo` after any change to templates (`lib/render.js`, `lib/home.js`), the schema, `lib/seo.js`
+or `server.js`. It must finish with **0 errors**. Warnings are content to tidy in the editor.
+
+### 1. Server-rendered content only
+- Every word, link and image that matters for search is in the HTML the server sends: post text, headings,
+  cards, homepage sections, tools, JSON-LD and all meta tags.
+- Browser scripts (`public/*.js`) only animate or enhance markup that is already there. Never build content with
+  `innerHTML`, never fetch content client-side, and never leave an empty container for a script to fill.
+- New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
+
+### 2. One canonical domain and Webflow's exact URLs
+- The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
+  env var for staging). Every canonical, `og:url`, sitemap `<loc>` and JSON-LD URL is built with `seo.absUrl()`
+  from it, never from the request host.
+- No trailing slashes. `server.js` 301s `/path/` to `/path`, and `niv.travel` or plain http to
+  `https://www.niv.travel` in one hop. Keep both in `canonicalRedirect()`.
+- URLs match Webflow exactly. Paths live in `seo.PATHS`: `/` (home), `/latest-posts` (all posts),
+  `/posts/<slug>` (each post). `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
+  from the old one.
+- A post's slug is its Webflow slug. Renaming a slug in the editor stores the old path in `legacy.oldUrls`, which
+  301s to the new one. Never delete those entries.
+
+### 3. Every `<head>` comes from `seo.headTags()`
+- Templates describe the page (`title`, `description`, `canonical`, `image`, `type`, `noindex`, `ld`...) and call
+  `head(page, settings)` in `lib/render.js`. Never hand-write `<title>`, meta, Open Graph, Twitter or JSON-LD tags.
+- Post fields and their fallbacks (these mirror Webflow's post template):
+
+  | Output | Field | Fallback |
+  | --- | --- | --- |
+  | `<title>` | `title` (the SEO title, required as in Webflow) | `header`, then `name`. `" \| Niv Travels"` is appended unless the title already names the site |
+  | meta description | `seo.description` | `intro` |
+  | canonical | `seo.canonical` (optional override) | `https://www.niv.travel/posts/<slug>` |
+  | `og:title` / `og:description` | `seo.ogTitle` / `seo.ogDescription` | the full title / the meta description |
+  | `og:image`, `twitter:image` | `seo.ogImage` (1200 × 630 best) | `hero.src`, then `settings.seo.defaultImage` |
+  | `twitter:card` | always `summary_large_image` | |
+  | robots | `seo.noindex` | `index, follow` |
+
+- Home and `/latest-posts` take their title, description and share image from `settings.json` → `seo`
+  (copied from Webflow's page settings).
+- New SEO fields go in the `seo` object in `lib/schema.js`, stay optional, and get a fallback in `lib/seo.js`.
+  The editor shows them automatically in the SEO panel.
+
+### 4. noindex, sitemap.xml, robots.txt
+- `seo.noindex` mirrors Webflow's "Sitemap indexing" toggle: it outputs `<meta name="robots" content="noindex, follow">`
+  **and** drops the post from `/sitemap.xml`. Both come from `seo.isIndexable()`. Never check noindex anywhere else.
+- Drafts, `?preview` pages and `/api/preview` are always `noindex` (meta tag plus an `X-Robots-Tag` header).
+  `/admin` and `/api` send `X-Robots-Tag: noindex`.
+- `/sitemap.xml` is built on every request from published, indexable posts (`lastmod` = `updatedAt`), plus `/`
+  and `/latest-posts`. A post whose canonical points elsewhere is left out. Never list drafts, `/admin` or `/api`.
+  When a new public page type is added, add it to `seo.sitemapXml()`.
+- `/robots.txt` allows everything except `/admin`, `/api` and `?preview` URLs, and points to the sitemap.
+
+### 5. Structured data (JSON-LD)
+- Home: `WebSite` + `Person` (Niv Travels is a personal blog, so the publisher is the Person `#person`).
+- Every post: `BlogPosting` (headline, description, image, datePublished, dateModified, author, publisher,
+  canonical URL) + `BreadcrumbList` (Home › All posts › post). `/latest-posts`: `BreadcrumbList`.
+- Build JSON-LD only with the helpers in `lib/seo.js`, from the same values as the meta tags, so they never disagree.
+
+### 6. Headings and media
+- Exactly one `<h1>` per page, and it is the first heading. Posts: the Header field. Home: the hero line
+  ("Inspiring you to travel a bit more than last year."). `/latest-posts`: "Fresh off the road".
+- Going down the page a heading never skips a level (h2 → h4). Body headings are h2 to h6 (an H1 pasted into the
+  body becomes an H2). Blocks with their own titles (numbered items, price tiers, bookable links) take the level
+  below the heading above them; keep using `headingAbove()` / `numberItems()` for that.
+- Labels that are not section titles (footer column names, kicker lines, card meta) are not headings: use
+  `<p class="label">` or `<span class="kick">`.
+- Card titles take the level their list needs (`card(p, ctx, i, 'h2')` under an h1, `h3` under an h2).
+- Every `<img>` has an `alt` attribute: the editor's alt text, or `alt=""` for decorative images. Alt text stays
+  optional in the editor (a Webflow rule). The first big image on a page (post hero, home hero) gets
+  `fetchpriority="high"` and is never lazy. Every other image gets `loading="lazy"`.
+
+## Content rules carried over from Webflow
+- A field is required in the CMS only if it is required in Webflow. Everything else is optional, and the page leaves
+  it out when it is empty.
+- `name` is internal. `title` is the SEO title. `header` is the H1. The slug auto-fills from the name and can be
+  overridden.
+
+## Not built yet (Webflow pages the CMS does not serve)
+`/about`, `/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`, `/plan-your-trip`,
+`/newsletter`, `/linkinbio`, `/recommended-blogs`, `/search`, and the other 54 Webflow posts that are not migrated yet.
+Before switching the domain to this CMS, each of these needs a page here or a 301 to the closest page. Otherwise
+it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.

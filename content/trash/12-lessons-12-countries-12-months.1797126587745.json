@@ -1,0 +1,20 @@
+{
+  "name": "12 lessons, 12 countries, 12 months",
+  "slug": "12-lessons-12-countries-12-months",
+  "status": "draft",
+  "title": "12 Lessons, 12 Countries, 12 Months: My Third Trip Around The World",
+  "intro": "What a year on the road actually taught me.",
+  "header": "12 lessons, 12 countries, 12 months",
+  "hero": {
+    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/68d8f22f92c75a0a4ae7ca1d_Monsters.jpg",
+    "alt": "12 lessons, 12 countries, 12 months"
+  },
+  "author": "niv",
+  "category": "essay",
+  "city": "Around the world",
+  "countries": [
+    "worldwide"
+  ],
+  "body": [],
+  "disclosure": "**Affiliate disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and to spend it on some delicious chilcanos. Cheers!"
+}

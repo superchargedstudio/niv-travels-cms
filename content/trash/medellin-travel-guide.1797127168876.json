@@ -1,0 +1,22 @@
+{
+  "name": "The Medellín travel guide",
+  "slug": "medellin-travel-guide",
+  "status": "draft",
+  "title": "The Medellín Travel Guide",
+  "intro": "Where to stay, eat and work in the city of eternal spring.",
+  "header": "The Medellín travel guide",
+  "hero": {
+    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6722b06b16a3e226c4a2e33b_65f774c138c4b8a09b6b50ef_Medellin%2520Cover.jpeg",
+    "alt": "The Medellín travel guide"
+  },
+  "author": "niv",
+  "category": "travel-guide",
+  "city": "Medellín",
+  "countries": [
+    "colombia"
+  ],
+  "body": [],
+  "disclosure": "**Affiliate disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and to spend it on some delicious chilcanos. Cheers!",
+  "createdAt": "2026-12-12T21:56:57.793Z",
+  "updatedAt": "2026-12-12T21:57:37.009Z"
+}

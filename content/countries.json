@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Peru",
+    "id": "peru"
+  },
+  {
+    "name": "Japan",
+    "id": "japan"
+  },
+  {
+    "name": "Colombia",
+    "id": "colombia"
+  },
+  {
+    "name": "Vietnam",
+    "id": "vietnam"
+  },
+  {
+    "name": "Portugal",
+    "id": "portugal"
+  },
+  {
+    "name": "Albania",
+    "id": "albania"
+  },
+  {
+    "name": "Ireland",
+    "id": "ireland"
+  },
+  {
+    "name": "Worldwide",
+    "id": "worldwide"
+  },
+  {
+    "id": "georgia",
+    "name": "Georgia"
+  },
+  {
+    "id": "zz-test-country",
+    "name": "Zz Test Country"
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia"
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom"
+  },
+  {
+    "id": "indonesia",
+    "name": "Indonesia"
+  },
+  {
+    "id": "spain",
+    "name": "Spain"
+  },
+  {
+    "id": "greece",
+    "name": "Greece"
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand"
+  },
+  {
+    "id": "uzbekistan",
+    "name": "Uzbekistan"
+  }
+]

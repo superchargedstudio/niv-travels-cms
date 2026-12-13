@@ -1,0 +1,436 @@
+{
+  "name": "Lima food guide",
+  "slug": "lima-food-guide",
+  "status": "published",
+  "publishedAt": "2025-06-18",
+  "title": "The Best Lima Food Guide: Local Dishes, Cuisines & Restaurants",
+  "intro": "Chifa, Nikkei and Incan cuisines, from street eats to high-end restaurants like Maido and Central. A foodie's guide to Lima, Peru.",
+  "header": "Lima food guide",
+  "hero": {
+    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c94888db3381edce6f70_lima-arroz-tapado.webp",
+    "alt": "Arroz tapado at Isolina, Barranco",
+    "caption": "Arroz tapado at Isolina, Barranco"
+  },
+  "author": "niv",
+  "category": "food-guide",
+  "city": "Lima",
+  "countries": [
+    "peru"
+  ],
+  "related": [
+    "shiba-park-hotel-tokyo-review",
+    "12-lessons-12-countries-12-months",
+    "medellin-travel-guide"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Welcome to Lima, a city for food lovers",
+      "tocLabel": "Welcome to Lima"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lima is the kind of city where the first bite tells you everything. A citrusy ceviche at a five-seat counter in Surquillo, a smoky anticucho pulled from a coal cart in Barranco, a 20-course tasting menu that reads like a love letter to the Andes. It's messy, layered, unapologetic, and utterly unforgettable."
+    },
+    {
+      "type": "paragraph",
+      "text": "I came to Lima expecting to eat well. I did not expect to fall in love. This city is the undisputed gastronomic capital of Latin America, home to two of the World's 50 Best Restaurants (Maido and Central), and a food scene that layers indigenous Andean roots with Spanish, African, Chinese, and Japanese influences in ways nowhere else on the planet does."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95996d_676c9040b094bc3085869030_IMG_0196-(Compressify.io).jpeg",
+      "alt": "Eating in Lima",
+      "caption": "First night in Lima, already full"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you're travelling solo on a modest budget, settling in for a month, or flying in specifically for a bucket-list tasting menu, this Lima food guide covers what to eat, where to eat it, and the drinks and food tours you absolutely cannot skip."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "A quick note on portion sizes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peruvians eat generously. Portions in Lima are consistently larger than what I'd expected, especially at mid-budget and criollo spots. One main dish is often enough for two people, particularly at places like Isolina or Panchita."
+    },
+    {
+      "type": "tip",
+      "label": "Pro tip",
+      "text": "Order fewer plates than you think, or come very hungry. You'll thank me."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "What's so special about Peruvian cuisine?",
+      "tocLabel": "What's special about Peruvian food"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peruvian food is the culinary equivalent of a story told across five continents. The base is Andean: the potatoes, corn, quinoa, and countless native tubers Peru's indigenous people have cultivated for thousands of years. On top of that sit centuries of migration. Spanish colonisers brought beef, rice, and citrus. Enslaved Africans introduced offal cookery that became anticuchos. Chinese labourers arrived in the 1800s and created chifa. Japanese immigrants in the early 1900s gave birth to nikkei."
+    },
+    {
+      "type": "paragraph",
+      "text": "What makes Lima special is that all of this collides in one city. You can eat a $3 lunch of arroz con pollo at a menú del día spot in the morning and a $300 tasting menu at Central by night, and both will feel authentically, unmistakably Peruvian."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is Nikkei cuisine?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nikkei is the beautiful Japanese-Peruvian hybrid born when Japanese immigrants arrived in Peru and started applying their techniques to Peru's abundant seafood. Think sashimi-cut fish dressed in ají amarillo, tiraditos that read like Peruvian sashimi, and delicate cures that shortened ceviche's traditional overnight marinade to seconds. **Maido**, ranked number five in the World's 50 Best Restaurants, is the temple of this cuisine."
+    },
+    {
+      "type": "imagePair",
+      "left": {
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/676c98da8d6d7f73da95997e_676c939358379c65138a5f09_Tomo.jpeg",
+        "alt": "Nikkei cuisine at Tomo",
+        "caption": "Nikkei at Tomo"
+      },
+      "right": {
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca5287192427cc8de083_lima-arroz-chaufa-chifa.webp",
+        "alt": "Chifa cuisine",
+        "caption": "Chifa, arroz chaufa"
+      }
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is Chifa cuisine?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chifa is Chinese-Peruvian. When Chinese labourers came to Peru to work on sugar and cotton plantations in the mid-1800s, they brought stir-fry techniques, soy sauce, and ginger, and married them to local beef, potatoes, and rice. The result is dishes like lomo saltado and arroz chaufa. You'll spot the red neon signs on almost every block."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is Criollo cuisine?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Criollo is the coastal Spanish-Peruvian mash-up that formed during the colonial era. It's the soul food of Lima: hearty, home-cooked, deeply flavoured with garlic, cumin, and ají amarillo. If you want to eat like a limeña grandmother cooks, criollo is where you go."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Food tours in Lima"
+    },
+    {
+      "type": "paragraph",
+      "text": "Honestly, if you're only in Lima for a few days, a food tour is the single best decision you can make. A good guide gets you into markets you wouldn't find on your own, translates the menu at street stalls, and pre-books tastings so you're not queuing for an hour."
+    },
+    {
+      "type": "tours",
+      "items": [
+        {
+          "for": "First-timers",
+          "title": "The Ultimate Peruvian Food Tour",
+          "text": "Fourteen tastings, a hands-on ceviche and pisco sour workshop, and a walk through Barranco's street art.",
+          "url": "#"
+        },
+        {
+          "for": "Market lovers",
+          "title": "Local Markets & Barranco",
+          "text": "Into Surquillo Market, where actual limeños shop. Fruits you've never heard of, vendors who've been there for decades.",
+          "url": "#"
+        },
+        {
+          "for": "History buffs",
+          "title": "Historic Center Street Food",
+          "text": "Starts in UNESCO-listed Plaza San Martín: pan con chicharrón, anticuchos, picarones and emoliente.",
+          "url": "#"
+        },
+        {
+          "for": "A night out",
+          "title": "Miraflores & Barranco by Night",
+          "text": "Pisco sours by the Pacific, dinner overlooking the pre-Inca ruins at Huaca Pucllana.",
+          "url": "#"
+        },
+        {
+          "for": "Serious foodies",
+          "title": "Secret Peruvian Foods",
+          "text": "Skips the tourist trail entirely. Six tastings, native-fruit gelato, and a chef's off-menu dish.",
+          "url": "#",
+          "pick": true
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Short on time?",
+      "text": "Book the Ultimate Peruvian Food Tour on day one, then let it inform where you eat for the rest of the trip."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Authentic Peruvian dishes to try",
+      "tocLabel": "Dishes to try"
+    },
+    {
+      "type": "paragraph",
+      "text": "Save this list, screenshot it, put it in your notes app. These are the dishes I ordered obsessively, and the ones you shouldn't leave without trying."
+    },
+    {
+      "type": "dish",
+      "name": "Ceviche",
+      "text": "The national dish, and the reason many people fly to Lima in the first place. Fresh raw white fish cured in lime juice for a matter of minutes."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c9399f469d1a255bff19_lima-ceviche-peruvian-national-dish.webp",
+      "alt": "Ceviche",
+      "caption": "Ceviche, Peru's national dish"
+    },
+    {
+      "type": "dish",
+      "name": "Arroz tapado",
+      "text": "Comfort food at its most theatrical. A dome of white rice conceals seasoned ground beef, olives, raisins and hard-boiled egg."
+    },
+    {
+      "type": "dish",
+      "name": "Sanguches",
+      "text": "Peruvian sandwiches are a genre unto themselves. Start with pan con chicharrón: fried pork, sweet potato and salsa criolla."
+    },
+    {
+      "type": "dish",
+      "name": "Picarones",
+      "text": "Sweet potato and pumpkin doughnuts drenched in chancaca syrup. Sold from street carts everywhere. Eat them warm."
+    },
+    {
+      "type": "dish",
+      "name": "Anticucho",
+      "text": "Skewered, grilled beef heart marinated in ají panca and vinegar. If beef heart sounds intense, trust the process."
+    },
+    {
+      "type": "imagePair",
+      "left": {
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca3790621c7a06e80476_lima-anticucho-beef-heart-skewers.webp",
+        "alt": "Anticucho",
+        "caption": "Anticucho, trust the process"
+      },
+      "right": {
+        "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56ca25f0bd2b109f9761d4_lima-lomo-saltado-stir-fry.webp",
+        "alt": "Lomo saltado",
+        "caption": "Lomo saltado"
+      }
+    },
+    {
+      "type": "dish",
+      "name": "Lomo saltado",
+      "text": "The chifa classic. Beef stir-fried with red onion, tomato, soy and vinegar, served over rice with fries mixed right in. It shouldn't work. It does."
+    },
+    {
+      "type": "dish",
+      "name": "Ají",
+      "text": "Not so much a dish as a religion. Ají amarillo, ají limo, ají panca, rocoto: Peru has a chili for every mood."
+    },
+    {
+      "type": "dish",
+      "name": "Cuy",
+      "text": "Guinea pig. Yes, really. More of a Cusco tradition, but a handful of Lima restaurants serve it roasted whole."
+    },
+    {
+      "type": "dish",
+      "name": "Causa",
+      "text": "Cold layered mashed potato, dyed yellow with ají amarillo, sandwiched with tuna, chicken, avocado or seafood."
+    },
+    {
+      "type": "dish",
+      "name": "Arroz con leche",
+      "text": "Cinnamon-spiced rice pudding, usually served beside purple-corn mazamorra morada as the classic combinado."
+    },
+    {
+      "type": "dish",
+      "name": "Alpaca",
+      "text": "The Andean answer to beef. Lean and mineral as a steak, surprisingly juicy as a burger, glorious in huancaína pasta."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Local drinks to try in Lima",
+      "tocLabel": "Local drinks"
+    },
+    {
+      "type": "paragraph",
+      "text": "You can't food-tour Lima without drink-touring it too. Here's what to order."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Pisco sour"
+    },
+    {
+      "type": "paragraph",
+      "text": "The national cocktail. Pisco, lime, sugar, egg white and a dash of angostura bitters. Frothy, tart, deceptively strong."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Chilcano"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pisco with a ginger-ale-style soda, lime and bitters. Lighter than a pisco sour and easier to drink through a long lunch."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Chicha morada"
+    },
+    {
+      "type": "paragraph",
+      "text": "A purple, non-alcoholic drink of boiled purple corn, pineapple, cinnamon and cloves. Every criollo restaurant serves it by the jug."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Inca Kola"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peru's national soda, and yes, it outsells Coca-Cola here. Bright yellow, bubblegum-flavoured, weirdly good with chifa."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Best restaurants to visit in Lima",
+      "tocLabel": "Best restaurants"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lima's food scene layers cleanly into three price tiers. Book the high-end ones early. Like, months early."
+    },
+    {
+      "type": "tier",
+      "name": "High end",
+      "price": "$$$",
+      "spots": [
+        {
+          "name": "Central",
+          "area": "Barranco",
+          "text": "Virgilio Martínez's tasting-menu odyssey through Peru's ecosystems, from ocean floor to Andes summit."
+        },
+        {
+          "name": "Maido",
+          "area": "Miraflores",
+          "text": "Mitsuharu Tsumura's nikkei masterclass. The 50-hour short rib is unforgettable."
+        },
+        {
+          "name": "Mérito",
+          "area": "Barranco",
+          "text": "A Venezuelan-Peruvian tasting menu in a tiny space. More accessible, no less inventive."
+        },
+        {
+          "name": "Tomo",
+          "area": "San Isidro",
+          "text": "Nikkei at a gentler price point. The tuna tartare with ají amarillo is a highlight."
+        }
+      ]
+    },
+    {
+      "type": "tier",
+      "name": "Mid budget",
+      "price": "$$",
+      "spots": [
+        {
+          "name": "Isolina",
+          "area": "Barranco",
+          "text": "Old-school criollo in a beautiful townhouse. The tacu tacu con lomo is enormous and life-changing."
+        },
+        {
+          "name": "Panchita",
+          "area": "Miraflores",
+          "text": "Gastón Acurio's tribute to Peruvian street food, plated properly."
+        },
+        {
+          "name": "Canta Rana",
+          "area": "Barranco",
+          "text": "The ceviche institution. Walls covered in football jerseys, ceviche that beats fancier places."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/6a56c99383757f87840dea5f_lima-la-lucha-pan-con-chicharron.webp",
+      "alt": "La Lucha Sanguchería",
+      "caption": "Pan con chicharrón at La Lucha"
+    },
+    {
+      "type": "tier",
+      "name": "Street eats",
+      "price": "$",
+      "spots": [
+        {
+          "name": "La Lucha",
+          "area": "Miraflores",
+          "text": "The definitive pan con chicharrón. There's usually a queue. It's worth it."
+        },
+        {
+          "name": "La Monstrosa",
+          "area": "Miraflores",
+          "text": "Massive sandwiches that require both hands and no shame."
+        },
+        {
+          "name": "El Tío Mario",
+          "area": "Barranco",
+          "text": "Fried fresh, drenched in chancaca, eaten standing up with sticky fingers. Cash only."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently asked questions",
+      "tocLabel": "FAQ"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is street food in Lima safe to eat?",
+          "a": "Mostly, yes. Stick to stalls with high turnover, food cooked to order in front of you, and long queues of locals."
+        },
+        {
+          "q": "Is Lima vegetarian-friendly?",
+          "a": "More than you'd think. Peruvian cuisine has a strong vegetarian base thanks to its potato and quinoa heritage."
+        },
+        {
+          "q": "How much does food cost in Lima?",
+          "a": "A menú del día lunch at a local spot: 15 to 25 soles ($4 to $7). A mid-range dinner: 60 to 120 soles ($16 to $32)."
+        },
+        {
+          "q": "Do I need a reservation at Central or Maido?",
+          "a": "Yes, and book far in advance. Central releases reservations three months out and they vanish within hours."
+        },
+        {
+          "q": "What's the best neighbourhood to stay in for food?",
+          "a": "Miraflores for convenience and safety. Barranco for atmosphere, street art, and the best of the bar scene."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And that's a wrap!",
+      "tocLabel": "That's a wrap"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lima was one of the most delicious cities I've ever travelled to, full stop. It's the rare place where the food isn't just fuel between sights. It *is* the sight."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you take one thing from this guide: don't just book Central and call it a day. Lima's soul lives in its markets, its street carts, its criollo kitchens."
+    }
+  ],
+  "deck": "Chifa, Nikkei and Incan cooking, from *street carts* in Barranco to the tasting menus at Maido and Central. This is a foodie's guide to Lima.",
+  "disclosure": "**Affiliate disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and to spend it on some delicious chilcanos. Cheers!",
+  "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
+  "createdAt": "2026-12-12T21:28:45.560Z",
+  "updatedAt": "2026-12-12T22:37:38.254Z"
+}

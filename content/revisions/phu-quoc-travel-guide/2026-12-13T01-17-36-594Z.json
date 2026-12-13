@@ -1,0 +1,831 @@
+{
+  "name": "Phu Quoc Travel Guide",
+  "slug": "phu-quoc-travel-guide",
+  "status": "published",
+  "createdAt": "2026-05-04T00:42:16.397Z",
+  "publishedAt": "2026-07-07T18:53:30.227Z",
+  "updatedAt": "2026-12-13T01:17:36.594Z",
+  "title": "Your 2026 Phu Quoc Travel Guide, Things To Do & Full Itinerary!",
+  "intro": "Your Phu Quoc travel guide packed with 3, 5, and 7 day itineraries. Discover the best things to do and the honest tips you'll wish you'd known sooner.",
+  "header": "Phenomenal Phu Quoc Travel Guide: The Best Things To Do, Where To Stay & Itineraries",
+  "hero": {
+    "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f80c93056b58563b3eeb_Phu%20Quoc%20Cover.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "city": "Phu Quoc",
+  "countries": [
+    "vietnam"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Welcome To Phu Quoc, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is Vietnam's lazy island paradise, a teardrop-shaped gem in the Gulf of Thailand packed with sandy beaches and insane sunsets. It's a place where the pace slows right down, the air smells like salt and grilled seafood, and the vibe is perpetually \"chill\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "It's also surprisingly affordable, which makes it work for backpackers, couples, families, and anyone after high-end experiences at lower-than-Thailand prices. Whether you're staying in a bamboo hut or a five-star resort, the island offers an approachable luxury that's hard to find elsewhere."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f4cf443663fbd306da07_12-IMG_3564.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The culture is one that most travellers fall for, especially if you appreciate the balance between rapid development and ancient traditions. You'll see high-tech cable cars soaring over traditional wooden fishing boats, a striking contrast that defines the island today."
+    },
+    {
+      "type": "paragraph",
+      "text": "I spent about two weeks in Phu Quoc, travelling solo and working remotely as a digital nomad, which gave me time to take the island in at a slower pace than most. Three days is enough to hit the main attractions before moving on to other parts of Vietnam, but a full week is better if you really want to master the art of doing nothing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Use the table of contents below to jump to what you need, or keep scrolling for the full guide."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Quick Facts: Phu Quoc At A Glance"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Best time to visit: November to March (dry season)"
+        },
+        {
+          "text": "Currency: Vietnamese Dong (VND)"
+        },
+        {
+          "text": "Time zone: GMT +7"
+        },
+        {
+          "text": "Days needed: 3 minimum, 5 to 7 ideal"
+        },
+        {
+          "text": "Vibe: Laid-back island, mix of rustic and resort"
+        },
+        {
+          "text": "Daily budget: $25 backpacker / $80 mid-range / $150+ luxury"
+        },
+        {
+          "text": "Travellers welcome: Solo, couples, families, digital nomads"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Best Time To Visit Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc has two seasons and they're really different."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dry season (November to March) is the obvious winner. Sunny days, calm seas, perfect snorkelling visibility, temperatures hovering in the high 20s. This is also peak season, so flights and hotels cost more, especially around Tet (Vietnamese Lunar New Year, late January or early February). Book early."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rainy season (May to October) brings short, dramatic afternoon downpours and rougher seas. Boat tours often get cancelled in July and August. The flip side: hotels drop their rates by 30-50%, the island feels emptier, and the rain doesn't usually last long. If you're flexible and don't need to snorkel daily, the shoulder months (April and October) are sneakily great value."
+    },
+    {
+      "type": "paragraph",
+      "text": "My pick: late November or early March. Weather still holds, crowds thin out, and prices haven't peaked."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Is Phu Quoc Expensive?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc can be whatever you want it to be. Vietnamese life isn't expensive in general, and the island reflects that. It's one of the most affordable spots in the world for great-quality island life."
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Backpacker: $25 - $35 USD/day (hostels, street food, scooter rental)"
+        },
+        {
+          "text": "Mid-Range: $50 - $90 USD/day (boutique hotels, seafood dinners, private tours)"
+        },
+        {
+          "text": "Luxury: $150+ USD/day (5-star resorts, private villas, fine dining)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A bowl of bun quay is about $1. A scooter day is $7-10. A full island-hopping tour with lunch is $20-30. Even hitting most of this guide's bucket list, you're looking at modest spend."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vietnamese ATM fees can sting, especially when you're pulling out dong daily for street food, scooters, and tours. I use a [Wise multi-currency card](https://wise.prf.hn/l/aQw3W3A) to dodge most of them. You hold dong (and any other currency you need) at the mid-market rate, with low or zero ATM fees. This is one of my biggest travel money hacks."
+    },
+    {
+      "type": "paragraph",
+      "text": "💳 [Get Your Wise Card →](https://wise.prf.hn/l/aQw3W3A)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Things To Do In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is brimming with experiences worth your time, whether you're chasing beach days, cultural moments, or that one perfect sunset photo. Here are 21 things I'd recommend, plus a couple I'd skip."
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Ride the world's longest cable car. The Hon Thom Cable Car is non-negotiable. Aerial views over turquoise water and coral reefs, worth every dong. If you want it bundled with a 3-island boat tour and lunch, [this is the day to book](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-cable-car-ride-and-3-islands-boat-tour-with-lunch-t287970/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc)."
+        },
+        {
+          "text": "Island hop the An Thoi Archipelago. Snorkel at Hon Mong Tay (Fingernail Island), Hon Gam Ghi, and May Rut. [The 4-island speedboat tour](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-4-island-2-reefs-snorkeling-tour-by-speedboat-t631166/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc) is the classic. For something quieter, [this small-group snorkel with beach BBQ](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-small-group-snorkeling-tour-with-beach-bbq-t1275621/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc) caps at 12 people, or you can [pair the islands with the cable car](https://www.getyourguide.com/phu-quoc-island-l185172/phu-quoc-snorkeling-island-hopping-cable-car-with-lunch-t881965/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc) in one day if you're tight on time."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f4e7edd8a91c2102a470_7-IMG_3712.jpg"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Sunset at Ong Lang Beach. Quieter than Long Beach, the sunsets here are obscene."
+        },
+        {
+          "text": "Sao Beach. The most famous white-sand beach on the island, ridiculously photogenic in the morning before tour buses arrive."
+        },
+        {
+          "text": "Star Beach (Bai Sao). Worth flagging: a lot of travellers find Star Beach overrated, especially in peak season when the sand gets crowded and boat traffic kicks in. If you've already done Sao Beach or Khem Beach, you can skip this one without missing much. If you do go, get there before 9am, or pair it with [a floating restaurant lunch trip](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-floating-restaurant-starfish-beach-experience-t1125920/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc) so the day feels less rushed."
+        },
+        {
+          "text": "Phu Quoc Fish Sauce Factory tour. Phu Quoc fish sauce (nuoc mam) is the most prized in Vietnam, aged in massive wooden vats taller than you. Touring a factory is an only-here experience, weirdly fascinating, and you'll smell it before you see it. Buy a small bottle on the way out."
+        },
+        {
+          "text": "Duong Dong Night Market. The sensory heart of the island. Street food, local crafts, the best people-watching."
+        },
+        {
+          "text": "Sunset Town walk. Slightly gimmicky Italian-inspired village, feels like a fever dream of Venice in the tropics, but genuinely fun for the architecture and photos."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f51a8abe9d45710e394c_6-IMG_3760.jpg"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "\"Symphony of the Sea\" Light & Sound Show. A multimedia spectacle in Sunset Town with fire, water, and lasers. [Book a seat ahead](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-symphony-of-the-sea-kiss-of-the-sea-show-t1124545/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc), it sells out on weekends."
+        },
+        {
+          "text": "Pepper farm visit. Phu Quoc's pepper is famous and the farms are open for free walks. Take a bag home."
+        },
+        {
+          "text": "Suoi Tranh Waterfall. A peaceful nature escape, especially after the rains. Skip in dry months when it dribbles."
+        },
+        {
+          "text": "Phu Quoc National Park trek. Half the island is protected forest. Pick a short trail, bring water."
+        },
+        {
+          "text": "Ham Ninh Fishing Village. Stilt houses, fresh crabs, rustic piers. Old-school Vietnam."
+        },
+        {
+          "text": "Phu Quoc Prison (Coconut Tree Prison). Sobering but important, an honest look at the island's history as a POW camp during the Vietnam War."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f550d7cfb9e559e998d2_18-IMG_3505.jpg"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Ho Quoc Pagoda. Clifftop Buddhist temple with one of the best ocean views on the island."
+        },
+        {
+          "text": "Dinh Cau Temple. Small but atmospheric, on a rocky outcrop right by Duong Dong harbour. Best at sunset."
+        },
+        {
+          "text": "Vinpearl Safari. Vietnam's biggest open zoo, home to 150+ species. Polarising, you'll either love it or feel weird about it."
+        },
+        {
+          "text": "VinWonders theme park. Vietnam's biggest theme park, great if you're travelling with kids or want a kitschy change of pace."
+        },
+        {
+          "text": "Kayak at Bai Vung Bau. Calm, mangrove-fringed bay in the north, great for a slow paddle."
+        },
+        {
+          "text": "Scooter the north loop. Duong Dong up through the National Park to Ganh Dau and back. A whole-day ride, take it easy."
+        },
+        {
+          "text": "Beach bar fire show at Rory's. Corny in the best way, ice-cold drinks, pace yourself."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Where To Stay In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is a big island and where you base yourself shapes the whole trip."
+    },
+    {
+      "type": "paragraph",
+      "text": "Duong Dong is my personal pick. It's the main town, walking distance to good beaches, plenty of cafes, and the night market is right there. Best for first-timers and anyone who wants nightlife and food close at hand."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunset Town (south) is the resort district with the cable car, theme parks, and family attractions. Cheesy, polished, you'll either love it or hate it."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5361d214a51f035e7a2_8-IMG_3690.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Long Beach (Bai Truong) runs for kilometres south of Duong Dong and has the biggest range of hotels and resorts. Sunset views every night."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ong Lang is quieter, leafier, and the beach is less crowded. Boutique resorts, slow-living vibe, fewer restaurants. Best if you've got a scooter."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ganh Dau and the north is the wildest, least developed part of the island. Rural, peaceful, occasional eco-resorts. Best if you want isolation."
+    },
+    {
+      "type": "paragraph",
+      "text": "There's no shortage of Airbnbs and hotels across the island. If you're going to be booking an Airbnb, don't forget to [use this message template to get a discount on your next Airbnb booking](https://www.niv.travel/posts/airbnb-discount-template)."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7ef19ac243217580da114_656782024.jpeg",
+      "alt": "an aerial view of a beach with a blue umbrella at JW Marriott Phu Quoc Emerald Bay Resort & Spa in Phú Quốc"
+    },
+    {
+      "type": "embed",
+      "html": "<div class='linkhighlight no-top-margin'>\n\n<h2>Recommended Hotels &amp; Resorts in Phu Quoc</h2>\n\n<p>Phu Quoc has a hotel for every kind of traveller. Here are my top picks across luxury, mid-range, and budget for a comfortable stay on the island.</p>\n\n<p>⭐️ <b>The Showstopper:</b> <a href='https://booking.tpk.lv/27BAHqKk' target='_blank'>JW Marriott Phu Quoc Emerald Bay Resort &amp; Spa</a> – Set on Bai Khem Beach with Bill Bensley's eccentric design. The five-star pick for a special trip.</p>\n\n<p>🌊 <b>Beachfront Luxury:</b> <a href='https://booking.tpk.lv/MvOBHXSi' target='_blank'>Premier Village Phu Quoc Resort</a> – Private villas with sea views and direct beach access on the southern tip of the island.</p>\n\n<p>👒 <b>The Boutique Pick:</b> <a href='https://booking.tpk.lv/NLvLhFE7' target='_blank'>Salinda Resort Phu Quoc</a> – My pick of the four-stars, walking distance to Duong Dong with great food and a proper pool.</p>\n\n<p>🧑‍🧑‍🧒‍🧒 <b>Family-Friendly:</b> <a href='https://booking.tpk.lv/8wrCVmC7' target='_blank'>Sol by Meliá Phu Quoc</a> – Great-value beachfront resort, well set up for families and longer stays.</p>\n\n<p>🏨 <b>Mid-Range Value:</b> <a href='https://booking.tpk.lv/bjz0ZBYN' target='_blank'>Sunset Beach Resort &amp; Spa</a> – Wallet-friendly pick on Long Beach with a proper sunset view from the deck.</p>\n\n<p>🛌 <b>The Hostel Pick:</b> <a href='https://booking.tpk.lv/WHByXyr6' target='_blank'>9Station Hostel Phu Quoc</a> – Stylish design, clean dorms, great social vibe, and walking distance to Long Beach.</p>\n\n<p>🔎 <b>More Options:</b> <a href='https://booking.tpk.lv/vXPlkvUD' target='_blank'>Explore Phu Quoc Accommodations →</a></p>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Cuisine In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Food on Phu Quoc is one of the joys of being here. The seafood is some of the freshest in Vietnam, the fish sauce is world-famous, and a bowl of bun quay (the island's signature noodle soup, made fresh at your table) costs about a dollar."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f55e975e37a5bb2d0dd4_2-IMG_3843.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Duong Dong Night Market has the broadest food selection on the island. Grilled scallops with peanut and spring onion, charcoal-grilled fish, sea snails, all under five dollars a plate."
+    },
+    {
+      "type": "paragraph",
+      "text": "In addition to Phu Quoc's local specialties, Vietnamese food across the board is fresh and delicious. I'd love to get my hands on some bo kho, banh mi, pho, bun cha, and bahn xeo!"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're a coffee fan, Vietnamese coffee will drive you crazy in the best way possible. Get your hands on their local egg coffee, salt coffee, brown coffee, white coffee, and whatever ever flavourful coffee concoctions they have going."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5688a9fdde2e600c5b8_14-IMG_3532.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Nightlife In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc isn't a wild party island, and that's part of the charm. Nightlife here is more eclectic than electric: night markets, beach bars, hidden speakeasies, and the occasional foam party."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f58432f83cfb2da47ac8_16-IMG_3519.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "A few standout pockets:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Duong Dong Night Market is the lively heartbeat of evenings, especially weekends."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5a7c1ae2936500552db_19-IMG_3498.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Beach bars along Long Beach with fire shows, low-key reggae, nothing too rowdy."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5b9e73f5e079badb378_17-IMG_3515.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sunset Town has a more polished, family-aimed evening scene around the Light & Sound Show."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hidden speakeasies that take some hunting. There's one tucked behind a chocolate shop on a side street near Duong Dong (no, I'm not telling you which one, half the fun is finding it)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Garage band gigs at a few of the smaller bars, especially on weekends."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5c9cf4b6b772471b3f6_4-IMG_3796.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you want big-club energy, Phu Quoc isn't your island. If you want a slow, cocktail-on-the-sand evening with a flicker of weirdness, you're sorted."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Phu Quoc Itinerary: 3, 5 & 7 Days"
+    },
+    {
+      "type": "paragraph",
+      "text": "How long you stay shapes how you experience the island. Here's how I'd plan it."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "3-Day Phu Quoc Itinerary (the essentials)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 1: Settle In"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Arrive, sort a scooter rental"
+        },
+        {
+          "text": "Long Beach in the afternoon for sunset"
+        },
+        {
+          "text": "Dinner at Duong Dong Night Market"
+        },
+        {
+          "text": "Explore the beach bars or speakeasies"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 2: Island Hopping"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "[Archipelago boat tour](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-4-island-2-reefs-snorkeling-tour-by-speedboat-t631166/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc)"
+        },
+        {
+          "text": "Evening: ride the Hon Thom Cable Car back at sunset"
+        },
+        {
+          "text": "Dinner in Sunset Town, [Light & Sound Show](https://www.getyourguide.com/phu-quoc-l1219/phu-quoc-symphony-of-the-sea-kiss-of-the-sea-show-t1124545/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=PhuQuoc) after"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 3: North Of The Island"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Morning scooter ride to Ganh Dau via Phu Quoc National Park"
+        },
+        {
+          "text": "Stop at Suoi Tranh Waterfall and the pepper farm"
+        },
+        {
+          "text": "Lunch at Ham Ninh Fishing Village (fresh crabs, sea breeze)"
+        },
+        {
+          "text": "Sunset at Ong Lang Beach"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5f5e3b415e915f3a813_5-IMG_3763.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "5-Day Phu Quoc Itinerary (the most balanced)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Days 1-3 as above, then:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 4: Slow Day"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Sao Beach in the morning (before 9am to beat the crowds)"
+        },
+        {
+          "text": "Phu Quoc Fish Sauce Factory tour"
+        },
+        {
+          "text": "Afternoon at Ho Quoc Pagoda"
+        },
+        {
+          "text": "Dinner: seafood BBQ at Ngoc Anh"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 5: Pick Your Adventure"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Option A: Vinpearl Safari + VinWonders (great with kids)"
+        },
+        {
+          "text": "Option B: Kayaking at Bai Vung Bau + a slow afternoon at Ong Lang"
+        },
+        {
+          "text": "Last sunset at Dinh Cau Temple"
+        },
+        {
+          "text": "Final dinner at the night market"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "7-Day Phu Quoc Itinerary (the slow version)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Days 1-5 above, then:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 6: Beach Day"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Pick a beach you haven't done yet (Bai Khem, Bai Dai, or Bai Vong)"
+        },
+        {
+          "text": "Spa or massage afternoon"
+        },
+        {
+          "text": "Beach bar fire show at Rory's"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Day 7: One Last Local Day"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Phu Quoc Prison in the morning (sobering but important)"
+        },
+        {
+          "text": "Wander the Duong Dong Old Quarter"
+        },
+        {
+          "text": "Final lunch: grab a bowl of bun quay"
+        },
+        {
+          "text": "Sunset cocktails"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f59097f4264d00e78277_15-IMG_3523.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting Around Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "The best way to see the island is by renting a scooter. Phu Quoc is a big island with very different parts, and you'll want flexibility. Rentals run about $7-10 per day, and most guesthouses can sort one for you."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f653054fa34519132289_3-IMG_3804.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're not comfortable on two wheels, taxis and Grab cars are easy to come by in the main areas. Grab (the Uber of Southeast Asia) is essential for getting home safely after drinks."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maps: use Google Maps but download the offline version. Signal can be spotty in the National Park areas."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Phu Quoc For Solo Travellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is one of the easier islands in Southeast Asia to do solo. The locals are warm, the tourist infrastructure is solid, and there's just enough of a backpacker scene that you'll meet people without trying."
+    },
+    {
+      "type": "paragraph",
+      "text": "A few things to know:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Hostels with bars. Places like 9Station and Castaways have built-in social scenes, so even if you're an introvert you'll have company."
+        },
+        {
+          "text": "Group tours are friend-makers. The An Thoi island hopping tour is a guaranteed one. You'll be on a small boat with 10-15 others all day."
+        },
+        {
+          "text": "Solo female travellers can travel Phu Quoc with confidence. Vietnam is one of the safer countries in the region. Standard precautions still apply, especially around scooters at night."
+        },
+        {
+          "text": "Solo dining is totally normal. Pull up at a night-market plastic stool, point at what looks good, and enjoy."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For me, the best part of solo travel here was the option to flip between social and solo days at will. Some days I'd join an island tour, others I'd disappear with a book to Ong Lang Beach. The island lets you choose."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f5098a9556d1bf774807_13-IMG_3560.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "‍"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Phu Quoc For Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is becoming a real pull for nomads, and I get why. I extended my own stay by a few days because I liked it that much."
+    },
+    {
+      "type": "paragraph",
+      "text": "The honest take:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "Wifi is fast in Duong Dong, Long Beach, and Sunset Town. Slower (but workable) in Ong Lang and the north."
+        },
+        {
+          "text": "Cafes for working. Nora's Cafe has reliable wifi and good coffee, Like Coffee is quieter, The Embassy is laptop-friendly with full meals. Plenty of beach-front cafes in Long Beach work too if you don't need silence."
+        },
+        {
+          "text": "Coworking is limited. Focus Pocus is the main option and serves the small nomad community well."
+        },
+        {
+          "text": "Hostels often double as social-cowork spaces, which works if you don't need office-quiet."
+        },
+        {
+          "text": "The 90-day Vietnam e-visa has made Phu Quoc much more nomad-friendly. Easy to apply for online, sort it before you fly."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f641a2bd83f58684c283_IMG_3620%20(1).jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest pro is the slow-living vibe. Deep work between beach breaks is unironically a great way to spend a month."
+    },
+    {
+      "type": "paragraph",
+      "text": "The biggest con is community. Phu Quoc isn't Canggu or Chiang Mai. The nomad scene is small and quiet, so come expecting solitude or be ready to make your own crowd."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Safety In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is incredibly safe. Locals are used to tourists, serious crime is very rare, and the island has a relaxed feel even at night. Standard travel sense applies: keep an eye on your stuff at the night market, don't leave valuables on the beach, and watch your step on scooters (this is where most travellers actually get hurt)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vietnam in general, and Phu Quoc specifically, is one of the safer corners of Southeast Asia for women and first-time travellers."
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f71cb73e7513c5366621_1-IMG_3849.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Sign Up For Genki Travel Insurance"
+    },
+    {
+      "type": "paragraph",
+      "text": "I never travel without insurance, and I've chosen Genki for full coverage on the road. They cover everything from scooter accidents (essential in Vietnam, where the roads are chaotic) to scuba diving injuries. Knowing I'm covered while exploring remote beaches or diving in An Thoi makes life a little less stressful."
+    },
+    {
+      "type": "paragraph",
+      "text": "🛡️ [Sign Up For Genki Travel Insurance →](http://www.genki.world/with/niv)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Booking Your Flight To Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc International Airport (PQC) is well-connected, with direct flights from Singapore, Bangkok, Kuala Lumpur, Seoul, Taipei, and Warsaw, plus all the major Vietnamese cities. I arrived direct from Kuala Lumpur on my trip."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you haven't booked your trip yet, use the [Skyscanner](https://skyscanner.pxf.io/niv) widget below to get an idea of flight prices for the dates you've got in mind. If you spot a great deal, you could lock in your tickets to Phu Quoc today."
+    },
+    {
+      "type": "embed",
+      "html": "<div\n\tclass=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"MultiVerticalWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-hide-powered-by=\"true\"\n  data-destination-name=\"Phu Quoc\"\n  data-flights-max-children-number=\"0\"\n  data-button-colour=\"#000\"\n  data-origin-geo-lookup=\"true\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-cabin-classes=\"false\"\n  data-verticals=\"flights\"\n></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting A SIM In Phu Quoc"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you land in Phu Quoc, I strongly recommend grabbing a SIM card to stay connected. A local SIM is usually better value than activating roaming on your existing plan. They do sell phone plans at the airport but they're more expensive than the ones you'd find in the city. Keep note of that."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alternatively, check out [Airalo](https://airalo.pxf.io/niv) for an eSIM. I've used it on multiple trips and it's been a lifesaver. No hunting at airports or local markets, you just buy it on your phone and you're online."
+    },
+    {
+      "type": "paragraph",
+      "text": "📱 [Get An Airalo eSIM Today →](https://airalo.pxf.io/niv)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap"
+    },
+    {
+      "type": "paragraph",
+      "text": "Phu Quoc is the perfect blend of polish and grit. World-record cable cars and dollar bowls of noodles in the same afternoon. Five-star resorts and ramshackle fishing villages within a scooter ride of each other. It's an island that doesn't pick a single identity, and that's why it stays with you."
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you're here for three days or three weeks, solo or with a partner or with kids, Phu Quoc lets you choose your pace. Mine ended up slow, salt-streaked, and a few days longer than I'd planned."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cheers, and happy travels!"
+    },
+    {
+      "type": "image",
+      "src": "https://cdn.prod.website-files.com/63fb5cfe76d6a30b7e69cbb4/69f7f7463e5c4a450e821619_9-IMG_3650.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently Asked Questions About Phu Quoc"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Phu Quoc worth visiting?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, especially if you want a more affordable, less-touristed alternative to Bali or Phuket. Phu Quoc ranked third in Asia-Pacific's best islands for 2025 and tourism is booming, but it still has pockets that feel undiscovered."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "How many days do you need in Phu Quoc?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Three days will hit the highlights, five days lets you slow down and explore the north, and a full week is ideal for genuine island living and digital-nomad work-and-travel rhythms."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Do I need a visa for Vietnam?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most travellers can apply for the 90-day Vietnam e-visa online before arrival. Some nationalities qualify for visa-free entry up to 15 or 45 days. Always double-check your country's requirements before booking."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Phu Quoc better than Bali?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Different vibes. Bali is bigger, busier, and has a deep nomad and yoga community. Phu Quoc is quieter, beachier, and cheaper. If you're after slow island time and great seafood, Phu Quoc wins. If you want surf and a thick expat scene, Bali wins."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What currency does Phu Quoc use?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vietnamese Dong (VND). USD is accepted at some resorts, but you'll want dong for street food, scooters, and markets. ATMs are everywhere in Duong Dong."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is Phu Quoc family-friendly?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Very. VinWonders, Vinpearl Safari, and the cable car are all built for families, and the beaches are calm and shallow. Sunset Town in particular is set up with kids in mind."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What's the best beach in Phu Quoc?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sao Beach gets the postcards, but Ong Lang is quieter, Khem is whiter, and Long Beach has the best sunsets. Hop a few before you settle in."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Can I drink the tap water in Phu Quoc?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No, stick to bottled or filtered water. Most hotels provide complimentary bottles."
+    }
+  ],
+  "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and on my next Vietnamese salt coffee. Cheers!",
+  "legacy": {
+    "webflowId": "69f7eb6800ae597049f969a7",
+    "webflowDates": {
+      "createdOn": "2026-05-04T00:42:16.397Z",
+      "lastPublished": "2026-07-07T18:53:30.227Z",
+      "lastUpdated": "2026-05-05T23:57:03.910Z"
+    },
+    "oldUrls": []
+  }
+}

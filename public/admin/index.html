@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niv Travels CMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Shadows+Into+Light&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<aside class="side">
+  <a class="side__logo" href="#/posts">Niv <i>travels</i><small>CMS</small></a>
+  <nav class="side__nav">
+    <span class="side__label">Content</span>
+    <a href="#/posts" data-nav="posts">Posts</a>
+    <span class="side__label">Shared</span>
+    <a href="#/collections/tools" data-nav="tools">Travel tools</a>
+    <a href="#/collections/categories" data-nav="categories">Post types</a>
+    <a href="#/countries" data-nav="countries">Countries</a>
+    <a href="#/collections/authors" data-nav="authors">Authors</a>
+  </nav>
+  <a class="side__site" href="/" target="_blank" rel="noopener">View site ↗</a>
+</aside>
+<main id="app" class="main"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

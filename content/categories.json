@@ -1,0 +1,34 @@
+[
+  {
+    "id": "food-guide",
+    "name": "Food guide"
+  },
+  {
+    "id": "travel-guide",
+    "name": "Travel guide"
+  },
+  {
+    "id": "hotel-review",
+    "name": "Hotel review"
+  },
+  {
+    "id": "review",
+    "name": "Review"
+  },
+  {
+    "id": "essay",
+    "name": "Essay"
+  },
+  {
+    "id": "inspiration",
+    "name": "Inspiration"
+  },
+  {
+    "id": "travel-hack",
+    "name": "Travel hack"
+  },
+  {
+    "id": "destinations",
+    "name": "Destinations"
+  }
+]

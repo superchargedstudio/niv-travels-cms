@@ -1,0 +1,36 @@
+// Post page behaviour: header photo shrinks into a frame, reading progress,
+// and the active contents entry.
+{
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const hero = document.getElementById('hero'), photo = document.getElementById('photo');
+  const pimg = photo && photo.querySelector('img');
+  const cap = document.getElementById('cap'), meta = document.getElementById('meta');
+  const bar = document.getElementById('progress'), art = document.querySelector('.article');
+  const links = [...document.querySelectorAll('.toc ol a')];
+  const heads = links.map(a => document.getElementById(a.getAttribute('href').slice(1)));
+
+  function frame() {
+    const vw = innerWidth, vh = Math.max(innerHeight, 600);
+    const r = hero.getBoundingClientRect();
+    const p = reduce ? 0 : clamp(-r.top / (r.height - innerHeight));
+    const W = vw <= 640 ? vw * 0.8 : Math.min(vw * 0.5, 820), Hh = W * (vw <= 640 ? 1.1 : 0.62);
+    const k = ease(clamp(p / 0.8));
+    photo.style.clipPath = `inset(${k * (vh - Hh) / 2}px ${k * (vw - W) / 2}px round ${k * 4}px)`;
+    if (pimg) pimg.style.transform = `scale(${1.14 - 0.14 * k})`;
+    photo.style.setProperty('--o', 1 - k * 0.3);
+    if (cap) { cap.style.top = (vh + Hh) / 2 + 14 + 'px'; cap.style.opacity = clamp((p - 0.65) / 0.25); }
+    meta.style.opacity = 1 - clamp(p / 0.35);
+
+    const a = art.getBoundingClientRect();
+    bar.style.transform = `scaleX(${clamp(-a.top / (a.height - innerHeight))})`;
+    let cur = 0;
+    heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top < innerHeight * 0.3) cur = i; });
+    links.forEach((l, i) => l.classList.toggle('active', i === cur));
+  }
+  addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
+  addEventListener('resize', frame);
+  frame();
+}

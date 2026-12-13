@@ -1,0 +1,203 @@
+/* Post template styles (from post-4.html). */
+/* ===== Same system as Home 4 ===== */
+:root { --ink: #0b2a2e; --ink-2: #0f3438; --deep-2: #071d20; }
+.nav { top: 0; }
+.nav.is-dark { background: rgba(11, 42, 46, .8); }
+.kick { font-family: var(--f-serif); font-size: 24px; font-weight: 400; letter-spacing: 0; text-transform: none; line-height: 1.1; }
+.kick::before { content: none; }
+.btn { display: inline-flex; align-items: center; padding: 12px 22px 10px; font-family: var(--f-display); font-weight: 400; font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+.btn:hover { background: transparent; color: var(--clay); }
+.btn--ink { background: var(--ink); border-color: var(--ink); }
+.btn--ink:hover { background: transparent; color: var(--ink); }
+.btn--sm { font-size: 18px; padding: 9px 16px 7px; }
+.progress { position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: var(--clay); transform-origin: 0 50%; transform: scaleX(0); z-index: 70; }
+
+/* ===== HERO: full-bleed photo under a black wash, shrinks into a frame as you scroll ===== */
+.p-hero { position: relative; height: 210vh; background: var(--ink); }
+.p-stage { position: sticky; top: 0; height: 100vh; min-height: 600px; overflow: hidden; color: var(--paper); }
+.p-photo { position: absolute; inset: 0; will-change: clip-path; --o: 1; }
+.p-photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); will-change: transform; }
+.p-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.7), rgba(0,0,0,.45) 45%, rgba(0,0,0,.82)); opacity: var(--o); }
+.p-cap { position: absolute; left: 50%; z-index: 3; transform: translateX(-50%) rotate(-2deg); font-family: var(--f-serif); font-size: clamp(20px, 1.8vw, 26px); color: var(--sand); white-space: nowrap; opacity: 0; }
+.p-title { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 var(--gutter); pointer-events: none; }
+.p-title .kick { color: var(--sand); pointer-events: auto; }
+.p-title .kick a:hover { color: var(--paper); }
+.p-title h1 { margin: .12em 0 .08em; font-size: clamp(44px, 7.5vw, 130px); font-weight: 400; text-wrap: balance; }
+.p-title .sub { margin: 0; font-family: var(--f-serif); font-size: clamp(24px, 2.8vw, 42px); line-height: 1.08; max-width: 26ch; }
+.p-meta { position: absolute; z-index: 4; left: var(--gutter); right: var(--gutter); bottom: 22px; }
+.p-meta.metabar { grid-template-columns: repeat(4, 1fr); }
+.p-meta b { display: block; font-weight: 600; }
+.p-meta span { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+
+/* ===== DECK: Niv's voice opens the post ===== */
+/* the handwritten intro opens the article column */
+.article .deck { margin: 0 0 40px; font-family: var(--f-serif); font-size: clamp(30px, 2.8vw, 42px); line-height: 1.12; color: var(--ink); text-wrap: pretty; }
+
+/* ===== LAYOUT ===== */
+/* contents list starts at the page gutter (in line with the logo); the article sits centred in the space beside it */
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; padding: clamp(70px, 9vw, 130px) var(--gutter) clamp(90px, 10vw, 140px); }
+.article { width: 100%; max-width: 760px; justify-self: center; }
+.toc { position: sticky; top: 96px; align-self: start; }
+.toc .kick { color: var(--clay); display: block; margin-bottom: 12px; }
+.toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.toc ol a { display: block; padding: 8px 0 8px 14px; margin-left: -1px; font-size: 13.5px; line-height: 1.3; color: var(--muted); border-left: 2px solid transparent; transition: color .25s, border-color .25s; }
+.toc ol a:hover { color: var(--ink); }
+.toc ol a.active { color: var(--ink); border-left-color: var(--clay); font-weight: 600; }
+
+
+/* ===== ARTICLE TYPOGRAPHY ===== */
+.article { font-size: 18.5px; line-height: 1.7; color: #1d2624; }
+.article > * { margin: 0 0 1.15em; }
+.disclosure { font-size: 13.5px; line-height: 1.5; color: var(--muted); border: 1px dashed rgba(14,22,21,.25); padding: 14px 16px; }
+.article h2 { scroll-margin-top: 90px; margin: 72px 0 20px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 5vw, 72px); line-height: .9; color: var(--ink); }
+.article h3 { margin: .9em 0 .35em; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(38px, 3.6vw, 50px); line-height: .95; letter-spacing: .005em; color: var(--ink); }
+.article strong { color: var(--ink); }
+.tip { position: relative; background: #fbf8f2; padding: 22px 24px 20px; font-size: 17px; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); rotate: -.6deg; border-left: 4px solid var(--clay); }
+.tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
+
+/* photos: framed like prints, handwritten captions */
+.fig { margin: 2.4em 0; }
+.fig img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; }
+.fig figcaption { font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--ink); margin-top: 10px; rotate: -1deg; }
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 2.4em 0; }
+.fig-pair .fig { margin: 0; }
+.fig-pair .fig:first-child { rotate: -1.2deg; }
+.fig-pair .fig:last-child { rotate: 1.2deg; margin-top: 28px; }
+.fig-pair img { aspect-ratio: 4/5; box-shadow: 0 24px 48px -26px rgba(11,42,46,.55); }
+
+
+/* dishes */
+.dish { display: grid; grid-template-columns: 66px 1fr; gap: 4px 18px; margin: 0 0 1.5em; }
+.dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: .85; color: var(--clay); }
+/* the item title is h2 to h6 depending on the heading above the list; it always looks the same */
+.article .dish :is(h2, h3, h4, h5, h6) { margin: 0; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 34px; line-height: 1; letter-spacing: .005em; color: var(--ink); scroll-margin-top: 90px; }
+.dish p { margin: 0; }
+
+/* price tiers and bookable links: the same rows. Handwritten "best for" on the left, name and why in the middle,
+   and with links on, the arrow on the right that swings to the top right on hover. */
+.tours-b { margin: 2.4em 0 1.6em; }
+.article .tours { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.article .tours li { margin: 0; }
+.tour { display: grid; grid-template-columns: 130px 1fr; gap: 20px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.tour--link { grid-template-columns: 130px 1fr auto; }
+.tour .for { font-family: var(--f-serif); font-size: 21px; line-height: 1.05; color: var(--clay); }
+.tour__t { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; margin-bottom: 3px; }
+.article .tour__t :is(h2,h3,h4,h5,h6) { margin: 0; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 28px; line-height: 1; color: var(--ink); transition: color .3s, transform .5s var(--ease); }
+.tour .fav { font-family: var(--f-sans); font-size: 10px; font-weight: 600; letter-spacing: .12em; background: var(--ink); color: var(--paper); padding: 4px 7px 3px; }
+.article .tour p { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--muted); }
+.tour .arr { font-size: 20px; transition: transform .4s var(--ease), color .3s; }
+.article .tour--link:hover .tour__t :is(h2,h3,h4,h5,h6) { color: var(--clay); transform: translateX(6px); }
+.tour--link:hover .arr { transform: rotate(-45deg); }
+/* linked rows: arrow in a circle that fills on hover */
+.tour .arr { width: 44px; height: 44px; display: grid; place-items: center; border: 1.5px solid var(--clay); border-radius: 50%; color: var(--clay); font-size: 19px; line-height: 1; }
+.tour--link:hover .arr { background: var(--clay); color: var(--paper); }
+/* plain rows: the "best for" line between the name and the text */
+.tour--plain { grid-template-columns: 1fr; }
+.tour--plain .for { display: block; margin: 2px 0 4px; }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--line); }
+.faq details:first-child { border-top: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; font-weight: 600; font-size: 18px; color: var(--ink); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-weight: 400; font-size: 26px; line-height: .8; transition: transform .3s var(--ease), color .3s; }
+.faq details[open] summary::after { transform: rotate(45deg); color: var(--clay); }
+.faq details p { margin: 0 0 20px; font-size: 17px; }
+
+.signoff { font-family: var(--f-serif); font-size: 34px; line-height: 1.15; color: var(--ink); rotate: -1deg; }
+
+/* author: same as the homepage quote */
+.bio { display: grid; grid-template-columns: 150px 1fr; gap: 30px; align-items: center; margin-top: 3.2em !important; padding-top: 2.4em; border-top: 1px solid var(--line); }
+.bio img { width: 150px; aspect-ratio: 4/5; object-fit: cover; rotate: -3deg; box-shadow: 0 24px 48px -24px rgba(11,42,46,.6); }
+.bio blockquote { margin: 0 0 16px; font-family: var(--f-serif); font-size: 28px; line-height: 1.15; color: var(--ink); }
+.bio blockquote b { font-weight: 400; color: var(--clay); }
+
+/* ===== TOOLS (dark, as on Home 4) ===== */
+.tl { background: var(--ink); color: var(--paper); border-top: 1px solid var(--line-inv); }
+.tl .kick { color: var(--sand); }
+.tl .s-head p { max-width: 50ch; color: rgba(242,236,226,.65); margin: 0; font-size: 15px; }
+.tl .tools, .tl .tool { border-color: var(--line-inv); }
+.tl .tool:hover { background: var(--ink-2); }
+.tl .tool p, .tl .tool__n { color: rgba(242,236,226,.6); }
+.tl .tool__k { color: var(--sand); }
+
+/* ===== KEEP READING ===== */
+.more { background: var(--ink); color: var(--paper); padding: clamp(80px, 10vw, 140px) var(--gutter); }
+.more .kick { color: var(--sand); }
+.more .posts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.more .post__img { background: var(--ink-2); }
+.more .post h3, .index .post h2 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 2.5vw, 38px); line-height: .95; margin-bottom: 10px; }
+.more .post__meta span:first-child { color: var(--sand); }
+.more .post p { color: rgba(242,236,226,.6); }
+.more .post:hover h3 { color: var(--sand); }
+
+@media (max-width: 1180px) {
+  .layout { grid-template-columns: 200px minmax(0, 1fr); gap: 48px; }
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; gap: 28px; }
+  .toc, .article { grid-column: 1; grid-row: auto; }
+  .toc { position: static; border: 1px solid var(--line); padding: 18px; }
+  .p-meta.metabar { grid-template-columns: 1fr 1fr; }
+  .more .posts { grid-template-columns: 1fr; }
+  .tour, .tour--link { grid-template-columns: 1fr auto; gap: 4px 16px; }
+  .tour .for { grid-column: 1 / -1; }
+  .tour .for:empty { display: none; }
+  .bio { grid-template-columns: 110px 1fr; gap: 20px; }
+  .bio img { width: 110px; }
+}
+@media (max-width: 560px) {
+  .bio { grid-template-columns: 1fr; }
+  .fig-pair { grid-template-columns: 1fr; }
+  .fig-pair .fig:last-child { margin-top: 0; }
+  .p-title h1 { font-size: 13.5vw; line-height: .84; }
+}
+
+/* ===== CMS additions ===== */
+.article ul, .article ol { padding-left: 1.2em; }
+.article li { margin-bottom: .35em; }
+.article a.inl { color: var(--clay); text-decoration: underline; text-decoration-color: var(--clay); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.preview-flag { position: fixed; left: 50%; bottom: 18px; z-index: 80; transform: translateX(-50%); background: var(--clay); color: var(--paper); font-family: var(--f-display); font-size: 18px; letter-spacing: .06em; text-transform: uppercase; padding: 8px 16px 6px; box-shadow: 0 10px 30px -10px rgba(0,0,0,.5); }
+.index .index__head { padding-top: clamp(120px, 14vw, 180px); }
+.index .nav { color: var(--ink); }
+
+/* rich text parity with Webflow: smaller headings, quotes, video, custom HTML */
+.article h4, .article h5, .article h6 { margin: 1.6em 0 .3em; font-family: var(--f-sans); font-weight: 700; color: var(--ink); line-height: 1.25; }
+.article h4 { font-size: 21px; }
+.article h5 { font-size: 18px; }
+.article h6 { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+.article blockquote.quote { margin: 2em 0; padding: 4px 0 4px 24px; border-left: 4px solid var(--clay); }
+.article blockquote.quote p { margin: 0; font-family: var(--f-serif); font-size: 30px; line-height: 1.15; color: var(--ink); }
+.fig > a { display: block; }
+.video__frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.embed { margin: 2em 0; }
+.embed iframe { max-width: 100%; }
+/* GetYourGuide and Skyscanner widgets: the same card as the Pro tip box */
+.embed--card { position: relative; background: #fbf8f2; padding: 22px 24px 20px; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); rotate: -.6deg; border-left: 4px solid var(--clay); }
+.embed--gyg { background: #fff; }
+/* Webflow highlight boxes inside custom code: a card like the Pro tip box (only boxes with text; Skyscanner widgets share the class) */
+.article .linkhighlight:has(> h3, > p) { position: relative; background: #fbf8f2; padding: 24px 26px 24px; font-size: 17px; line-height: 1.6; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); rotate: -.6deg; border-left: 4px solid var(--clay); }
+.article .linkhighlight h3 { margin: 0 0 6px; font-family: var(--f-serif); font-weight: 400; font-size: 30px; line-height: 1.05; text-transform: none; letter-spacing: 0; color: var(--clay); }
+.article .linkhighlight h4 { margin: 0 0 10px !important; font-family: var(--f-sans); font-size: 15px; font-weight: 600; color: var(--muted); }
+.article .linkhighlight h4 i { font-style: normal; }
+.article .linkhighlight p { margin: 0 0 10px; }
+.article .linkhighlight p:last-child { margin-bottom: 0; }
+.article .linkhighlight a:not(.rich-text-button) { color: var(--clay); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.article .linkhighlight .rich-text-button { display: inline-flex; margin-top: 8px; padding: 12px 22px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+.article .linkhighlight .rich-text-button:hover { background: transparent; color: var(--clay); }
+
+/* ===== Links: headline font, clay, arrow to the top right. On hover the arrow lifts and the colour deepens. ===== */
+.link-arrow, .socials a, .tool__c { display: inline-flex; align-items: center; gap: .08em; padding: 0; border: 0; border-radius: 0; background: none; font-family: var(--f-display); font-weight: 400; font-size: 24px; line-height: 1; letter-spacing: .03em; text-transform: uppercase; color: var(--clay); white-space: nowrap; transition: color .25s; }
+.link-arrow span, .socials i, .tool__c i { display: none; }
+.link-arrow::after, .socials a::after, .tool__c::after { content: "↗"; font-family: var(--f-sans); font-size: .72em; font-weight: 800; -webkit-text-stroke: .045em currentColor; transition: transform .3s var(--ease); }
+.link-arrow:hover, .socials a:hover, a:hover > .tool__c, .tool:hover .tool__c { color: #b83d1a; background: none; }
+.link-arrow:hover::after, .socials a:hover::after, .tool:hover .tool__c::after { transform: translate(3px, -3px); }
+.socials { gap: 10px 26px; }
+/* on dark sections the hover goes to sand instead */
+.tl .tool:hover .tool__c, .more .link-arrow:hover { color: var(--sand); }
+/* travel-tool links: sand like the category label above, smaller, with room above */
+.tool__c { margin-top: auto; padding-top: 26px; font-size: 18px; color: var(--sand); }
+.tool:hover .tool__c, .tl .tool:hover .tool__c { color: var(--paper); }
+/* the whole post card is the link, so no "Read the story" line */
+.post__go { display: none; }

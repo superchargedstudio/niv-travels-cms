@@ -1,0 +1,35 @@
+{
+  "siteName": "Niv Travels",
+  "disclosure": "**Affiliate disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and to spend it on some delicious chilcanos. Cheers!",
+  "toolsNote": "Just so you know, if you grab something through these links, I'll get a lil referral fee to keep my blog running, but don't worry, it won't cost you extra. It's a win-win situation.",
+  "socials": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/nivtravels"
+    },
+    {
+      "name": "X",
+      "url": "https://www.x.com/travelwithniv"
+    },
+    {
+      "name": "Threads",
+      "url": "https://www.threads.net/@nivtravels"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://www.pinterest.com/travelwithniv"
+    }
+  ],
+  "seo": {
+    "titleSuffix": " | Niv Travels",
+    "defaultImage": "https://uploads-ssl.webflow.com/63fb5cfe76d6a37de069cb9f/63fb6d0f3efb7248be457e47_DSC05761-min.jpg",
+    "home": {
+      "title": "Niv Travels | Life Of A Solo Traveller & Digital Nomad",
+      "description": "Get advice on travel and life as a solo traveller & digital nomad from Niv as he explored the world. Pack your bags and your laptop and catch that flight!"
+    },
+    "posts": {
+      "title": "All Posts | Niv Travels | Solo Travel & Digital Nomad",
+      "description": "Explore all the posts of this travel blog that focuses on life as a digital nomad and solo traveller."
+    }
+  }
+}

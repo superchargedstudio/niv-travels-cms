@@ -1,0 +1,13 @@
+{
+  "name": "niv-travels-cms",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Custom CMS for niv.travel. No dependencies.",
+  "scripts": {
+    "start": "node server.js",
+    "check:seo": "node scripts/seo-check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

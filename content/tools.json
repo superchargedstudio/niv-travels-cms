@@ -1,0 +1,66 @@
+[
+  {
+    "id": "skyscanner",
+    "name": "Skyscanner",
+    "kind": "Flights",
+    "text": "Discover the best flight deals, your go-to for affordable airfares.",
+    "cta": "Find cheap flights",
+    "url": "http://skyscanner.pxf.io/niv"
+  },
+  {
+    "id": "expedia",
+    "name": "Expedia",
+    "kind": "Stays",
+    "text": "A wide range of hotels and apartments for your perfect stay.",
+    "cta": "Book your next stay",
+    "url": "https://expedia.com/affiliate/8olnXhV"
+  },
+  {
+    "id": "getyourguide",
+    "name": "GetYourGuide",
+    "kind": "Experiences",
+    "text": "Unique experiences and a variety of exciting travel activities.",
+    "cta": "Book experiences",
+    "url": "https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=BlogPostEnd"
+  },
+  {
+    "id": "viator",
+    "name": "Viator",
+    "kind": "Tours",
+    "text": "Things to do, sightseeing tours, day trips and more.",
+    "cta": "Book tours",
+    "url": "https://www.viator.com/?pid=P00117825&mcid=42383&medium=link&campaign=BlogPostEnd"
+  },
+  {
+    "id": "hostelworld",
+    "name": "Hostelworld",
+    "kind": "Hostels",
+    "text": "For the budget-savvy traveller: the best hostels worldwide.",
+    "cta": "Explore hostels",
+    "url": "#"
+  },
+  {
+    "id": "airalo",
+    "name": "Airalo",
+    "kind": "eSIM",
+    "text": "Stay connected without the hassle. Grab an eSIM in a few taps.",
+    "cta": "Get an eSIM",
+    "url": "https://airalo.pxf.io/niv"
+  },
+  {
+    "id": "wise",
+    "name": "Wise",
+    "kind": "Money",
+    "text": "A multi-currency card for seamless spending on the go.",
+    "cta": "Get a Wise card",
+    "url": "https://wise.prf.hn/l/aQw3W3A"
+  },
+  {
+    "id": "genki",
+    "name": "Genki",
+    "kind": "Insurance",
+    "text": "International travel insurance for a worry-free adventure.",
+    "cta": "Get insured",
+    "url": "http://www.genki.world/with/niv"
+  }
+]
