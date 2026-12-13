@@ -4,8 +4,8 @@
     "description": "Niv's latest travel guides, favourite posts and the booking tools he uses on every trip."
   },
   "name": "Niv Travels",
-  "tagline": "Solo traveller · Digital nomad · Blogger",
-  "bio": "Honest guides from the road. Tap around!",
+  "tagline": "Solo traveller · Digital nomad · Blogger · ",
+  "bio": "Honest travel guides from the road",
   "avatar": {
     "src": "/uploads/webflow/65f75ff532f5045d06ee1256-niv-travels-avatar.jpg",
     "alt": "Niv with a beach and the sea behind him"
@@ -50,5 +50,6 @@
       "label": "Get a multi-currency card",
       "tool": "Wise"
     }
-  ]
+  ],
+  "hey": "Hey, I'm Niv"
 }
