@@ -89,9 +89,24 @@ continue otherwise). Warnings are content to tidy in the editor.
 - `/sitemap.xml` is built (on every request locally, on every build live) from published, indexable posts (`lastmod` = `updatedAt`), plus `/`
   and `/latest-posts`. A post whose canonical points elsewhere is left out. Never list drafts, `/admin` or `/api`.
   When a new public page type is added, add it to `seo.sitemapXml()`.
+- `/posts/rss.xml` (Webflow's feed address, `seo.rssXml()`) lists every published post like Webflow's feed did: full
+  SEO title, link, guid, description, publish date, card image as `media:content` / `media:thumbnail`. Every page links
+  to it and to the icons in `public/root/` (served from the site root: `favicon.ico` 16/32/48, `icon.svg`,
+  `apple-touch-icon.png` 180, `icon-192/512.png`, maskable `icon-mask.png`, `manifest.webmanifest`). The icon is "NIV" in
+  League Gothic, paper on deep green with a clay bar, letters as outlines so it needs no font. These head links come from `seo.headTags()` like everything else.
 - `/robots.txt` allows everything except `/admin`, `/api` and `?preview` URLs, and points to the sitemap.
-- `BLOCK_INDEXING=1` (staging builds only) makes robots.txt disallow everything, every page `noindex, nofollow`,
-  and adds an `X-Robots-Tag` header for every URL in `_headers`. Never set it for the live site.
+- Staging switch: `seo.blockIndexing: true` in `content/settings.json` (or `BLOCK_INDEXING=1`) makes every page
+  `noindex, nofollow` and adds an `X-Robots-Tag` header for every URL in `_headers`. robots.txt still allows crawling,
+  so search engines can read the noindex. It is ON while the site lives on workers.dev, so the copy never competes with
+  the live Webflow posts. **At launch, set it to false** (`BLOCK_INDEXING=0` also overrides it). Never leave it on live.
+- `seo.googleSiteVerification` (Search Console meta tag) and `seo.googleAnalyticsId` (GA4) also live in `settings.json`.
+  The GA tag is on every page but only loads on the canonical host, so staging and local previews are never counted.
+
+### Dates
+- `publishedAt` (datePublished, `article:published_time`) is set once and never reset, not even by unpublishing and
+  republishing. Imported posts use Webflow's "Created On", which is also the order Webflow sorted posts by.
+- `updatedAt` (dateModified) changes only when a save actually changes the post (`savePost` in `lib/store.js`).
+  Never bulk-rewrite either date in a script.
 
 ### 5. Structured data (JSON-LD)
 - Home: `WebSite` + `Person` (Niv Travels is a personal blog, so the publisher is the Person `#person`).

@@ -49,6 +49,7 @@ write(DESIGN_PATH.slice(1) + '.html', renderDesignSystem(ctx));
 write('linkinbio.html', renderLinkInBio(ctx, pageData('linkinbio'), pageData('affiliates')));
 write('search.json', JSON.stringify(searchIndex(published, ctx)));
 write('sitemap.xml', seo.sitemapXml(all));
+write(seo.RSS_PATH.slice(1), seo.rssXml(all, ctx.settings));
 write('robots.txt', seo.robotsTxt());
 
 // ---------- files ----------
@@ -57,6 +58,9 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync(PUBLIC)) if (/\.(css|js)$/.test(f)) fs.copyFileSync(path.join(PUBLIC, f), path.join(OUT, 'assets', f));
 const uploads = path.join(store.ROOT, 'uploads');
 if (fs.existsSync(uploads)) fs.cpSync(uploads, path.join(OUT, 'uploads'), { recursive: true });
+// Files that live at the site root: favicon.ico, icon.svg, apple-touch-icon.png, the Android icons and manifest.
+const ROOT_FILES = path.join(PUBLIC, 'root');
+if (fs.existsSync(ROOT_FILES)) for (const f of fs.readdirSync(ROOT_FILES)) fs.copyFileSync(path.join(ROOT_FILES, f), path.join(OUT, f));
 
 // ---------- _headers ----------
 write('_headers', [
@@ -67,6 +71,8 @@ write('_headers', [
   // the search page and its data are for visitors, not search engines (same as server.js)
   '/search\n  X-Robots-Tag: noindex, follow',
   '/search.json\n  X-Robots-Tag: noindex',
+  `${seo.RSS_PATH}\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: no-cache`,
+  '/manifest.webmanifest\n  Content-Type: application/manifest+json',
   '/linkinbio\n  X-Robots-Tag: noindex, follow',
   // internal reference page (lib/design.js)
   `${DESIGN_PATH}\n  X-Robots-Tag: noindex, nofollow`,

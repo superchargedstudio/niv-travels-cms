@@ -1,0 +1,26 @@
+{
+  "name": "Niv Travels",
+  "short_name": "Niv Travels",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/icon-mask.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#0b2a2e",
+  "background_color": "#f2ece2"
+}

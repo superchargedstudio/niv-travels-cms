@@ -78,6 +78,10 @@
 .hero__final::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,42,46,.4) 0%, rgba(11,42,46,0) 30%, rgba(11,42,46,.15) 55%, rgba(11,42,46,.88) 100%); }
 .hero__feature { position: absolute; inset: auto 0 0 0; z-index: 9; padding: 0 var(--gutter) 22px; opacity: 0; transform: translateY(24px); will-change: opacity, transform; pointer-events: none; }
 .hero__feature.live { pointer-events: auto; }
+/* the whole opened story is clickable: a cover link over the photo and text (keyboard users get "Read the story") */
+.hero__hit { position: absolute; inset: 0; z-index: 10; pointer-events: none; cursor: pointer; }
+.hero__feature.live ~ .hero__hit { pointer-events: auto; }
+.hero__feature.live:has(~ .hero__hit:hover) .metabar a { color: var(--sand); }
 .hero__feature .kick { color: var(--sand); }
 .hero__feature h2 { margin: 10px 0 26px; font-size: clamp(64px, 9vw, 150px); max-width: 12ch; font-weight: 400; }
 .hero__feature h2 em { font-family: var(--f-serif); font-style: normal; text-transform: none; color: var(--sand); font-size: .82em; }
@@ -187,4 +191,5 @@
 .hero__h1 > span { display: block; }
 /* A latest story with no short headline set in content/home.json uses its full header, set smaller. */
 .hero__feature--long h2 { font-size: clamp(40px, 5vw, 84px); max-width: 20ch; }
-.me__more { margin-top: 22px; }
+.me__links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
+.me__more { margin-top: 0; }

@@ -2,6 +2,7 @@
 // The live site is static files built by scripts/build.js from the same templates; keep the two in step.
 //   /, /latest-posts, /posts/<slug>   public site, rendered on the server from content/ (Webflow's exact URLs)
 //   /sitemap.xml, /robots.txt         built from the published posts (lib/seo.js)
+//   /posts/rss.xml                    RSS feed of published posts, at Webflow's old feed address (lib/seo.js)
 //   /about, /affiliates, /search      standalone pages (lib/pages.js); /search.json feeds the search box
 //   /admin                the editor
 //   /api/...              JSON API the editor uses
@@ -217,6 +218,12 @@ const server = http.createServer(async (req, res) => {
     parts = p.split('/');
     if (p === '/') { const ctx = context(); return send(res, 200, renderHome(publishedPosts(ctx), ctx, JSON.parse(fs.readFileSync(HOME_DATA, 'utf8')))); }
     if (p === '/sitemap.xml') return send(res, 200, seo.sitemapXml(store.listPosts()), 'application/xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
+    if (p === seo.RSS_PATH) return send(res, 200, seo.rssXml(store.listPosts(), store.getSettings()), 'application/rss+xml; charset=utf-8', { 'Cache-Control': 'no-cache' });
+    // site-root files (icons, web manifest): public/root/, copied to the root of dist/ by the build
+    if (/^\/[\w.-]+\.(ico|svg|png|webmanifest)$/.test(p) && fs.existsSync(path.join(__dirname, 'public', 'root', p.slice(1)))) {
+      const type = { ico: 'image/x-icon', svg: 'image/svg+xml', png: 'image/png', webmanifest: 'application/manifest+json' }[p.split('.').pop()];
+      return send(res, 200, fs.readFileSync(path.join(__dirname, 'public', 'root', p.slice(1))), type);
+    }
     if (p === '/robots.txt') return send(res, 200, seo.robotsTxt(), 'text/plain; charset=utf-8', { 'Cache-Control': 'no-cache' });
     if (parts[1] === 'assets') return serveFile(res, PUBLIC, parts.slice(2).join('/'));
     if (parts[1] === 'uploads') return serveFile(res, UPLOADS, parts.slice(2).join('/'));
