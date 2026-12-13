@@ -38,10 +38,10 @@ html:has(.lib) { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; backgro
 @media (max-width: 360px) { .trip__name { font-size: 28px; } .trip__do { font-size: 17px; } }
 
 /* Poster header: full-bleed photo, rotating stamp around the avatar, giant stacked name */
-.lib-hero { position: relative; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; color: var(--paper); text-align: center; }
-.lib-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); animation: lib-zoom 14s ease-out forwards; }
-.lib-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.4) 30%, rgba(14,22,21,.8) 62%, var(--ink) 99%); bottom: -2px; }
-.lib-hero__in { position: relative; z-index: 1; width: min(520px, 100%); padding: 40px 16px 30px; }
+.lib-hero { position: relative; background: var(--ink); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; color: var(--paper); text-align: center; }
+.lib-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(#000 60%, transparent 92%); mask-image: linear-gradient(#000 60%, transparent 92%); transform: scale(1.06); animation: lib-zoom 14s ease-out forwards; }
+.lib-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.4) 30%, rgba(14,22,21,.8) 62%, var(--ink) 94%); }
+.lib-hero__in { position: relative; z-index: 1; width: min(520px, 100%); padding: 80px 16px 40px; }
 .lib-hero__me { position: relative; width: 150px; height: 150px; margin: 0 auto 22px; border-radius: 50%; background: rgba(14,22,21,.55); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
 .lib-hero__ring { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--sand); animation: lib-spin 24s linear infinite; }
 .lib-hero__ring text { fill: currentColor; font-family: var(--f-display); font-size: 18px; letter-spacing: 2px; text-transform: uppercase; }
@@ -79,3 +79,4 @@ html:has(.lib) { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; backgro
 }
 /* Taps get a quick press instead */
 .lib-new:active, .fav-card:active, .trip:active, .lib-cta:active { scale: .98; transition: scale .1s; }
+.lib__in > .lib__sec:first-child { margin-top: 0; } /* 40px under the social icons comes from the header padding alone */
