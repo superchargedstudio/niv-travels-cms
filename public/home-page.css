@@ -75,7 +75,7 @@
 /* latest story opens from the centre */
 .hero__final { position: absolute; inset: 0; z-index: 8; will-change: clip-path; clip-path: inset(50% 50%); }
 .hero__final img { width: 100%; height: 100%; object-fit: cover; }
-.hero__final::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,42,46,.4) 0%, rgba(11,42,46,0) 30%, rgba(11,42,46,.15) 55%, rgba(11,42,46,.88) 100%); }
+.hero__final::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,42,46,.4) 0%, rgba(11,42,46,0) 30%, rgba(14,22,21,.15) 55%, var(--ink) 100%); } /* solid page green at the bottom, so the photo blends into the section below */
 .hero__feature { position: absolute; inset: auto 0 0 0; z-index: 9; padding: 0 var(--gutter) 22px; opacity: 0; transform: translateY(24px); will-change: opacity, transform; pointer-events: none; }
 .hero__feature.live { pointer-events: auto; }
 /* the whole opened story is clickable: a cover link over the photo and text (keyboard users get "Read the story") */
