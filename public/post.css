@@ -49,8 +49,8 @@
 .article { font-size: 18.5px; line-height: 1.7; color: #1d2624; }
 .article > * { margin: 0 0 1.15em; }
 .disclosure { font-size: 13.5px; line-height: 1.5; color: var(--muted); border: 1px dashed rgba(14,22,21,.25); padding: 14px 16px; }
-.article h2 { scroll-margin-top: 90px; margin: 72px 0 20px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 5vw, 72px); line-height: .9; color: var(--ink); }
-.article h3 { margin: .9em 0 .35em; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(38px, 3.6vw, 50px); line-height: .95; letter-spacing: .005em; color: var(--ink); }
+.article h2 { scroll-margin-top: 90px; margin: 72px 0 20px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 5vw, 72px); line-height: 1; color: var(--ink); }
+.article h3 { margin: .9em 0 .35em; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(38px, 3.6vw, 50px); line-height: 1; letter-spacing: .005em; color: var(--ink); }
 .article strong { color: var(--ink); }
 .tip { position: relative; background: #fbf8f2; padding: 22px 24px 20px; font-size: 17px; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); rotate: -.6deg; border-left: 4px solid var(--clay); }
 .tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
@@ -68,7 +68,7 @@
 
 /* dishes */
 .dish { display: grid; grid-template-columns: 66px 1fr; gap: 4px 18px; margin: 0 0 1.5em; }
-.dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: .85; color: var(--clay); }
+.dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: 1; color: var(--clay); }
 /* the item title is h2 to h6 depending on the heading above the list; it always looks the same */
 .article .dish :is(h2, h3, h4, h5, h6) { margin: 0; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 34px; line-height: 1; letter-spacing: .005em; color: var(--ink); scroll-margin-top: 90px; }
 .dish p { margin: 0; }
@@ -126,7 +126,7 @@
 .more .kick { color: var(--sand); }
 .more .posts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .more .post__img { background: var(--ink-2); }
-.more .post h3, .index .post h2 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 2.5vw, 38px); line-height: .95; margin-bottom: 10px; }
+.more .post h3, .index .post h2 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 2.5vw, 38px); line-height: 1; margin-bottom: 10px; }
 .more .post__meta span:first-child { color: var(--sand); }
 .more .post p { color: rgba(242,236,226,.6); }
 .more .post:hover h3 { color: var(--sand); }
@@ -150,7 +150,7 @@
   .bio { grid-template-columns: 1fr; }
   .fig-pair { grid-template-columns: 1fr; }
   .fig-pair .fig:last-child { margin-top: 0; }
-  .p-title h1 { font-size: 13.5vw; line-height: .84; }
+  .p-title h1 { font-size: 13.5vw; line-height: 1; }
 }
 
 /* ===== CMS additions ===== */
@@ -201,3 +201,4 @@
 .tool:hover .tool__c, .tl .tool:hover .tool__c { color: var(--paper); }
 /* the whole post card is the link, so no "Read the story" line */
 .post__go { display: none; }
+.more + .more { padding-top: 0; }

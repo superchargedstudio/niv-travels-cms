@@ -25,6 +25,8 @@ continue otherwise). Warnings are content to tidy in the editor.
 - Browser scripts (`public/*.js`) only animate or enhance markup that is already there. Never build content with
   `innerHTML`, never fetch content client-side, and never leave an empty container for a script to fill.
 - New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
+- The one exception is search: `public/site.js` reads `/search.json` (built from published posts by
+  `searchIndex()` in `lib/render.js`) to show results. `/search` is noindex and stays out of the sitemap.
 
 ### 2. One canonical domain and Webflow's exact URLs
 - The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
@@ -35,7 +37,9 @@ continue otherwise). Warnings are content to tidy in the editor.
   trailing slash). `niv.travel` → `https://www.niv.travel` is a Cloudflare redirect rule. Locally, `server.js`
   imitates all of this in `canonicalRedirect()`.
 - URLs match Webflow exactly. Paths live in `seo.PATHS`: `/` (home), `/latest-posts` (all posts),
-  `/posts/<slug>` (each post). `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
+  `/posts/<slug>` (each post), `/about`, `/affiliates` (travel resources, replaces affiliate.niv.travel;
+  `/plan-your-trip` 301s there) and `/search`. Standalone pages are rendered by `lib/pages.js` from
+  `content/about.json` and `content/affiliates.json`, and listed in `seo.PAGES` (which feeds the sitemap). `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
   from the old one.
 - A post's slug is its Webflow slug. Renaming a slug in the editor stores the old path in `legacy.oldUrls`, which
   301s to the new one. Never delete those entries.
@@ -91,6 +95,12 @@ continue otherwise). Warnings are content to tidy in the editor.
   optional in the editor (a Webflow rule). The first big image on a page (post hero, home hero) gets
   `fetchpriority="high"` and is never lazy. Every other image gets `loading="lazy"`.
 
+## Links
+- Every link to another site opens in a new tab. `externalLinks()` in `lib/render.js` adds `target="_blank"` and
+  `rel="noopener"` to the finished HTML of every page, so it also covers post text and pasted embeds. Every page
+  template must return its HTML through it. Links to niv.travel itself stay in the same tab.
+- Affiliate links also carry `rel="sponsored"`.
+
 ## Content rules carried over from Webflow
 - Images live in `content/uploads/` and are published with the site. Never link to Webflow's image hosts
   (`*.website-files.com`, `*.webflow.com`): they stop working when the site leaves Webflow. Every save runs
@@ -102,7 +112,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   overridden.
 
 ## Not built yet (Webflow pages the CMS does not serve)
-`/about`, `/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`, `/plan-your-trip`,
-`/newsletter`, `/linkinbio`, `/recommended-blogs`, `/search`, and the other 54 Webflow posts that are not migrated yet.
+`/destinations` and `/destinations/<slug>`, `/category/<slug>`, `/tags/<slug>`,
+`/newsletter`, `/linkinbio`, `/recommended-blogs`, and the other 54 Webflow posts that are not migrated yet.
 Before switching the domain to this CMS, each of these needs a page here or a 301 to the closest page. Otherwise
 it returns 404. When one is built, add it to `seo.PATHS` and `seo.sitemapXml()`.

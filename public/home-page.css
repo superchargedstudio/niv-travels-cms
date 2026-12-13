@@ -45,7 +45,7 @@
 #fresh { padding-top: clamp(40px, 5vw, 80px); }
 .board { background: var(--ink); color: var(--paper); padding: clamp(20px, 2.6vw, 36px); box-shadow: 0 40px 80px -40px rgba(11,42,46,.55); }
 .board__head { display: flex; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: clamp(18px, 2vw, 28px); margin-bottom: clamp(16px, 2vw, 26px); border-bottom: 1px solid rgba(242,236,226,.14); }
-.board__head h2 { margin: 10px 0 0; font-size: clamp(56px, 7.4vw, 128px); line-height: .86; font-weight: 400; }
+.board__head h2 { margin: 10px 0 0; font-size: clamp(56px, 7.4vw, 128px); line-height: 1; font-weight: 400; }
 .board__head h2 em { font-style: normal; color: var(--sand); }
 .board__body { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(18px, 2vw, 28px); }
 .board__rows { background: var(--deep-2); border: 1px solid rgba(242,236,226,.08); padding: 14px 18px 6px; }
@@ -69,7 +69,7 @@
 .gate__pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; }
 .gate__pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7,29,32,.85), rgba(7,29,32,0) 45%); }
 .gate__cap { position: absolute; z-index: 1; left: 18px; right: 18px; bottom: 16px; display: flex; justify-content: space-between; align-items: end; gap: 12px; }
-.gate__cap b { font-family: var(--f-display); font-weight: 400; font-size: 52px; line-height: .9; text-transform: uppercase; }
+.gate__cap b { font-family: var(--f-display); font-weight: 400; font-size: 52px; line-height: 1; text-transform: uppercase; }
 .gate__cap span { font-size: 13px; opacity: .8; text-align: right; }
 
 /* latest story opens from the centre */
@@ -90,8 +90,8 @@
 .me__quote b { font-weight: 400; color: var(--clay); }
 
 /* ===== FRESH OFF THE ROAD: headline-font titles; tags keep the small caps label style ===== */
-.post h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 2.5vw, 38px); line-height: .95; letter-spacing: .005em; margin-bottom: 10px; }
-.post--lead h3 { font-size: clamp(48px, 5vw, 84px); line-height: .9; }
+.post h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 2.5vw, 38px); line-height: 1; letter-spacing: .005em; margin-bottom: 10px; }
+.post--lead h3 { font-size: clamp(48px, 5vw, 84px); line-height: 1; }
 
 /* ===== COUNTRY HIGHLIGHT: postcard ===== */
 .card-wrap { background: var(--ink); padding: clamp(80px, 10vw, 140px) var(--gutter); color: var(--paper); }
@@ -99,7 +99,7 @@
 .postcard { background: #fbf8f2; color: var(--text); display: grid; grid-template-columns: 1.15fr 1fr; box-shadow: 0 40px 80px -30px rgba(0,0,0,.55); rotate: -.6deg; }
 .postcard__img { position: relative; min-height: 560px; }
 .postcard__img img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: cover; }
-.postcard__img h2 { position: absolute; left: 34px; bottom: 26px; margin: 0; color: #fff; font-size: clamp(90px, 10vw, 170px); line-height: .8; text-transform: uppercase; font-weight: 400; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
+.postcard__img h2 { position: absolute; left: 34px; bottom: 26px; margin: 0; color: #fff; font-size: clamp(90px, 10vw, 170px); line-height: 1; text-transform: uppercase; font-weight: 400; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
 .postcard__back { position: relative; padding: 150px 40px 40px; border-left: 1px dashed rgba(14,22,21,.25); margin: 24px 0; display: flex; flex-direction: column; }
 .stamp { position: absolute; right: 28px; top: 14px; width: 96px; height: 116px; padding: 6px; background: #fff; border: 2px dashed var(--clay); rotate: 6deg; }
 .stamp img { width: 100%; height: 100%; object-fit: cover; }
@@ -174,7 +174,7 @@
 }
 @media (max-width: 640px) {
   .fly { --w: 46vw !important; }
-  .hero__big { font-size: 34vw; line-height: .82; max-width: 6ch; }
+  .hero__big { font-size: 34vw; line-height: 1; max-width: 6ch; }
   .hero__corner--r { display: none; }
   .hero__corner--l { font-size: 20px; }
   .brow { grid-template-columns: 1.3fr 1fr; }
@@ -187,3 +187,4 @@
 .hero__h1 > span { display: block; }
 /* A latest story with no short headline set in content/home.json uses its full header, set smaller. */
 .hero__feature--long h2 { font-size: clamp(40px, 5vw, 84px); max-width: 20ch; }
+.me__more { margin-top: 22px; }

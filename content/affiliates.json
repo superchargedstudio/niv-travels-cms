@@ -1,0 +1,144 @@
+{
+  "seo": {
+    "title": "Travel Resources: The Booking Sites & Apps I Actually Use | Niv Travels",
+    "description": "The booking sites, apps and travel essentials I use on every trip: stays, flights, tours, eSIMs, money and insurance. Tested on the road by a full-time solo traveller."
+  },
+  "kick": "Travel resources",
+  "h1": "Everything I use to plan a trip",
+  "intro": "No sponsored top-50 lists and no filler. These are the sites and apps I actually open when I'm planning, across dozens of countries and a lot of airport floors. They save me money, time and the occasional meltdown at the gate.",
+  "note": "Reader supported: you pay the same, I get a small commission.",
+  "hero": {
+    "src": "/uploads/webflow/649ce8ec474a278c785ba337-chefchaouen-morocco-3.jpg",
+    "alt": "Blue-washed streets of Chefchaouen, Morocco",
+    "caption": "Chefchaouen, Morocco"
+  },
+  "sections": [
+    {
+      "id": "stays",
+      "h": "Where to sleep",
+      "intro": "Lock this in first. A good base makes a trip, and between these four I've covered everything from a 12-bed dorm to a hotel I definitely couldn't afford.",
+      "image": {
+        "src": "/uploads/webflow/6a7b96f8708bdc2518e8b5ea-ponte-luis-i-bridge-porto-ribiera-portugal.jpg",
+        "alt": "Dom Luis I bridge over the Ribeira in Porto, Portugal",
+        "caption": "Porto, Portugal"
+      },
+      "items": [
+        {
+          "name": "Booking.com",
+          "tag": "Top pick",
+          "for": "Hotels & apartments",
+          "text": "My default almost everywhere. Huge choice, free cancellation on most rooms, and the Genius discounts add up fast once you book a few times.",
+          "cta": "Find a room",
+          "url": "https://booking.tpk.lv/1nk9E5ak"
+        },
+        {
+          "name": "Agoda",
+          "for": "Asia stays",
+          "text": "Hard to beat in Southeast Asia. Prices in Vietnam, Thailand and Indonesia are often lower than anywhere else, so I always cross-check it against Booking before an Asia trip.",
+          "cta": "Check Agoda",
+          "url": "https://agoda.tpk.lv/iauNPDvs"
+        },
+        {
+          "name": "Hostelworld",
+          "for": "Solo trips",
+          "text": "The best hostel selection, full stop. Trust the cleanliness score, and ignore the party rating unless partying is the plan.",
+          "cta": "Book a hostel",
+          "url": "https://prf.hn/l/NJ1Z1zq"
+        },
+        {
+          "name": "Expedia",
+          "for": "Flight + hotel deals",
+          "text": "Bundling a flight and hotel here usually beats booking them separately. Great for short city breaks.",
+          "cta": "Bundle it",
+          "url": "https://expedia.com/affiliate/8olnXhV"
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "h": "Getting there",
+      "intro": "Flights make or break the budget. One tool does the heavy lifting.",
+      "image": {
+        "src": "/uploads/webflow/6510c49f3755a26882e87b6f-big-almaty-lake-in-almaty-kazakhstan.jpg",
+        "alt": "Big Almaty Lake in the mountains above Almaty, Kazakhstan",
+        "caption": "Almaty, Kazakhstan"
+      },
+      "items": [
+        {
+          "name": "Skyscanner",
+          "tag": "Essential",
+          "for": "Flight search",
+          "text": "I haven't booked a flight without it in years. The \"Everywhere\" search has chosen half my trips for me. Set a price alert and let it do the watching.",
+          "cta": "Hunt for flights",
+          "url": "https://skyscanner.pxf.io/niv"
+        }
+      ]
+    },
+    {
+      "id": "experiences",
+      "h": "Things worth doing",
+      "intro": "Tours, classes and day trips booked in two taps, and often cheaper than buying at the door.",
+      "image": {
+        "src": "/uploads/webflow/6470ab1929b92d48d45dc406-train-street-in-hanoi.jpg",
+        "alt": "Train Street in Hanoi, Vietnam",
+        "caption": "Hanoi, Vietnam"
+      },
+      "items": [
+        {
+          "name": "GetYourGuide",
+          "tag": "Top pick",
+          "for": "Tours & tickets",
+          "text": "Skip-the-line tickets, street food crawls and everything in between. Instant mobile tickets, real reviews and refunds that actually work.",
+          "cta": "Browse tours",
+          "url": "https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher"
+        },
+        {
+          "name": "Viator",
+          "for": "Day trips",
+          "text": "A deeper catalogue, and my fallback when GetYourGuide comes up empty. Especially good for day trips out of the city.",
+          "cta": "Find tours",
+          "url": "https://www.viator.com/?pid=P00117825&mcid=42383"
+        }
+      ]
+    },
+    {
+      "id": "essentials",
+      "h": "On-the-road essentials",
+      "intro": "The boring but vital trio. Sort these before you fly and future you will be grateful.",
+      "image": {
+        "src": "/uploads/webflow/641e30dd915522f5337455b3-essaouira-harbour.jpg",
+        "alt": "Blue fishing boats in Essaouira harbour, Morocco",
+        "caption": "Essaouira, Morocco"
+      },
+      "items": [
+        {
+          "name": "Airalo",
+          "tag": "Must have",
+          "for": "eSIM data",
+          "text": "Buy it before you leave, scan a QR code, and land connected. Far cheaper than roaming and works in 200+ countries.",
+          "cta": "Get an eSIM",
+          "url": "https://airalo.pxf.io/niv"
+        },
+        {
+          "name": "Wise",
+          "for": "Travel money",
+          "text": "My everyday travel card. Hold 40+ currencies, withdraw abroad, and dodge the sneaky currency conversion fees.",
+          "cta": "Get the card",
+          "url": "https://wise.prf.hn/l/aQw3W3A"
+        },
+        {
+          "name": "Genki",
+          "for": "Nomad insurance",
+          "text": "Travel health insurance as a monthly subscription. Cover starts instantly, support is run by real humans, and you can pause it when you're home.",
+          "cta": "Get covered",
+          "url": "https://genki.world/with/niv"
+        }
+      ]
+    }
+  ],
+  "thanks": {
+    "kick": "A quick thank you",
+    "h": "Booking through these links keeps the blog going",
+    "p": "You pay exactly the same price. I earn a small commission that funds the next trip and the next guide. No pressure at all: only use them if they're genuinely useful to you."
+  }
+}

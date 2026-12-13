@@ -1,7 +1,7 @@
 /* Shared blocks for the three homepage options (on top of styles.css).
    Each option restyles these with its own page CSS. */
 
-.display { font-weight: 400; letter-spacing: .005em; line-height: .9; }
+.display { font-weight: 400; letter-spacing: .005em; line-height: 1; }
 .hand { font-family: var(--f-serif); color: var(--clay); font-size: 28px; line-height: 1.05; display: inline-block; transform: rotate(-3deg); }
 .kick { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--clay); }
 .kick::before { content: "✳"; font-size: 14px; letter-spacing: 0; }
@@ -43,7 +43,7 @@
 .post__n { position: absolute; top: 12px; left: 12px; font-family: var(--f-display); font-size: 30px; line-height: 1; color: var(--paper); text-shadow: 0 2px 12px rgba(0,0,0,.4); }
 .post--lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: end; }
 .post--lead .post__img { aspect-ratio: 16/10; }
-.post--lead h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 4.6vw, 76px); line-height: .92; letter-spacing: .005em; }
+.post--lead h3 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(44px, 4.6vw, 76px); line-height: 1; letter-spacing: .005em; }
 .post--lead p { font-size: 17px; }
 
 /* ---------- Cities: 3 columns, circle photos + cursor preview ---------- */
@@ -53,7 +53,7 @@
 .ccol ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .crow { display: grid; grid-template-columns: 58px 1fr auto; grid-template-rows: auto auto; column-gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .crow__dot { grid-row: span 2; width: 58px; height: 58px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--line); transition: transform .5s var(--ease), box-shadow .3s; }
-.crow__name { font-family: var(--f-display); text-transform: uppercase; font-size: 34px; line-height: .95; transition: color .3s, transform .5s var(--ease); }
+.crow__name { font-family: var(--f-display); text-transform: uppercase; font-size: 34px; line-height: 1; transition: color .3s, transform .5s var(--ease); }
 .crow__cty { grid-column: 2; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 .crow__arr { grid-row: 1 / span 2; grid-column: 3; font-size: 18px; transition: transform .4s var(--ease); }
 .crow:hover .crow__dot { transform: scale(1.12) rotate(-6deg); box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--clay); }
@@ -69,7 +69,7 @@
 .tool:hover { background: var(--paper-2); }
 .tool__n { font-size: 12px; color: var(--muted); }
 .tool__k { font-family: var(--f-serif); color: var(--clay); font-size: 22px; margin-top: 18px; }
-.tool h3 { margin: 2px 0 8px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 40px; line-height: .95; }
+.tool h3 { margin: 2px 0 8px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 40px; line-height: 1; }
 .tool p { margin: 0; font-size: 14.5px; color: var(--muted); }
 .tool__c { margin-top: auto; padding-top: 16px; font-size: 13px; font-weight: 600; }
 .tool__c i { font-style: normal; display: inline-block; transition: transform .3s var(--ease); }
@@ -96,3 +96,4 @@
   .tools { grid-template-columns: 1fr; }
   .tool { min-height: 0; }
 }
+.tl__aside { display: grid; gap: 14px; justify-items: start; max-width: 46ch; } .tl__aside p { margin: 0; }

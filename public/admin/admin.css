@@ -46,7 +46,7 @@ textarea { resize: vertical; min-height: 64px; line-height: 1.5; field-sizing: c
 /* ---------- page heads ---------- */
 .page { padding: 32px 36px 80px; max-width: 1180px; }
 .head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
-.head h1 { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 64px; line-height: .9; text-transform: uppercase; color: var(--ink); }
+.head h1 { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 64px; line-height: 1; text-transform: uppercase; color: var(--ink); }
 .head p { margin: 6px 0 0; color: var(--muted); }
 
 /* ---------- posts list ---------- */
@@ -180,7 +180,7 @@ textarea { resize: vertical; min-height: 64px; line-height: 1.5; field-sizing: c
 .cv-hero__text { position: relative; z-index: 2; width: 100%; padding: 70px 40px 40px; display: grid; justify-items: center; gap: 6px; pointer-events: none; }
 .cv-hero__text > * { pointer-events: auto; }
 .cv-hero__crumbs { font-family: var(--f-serif); font-size: 22px; color: rgba(242,236,226,.85); white-space: pre; }
-.cv-hero__title { margin: 0; max-width: 100%; font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 3vw, 43px); line-height: .9; text-transform: uppercase; text-wrap: balance; }
+.cv-hero__title { margin: 0; max-width: 100%; font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 3vw, 43px); line-height: 1; text-transform: uppercase; text-wrap: balance; }
 .cv-hero__title:empty::before, .cv-hero__sub:empty::before { color: rgba(242,236,226,.45); }
 .cv-hero__sub { margin: 6px 0 0; max-width: 520px; font-family: var(--f-serif); font-size: 32px; line-height: 1.05; }
 .cv-hero .ed-t:hover { background: rgba(255,255,255,.06); box-shadow: 0 0 0 6px rgba(255,255,255,.08); }
@@ -199,9 +199,9 @@ input.need { border-color: var(--clay) !important; }
 .cv-flow > p, .cv-flow > ul, .cv-flow > ol { margin: 0 0 1.1em; }
 .cv-flow ul, .cv-flow ol { padding-left: 1.3em; }
 .cv-flow li { margin: .25em 0; }
-.cv-flow > h2 { margin: 1.5em 0 .3em; font-family: var(--f-display); font-weight: 400; font-size: 60px; line-height: .9; text-transform: uppercase; color: var(--ink); }
+.cv-flow > h2 { margin: 1.5em 0 .3em; font-family: var(--f-display); font-weight: 400; font-size: 60px; line-height: 1; text-transform: uppercase; color: var(--ink); }
 .cv-flow > h2[data-toc]::after { content: "Contents: " attr(data-toc); display: block; margin-top: 6px; font: 500 11px var(--f-sans); letter-spacing: .06em; text-transform: none; color: var(--muted); }
-.cv-flow > h3 { margin: .7em 0 .3em; font-family: var(--f-display); font-weight: 400; font-size: 46px; line-height: .95; text-transform: uppercase; color: var(--ink); }
+.cv-flow > h3 { margin: .7em 0 .3em; font-family: var(--f-display); font-weight: 400; font-size: 46px; line-height: 1; text-transform: uppercase; color: var(--ink); }
 .cv-flow a, .ed-t a { color: var(--clay); text-decoration: underline; text-underline-offset: 3px; }
 .cv-flow b, .cv-flow strong { font-weight: 650; }
 .cv-flow > p:only-child:empty::before { content: "Start writing…"; color: rgba(14,22,21,.32); }
@@ -240,7 +240,7 @@ input.need { border-color: var(--clay) !important; }
 .cv-tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
 .cv-tip p { margin: 0; }
 .cv-dish { display: grid; grid-template-columns: 66px 1fr; gap: 4px 18px; }
-.cv-dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: .85; color: var(--clay); }
+.cv-dish .n { grid-row: span 2; font-family: var(--f-display); font-size: 58px; line-height: 1; color: var(--clay); }
 .cv-dish h3 { margin: 0; font-family: var(--f-display); font-weight: 400; font-size: 34px; line-height: 1; text-transform: uppercase; color: var(--ink); }
 .cv-dish p { margin: 0; }
 .cv-dish { position: relative; }

@@ -378,5 +378,9 @@
   "countries": [
     "worldwide"
   ],
-  "city": "Worldwide"
+  "city": "Worldwide",
+  "related": [
+    "12-lessons-12-countries-12-months",
+    "12-lessons-12-countries-12-months-part-2"
+  ]
 }
