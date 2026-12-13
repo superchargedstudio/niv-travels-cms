@@ -42,9 +42,9 @@ Workers & Pages → Create → Pages → Connect to Git → this repository:
 | Production branch | `main` |
 | Build command | `npm run build` |
 | Build output directory | `dist` |
-| Environment variables (staging) | `SITE_URL` = `https://staging.niv.travel`, `BLOCK_INDEXING` = `1` |
+| Environment variables (staging) | `SITE_URL` = `https://preview.niv.travel`, `BLOCK_INDEXING` = `1` |
 
-Then Custom domains → add `staging.niv.travel`. For the live site later: remove `BLOCK_INDEXING`, set `SITE_URL` to
+Then Custom domains → add `preview.niv.travel`. For the live site later: remove `BLOCK_INDEXING`, set `SITE_URL` to
 `https://www.niv.travel` (or leave it out), add `www.niv.travel`, and redirect `niv.travel` to
 `https://www.niv.travel` with a Cloudflare redirect rule. Cloudflare already redirects trailing slashes and http.
 
