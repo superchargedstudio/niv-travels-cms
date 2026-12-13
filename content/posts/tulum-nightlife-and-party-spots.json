@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-11-24T14:25:04.778Z",
   "publishedAt": "2023-11-24T14:25:04.778Z",
-  "updatedAt": "2025-04-18T22:41:10.978Z",
+  "updatedAt": "2026-12-13T23:34:07.571Z",
   "title": "Mexican Moonlight: Tulum’s Best Party & Nightlife Spots",
   "intro": "Explore Tulum's best nightlife and party spots across Zona Hotelera and Tulum Centro. Dive into nights of wonder by the Mexican coast!",
   "header": "Dancing In The Mexican Moonlight: Tulum’s Best Party & Nightlife Spots",
@@ -19,52 +19,6 @@
   ],
   "disclosure": "*Affiliate Disclosure: Some of the links in the blog are affiliate links. If you make a purchase through one of these links, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some Mezcal shots on my next trip to Tulum. Cheers!*",
   "body": [
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Welcome To Tulum: After Hours Edition"
-        },
-        {
-          "text": "Nightlife in Tulum’s Zona Hotelera"
-        },
-        {
-          "text": "Gitano"
-        },
-        {
-          "text": "Papaya Playa Project"
-        },
-        {
-          "text": "Taboo"
-        },
-        {
-          "text": "Casa Jaguar"
-        },
-        {
-          "text": "Nightlife in Tulum Centro"
-        },
-        {
-          "text": "Santino"
-        },
-        {
-          "text": "Tulum Social Pub Crawl"
-        },
-        {
-          "text": "Straw Hat"
-        },
-        {
-          "text": "Batey Mojito & Guarapo Bar"
-        },
-        {
-          "text": "And That’s A Wrap!"
-        }
-      ]
-    },
     {
       "type": "heading",
       "level": "h2",
@@ -97,14 +51,9 @@
       "text": "Tulum’s Hotel Zone, locally known as Zone Hotelera, is what mainstream touristy high-end Tulum is - where the Mexican coastline meets uber luxury with high end hotels and resorts like the world famous Azulik and Shibari. Ready to dive into the luxury-laden nights of Zona Hotelera? Let's unravel the extravagance."
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Gitano"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🪩 Visit Gitano Tulum"
+      "type": "dish",
+      "name": "Gitano",
+      "text": "Let's kick off this list with Gitano. This is hands down my favourite party spot in Tulum! Gitano is renowned for its iconic old-school disco ball positioned right in the center of its open-air dance floor. If it's Friday night, Gitano is the place to be."
     },
     {
       "type": "image",
@@ -112,37 +61,19 @@
       "caption": "Gitano in Tulum, Mexico"
     },
     {
-      "type": "paragraph",
-      "text": "Let's kick off this list with Gitano—hands down my favourite party spot in Tulum! Gitano is renowned for its iconic old-school disco ball positioned right in the center of its open-air dance floor. If it's Friday night, Gitano is the place to be."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Papaya Playa Project"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🥭 Visit Papaya Playa Project"
+      "type": "dish",
+      "name": "Papaya Playa Project",
+      "text": "Papaya Playa Saturdays is where it's at! This spot is considered largely to be THE best party in all of Tulum with some of the world’s best DJs. Every month, they throw vibrant and unconventional Full Moon celebrations, taking place on the Saturday nearest to the full moon."
     },
     {
       "type": "image",
       "src": "/uploads/webflow/672567460503f5d73e92ae28-6560e3965f4e8e858ee271ef-papaya-playa.jpg",
-      "caption": "Papaya Playa Project in Tulum, Mexico | Photo Credit: Papaya Playa Project Instagram"
+      "caption": "Papaya Playa Project | Credit: Papaya Playa Project Instagram"
     },
     {
-      "type": "paragraph",
-      "text": "Papaya Playa Saturdays is where it's at! This spot is considered largely to be THE best party in all of Tulum with some of the world’s best DJs. Every month, they throw vibrant and unconventional Full Moon celebrations, taking place on the Saturday nearest to the full moon."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Rosanegra"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🌹 Visit Rosanegra Tulum"
+      "type": "dish",
+      "name": "Rosanegra",
+      "text": "Rosanegra is a lively venue where dinner comes with a side of entertainment and performances. Initially, you might think it's just a regular dinner outing - but to your surprise you’ll find yourself dancing on your table between bites amidst fireworks! The Rosanegra buzz slows down by 1am so if you're up for a wilder night, make sure to have another plan in place to party on."
     },
     {
       "type": "image",
@@ -150,26 +81,9 @@
       "caption": "Rosanegra in Tulum, Mexico"
     },
     {
-      "type": "paragraph",
-      "text": "Rosanegra is not your average dinner spot—it's a lively venue where dinner comes with a side of entertainment and performances. Initially, you might think it's just a regular dinner outing - but to your surprise you’ll find yourself dancing on your table between bites amidst fireworks!"
-    },
-    {
-      "type": "paragraph",
-      "text": "The Rosanegra buzz slows down by 1am so if you're up for a wilder night, make sure to have another plan in place to party on."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Taboo"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🔞 Visit Taboo Tulum"
-    },
-    {
-      "type": "paragraph",
-      "text": "Taboo is one of two places on this list I’ve been to more than once! It truly is a high-quality experience, from its amazing private beach to the delicious food to the fun eclectic lively crowd!"
+      "type": "dish",
+      "name": "Taboo",
+      "text": "Taboo is one of two places on this list I’ve been to more than once! It truly is a high-quality experience, from its amazing private beach to the delicious food to the fun eclectic lively crowd! Undoubtedly, Taboo stands out as the ideal destination for a sundowner in Tulum. I suggest arriving for an early dinner or a late lunch and staying until the sun sets. It sets the perfect tone for the night ahead before you head to your next spot."
     },
     {
       "type": "image",
@@ -177,31 +91,14 @@
       "caption": "Taboo in Tulum, Mexico"
     },
     {
-      "type": "paragraph",
-      "text": "Undoubtedly, Taboo stands out as the ideal destination for a sundowner in Tulum. I suggest arriving for an early dinner or a late lunch and staying until the sun sets. It sets the perfect tone for the night ahead before you head to your next spot."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Casa Jaguar"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🐆 Visit Casa Jaguar"
-    },
-    {
-      "type": "paragraph",
-      "text": "Interested in hitting up a jungle rave? Thursday nights at Casa Jaguar is where it’s at!"
+      "type": "dish",
+      "name": "Casa Jaguar",
+      "text": "Interested in hitting up a jungle rave? Thursday nights at Casa Jaguar is where it’s at! This is a unique experience that’s worth checking out if you’re into the typical Tuluminati style of electronic music. Casa Jaguar is a wonderful restaurant in it’s usual hide, however, on Thursdays the flip switches when the jungle rave take over."
     },
     {
       "type": "image",
       "src": "/uploads/webflow/672567460503f5d73e92ae3d-6560c54f3bbc01af9b6fdd28-casa-jaguar-tulum.jpg",
       "caption": "Casa Jaguar in Tulum, Mexico"
-    },
-    {
-      "type": "paragraph",
-      "text": "This is a unique experience that’s worth checking out if you’re into the typical Tuluminati style of electronic music. Casa Jaguar is a wonderful restaurant in it’s usual hide, however, on Thursdays the flip switches when the jungle rave take over."
     },
     {
       "type": "embed",
@@ -222,22 +119,9 @@
       "text": "Tulum Centro offers a more authentic Mexican experience compared to Zona Hotelera. The nightlife in Centro is not only budget-friendly but also provides a raw, authentic Mexican vibe, contrasting with the upscale and luxurious atmosphere of Zona Hotelera. While you might miss out on the bougie luxury vibes, the genuine Mexican atmosphere in Centro more than compensates for it. In my opinion, experiencing the Centro nightlife scene is a must—it's a shot at truly immersing yourself in the full Tulum scene."
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Santino"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "💃 Visit Santino"
-    },
-    {
-      "type": "paragraph",
-      "text": "Plot twist! I may have claimed Gitano was my top pick earlier, but truth be told, Santino takes the crown."
-    },
-    {
-      "type": "paragraph",
-      "text": "Santino rooftop is ALWAYS lit! Santino is Centro’s biggest dance spot, filled with backpackers and locals. It’s definitely way more affordable party option where you’ll be dancing to electronic music, top 40, and latin music alike."
+      "type": "dish",
+      "name": "Santino",
+      "text": "Plot twist! I may have claimed Gitano was my top pick earlier, but truth be told, Santino takes the crown. Santino rooftop is ALWAYS lit! Santino is Centro’s biggest dance spot, filled with backpackers and locals. It’s definitely way more affordable party option where you’ll be dancing to electronic music, top 40, and latin music alike. In my two trips to Tulum, I’ve found myself dancing the night away at Santino’s three times. Proof that it’s a magnetic drug!"
     },
     {
       "type": "image",
@@ -245,21 +129,8 @@
       "caption": "Santino in Tulum, Mexico | Photo Credit: Santino Instagram"
     },
     {
-      "type": "paragraph",
-      "text": "In my two trips to Tulum, I’ve found myself dancing the night away at Santino’s three times — proof that it’s a magnetic drug!"
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Tulum Social Pub Crawl"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🍻 Book Tulum Social Pub Crawl Today"
-    },
-    {
-      "type": "paragraph",
+      "type": "dish",
+      "name": "Tulum Social Pub Crawl",
       "text": "The Tulum Social Crawl is one wild party you don’t want to miss! It’s a crazy night filled with lots of drinking games held across 4 different bars in Centro. It's not just a party, it's a fantastic opportunity to meet new people and make friends. You will be partying with a bunch of social strangers who, by the end of the night, are practically guaranteed to be your new pals."
     },
     {
@@ -272,14 +143,9 @@
       "html": "<div class=\"linkhighlight\">\n\n<h3>Social Pub Crawl Tulum</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>The wildest night I had in Tulum was with Social Pub Crawl Tulum. They know how to break the ice and they definitely know how to take drinking games to another level!</p>\n\n<a href=\"https://www.viator.com/Tulum/d23012-ttd/p-334852P1?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=SoloNightlife\" target=\"blank\" class=\"rich-text-button\">Book Social Pub Crawl Tulum Today</a>\n\n</div>"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Straw Hat"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "👒 Visit Straw Hat"
+      "type": "dish",
+      "name": "Straw Hat",
+      "text": "Straw Hat is backpacker party central and yet another spot for rooftop parties! After Santino, Straw Hat is likely the best place to dance the night away in Centro! Straw Hat is one of those kinda spots where the bartenders will be happy to take shots with you and join in on the party scene. Good vibes and good tunes, cheers!"
     },
     {
       "type": "image",
@@ -287,31 +153,13 @@
       "caption": "Straw Hat in Tulum, Mexico | Photo Credit: Straw Hat Instagram"
     },
     {
-      "type": "paragraph",
-      "text": "Straw Hat is backpacker party central and yet another spot for rooftop parties! After Santino, Straw Hat is likely the best place to dance the night away in Centro! Straw Hat is one of those kinda spots where the bartenders will be happy to take shots with you and join in on the party scene. Good vibes and good tunes, cheers!"
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Batey Mojito & Guarapo Bar"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "🍹 Visit Batey Mojito & Guarapo Bar"
+      "type": "dish",
+      "name": "Batey Mojito & Guarapo Bar",
+      "text": "Not your typical trippy Tulum night out, but still a very vibey relaxed evening spot with some of the best cocktails in town. The place has a very local and artsy aesthetic with a unique centrepiece: a sugarcane machine built into a repainted vintage Volkswagen Beetle. Drop by here for a drink and for a funky live band!"
     },
     {
       "type": "paragraph",
-      "text": "Not your typical trippy Tulum night out — but still a very vibey relaxed evening spot with some of the best cocktails in town. The place has a very local and artsy aesthetic with a unique centrepiece – a sugarcane machine built into a repainted vintage Volkswagen Beetle. Drop by here for a drink and for a funky live band!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "And That’s A Wrap!"
-    },
-    {
-      "type": "paragraph",
-      "text": "Tulum’s nightlife is one you'll remember for the ages. From clubs to dance bars to parties, you have a lot of different options to explore. So my fellow international party animals, what are you waiting for? Catch that flight!"
+      "text": "Tulum’s nightlife is one you'll remember for the ages. From clubs to dance bars to parties, you have a lot of different options to explore."
     }
   ],
   "related": [
@@ -329,5 +177,6 @@
   },
   "cities": [
     "tulum"
-  ]
+  ],
+  "signoff": "So my fellow international party animals, what are you waiting for? Catch that flight!"
 }
