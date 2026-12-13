@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-05-09T20:56:27.312Z",
   "publishedAt": "2023-05-09T20:56:27.312Z",
-  "updatedAt": "2026-12-13T22:30:55.611Z",
+  "updatedAt": "2026-12-13T22:32:48.542Z",
   "title": "Get A Discount On Airbnb With This Message Template",
   "intro": "Are you looking to save money on your next Airbnb booking? Here’s a travel hack that will help you save hundreds of dollars over time.",
   "header": "Travel Hack: Get A Discount On Your Next Airbnb Booking With This Message Template",
@@ -21,10 +21,6 @@
     {
       "type": "embed",
       "html": "<hr style=\"opacity:25%;\">"
-    },
-    {
-      "type": "paragraph",
-      "text": "Are you looking to save money on your next Airbnb booking? Well, here’s a trick that might help you out. I have saved hundreds of dollars on Airbnb bookings using this simple money-saving travel hack."
     },
     {
       "type": "paragraph",
@@ -180,10 +176,6 @@
     {
       "type": "paragraph",
       "text": "Keep in mind that this template is unlikely to get you a discount if you’re going to an extremely touristy city and booking an Airbnb with a lot of excellent reviews. However, if you’re travelling off-season or booking a newly listed property, you’re more likely to get a discount."
-    },
-    {
-      "type": "paragraph",
-      "text": "So why not give it a try and see if you can save some money on your next Airbnb booking? Happy travels!"
     }
   ],
   "related": [
@@ -199,5 +191,6 @@
     },
     "oldUrls": []
   },
-  "city": "Worldwide"
+  "city": "Worldwide",
+  "signoff": "So why not give it a try and see if you can save some money on your next Airbnb booking? Happy travels!"
 }
