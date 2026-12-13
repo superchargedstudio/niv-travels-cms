@@ -9,6 +9,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const { execFile } = require('child_process');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime } = require('./lib/render');
@@ -109,6 +110,33 @@ function serveFile(res, root, rel) {
   send(res, 200, fs.readFileSync(f), TYPES[path.extname(f)] || 'application/octet-stream', { 'Cache-Control': 'no-cache' });
 }
 
+// ---------- publishing from the editor ----------
+let publishing = false;
+const git = args => new Promise(resolve => execFile('git', args, { cwd: __dirname }, (err, stdout) => resolve(err ? null : stdout)));
+// Unsaved-to-GitHub changes, in words: "Post: epic-museum", "Photo: 2026/12/x.jpg", "Site code"...
+async function pendingChanges() {
+  const status = await git(['status', '--porcelain', '--untracked-files=all']);
+  if (status === null) return { ready: false, error: 'This folder is not connected to Git, so it cannot publish.' };
+  const ahead = +(await git(['rev-list', '--count', '@{u}..HEAD']) || 0);
+  const label = f => {
+    let m;
+    if ((m = f.match(/^content\/posts\/(.+)\.json$/))) return `Post: ${m[1]}`;
+    if ((m = f.match(/^content\/uploads\/(.+)$/))) return `Photo: ${m[1]}`;
+    if (/^content\/(revisions|trash)\//.test(f)) return 'Post history';
+    if ((m = f.match(/^content\/(.+)\.json$/))) return ({ tools: 'Travel tools', countries: 'Countries', categories: 'Post types', authors: 'Authors', settings: 'Site settings', home: 'Homepage sections' })[m[1]] || m[1];
+    return 'Site code';
+  };
+  const changes = [...new Set(status.split('\n').filter(Boolean).map(l => label(l.slice(3).replace(/^"|"$/g, '').split(' -> ').pop())))];
+  return { ready: true, changes, unpushedCommits: ahead };
+}
+function runPublish(message) {
+  const args = ['scripts/publish.js', ...(message && String(message).trim() ? [String(message).trim().slice(0, 120)] : [])];
+  return new Promise(resolve => execFile(process.execPath, args, { cwd: __dirname, timeout: 180000 }, (err, stdout, stderr) => {
+    const log = (stdout + stderr).trim();
+    resolve({ ok: !err, nothing: /Nothing new to publish/.test(log), log });
+  }));
+}
+
 // Everything a page needs to render: shared collections indexed by id, and all posts by slug.
 function context(preview = false) {
   const byId = {};
@@ -134,6 +162,15 @@ async function api(req, res, parts) {
   }
 
   if (resource === 'uploads' && m === 'POST') return json(res, 201, await upload(req));
+
+  // The editor's Publish button: what is waiting to go live, and running `npm run publish` (scripts/publish.js).
+  if (resource === 'publish' && m === 'GET') return json(res, 200, await pendingChanges());
+  if (resource === 'publish' && m === 'POST') {
+    if (publishing) throw new store.StoreError(409, 'Already publishing. Give it a moment.');
+    const { message } = await readBody(req);
+    publishing = true;
+    try { return json(res, 200, await runPublish(message)); } finally { publishing = false; }
+  }
 
   if (resource === 'preview' && m === 'POST') {
     const post = await readBody(req);

@@ -33,6 +33,7 @@
     const type = res.headers.get('content-type') || '';
     const data = type.includes('json') ? await res.json() : await res.text();
     if (!res.ok) throw Object.assign(new Error(data.error || res.statusText), { status: res.status, details: data.details });
+    if (method !== 'GET' && !url.startsWith('/api/publish') && !url.startsWith('/api/preview')) refreshPublish();
     return data;
   }
   const toastEl = document.getElementById('toast');
@@ -48,6 +49,43 @@
     m.querySelector('input,select,button')?.focus();
     return close;
   }
+  // ----- Publish button (sidebar): runs `npm run publish` on this laptop and shows what is waiting -----
+  const pubBtn = document.getElementById('publish');
+  async function refreshPublish() {
+    try {
+      const st = await api('GET', '/api/publish');
+      const n = st.ready ? st.changes.length + (st.changes.length ? 0 : Math.min(st.unpushedCommits, 1)) : 0;
+      pubBtn.dataset.count = n ? String(n) : '';
+      pubBtn.title = !st.ready ? st.error : n ? `${n} change${n === 1 ? '' : 's'} waiting to go live` : 'Everything is live';
+    } catch { /* the button still works; it reports any problem when clicked */ }
+  }
+  async function openPublish() {
+    if (dirty) return toast('Save your changes first, then publish.', true);
+    let st;
+    try { st = await api('GET', '/api/publish'); } catch (e) { return toast(e.message, true); }
+    if (!st.ready) return modal('Cannot publish', h('p', {}, st.error), close => [h('button', { class: 'btn', type: 'button', onclick: close }, 'OK')]);
+    const note = h('input', { type: 'text', placeholder: 'Optional note, e.g. New Lima post', maxlength: 120 });
+    const body = h('div', { class: 'pub' },
+      st.changes.length
+        ? [h('p', {}, 'These saved changes will go live:'), h('ul', { class: 'pub__list' }, st.changes.map(c => h('li', {}, c))), h('div', { class: 'f' }, h('label', {}, 'Note (optional)'), note)]
+        : h('p', {}, st.unpushedCommits ? 'Earlier changes are saved but not live yet. Publish sends them.' : 'Nothing new to publish: the site already has everything you saved.'),
+      h('p', { class: 'hint' }, 'Publishing checks the SEO rules, builds the site and sends it to GitHub. Cloudflare updates the website a minute or two later.'));
+    modal('Publish site', body, close => {
+      const go = h('button', { class: 'btn', type: 'button', disabled: !st.changes.length && !st.unpushedCommits, onclick: async () => {
+        go.disabled = true; go.textContent = 'Publishing…';
+        try {
+          const r = await api('POST', '/api/publish', { message: note.value });
+          if (r.ok) { close(); toast(r.nothing ? 'Nothing new to publish' : 'Published. The site updates in a minute or two.'); }
+          else fill(body, h('p', { class: 'pub__err' }, 'Not published. Fix the problem below, save, and try again. Nothing was sent.'), h('pre', { class: 'pub__log' }, r.log.split('\n').filter(l => /✗|error|Error|fatal|rejected|denied/.test(l)).join('\n') || r.log));
+        } catch (e) { fill(body, h('p', { class: 'pub__err' }, e.message)); }
+        go.textContent = 'Publish'; refreshPublish();
+      } }, 'Publish');
+      return [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'), go];
+    });
+  }
+  pubBtn.addEventListener('click', openPublish);
+  refreshPublish();
+
   const setDirty = v => { dirty = v; document.querySelector('.bar__state')?.replaceWith(stateEl()); };
   const stateEl = () => h('span', { class: 'bar__state' + (dirty ? ' dirty' : '') }, dirty ? 'Unsaved changes' : 'All changes saved');
   addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
