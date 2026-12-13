@@ -55,7 +55,10 @@ const redirects = [
   ['/blog', seo.PATHS.posts],
   ['/blog/*', '/posts/:splat'],
   // old addresses saved on each post (renamed slugs, old Webflow URLs)
-  ...all.filter(p => p.status === 'published').flatMap(p => (p.legacy?.oldUrls || []).map(u => [u.path, seo.PATHS.post(p.slug)]))
+  ...all.filter(p => p.status === 'published').flatMap(p => (p.legacy?.oldUrls || []).map(u => [u.path, seo.PATHS.post(p.slug)])),
+  // permanent (301) trailing-slash and .html redirects for every page; Cloudflare's own ones are temporary (307)
+  ...[seo.PATHS.posts, ...all.filter(p => p.status === 'published').map(p => seo.PATHS.post(p.slug))]
+    .flatMap(u => [[`${u}/`, u], [`${u}.html`, u]])
 ].filter(([from], i, a) => a.findIndex(x => x[0] === from) === i);
 write('_redirects', redirects.map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n');
 
