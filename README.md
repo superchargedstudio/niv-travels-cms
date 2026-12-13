@@ -44,10 +44,11 @@ upload `dist/` as static files (the Worker's name in the dashboard must match `n
 | Build command | `npm run build` |
 | Deploy command | `npx wrangler deploy` |
 | Path | `/` |
-| Build variables (preview) | `SITE_URL` = `https://preview.niv.travel`, `BLOCK_INDEXING` = `1` |
+| Build variables (preview) | `SITE_URL` = `https://niv-travels-preview.supercharged.workers.dev`, `BLOCK_INDEXING` = `1` |
 
-Then Custom domains → add `preview.niv.travel`. For the live site later: remove `BLOCK_INDEXING`, set `SITE_URL` to
-`https://www.niv.travel` (or leave it out), add `www.niv.travel`, and redirect `niv.travel` to
+The preview lives at https://niv-travels-preview.supercharged.workers.dev (no custom domain: niv.travel's DNS is
+not on Cloudflare yet). For the live site later: move niv.travel's DNS to Cloudflare, remove `BLOCK_INDEXING`, set `SITE_URL` to
+`https://www.niv.travel` (or leave it out), add `www.niv.travel` as a custom domain, and redirect `niv.travel` to
 `https://www.niv.travel` with a Cloudflare redirect rule. Cloudflare already redirects trailing slashes and http.
 
 `BLOCK_INDEXING=1` keeps staging out of search engines (robots.txt blocks everything, every page and file is
