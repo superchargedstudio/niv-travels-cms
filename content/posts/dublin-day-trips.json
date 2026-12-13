@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Dublin",
   "countries": [
     "ireland"
   ],
@@ -235,5 +234,8 @@
       "lastUpdated": "2025-04-18T22:41:06.482Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "dublin"
+  ]
 }

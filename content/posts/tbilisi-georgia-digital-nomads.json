@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-12-01T22:38:19.083Z",
   "publishedAt": "2024-12-01T22:38:19.083Z",
-  "updatedAt": "2025-04-18T22:41:12.625Z",
+  "updatedAt": "2026-12-13T16:49:51.474Z",
   "title": "A Digital Nomad's Guide To Tbilisi, Georgia",
   "intro": "Thinking about visiting Tbilisi as a digital nomad? Explore this guide to learn about the top attractions, where to stay, workspaces, cost of living, and more!",
   "header": "A Digital Nomad's Guide To Tbilisi, Georgia: Lifestyle, Cost Of Living, Things To Do, Workspaces, And More!",
@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Tblisi",
   "countries": [
     "georgia"
   ],
@@ -75,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tbilisi, the capital of [Georgia](https://www.niv.travel/tags/georgia), is a Eurasian hidden perfect for digital nomads looking to explore a new destination off the beaten path. This captivating city, rich in beauty and artsy charisma, has a timeless appeal rooted in art, culture, and warm hospitality. Tbilisi has a handful of stimulating things to do for digital nomads ranging from its rejuvenating sulphur baths to its mouthwatering wine & dine experiences. In addition to that, the locals are very hospitable and the streets are safe making it a comfortable country to socialize in."
+      "text": "Tbilisi, the capital of [Georgia](/destinations/georgia), is a Eurasian hidden perfect for digital nomads looking to explore a new destination off the beaten path. This captivating city, rich in beauty and artsy charisma, has a timeless appeal rooted in art, culture, and warm hospitality. Tbilisi has a handful of stimulating things to do for digital nomads ranging from its rejuvenating sulphur baths to its mouthwatering wine & dine experiences. In addition to that, the locals are very hospitable and the streets are safe making it a comfortable country to socialize in."
     },
     {
       "type": "image",
@@ -435,5 +434,8 @@
       "lastUpdated": "2025-04-18T22:41:12.625Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "tbilisi"
+  ]
 }

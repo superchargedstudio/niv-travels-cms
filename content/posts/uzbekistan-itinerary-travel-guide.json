@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Uzbekistan",
   "countries": [
     "uzbekistan"
   ],
@@ -657,5 +656,11 @@
   "related": [
     "food-in-uzbekistan",
     "almaty-kazakhstan-travel-guide"
+  ],
+  "cities": [
+    "tashkent",
+    "samarkand",
+    "bukhara",
+    "khiva"
   ]
 }

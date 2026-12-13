@@ -11,12 +11,21 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+// Private settings for this laptop (e.g. ANTHROPIC_API_KEY for the editor's Generate buttons) can live in .env,
+// one KEY=value per line. .env is git-ignored, so it is never published. Real environment variables win.
+try {
+  for (const line of fs.readFileSync(path.join(__dirname, '.env'), 'utf8').split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^(['"])(.*)\1$/, '$2');
+  }
+} catch { /* no .env: fine */ }
 const { execFile } = require('child_process');
 const { localizeImages } = require('./lib/localize');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
-const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio } = require('./lib/pages');
+const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDestination, renderDestinations } = require('./lib/pages');
+const { generate } = require('./lib/generate');
 const { renderDesignSystem, DESIGN_PATH } = require('./lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('./lib/home');
@@ -159,7 +168,7 @@ function context(preview = false) {
   return { byId, tools: store.getCollection('tools'), settings: store.getSettings(), posts: Object.fromEntries(store.listPosts().map(p => [p.slug, p])), preview };
 }
 
-const summary = p => ({ slug: p.slug, name: p.name, title: p.title, header: p.header, status: p.status, category: p.category, countries: p.countries, city: p.city, publishedAt: p.publishedAt, updatedAt: p.updatedAt, image: p.cardImage || p.hero?.src, blocks: (p.body || []).length, readingTime: readingTime(p) });
+const summary = p => ({ slug: p.slug, name: p.name, title: p.title, header: p.header, status: p.status, category: p.category, countries: p.countries, cities: p.cities, city: p.city, publishedAt: p.publishedAt, updatedAt: p.updatedAt, image: p.cardImage || p.hero?.src, blocks: (p.body || []).length, readingTime: readingTime(p) });
 
 async function api(req, res, parts) {
   const [, , resource, id, sub, subId] = parts; // ['', 'api', resource, id, sub, subId]
@@ -167,6 +176,27 @@ async function api(req, res, parts) {
 
   if (resource === 'schema' && m === 'GET') return json(res, 200, { post: POST, blocks: BLOCKS, collections: COLLECTIONS });
   if (resource === 'settings' && m === 'GET') return json(res, 200, store.getSettings());
+
+  // Link a post to a country, or unlink it (the post's Countries field). Unlinking also drops it from the country's top picks.
+  if (resource === 'collections' && id === 'countries' && sub && subId === 'posts' && m === 'POST') {
+    const { slug, linked } = await readBody(req);
+    const country = store.getCollection('countries').find(c => c.id === sub);
+    if (!country) throw new store.StoreError(404, `No country "${sub}"`);
+    const post = store.getPost(slug);
+    const has = (post.countries || []).includes(sub);
+    if (linked && !has) store.savePost(slug, { ...post, countries: [...(post.countries || []), sub] });
+    if (!linked && has) {
+      const countries = post.countries.filter(x => x !== sub), next = { ...post, countries };
+      if (!countries.length) delete next.countries;
+      store.savePost(slug, next);
+      if ((country.topPosts || []).includes(slug)) {
+        const topPosts = country.topPosts.filter(x => x !== slug), c = { ...country, topPosts };
+        if (!topPosts.length) delete c.topPosts;
+        store.saveItem('countries', sub, c);
+      }
+    }
+    return json(res, 200, { ok: true });
+  }
 
   if (resource === 'collections') {
     if (m === 'GET') return json(res, 200, id ? store.getCollection(id) : Object.fromEntries(Object.keys(COLLECTIONS).map(n => [n, store.getCollection(n)])));
@@ -187,6 +217,20 @@ async function api(req, res, parts) {
     try { return json(res, 200, await runPublish(message)); } finally { publishing = false; }
   }
 
+  // Country editor "Generate" buttons: Claude drafts the write-up or the fun facts from the country's published posts (lib/generate.js).
+  if (resource === 'generate' && m === 'POST') {
+    const { kind, country } = await readBody(req);
+    const posts = store.listPosts().filter(p => p.status === 'published' && (p.countries || []).includes(country?.id))
+      .sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')));
+    try { return json(res, 200, await generate(kind, country || {}, posts)); }
+    catch (e) { return json(res, e.status || 500, { error: e.message }); }
+  }
+  // Live preview of a destination page from the country editor (unsaved changes included).
+  if (resource === 'preview' && id === 'country' && m === 'POST') {
+    const c = await readBody(req), ctx = context(true);
+    ctx.byId.countries[c.id || '_new'] = { ...c, id: c.id || '_new' };
+    return send(res, 200, renderDestination(ctx, c.id || '_new') || 'Nothing to preview', 'text/html; charset=utf-8', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' });
+  }
   if (resource === 'preview' && m === 'POST') {
     const post = await readBody(req);
     return send(res, 200, renderPost({ status: 'draft', body: [], ...post }, context(true)), 'text/html; charset=utf-8', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' });
@@ -240,6 +284,9 @@ const server = http.createServer(async (req, res) => {
 
     if (p === seo.PATHS.posts) { const ctx = context(); return send(res, 200, renderIndex(publishedPosts(ctx), ctx)); }
     if (p === seo.PATHS.about) return send(res, 200, renderAbout(context(), pageData('about')));
+    // SAMPLE: destination pages, local preview only (not built or in the sitemap yet)
+    if (p === '/destinations') return send(res, 200, renderDestinations(context()));
+    if (/^\/destinations\/[a-z0-9-]+$/.test(p)) { const html = renderDestination(context(), p.split('/')[2]); if (html) return send(res, 200, html); }
     if (p === seo.PATHS.affiliates) return send(res, 200, renderAffiliates(context(), pageData('affiliates')));
     // internal reference page: never indexed or followed
     if (p === DESIGN_PATH) return send(res, 200, renderDesignSystem(context()), 'text/html; charset=utf-8', { 'X-Robots-Tag': 'noindex, nofollow' });

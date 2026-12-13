@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Belgrade",
   "countries": [
     "serbia"
   ],
@@ -696,5 +695,8 @@
       "lastUpdated": "2025-04-18T22:41:05.865Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "belgrade"
+  ]
 }

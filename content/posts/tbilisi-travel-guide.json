@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Tbilisi",
   "countries": [
     "georgia"
   ],
@@ -621,5 +620,8 @@
       "lastUpdated": "2026-02-17T23:42:55.738Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "tbilisi"
+  ]
 }

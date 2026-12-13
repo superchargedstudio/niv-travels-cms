@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Porto",
   "countries": [
     "portugal"
   ],
@@ -419,5 +418,8 @@
       "lastUpdated": "2025-04-18T22:41:07.261Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "porto"
+  ]
 }

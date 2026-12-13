@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Thailand",
   "countries": [
     "thailand"
   ],
@@ -532,5 +531,14 @@
       "lastUpdated": "2025-04-18T22:41:06.597Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "bangkok",
+    "chiang-mai",
+    "phuket",
+    "pattaya",
+    "koh-phangan",
+    "koh-samui",
+    "koh-tao"
+  ]
 }

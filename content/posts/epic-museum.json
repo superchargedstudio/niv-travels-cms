@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Dublin",
   "countries": [
     "ireland"
   ],
@@ -272,5 +271,8 @@
   "related": [
     "explore-dublin",
     "dublin-day-trips"
+  ],
+  "cities": [
+    "dublin"
   ]
 }

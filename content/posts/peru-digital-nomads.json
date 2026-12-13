@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Peru",
   "countries": [
     "peru"
   ],
@@ -576,5 +575,12 @@
       "lastUpdated": "2025-04-18T22:41:08.947Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "lima",
+    "cusco",
+    "arequipa",
+    "puno",
+    "huacachina"
+  ]
 }

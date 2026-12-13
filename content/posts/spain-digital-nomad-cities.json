@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Spain",
   "countries": [
     "spain"
   ],
@@ -502,5 +501,13 @@
       "lastUpdated": "2026-02-04T11:28:18.822Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "malaga",
+    "bilbao",
+    "madrid",
+    "valencia",
+    "granada",
+    "barcelona"
+  ]
 }

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-09-28T08:17:25.056Z",
   "publishedAt": "2025-09-28T08:17:25.056Z",
-  "updatedAt": "2026-12-13T01:59:02.749Z",
+  "updatedAt": "2026-12-13T16:49:51.457Z",
   "title": "12 Lessons, 12 Countries, 12 Months: Part 3",
   "intro": "Discover 12 profound travel lessons from a solo travelling digital nomad's third world tour across Peru, Portugal, Spain, Indonesia, and more.",
   "header": "12 Lessons, 12 Countries, 12 Months: Everything I Learnt From My Third Trip Around The World",
@@ -94,7 +94,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Related: [Portugal For Solo Travellers & Digital Nomads](https://www.niv.travel/destinations/portugal)"
+      "text": "Related: [Portugal For Solo Travellers & Digital Nomads](/destinations/portugal)"
     },
     {
       "type": "heading",
@@ -231,7 +231,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Related: [Vietnam For Digital Nomads & Solo Travellers](https://www.niv.travel/destinations/vietnam)"
+      "text": "Related: [Vietnam For Digital Nomads & Solo Travellers](/destinations/vietnam)"
     },
     {
       "type": "heading",
@@ -376,9 +376,19 @@
   },
   "signoff": "The world is waiting with open arms and endless stories. Your next great chapter might be just one flight away.",
   "countries": [
-    "worldwide"
+    "peru",
+    "portugal",
+    "united-kingdom",
+    "spain",
+    "indonesia",
+    "malaysia",
+    "vietnam",
+    "thailand",
+    "italy",
+    "france",
+    "malta",
+    "greece"
   ],
-  "city": "Worldwide",
   "related": [
     "12-lessons-12-countries-12-months",
     "12-lessons-12-countries-12-months-part-2"

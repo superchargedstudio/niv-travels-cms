@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Tulum",
   "countries": [
     "mexico"
   ],
@@ -327,5 +326,8 @@
       "lastUpdated": "2025-04-18T22:41:10.978Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "tulum"
+  ]
 }

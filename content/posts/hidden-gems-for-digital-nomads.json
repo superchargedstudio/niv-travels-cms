@@ -18,7 +18,8 @@
     "albania",
     "georgia",
     "morocco",
-    "kazakhstan"
+    "kazakhstan",
+    "panama"
   ],
   "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running. Cheers!*",
   "body": [
@@ -200,5 +201,12 @@
       "lastUpdated": "2024-11-02T00:56:01.969Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "tbilisi",
+    "saranda",
+    "essaouira",
+    "almaty",
+    "panama-city"
+  ]
 }

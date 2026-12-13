@@ -12,7 +12,6 @@
     "caption": "Arroz tapado at Isolina, Barranco"
   },
   "author": "niv",
-  "city": "Lima",
   "countries": [
     "peru"
   ],
@@ -457,5 +456,8 @@
   "createdAt": "2026-12-12T21:28:45.560Z",
   "updatedAt": "2026-12-13T01:50:22.967Z",
   "category": "food-guide",
-  "legacy": {}
+  "legacy": {},
+  "cities": [
+    "lima"
+  ]
 }

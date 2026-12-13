@@ -1,0 +1,521 @@
+{
+  "name": "How My Digital Nomad Life Made Me A Better Designer",
+  "slug": "how-my-digital-nomad-life-made-me-a-better-designer",
+  "status": "published",
+  "createdAt": "2023-12-13T11:49:01.537Z",
+  "publishedAt": "2023-12-13T11:49:01.537Z",
+  "updatedAt": "2024-11-02T00:40:39.655Z",
+  "title": "8 Ways Being A Digital Nomad Improved My Design Skills",
+  "intro": "From crafting richer colour palettes to improving my storytelling, here are 8 ways my digital nomad travels have elevated my design work.",
+  "header": "8 Ways Travelling The World As A Digital Nomad Made Me A Better Designer",
+  "hero": {
+    "src": "/uploads/webflow/6722b06afb5adbfe9898038a-65799f3a2999c68ad2cf2cc4-cover.jpg",
+    "alt": "A man standing in front of a wall of art with a hoodie on."
+  },
+  "author": "niv",
+  "category": "essay",
+  "countries": [
+    "vietnam",
+    "portugal",
+    "morocco",
+    "thailand",
+    "georgia",
+    "uzbekistan"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "How Travel Shaped My Craft As A Designer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ever felt like your creativity needed a passport? Well, that's been my journey as a digital design entrepreneur — jetsetting around the globe, soaking in the colours, shapes, cultures, and energies that have added some extra flavour to my designs."
+    },
+    {
+      "type": "paragraph",
+      "text": "In April 2021, I launched Supercharged, a remote design studio that specializes in crafting websites, apps, and brands. Once my business found its rhythm, I hopped on the next flight overseas, officially embracing the digital nomad life. Since then, I’ve visited about 24 different countries in 24 months — which has truly been a journey of a lifetime!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though my design business was the golden ticket to my globetrotting dreams, I hadn’t expected my travels to influence my craft the way it did. It’s only halfway through my travels I realized that my journey across the globe was my secret sauce to becoming a better designer – it's been a mixed bag of colours, shapes, and stories from my travels that have influenced the way I think and create."
+    },
+    {
+      "type": "paragraph",
+      "text": "So, ready to dive deeper? Let's unpack how every corner of the world shapes my craft — from global architecture to local scripts to cultural colours. Let me take you through this visual diary of lessons learned, cultures embraced, and stories waiting to be told. Welcome to the intersection of travel and design, where every destination becomes a palette, every structure a muse, and every story a design waiting to unfold."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#1 Colour Chronicles"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Crafting A Palette Of Global Adventures"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the vibrant medinas of [Morocco](https://www.niv.travel/tags/morocco), the deep, energetic blues made me feel like I was in an oil painting. The lush greenery of [Vietnam](https://www.niv.travel/tags/vietnam) created a deeper connection to the earth we belong in. The orange spectrum of [Portugal](https://www.niv.travel/tags/portugal), whether across rooftops, castles, or sunsets, reflects its warm emphasis on community."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04f1-65799c42ecf601060bdd39fe-portugal-orange.jpg",
+      "caption": "Palette Of Orange In Portugal"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04f8-65799c73f238c8c6c21416fe-vietnam-green.jpg",
+      "caption": "Palette Of Green In Vietnam"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04ec-65799c83ca42e070f48ef81c-morocco-blue.jpg",
+      "caption": "Palette Of Blue In Morocco"
+    },
+    {
+      "type": "paragraph",
+      "text": "My travels have helped me understand how different colours have unique meanings to various cultures and their international perception or ‘branding’. Indigo for instance has been traditionally viewed as a colour of trade, whereas the colour red on certain flags as a symbol of all the bloodshed that led to the formation of that state. The grey atmosphere of the United Kingdom contrasted with the bright yellow & blue skies in Cuba play a role in their respective cultures’ mood and symbolism."
+    },
+    {
+      "type": "paragraph",
+      "text": "Surrounded by varied colour palettes across cultures, whether occurring naturally or designed by people, I've gained insights into how colours impact our perception of the world. It has exposed me to individual colours or palettes I would have never otherwise worked with."
+    },
+    {
+      "type": "paragraph",
+      "text": "[Portugal](https://www.niv.travel/tags/portugal)’s use of orange helped me craft a stronger brand identity for Niche Kreations, a handmade clay jewellery brand."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0503-65799c959e2584457e5d6aba-portugal-niche.jpg",
+      "caption": "Orange Of Portugal Contrasted With Niche Kreations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Panama’s ecological & green vibes helped me forge a better website designs for my GreenTech clients, Energeia and Cell Agri."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04fd-65799ce4e89ccb97c87dde3c-panama-greentech.jpg",
+      "caption": "Green Of Panama Contrasted With Green Tech Websites"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#2 Architectural Symphony"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Shapes That Shape My Designs"
+    },
+    {
+      "type": "paragraph",
+      "text": "As I crisscrossed all over the globe, my craft was influenced by geometry and how it orchestrates balance in design. From the iconic Eiffel Tower to the enduring pillars of Greece and the hexagonal stones of Northern [Ireland](https://www.niv.travel/tags/ireland)'s Giant's Causeway, symmetry is all around – giving the world we live in a sense of structure."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04e9-65799d3bc40ab87057f76ed8-geometry.jpg",
+      "caption": "Geometry Seen Across Athens, Greece & Giant's Causeway, Northern Ireland"
+    },
+    {
+      "type": "paragraph",
+      "text": "[Uzbekistan](https://www.niv.travel/tags/uzbekistan)'s architectural intricacies left an inspiring mark, showcasing how geometric patterns, when scaled, create a mesmerizing visual."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be04f5-65799d5ed04291505520bcbb-uzb-vance.jpg",
+      "caption": "Geometrical Influences Of Architecture In Brand & Logo Design"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conversely, my travels have also shown me how asymmetry can be used to achieve a deliberate psychological effect. Asymmetry can be used to draw attention away from the predictable and towards something you’d want to highlight. Just as unique structures stand out in a skyline of uniformity, intentional design breaks draw focus. Below are examples of awkwardly shaped buildings in Qatar and Batumi that are bound to catch your eye."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0500-65799d8710a2213cb6435e19-qatar.jpg",
+      "caption": "Qatar National Museum In Doha, Qatar"
+    },
+    {
+      "type": "paragraph",
+      "text": "In design, maintaining a consistent flow is impactful, but intentional disruptions can be even more compelling. For example, the example below shows a website whose predictable pattern is built with circles & whitespace. Any time we would like to capture someone’s attention, we would strategically place a bright red rectangular button."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0516-65799da49da0f76f5e9c68c6-owl-website.jpg",
+      "caption": "The Use Of Asymmetry With Shapes & Colours In Web Design To Draw Attention"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moroccan riads, with their central courtyards, echo the importance of a focal element. In contrast, the Cu Chi Tunnels in Southern [Vietnam](https://www.niv.travel/tags/vietnam), long and narrow, limit access intentionally. In the realm of tech design, I try to think if I’d like to build an experience that is accessible to all or one that is intended for a specific persona with an intended goal."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#3 Artistic Wanderlust"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Canvassing Creativity Across Continents"
+    },
+    {
+      "type": "paragraph",
+      "text": "Art and design, while sharing common ground, bear intrinsic differences. Art is a subjective expression of the artist, a realm of emotion and personal narrative. Design, conversely, is a structured process aimed at achieving a specific outcome."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be050e-65799dc9c4bb798382d1d347-vietnam-art.jpg",
+      "caption": "Vietnamese Art In Hoi An, Vietnam"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0513-65799de6a5550044e134c6e9-islamic-art.jpg",
+      "caption": "Museum Of Islamic Art In Doha, Qatar"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be050b-65799dff5dcfc3a99e34c4bb-colombia-street-art.jpg",
+      "caption": "Street Art Gallery In Comuna 13, Medellin, Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the realm of design, acknowledging the artistic dimension is vital—considering how it will be perceived and the emotions it may evoke. To enrich this perspective, I explore art galleries and museums globally, immersing myself in diverse visual experiences and the spectrum of emotions they evoke. This exploration not only widens my creative lens but also influences my personal artistic style as a designer."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6712678fbe4558dee383ec0a-6510c61939604c2dee34ac90-art-museum-in-almaty-kazakhstan.jpg",
+      "caption": "Art Museum In Almaty, Kazakhstan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Taking all of this global artistry in, I have found myself creating a subconscious bank of colourful impressions which have helped develop a stronger artistic perspective."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#4 Framing The World"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Capturing Stories Through The Lens"
+    },
+    {
+      "type": "paragraph",
+      "text": "Photos, like art, can speak a thousand words with just one glance."
+    },
+    {
+      "type": "paragraph",
+      "text": "As a travel blogger, I am constantly immersed with stunning photos to feed my wanderlust across digital platforms such as Pinterest and Instagram. While I travel, I'm on a perpetual quest to capture these moments through my lens, sharing my experiences with the world."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0522-65799e44508ee87473029b55-glasgow.jpg",
+      "caption": "Glasgow, Scotland"
+    },
+    {
+      "type": "paragraph",
+      "text": "Surrounded by the world of photography and social media content creation, my skills have evolved over time. The constant ‘exposure’ has honed my perception of photography technicalities like placement, lighting, tones, and framing. Though I may not be a photography pro, my skills have definitely improved since day 1."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0537-65799e5365c19bb7859067f0-dubai.jpg",
+      "caption": "Dubai Eye in Dubai, United Arab Emirates"
+    },
+    {
+      "type": "paragraph",
+      "text": "The fusion of travel experiences and photography creates a unique design perspective. For instance, a photo capturing a Georgia sunset not only conveys beauty but encapsulates emotional essence, influencing design choices. Similarly, a photograph showcasing [Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon)'s street culture, when integrated into a design, becomes a totally different narrative, elevating the user experience beyond functionality to immersive storytelling."
+    },
+    {
+      "type": "paragraph",
+      "text": "Below are examples of the same website layout using different photos to elicit very different emotions."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be051a-65799e71eb789359e2f3d006-batumi-website.jpg",
+      "caption": "Website Layout Using A Photo Of A Calm Sunset"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0534-65799e7a5dcfc3a99e35306c-lisbon-website.jpg",
+      "caption": "Same Website Layout Using An Energetic Street Picture"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#5 Breaking Borders"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Increasing Cultural Awareness in Design"
+    },
+    {
+      "type": "paragraph",
+      "text": "Embracing cultural inclusivity in design has always been a ongoing journey for me. As I travel, I find myself growing out of the confines of an ethnocentric view. It's like swapping a narrow lens for a panoramic one, embracing a macro perspective that helps you resonate with a broader audience."
+    },
+    {
+      "type": "paragraph",
+      "text": "It's this shift that kindles a mindfulness for cultural nuances, both in the places I visit and within my own cultures — turning me into a more empathetic and aware individual with stronger cross cultural knowledge and communication skills."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be052b-65799ebc28fc6bf573d51621-chiang-mai.jpg",
+      "caption": "Chiang Mai, Thailand"
+    },
+    {
+      "type": "paragraph",
+      "text": "When designing technology, you can see how these cultural differences can impact the way apps are used across cultures. By adopting such perspective, you have the ability to create better technology that can cross cultures and adapt to different parts of the world."
+    },
+    {
+      "type": "paragraph",
+      "text": "I am now more mindful of how people think differently and how their needs or perspectives on a situation could vary greatly from mine. Today, I can confidently say I’m in a better spot to empathize with different people and communities and could professionally cater to their needs better."
+    },
+    {
+      "type": "paragraph",
+      "text": "In an educational community app I was working on, I was analyzing how users had been using the app. When I segmented app usage by location, I noticed much higher engagement rates in Asia compared to North America — which further investigating was due to the different ways these cultures viewed community. Armed with this knowledge, we crafted new features that accounted for these cultural differences to cater to their local needs."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#6 Digital Landscapes"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Navigating Technology Across Cultures"
+    },
+    {
+      "type": "paragraph",
+      "text": "As digital designers, we are naturally influenced by the technology we use most — which in my case has been very Canadian and North American centric. Though as I’ve travelled, I've come across various scenarios of how tech is used differently across cultures."
+    },
+    {
+      "type": "paragraph",
+      "text": "Payments is something that always intrigues me! India’s digitized movement that enables street vendors to accept payments on their smartphones through QR codes. On the other hand, the USA still requires swiping cards, manually writing the tip and signing after most transactions."
+    },
+    {
+      "type": "paragraph",
+      "text": "What’s funny is that a minimalist website using abundant whitespace such as Apple will garner higher trust in North America whereas as an extremely busy website emulating a shopping flyer such as Amazon will garner higher trust in the East Asian market."
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to ridesharing apps, I was surprised to see monopolies of the same types of services being held by different apps in different parts of the world. You have Yandex in Central Asia, Careem in the Middle East, Grab in South east Asia, and Uber elsewhere globally – despite behaving in a very similar manner, these companies have locally managed to edge the competition out by adopting a cultural and communal edge."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be052e-65799ecb2971f421b6e165d2-ridesharing-apps.jpg",
+      "caption": "Ridesharing Apps Across Cultures"
+    },
+    {
+      "type": "paragraph",
+      "text": "Another example is QR codes — these were well adopted in China when I went there in 2018 whereas it was a novelty in the western world until the pandemic practically forced its adoption and it’s made life a lot easier!"
+    },
+    {
+      "type": "paragraph",
+      "text": "These are some of the ways my travels have exposed me to different digital ecosystems that shape individual and communal behaviour across the world."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#7 Nomad Narratives"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Experiencing Emotions Through Storytelling"
+    },
+    {
+      "type": "paragraph",
+      "text": "Storytelling is an art that helps you connect with your audience beyond the rational. It allows you to take them on a journey with you in which they emotionally invest in our narrative."
+    },
+    {
+      "type": "paragraph",
+      "text": "While travelling, you're bound to listen to stories of different cultures, folk tales, fellow travellers, and locals all the time. And on the flip side, you'll constantly be telling your story to all the new people you meet."
+    },
+    {
+      "type": "paragraph",
+      "text": "As I have been honing my storytelling skills, I've noticed the impact it has been having on my work as a designer. Whenever I'm designing a website or a brand, I want to take my clients and their audience on a journey that reflects their story and helps them forge stronger connections with one another."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a9cde9d3e41c129a052bf0-65799edf9101e0ddb456e518-georgie-stroyteller.jpg",
+      "caption": "The Chronicle Of Georgia In Tbilisi, Georgia"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a storyteller, you want to tell a tale that engages someone, hooks them in, introduces a plot, and show how you worked through it — interweaved with emotions to add a layer of depth."
+    },
+    {
+      "type": "paragraph",
+      "text": "Similarly, as a designer, I create brands which feel immersive and have different personalities to appeal to different people. Building on these, I weave these brands into websites and apps that feel like you’re uncovering a new adventure as you explore deeper and get invested."
+    },
+    {
+      "type": "paragraph",
+      "text": "When you’re designing an experience, you want your user to be the main character and map their journey out on a canvas. You want their journey to unfold through different chapters of education, implementation, and connection using visual cues and interactive elements — eventually resulting in them unfolding their plot using what you’ve designed to solve a problem and add some value to their life!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "#8 Typography Travelogue"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "Scripts That Script The World"
+    },
+    {
+      "type": "paragraph",
+      "text": "Spending time in the midst of foreign languages introduces me to a symphony of scripts, each carrying its cultural nuances. It's not just about the words; it's about the rhythm, the flow, and the visual poetry that scripts bring to communication. From the elegant swirls of Georgian to the intricate curves of Arabic and the graceful loops of Thai, every script tells a story."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite not being fluent in the languages of the diverse cultures I visit, the familiarity with scripts becomes my guide. A stroll through a market with signs in Thai script or a glance at Arabic street names becomes a navigation through the visual language of the region. It's a silent conversation, a dance of shapes that transcends linguistic barriers."
+    },
+    {
+      "type": "paragraph",
+      "text": "Understanding the visual impact of each script allows me to create designs that resonate across cultures. It's not about knowing every language; it's about recognizing and respecting the visual essence of each."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be053e-65799ef502f3d97af811e623-lassiette.jpg",
+      "caption": "Brand Design For L'Assiette De Sandrine"
+    },
+    {
+      "type": "paragraph",
+      "text": "When crafting of the logo for \"l'Assiette de Sandrine\", a Parisian gastronomical brand, the influence and understanding of French script and culture was necessary. The delicate balance of curves and flourishes mirrors the elegance of French culinary artistry, creating a visual feel that resonates with the brand's identity."
+    },
+    {
+      "type": "paragraph",
+      "text": "On the lines of French, one amusing fact I learnt a few years ago is that sentences in French are 25% longer than those in English. Keeping this in mind, there are some changes you need to accommodate for when you’re designing for bilingual audiences."
+    },
+    {
+      "type": "paragraph",
+      "text": "Similar accommodations for scripts and languages need to be made for multiple cultures. For instance in the Middle East, technology needs to be built to accommodate English which is a left-to-right script as well as Arabic which is a right-to-left script. Arabic’s right-to-left orientation isn't just a change in direction; it's a shift in perception. The flow of these scripts transforms and influences how one should approach messaging and layout. It's a reminder that design is not just visual — it's a dance with cultural context."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6725674eaa5f301b38be0543-65799f17f6ab8ef274125758-urbz.jpg",
+      "caption": "Logo Design For The Urban Astrolger"
+    },
+    {
+      "type": "paragraph",
+      "text": "Another project I recently worked on was inspired by ancient Indian scripts. While designing a logo for The Urban Astrologer, I envisioned a fusion of tradition and modernity using ancient Indian symbols. The curves and intricacies of the logo pay homage to the cultural roots while maintaining a contemporary appeal, encapsulating the essence of astrological wisdom. A testament to the old ways with a kiss of modern aesthetics."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "As I continue on my odyssey, building a remote design business while travelling this big blue earth, I'm reminded that creativity is boundless, and its source lies in the diverse corners of our world."
+    },
+    {
+      "type": "paragraph",
+      "text": "From the vibrant streets of [Morocco](https://www.niv.travel/tags/morocco) to the geometric wonders of [Uzbekistan](https://www.niv.travel/tags/uzbekistan), each journey has added a stroke to the canvas of my design narrative. The symphony of scripts, the hues of different cultures, and the narratives captured through the lens — all serve as base to our shared human experiences — which now is connecting us even closer through technology."
+    },
+    {
+      "type": "paragraph",
+      "text": "So, let this be an invitation to all fellow wanderers, creatives, entrepreneurs, and professionals — immerse yourself in the wild worlds outside of your workspace and get inspired!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Safe travels, and may your passports always be filled with the vibrant stamps of inspiration. Until the next adventure!"
+    },
+    {
+      "type": "embed",
+      "html": "<div class=\"linkhighlight\">\n\n<h3>Supercharged Studio</h3>\n<h4 style=\"margin: 0;\"><i>Crafting Electrifying Digital Experiences</i></h4>\n\n<p>If you’re interested in the design work I’m doing with my studio, Supercharged, I invite you to visit my website and explore some of our projects and services.</p>\n\n<a href=\"https://supercharged.studio/?utm_source=nivtravels&amp;utm_medium=referral&amp;utm_campaign=designerblog\" target=\"blank\" class=\"rich-text-button\">Visit Supercharged's Website</a>\n\n</div>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Can a UX designer be a digital nomad?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Absolutely! UX designer is a common profession for digital nomads. UX designers primarily build mobile apps, websites, and other software which require minimal physical tools making it easier for them to work remotely compared to other professions. With just a laptop and a phone, a UX designer can have a successful life and career as a digital nomad."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Can a graphic designer be a digital nomad?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Graphic designers as well as positioned to live an enriching digital nomad life. Since a graphic designer’s primarily tool is their laptop and software, there isn’t much binding them to a physical office. Graphic design is one of the more common career paths as a digital nomad."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Do designers work remotely?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most designers can position themselves to work remotely if the products or services they’re working on only require the design work done through the screen. Designers can spread their creative wings and work remotely from anywhere with an internet connection. The world becomes your office, and the freedom to choose your workspace adds an extra layer of inspiration to your designs."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is a digital nomad entrepreneur?"
+    },
+    {
+      "type": "paragraph",
+      "text": "A digital nomad entrepreneur is an individual who runs a location-independent remote business and travels the world while doing so. It's a blend of creativity, business acumen, and a passion for exploration."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "What is an example of a nomadic entrepreneur?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nomadic entrepreneurs operate businesses without being tied to a specific location, often running tech startups, travel agencies, design studios, or e-commerce ventures. They embrace the freedom to work from global hubs like Chiang Mai, Medellin, and Bali."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Is being digital nomad worth it?"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re one whose passion is to explore the world while maintaining a career, being a digital nomad is 100% worth it! The nomadic lifestyle is a treasure trove of inspiration, cultural encounters, and personal growth. The experiences gained are worth more than gold, and the flexibility it provides amplifies the worth of every moment. It's not just a lifestyle; it's a journey that enriches both personal and professional facets of life."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "How do digital nomads make money?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Digital nomads make money through various avenues—freelancing, remote work, entrepreneurship, and even through creating and selling digital products. Digital nomads don’t necessarily have to be entrepreneurs, they could be part-time or full-time salaried workers who work for a remote company. The key is to leverage your skills, embrace the gig economy, and explore opportunities that align with your expertise. It's not just about making money; it's about creating a sustainable and fulfilling nomadic lifestyle."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "How much does a digital nomad make?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Digital nomads could be making anywhere between minimum wages to running multi million dollar businesses. The beauty of the nomadic life is its flexibility, and income can vary. It's not just about the dollars; it's about the experiences gained and the creative wealth accumulated. The earning potential depends on your skills, projects, and dedication. It's not just a job; it's a lifestyle, and the value extends far beyond the paycheque."
+    }
+  ],
+  "related": [
+    "12-lessons-12-countries-12-months",
+    "12-lessons-12-countries-12-months-part-2"
+  ],
+  "legacy": {
+    "webflowId": "65799a2dea333ad1979ba0bf",
+    "webflowDates": {
+      "createdOn": "2023-12-13T11:49:01.537Z",
+      "lastPublished": "2024-11-02T01:17:13.851Z",
+      "lastUpdated": "2024-11-02T00:40:39.655Z"
+    },
+    "oldUrls": []
+  }
+}

@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Ho Chi Minh City",
   "countries": [
     "vietnam"
   ],
@@ -342,5 +341,8 @@
       "lastUpdated": "2025-04-18T22:41:07.255Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "ho-chi-minh-city"
+  ]
 }

@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Lima",
   "countries": [
     "peru"
   ],
@@ -386,5 +385,8 @@
       "lastUpdated": "2025-04-18T22:41:15.028Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "lima"
+  ]
 }

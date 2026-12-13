@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Hoi An",
   "countries": [
     "vietnam"
   ],
@@ -678,5 +677,8 @@
       "lastUpdated": "2025-04-18T22:41:07.834Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "hoi-an"
+  ]
 }

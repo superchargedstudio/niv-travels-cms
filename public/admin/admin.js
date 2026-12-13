@@ -145,7 +145,16 @@
 
   // ---------- form fields (settings panel, shared collections) ----------
   const defaults = fields => Object.fromEntries(Object.entries(fields).filter(([, f]) => f.default !== undefined).map(([k, f]) => [k, f.default]));
-  const labelEl = (def, id) => h('label', { for: id }, def.label, def.required ? h('em', {}, ' *') : null);
+  const labelEl = (def, id) => h('label', { for: id }, def.label, def.required ? h('em', {}, ' *') : null,
+    def.tip ? h('span', { class: 'tip', tabindex: '0', role: 'note', 'aria-label': def.tip, 'data-tip': def.tip, onclick: e => e.preventDefault() }, '?') : null);
+  // Mirrors locationLabel() in lib/render.js: the tag a post shows when its Location tag field is empty.
+  const autoLocation = p => {
+    const cities = (p.cities || []).map(c => (COLS.cities || []).find(x => x.id === c)?.name).filter(Boolean);
+    const countries = (p.countries || []).map(c => (COLS.countries || []).find(x => x.id === c)?.name).filter(Boolean);
+    if (cities.length === 1) return cities[0];
+    if (countries.length === 1) return countries[0];
+    return countries.length > 1 || cities.length > 1 ? 'Worldwide' : '';
+  };
   const summaryOf = v => {
     if (!v || typeof v !== 'object') return '';
     const t = v.text || v.title || v.name || v.label || v.q || v.slug || v.path || '';
@@ -191,26 +200,86 @@
       default: // text, slug, url, date, number
         return h('div', { class: 'f', 'data-key': key }, labelEl(def, id), h('input', {
           id, type: def.type === 'date' ? 'date' : def.type === 'url' ? 'url' : 'text', value: obj[key] || '',
+          placeholder: typeof def.placeholder === 'function' ? def.placeholder(obj) : def.placeholder,
           spellcheck: def.type === 'slug' ? 'false' : undefined,
           oninput: e => { let v = e.target.value; if (def.type === 'slug') v = v.toLowerCase(); set(v); ctx.onInput?.(key, v); }
         }), hint);
     }
   }
   // Many references (Webflow multi-reference): chosen items as removable, reorderable chips plus an "Add" picker.
+  // "+ New city…" / "+ New country…" in a picker: a popup that creates the item, saves it straight away and returns it
+  // (or null if cancelled). A new country only needs what the country page can't do without: name, subheading, photo.
+  // Facts, write-up and top picks are added later in Countries.
+  const NEW_LABEL = { cities: '+ New city…', countries: '+ New country…' };
+  function createItem(collection, preset = {}) {
+    return new Promise(resolve => {
+      const isCity = collection === 'cities', item = {};
+      if (isCity && preset.countries?.length) item.countries = [...preset.countries];
+      const errBox = h('div');
+      const sub = { changed: () => {} };
+      const nameIn = h('input', { type: 'text', placeholder: isCity ? 'e.g. Chiang Mai' : 'e.g. Japan', oninput: e => { item.name = e.target.value; } });
+      const body = h('div', { class: 'newitem' }, errBox,
+        h('div', { class: 'f' }, h('label', {}, 'Name', h('em', {}, ' *')), nameIn),
+        isCity
+          ? refsField({ ...SCHEMA.collections.cities.fields.countries, label: 'Country' }, item, 'countries', sub)
+          : [field(SCHEMA.collections.countries.fields.subheading, item, 'subheading', sub),
+             h('div', { class: 'f' }, h('span', { class: 'lab' }, 'Photo', h('em', {}, ' *')), photo(item.image = {}, 'src', () => {}, { ratio: '3 / 2' }))],
+        h('p', { class: 'hint' }, isCity ? 'Saved to Cities straight away. Its countries decide which country pages show it on the route.'
+          : 'Saved to Countries straight away, with its page at /destinations/<name>. Add fun facts, a write-up and top picks there later.'));
+      let done = false;
+      const finish = (v, close) => { if (done) return; done = true; close?.(); obs.disconnect(); resolve(v); };
+      const close = modal(isCity ? 'New city' : 'New country', body, close => [
+        h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => finish(null, close) }, 'Cancel'),
+        h('button', { class: 'btn btn--ink', type: 'button', onclick: async e => {
+          const out = { ...item, name: (item.name || '').trim(), id: slugify(item.name) };
+          if (!isCity && !out.image?.src) delete out.image;
+          if (!out.name) { fill(errBox, errorsBox({ message: 'Give it a name first' })); return; }
+          if (!isCity && !out.subheading) { fill(errBox, errorsBox({ message: 'Add a subheading first' })); return; }
+          if (!isCity && !out.image) { fill(errBox, errorsBox({ message: 'Add a photo first: it goes on the country page' })); return; }
+          const clash = (COLS[collection] || []).find(x => x.id === out.id || x.name.toLowerCase() === out.name.toLowerCase());
+          if (clash) { fill(errBox, errorsBox({ message: `"${clash.name}" is already in the list. Pick it from the menu instead.` })); return; }
+          e.target.disabled = true;
+          try {
+            const saved = await api('POST', '/api/collections/' + collection, out);
+            COLS[collection] = await api('GET', '/api/collections/' + collection);
+            toast(`Added ${saved.name}`); finish(saved, close);
+          } catch (err) { e.target.disabled = false; fill(errBox, errorsBox(err)); }
+        } }, isCity ? 'Add city' : 'Add country')]);
+      // closing by clicking outside the box counts as cancel
+      const box = document.querySelector('.modal:last-of-type');
+      const obs = new MutationObserver(() => { if (!box.isConnected) finish(null); });
+      obs.observe(document.body, { childList: true });
+    });
+  }
+
   function refsField(def, obj, key, ctx) {
     const wrap = h('div', { class: 'f' }, h('span', { class: 'lab' }, def.label));
     const opts = () => def.collection === 'posts'
       ? POSTS.filter(p => p.slug !== ctx.self).map(p => [p.slug, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')])
-      : (COLS[def.collection] || []).map(i => [i.id, i.name]);
+      : (COLS[def.collection] || []).map(i => [i.id, i.name])
+        .sort((x, y) => def.collection === 'cities' || def.collection === 'countries' ? x[1].localeCompare(y[1]) : 0);
     const box = h('div', { class: 'chips' });
     const draw = () => {
       const arr = obj[key] || [], all = opts(), name = id => all.find(o => o[0] === id)?.[1] || id;
-      const commit = next => { if (next.length) obj[key] = next; else delete obj[key]; ctx.changed(); draw(); };
+      const commit = next => {
+        // Picking a city also tags the post with the city's countries.
+        if (def.collection === 'cities') for (const c of next.filter(x => !arr.includes(x))) {
+          const add = ((COLS.cities || []).find(x => x.id === c)?.countries || []).filter(k => !(obj.countries || []).includes(k));
+          if (add.length) obj.countries = [...(obj.countries || []), ...add];
+        }
+        if (next.length) obj[key] = next; else delete obj[key]; ctx.changed(); draw(); ctx.onRefs?.(key);
+      };
       fill(box, arr.map((id, i) => h('span', { class: 'chip' }, name(id),
           i > 0 ? h('button', { type: 'button', title: 'Move earlier', onclick: () => { const n = [...arr]; [n[i - 1], n[i]] = [n[i], n[i - 1]]; commit(n); } }, '←') : null,
           h('button', { type: 'button', title: 'Remove', onclick: () => commit(arr.filter(x => x !== id)) }, '✕'))),
-        h('select', { class: 'chips__add', onchange: e => { if (e.target.value) commit([...arr, e.target.value]); } },
-          h('option', { value: '' }, '+ Add'), all.filter(([v]) => !arr.includes(v)).map(([v, t]) => h('option', { value: v }, t))));
+        h('select', { class: 'chips__add', onchange: e => {
+            const v = e.target.value; e.target.value = '';
+            if (v === '__new') createItem(def.collection, { countries: def.collection === 'cities' ? obj.countries : undefined }).then(item => item && commit([...(obj[key] || []), item.id]));
+            else if (v) commit([...arr, v]);
+          } },
+          h('option', { value: '' }, '+ Add'),
+          NEW_LABEL[def.collection] ? h('option', { value: '__new' }, NEW_LABEL[def.collection]) : null,
+          all.filter(([v]) => !arr.includes(v)).map(([v, t]) => h('option', { value: v }, t))));
     };
     draw();
     wrap.append(box);
@@ -292,11 +361,11 @@
     const rows = h('div', { class: 'rows' });
     const cat = id => COLS.categories.find(c => c.id === id)?.name || '';
     const draw = () => {
-      const shown = POSTS.filter(p => (tab === 'all' || p.status === tab) && (!q || ([p.name, p.title, p.header, p.slug, p.city].join(' ')).toLowerCase().includes(q)));
+      const shown = POSTS.filter(p => (tab === 'all' || p.status === tab) && (!q || ([p.name, p.title, p.header, p.slug, p.city || autoLocation(p)].join(' ')).toLowerCase().includes(q)));
       fill(rows, ...(shown.length ? shown.map(p => h('a', { class: 'row', href: '#/posts/' + p.slug },
         p.image ? h('img', { src: p.image, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' }),
         h('div', {}, h('b', {}, p.name || p.title), h('small', {}, `/posts/${p.slug}`)),
-        h('span', { class: 'meta' }, cat(p.category), h('br'), p.city || ''),
+        h('span', { class: 'meta' }, cat(p.category), h('br'), p.city || autoLocation(p)),
         h('span', {}, h('span', { class: 'pill ' + p.status }, p.status)),
         h('span', { class: 'meta' }, `${p.blocks} blocks · ${p.readingTime} min`, h('br'), 'Edited ' + fmtDay(p.updatedAt))))
         : [h('div', { class: 'empty' }, 'No posts here yet.')]));
@@ -372,12 +441,24 @@
   }
 
   // ---------- post editor ----------
-  async function editorView(slug) {
-    const K = { P: SCHEMA.post, slugKey: 'slug', bodyKey: 'body', bodyLabel: 'Post content', back: '#/posts', backLabel: '← Posts', fresh: 'New post' };
-    markNav('posts');
+  // The same editor edits posts and countries (kind 'country': a destination page's photo, subheading, write-up and posts).
+  async function editorView(slug, kind = 'post') {
+    const isC = kind === 'country';
+    const K = isC
+      ? { P: SCHEMA.collections.countries.fields, slugKey: 'id', bodyKey: 'content', bodyLabel: 'Content', back: '#/countries', backLabel: '← Countries', fresh: 'New country' }
+      : { P: SCHEMA.post, slugKey: 'slug', bodyKey: 'body', bodyLabel: 'Post content', back: '#/posts', backLabel: '← Posts', fresh: 'New post' };
+    markNav(isC ? 'countries' : 'posts');
     let post, orig = slug === 'new' ? null : slug;
     try {
-      [post, POSTS] = await Promise.all([orig ? api('GET', '/api/posts/' + orig) : { status: 'draft', author: COLS.authors[0]?.id, disclosure: SETTINGS.disclosure, body: [] }, api('GET', '/api/posts')]);
+      if (isC) {
+        const [rawId, query] = slug.split('?');
+        orig = rawId === 'new' ? null : decodeURIComponent(rawId);
+        [COLS.countries, POSTS] = await Promise.all([api('GET', '/api/collections/countries'), api('GET', '/api/posts')]);
+        const found = orig && COLS.countries.find(c => c.id === orig);
+        if (orig && !found) throw new Error(`No country "${orig}"`);
+        post = found ? clone(found) : { name: new URLSearchParams(query || '').get('name') || '' };
+        if (!orig) post.id = slugify(post.name);
+      } else [post, POSTS] = await Promise.all([orig ? api('GET', '/api/posts/' + orig) : { status: 'draft', author: COLS.authors[0]?.id, disclosure: SETTINGS.disclosure, body: [] }, api('GET', '/api/posts')]);
     }
     catch (e) { fill(app, h('div', { class: 'page' }, errorsBox(e), h('a', { href: K.back }, 'Back'))); return; }
 
@@ -456,6 +537,65 @@
         h('div', { class: 'cv-col' },
           introEl(),
           richEdit('p', 'cv-disc', post, 'disclosure', 'Optional affiliate disclosure. Leave empty to hide it.'))];
+    }
+
+    // ----- country header: photo, name (the page's H1), alt text, stamp label, subheading -----
+    function countryHeader() {
+      const im = post.image || {};
+      const imSync = () => { if (Object.values(im).some(Boolean)) post.image = im; else delete post.image; };
+      const inp = (obj, k, ph, after) => h('input', { type: 'text', value: obj[k] || '', placeholder: ph, oninput: e => { const v = e.target.value.trim(); if (v) obj[k] = v; else delete obj[k]; after?.(); changed(); } });
+      const stampHint = h('span');
+      const drawStamp = () => stampHint.textContent = 'Stamp label' + (post.stampLabel ? '' : ` · now "${(post.name || 'country name').toUpperCase()}"`);
+      drawStamp(); hooks.push(drawStamp);
+      return [
+        h('div', { class: 'cv-hero cv-hero--dest' },
+          photo(im, 'src', () => { imSync(); changed(); }, { cover: true }),
+          h('div', { class: 'cv-hero__text' }, h('div', { class: 'cv-hero__crumbs' }, 'Destinations'),
+            plainEdit('h1', 'cv-hero__title', post, 'name', 'Country name', v => ctx.onInput('name', v)))),
+        h('div', { class: 'cv-herometa' },
+          h('label', {}, h('span', {}, 'Photo alt text'), inp(im, 'alt', 'Optional: describe the photo', imSync)),
+          h('label', {}, stampHint, inp(post, 'stampLabel', 'Optional. Leave empty to use the country name'))),
+        h('div', { class: 'cv-col' },
+          h('div', { class: 'cv-intro' }, plainEdit('p', 'cv-deck', post, 'subheading', 'Subheading (required). The handwritten line under the country name.'))),
+        factsEditor()];
+    }
+
+    // ----- AI drafts (lib/generate.js): Claude writes from this country's published posts. Nothing is saved until Save. -----
+    const linkedCount = () => POSTS.filter(p => p.status === 'published' && (p.countries || []).includes(orig)).length;
+    async function draft(kind, btn, apply) {
+      if (!orig) return toast('Save the country and link some posts first.', true);
+      if (!linkedCount()) return toast(`No published posts are linked to ${post.name} yet, so there's nothing to write from.`, true);
+      const label = btn.textContent;
+      btn.disabled = true; btn.textContent = 'Writing…';
+      toast(`Claude is reading your ${linkedCount()} ${post.name} posts. This takes up to a minute.`);
+      try { apply(await api('POST', '/api/generate', { kind, country: { id: orig, name: post.name, subheading: post.subheading } })); }
+      catch (e) { toast(e.message, true); }
+      btn.disabled = false; btn.textContent = label;
+    }
+    const confirmReplace = (what, go) => modal(`Replace the ${what}?`, h('p', {}, `The new draft replaces what's there now. Nothing is saved until you press Save, so you can still leave without saving to get the old one back.`),
+      close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'), h('button', { class: 'btn', type: 'button', onclick: () => { close(); go(); } }, 'Replace')]);
+
+    // Fun facts: the "Know before you go" card. Label + short answer, up to 8. Hidden on the page when empty.
+    function factsEditor() {
+      const box = h('div', { class: 'cv-facts__rows' });
+      const sync = () => { if (!(post.facts || []).length) delete post.facts; };
+      const draw = () => {
+        const arr = post.facts || [];
+        const inp = (f, k, ph) => h('input', { type: 'text', class: 'cv-facts__' + k, value: f[k] || '', placeholder: ph, maxlength: k === 'label' ? 30 : 40,
+          oninput: e => { const v = e.target.value.trim(); if (v) f[k] = v; else delete f[k]; changed(); } });
+        fill(box, arr.map((f, i) => h('div', { class: 'cv-facts__row' }, inp(f, 'label', 'Label, e.g. Say hello'), inp(f, 'value', 'Answer, e.g. Xin chào'),
+            h('button', { class: 'icon', type: 'button', title: 'Move up', disabled: i === 0, onclick: () => { [arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]; changed(); draw(); } }, '↑'),
+            h('button', { class: 'icon danger', type: 'button', title: 'Remove', onclick: () => { arr.splice(i, 1); sync(); changed(); draw(); } }, '✕'))),
+          arr.length < 8 ? h('button', { class: 'cv-facts__add', type: 'button', onclick: () => { post.facts = [...arr, {}]; changed(); draw(); box.querySelector('.cv-facts__row:last-of-type input')?.focus(); } }, '+ Add a fact') : null);
+      };
+      draw();
+      const gen = h('button', { class: 'cv-gen', type: 'button', onclick: () => {
+        const go = () => draft('facts', gen, r => { post.facts = r.facts; changed(); draw(); toast(`${r.facts.length} fun facts drafted. Check them, then Save.`); });
+        (post.facts || []).length ? confirmReplace('fun facts', go) : go();
+      } }, '✦ Generate with AI');
+      return h('section', { class: 'cv-facts' },
+        h('div', { class: 'cv-facts__head' }, h('div', {}, h('h3', {}, 'Know before you go'), h('p', {}, 'Optional fun facts card: a label and a 1 to 3 word answer (capital, how to say hello, currency, must eat…). Up to 8. Hidden on the page when empty.')), gen),
+        box);
     }
 
     // ----- body: one rich text flow with blocks embedded, like Webflow's rich text -----
@@ -818,9 +958,14 @@
       const flowEl = buildFlow();
       const addEnd = h('button', { class: 'cv-addblock', type: 'button', onclick: e => { const p = emptyP(); flow.append(p); openInsert(e.currentTarget, p); } }, '+ Add a block');
       fill(canvasHost, h('article', { class: 'cv' },
-        ...header(),
-        h('div', { class: 'cv-col cv-body' }, flowEl, PLUS, addEnd,
-          h('div', { class: 'cv-end' }, h('span', { class: 'cv-end__lab' }, 'Sign-off'), plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'))),
+        ...(isC ? countryHeader() : header()),
+        h('div', { class: 'cv-col cv-body' }, isC ? h('div', { class: 'cv-body__lab' }, h('span', { class: 'cv-end__lab' }, 'Field notes · optional write-up about the country'),
+          h('button', { class: 'cv-gen cv-gen--light', type: 'button', onclick: e => {
+            const btn = e.currentTarget;
+            const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
+            (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
+          } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd,
+          isC ? null : h('div', { class: 'cv-end' }, h('span', { class: 'cv-end__lab' }, 'Sign-off'), plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'))),
         h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();
@@ -853,17 +998,139 @@
       drawToc();
       return h('section', { class: 'pn' }, h('h3', {}, 'Contents list', h('small', {}, 'Short labels for "In this guide"')), box);
     }
+    // ----- country: every post tagged with it. Link, unlink (after confirming) and star up to 3 as top picks -----
+    function postsPanel() {
+      const box = h('div', { class: 'pn__body' });
+      const catName = id => COLS.categories.find(c => c.id === id)?.name || '';
+      const byDate = (a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || ''));
+      async function setLink(slug, linked) {
+        try {
+          await api('POST', `/api/collections/countries/${encodeURIComponent(orig)}/posts`, { slug, linked });
+          if (!linked && (post.topPosts || []).includes(slug)) { post.topPosts = post.topPosts.filter(x => x !== slug); if (!post.topPosts.length) delete post.topPosts; }
+          POSTS = await api('GET', '/api/posts');
+          const p = POSTS.find(x => x.slug === slug);
+          toast(`${linked ? 'Linked' : 'Unlinked'} "${p?.name || slug}"`);
+          draw(); refresh();
+        } catch (e) { toast(e.details ? e.details.join(' · ') : e.message, true); }
+      }
+      function confirmUnlink(p) {
+        const starred = (post.topPosts || []).includes(p.slug);
+        modal(`Unlink this post from ${post.name}?`, h('div', {},
+          h('p', {}, h('b', {}, p.name || p.title)),
+          h('p', {}, `It stays on the site, but it will no longer be tagged with ${post.name} or listed on its destination page${starred ? ', and it leaves your top picks' : ''}. You can link it again any time.`)),
+          close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'),
+            h('button', { class: 'btn', type: 'button', onclick: () => { close(); setLink(p.slug, false); } }, 'Unlink')]);
+      }
+      function star(slug) {
+        const s = post.topPosts || [];
+        if (s.includes(slug)) post.topPosts = s.filter(x => x !== slug);
+        else if (s.length >= 3) return toast('You can star up to 3 posts. Unstar one first.', true);
+        else post.topPosts = [...s, slug];
+        if (!post.topPosts.length) delete post.topPosts;
+        changed(); draw();
+      }
+      function moveStar(i) { const s = [...post.topPosts]; [s[i - 1], s[i]] = [s[i], s[i - 1]]; post.topPosts = s; changed(); draw(); }
+      const draw = () => {
+        if (!orig) return fill(box, h('p', { class: 'hint' }, 'Save the country first, then link posts to it here.'));
+        const stars = post.topPosts || [];
+        const linked = POSTS.filter(p => (p.countries || []).includes(orig));
+        const ordered = [...stars.map(sl => linked.find(p => p.slug === sl)).filter(Boolean), ...linked.filter(p => !stars.includes(p.slug)).sort(byDate)];
+        const row = p => {
+          const i = stars.indexOf(p.slug), on = i >= 0;
+          return h('div', { class: 'lp' + (on ? ' lp--on' : '') },
+            h('button', { class: 'lp__star', type: 'button', title: on ? 'Unstar (remove from top picks)' : stars.length >= 3 ? 'Already 3 stars: unstar one first' : 'Star as a top pick', 'aria-pressed': String(on), onclick: () => star(p.slug) }, on ? '★' : '☆'),
+            p.image ? h('img', { src: p.image, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' }),
+            h('div', { class: 'lp__t' },
+              h('a', { href: '#/posts/' + encodeURIComponent(p.slug) }, p.name || p.title),
+              h('small', {}, [on ? `Top pick ${i + 1}` : null, catName(p.category), p.city || autoLocation(p), p.publishedAt ? fmtDay(p.publishedAt) : null].filter(Boolean).join('  ·  '))),
+            p.status !== 'published' ? h('span', { class: 'pill draft', title: on ? "Drafts don't show on the page until they're published" : null }, 'draft') : h('span'),
+            on && i > 0 ? h('button', { class: 'icon', type: 'button', title: 'Move earlier in top picks', onclick: () => moveStar(i) }, '↑') : h('span'),
+            h('button', { class: 'icon danger', type: 'button', title: 'Unlink from ' + post.name, onclick: () => confirmUnlink(p) }, '✕'));
+        };
+        const others = POSTS.filter(p => !(p.countries || []).includes(orig)).sort((a, b) => (a.name || a.title || '').localeCompare(b.name || b.title || ''));
+        fill(box,
+          h('p', { class: 'hint' }, `Star up to 3 posts to show them as "My top picks" (${stars.length} of 3 starred). With none starred, the newest posts show. Linking or unlinking saves that post straight away; stars save with the country.`),
+          ordered.length ? h('div', { class: 'lp-list' }, ordered.map(row)) : h('div', { class: 'empty' }, `No posts are tagged with ${post.name || 'this country'} yet.`),
+          h('select', { class: 'lp__add', onchange: e => { const v = e.target.value; e.target.value = ''; if (v) setLink(v, true); } },
+            h('option', { value: '' }, '+ Link a post to ' + (post.name || 'this country')),
+            others.map(p => h('option', { value: p.slug }, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')))));
+      };
+      draw();
+      const count = h('small');
+      const upd = () => { const n = orig ? POSTS.filter(p => (p.countries || []).includes(orig)).length : 0; count.textContent = `${n} linked · ★ up to 3 top picks`; };
+      upd(); sideHooks.push(upd);
+      return h('section', { class: 'pn pn--posts' }, h('h3', {}, 'Posts', count), box);
+    }
+    // Cities of this country: the stops its route can show. Linking or unlinking saves the city straight away.
+    function citiesPanel() {
+      const box = h('div', { class: 'pn__body' }), count = h('small');
+      const mine = () => (COLS.cities || []).filter(c => (c.countries || []).includes(orig)).sort((a, b) => a.name.localeCompare(b.name));
+      const uses = id => POSTS.filter(p => (p.cities || []).includes(id));
+      async function saveCity(city, countries) {
+        await api('PUT', '/api/collections/cities/' + encodeURIComponent(city.id), { ...city, countries });
+        COLS.cities = await api('GET', '/api/collections/cities');
+      }
+      async function link(id) {
+        const c = COLS.cities.find(x => x.id === id);
+        try { await saveCity(c, [...(c.countries || []), orig]); toast(`Linked ${c.name}`); draw(); }
+        catch (e) { toast(e.details ? e.details.join(' · ') : e.message, true); }
+      }
+      function unlink(c) {
+        const others = (c.countries || []).filter(x => x !== orig), n = uses(c.id).length;
+        const name = id => COLS.countries.find(x => x.id === id)?.name || id;
+        if (!others.length) {
+          // A city needs at least one country: offer to delete it instead, if no post uses it.
+          if (n) return modal(`${c.name} can't be unlinked`, h('p', {}, `${post.name} is its only country, and ${n} post${n > 1 ? 's use' : ' uses'} it. Link it to another country first, or remove it from ${n > 1 ? 'those posts' : 'that post'}.`),
+            close => [h('button', { class: 'btn', type: 'button', onclick: close }, 'OK')]);
+          return modal(`Delete ${c.name}?`, h('p', {}, `${post.name} is its only country and no post uses it, so it would be deleted from Cities. This can't be undone, but you can add it again any time.`),
+            close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'),
+              h('button', { class: 'btn', type: 'button', onclick: async () => { close();
+                try { await api('DELETE', '/api/collections/cities/' + encodeURIComponent(c.id)); COLS.cities = await api('GET', '/api/collections/cities'); toast(`Deleted ${c.name}`); draw(); }
+                catch (e) { toast(e.details ? e.details.join(' · ') : e.message, true); } } }, 'Delete')]);
+        }
+        modal(`Unlink ${c.name} from ${post.name}?`, h('p', {}, `It stays in Cities under ${others.map(name).join(' and ')}, but leaves ${post.name}'s route.${n ? ` Its ${n} post${n > 1 ? 's keep' : ' keeps'} the city tag.` : ''}`),
+          close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'),
+            h('button', { class: 'btn', type: 'button', onclick: async () => { close();
+              try { await saveCity(c, others); toast(`Unlinked ${c.name}`); draw(); } catch (e) { toast(e.details ? e.details.join(' · ') : e.message, true); } } }, 'Unlink')]);
+      }
+      const draw = () => {
+        if (!orig) { count.textContent = ''; return fill(box, h('p', { class: 'hint' }, 'Save the country first, then add its cities here.')); }
+        const list = mine(), rest = (COLS.cities || []).filter(c => !(c.countries || []).includes(orig)).sort((a, b) => a.name.localeCompare(b.name));
+        count.textContent = `${list.length} ${list.length === 1 ? 'city' : 'cities'}`;
+        fill(box,
+          h('p', { class: 'hint' }, 'The places its route can show. A stop appears once a post is tagged with that city. Changes save straight away.'),
+          list.length ? h('div', { class: 'cl' }, list.map(c => { const n = uses(c.id).length;
+            return h('span', { class: 'cl__city' }, h('b', {}, c.name), h('small', {}, n ? `${n} ${n > 1 ? 'stories' : 'story'}` : 'no stories'),
+              h('button', { class: 'icon danger', type: 'button', title: `Unlink ${c.name}`, onclick: () => unlink(c) }, '✕')); }))
+            : h('div', { class: 'empty' }, `No cities in ${post.name || 'this country'} yet.`),
+          h('select', { class: 'lp__add', onchange: e => { const v = e.target.value; e.target.value = '';
+              if (v === '__new') createItem('cities', { countries: [orig] }).then(c => c && draw()); else if (v) link(v); } },
+            h('option', { value: '' }, '+ Add a city to ' + (post.name || 'this country')),
+            h('option', { value: '__new' }, '+ New city…'),
+            rest.map(c => h('option', { value: c.id }, c.name + ' (' + (c.countries || []).map(id => COLS.countries.find(x => x.id === id)?.name || id).join(', ') + ')'))));
+      };
+      draw();
+      return h('section', { class: 'pn pn--cities' }, h('h3', {}, 'Cities', count), box);
+    }
+    function drawCountrySettings() {
+      const idDef = { type: 'slug', label: 'ID', hint: orig ? 'The page address: /destinations/<id>. Changing it updates every post tagged with this country.' : 'The page address: /destinations/<id>. Fills in from the name.' };
+      fill(sideTop, panel('Country', 'Search title and description are made from the name', pairUp([field(idDef, post, 'id', ctx)])), postsPanel(), citiesPanel());
+      fill(sideBottom, tocPanel(), panel('Migration', 'Webflow ID', pairUp(field({ ...K.P.legacy, flat: true }, post, 'legacy', ctx))));
+    }
     function drawSettings() {
       uid = 0; sideHooks.length = 0;
+      if (isC) return drawCountrySettings();
       const f = k => field(P[k], post, k, ctx);
       const flat = k => pairUp(field({ ...P[k], flat: true }, post, k, ctx));
       fill(sideBottom, seoExtraPanel(), panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
       fill(sideTop, 
-        panel('Post', null, pairUp(['name', 'slug', 'category', 'author', 'city'].map(f)), f('countries'),
+        panel('Post', null, pairUp(['name', 'slug', 'category', 'author'].map(f)), f('countries'), f('cities'),
+          field({ ...P.city, placeholder: o => autoLocation(o) ? `Automatic: ${autoLocation(o)}` : 'Automatic' }, post, 'city', ctx),
           // read-only: set by the CMS (or carried over from Webflow)
           h('p', { class: 'dates' }, [['Created', post.createdAt], ['Published', post.publishedAt], ['Modified', post.updatedAt]].map(([k, v]) => h('span', {}, h('b', {}, k), ' ', v ? fmtDay(v) : 'not yet')))),
         seoPanel());
     }
+    ctx.onRefs = k => { if (!isC && (k === 'cities' || k === 'countries')) drawSettings(); };
     ctx.onInput = (k, v) => {
       if (k === K.slugKey) slugAuto = false;
       if (k === 'name' && slugAuto) {
@@ -884,7 +1151,7 @@
       if (mode !== 'preview') return;
       flush();
       try {
-        const html = await api('POST', '/api/preview', post);
+        const html = await api('POST', isC ? '/api/preview/country' : '/api/preview', post);
         const y = frame.contentWindow?.scrollY || 0;
         frame.onload = () => { try { frame.contentWindow.scrollTo(0, y); } catch {} };
         frame.srcdoc = html;
@@ -899,7 +1166,33 @@
       (errors.details || []).forEach(d => { const m = d.match(new RegExp(`^${K.bodyLabel}, block (\\d+)`)); if (m) bodyEls[+m[1] - 1]?.classList?.add('isl--bad'); });
       fill(errHost, errorsBox(errors));
     }
+    async function saveCountry() {
+      flush();
+      if (!(post.content || []).length) delete post.content;
+      if (post.facts) { post.facts = post.facts.filter(f => f.label && f.value); if (!post.facts.length) delete post.facts; }
+      try {
+        const saved = orig ? await api('PUT', '/api/collections/countries/' + encodeURIComponent(orig), post) : await api('POST', '/api/collections/countries', post);
+        errors = null; showErrors();
+        COLS.countries = await api('GET', '/api/collections/countries');
+        if (saved.id !== orig) { orig = saved.id; ctx.self = orig; slugAuto = false; skipHash = true; location.hash = `${K.back}/${encodeURIComponent(orig)}`; }
+        setDirty(false);
+        POSTS = await api('GET', '/api/posts');
+        drawSettings(); drawBar(); refresh();
+        toast('Saved');
+      } catch (e) { errors = e; showErrors(); toast(e.status === 422 ? 'Some fields need fixing' : e.message, true); }
+    }
+    function removeCountry() {
+      const n = POSTS.filter(p => (p.countries || []).includes(orig)).length;
+      if (n) return toast(`${post.name} is still linked to ${n} post${n === 1 ? '' : 's'}. Unlink them first.`, true);
+      modal(`Delete ${post.name}?`, h('p', {}, `${post.name} will be removed from the list of countries. No posts are linked to it. This can't be undone, but you can add it again later.`),
+        close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'),
+          h('button', { class: 'btn', type: 'button', onclick: async () => {
+            try { await api('DELETE', '/api/collections/countries/' + encodeURIComponent(orig)); close(); setDirty(false); toast(`Deleted ${post.name}`); location.hash = K.back; }
+            catch (e) { close(); toast(e.message, true); }
+          } }, 'Delete')]);
+    }
     async function save(status) {
+      if (isC) return saveCountry();
       flush();
       const prevStatus = post.status;
       if (status) post.status = status;
@@ -953,6 +1246,14 @@
       const pub = post.status === 'published';
       const tabs = (opts, cur, fn) => h('div', { class: 'tabs' }, opts.map(([v, l]) => h('button', { type: 'button', class: v === cur ? 'on' : '', onclick: () => fn(v) }, l)));
       drawBarTitle();
+      if (isC) return fill(bar,
+        h('a', { class: 'bar__back', href: K.back }, K.backLabel),
+        h('div', { class: 'bar__title' }, barTitle, stateEl()),
+        tabs([['edit', 'Edit'], ['preview', 'Preview']], mode, setMode),
+        mode === 'preview' ? tabs([['desktop', 'Desktop'], ['mobile', 'Mobile']], device, d => { device = d; localStorage.setItem('cms.device', d); drawBar(); fit(); }) : null,
+        orig ? [h('a', { class: 'btn btn--ghost', href: '/destinations/' + encodeURIComponent(orig), target: '_blank', rel: 'noopener' }, 'Open page'),
+          h('button', { class: 'icon danger', type: 'button', title: 'Delete this country', onclick: removeCountry }, '🗑')] : null,
+        h('button', { class: 'btn btn--ink', type: 'button', onclick: () => save() }, 'Save'));
       fill(bar, 
         h('a', { class: 'bar__back', href: '#/posts' }, '← Posts'),
         h('div', { class: 'bar__title' }, barTitle, h('span', { class: 'pill ' + post.status }, post.status), stateEl()),
@@ -1005,38 +1306,6 @@
     draw();
   }
 
-  // One country: every field from the schema, saved on its own.
-  async function countryView(param) {
-    markNav('countries');
-    const [rawId, query] = param.split('?');
-    const orig = rawId === 'new' ? null : decodeURIComponent(rawId);
-    [COLS.countries, POSTS] = await Promise.all([api('GET', '/api/collections/countries'), api('GET', '/api/posts')]);
-    const found = orig && COLS.countries.find(c => c.id === orig);
-    if (orig && !found) { fill(app, h('div', { class: 'page' }, 'No country "' + orig + '". ', h('a', { href: '#/countries' }, 'Back'))); return; }
-    const item = found ? JSON.parse(JSON.stringify(found)) : { name: new URLSearchParams(query || '').get('name') || '' };
-    if (!orig) item.id = slugify(item.name);
-    const def = SCHEMA.collections.countries;
-    let idTouched = false, errors = null;
-    const errHost = h('div');
-    const ctx = { changed: () => { if (!dirty) setDirty(true); } };
-    const idIn = h('input', { type: 'text', value: item.id || '', spellcheck: 'false', oninput: e => { item.id = e.target.value.toLowerCase(); idTouched = true; ctx.changed(); } });
-    const sub = { ...ctx, onInput: (k, v) => { if (k === 'name' && !orig && !idTouched) { item.id = slugify(v); idIn.value = item.id; } } };
-    uid = 0;
-    const form = h('div', { class: 'item__body' }, pairUp([...Object.entries(def.fields).map(([k, f]) => field(f, item, k, sub)),
-      h('div', { class: 'f' }, h('label', {}, 'ID (used in URLs and references)'), idIn, orig ? h('span', { class: 'hint' }, 'Changing it updates every post tagged with this country.') : null)]));
-    const save = async () => {
-      try {
-        const saved = orig ? await api('PUT', '/api/collections/countries/' + encodeURIComponent(orig), item) : await api('POST', '/api/collections/countries', item);
-        setDirty(false); toast('Saved');
-        if (saved.id !== orig) location.hash = '#/countries/' + encodeURIComponent(saved.id);
-      } catch (e) { fill(errHost, errorsBox(e)); toast('Some fields need fixing', true); }
-    };
-    fill(app, h('div', { class: 'page', style: 'max-width:820px' },
-      h('div', { class: 'head' }, h('div', {}, h('a', { href: '#/countries' }, '← Countries'), h('h1', {}, orig ? item.name || orig : 'New country')),
-        h('div', { style: 'display:flex;gap:10px;align-items:center' }, stateEl(), h('button', { class: 'btn btn--ink', type: 'button', onclick: save }, 'Save'))),
-      errHost, h('div', { class: 'item' }, form)));
-  }
-
   async function collectionView(name) {
     markNav(name);
     const def = SCHEMA.collections[name];
@@ -1068,13 +1337,65 @@
     draw();
   }
 
+  // Cities: one compact row each, A to Z, with search. IDs stay hidden: a new city's ID comes from its name and
+  // never changes after that (posts point to it), so renaming a city is safe.
+  async function citiesView() {
+    markNav('cities');
+    let [items] = await Promise.all([api('GET', '/api/collections/cities'), api('GET', '/api/posts').then(p => POSTS = p)]);
+    let errors = null, q = '';
+    const ctx = { changed: () => { if (!dirty) setDirty(true); } };
+    const cname = id => COLS.countries.find(c => c.id === id)?.name || id;
+    const uses = id => POSTS.filter(p => (p.cities || []).includes(id)).length;
+    const box = h('div', { class: 'ct' }), count = h('span', { class: 'ct__count' });
+    const draw = () => {
+      uid = 0;
+      const words = q.toLowerCase().trim();
+      const shown = items.filter(it => !words || [it.name, ...(it.countries || []).map(cname)].join(' ').toLowerCase().includes(words))
+        .sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+      count.textContent = words ? `${shown.length} of ${items.length}` : `${items.length} cities`;
+      fill(box, errors ? errorsBox(errors) : '',
+        shown.length ? shown.map(it => {
+          const n = uses(it.id);
+          return h('div', { class: 'ct__row' },
+            h('input', { class: 'ct__name', type: 'text', value: it.name || '', 'aria-label': 'City name', oninput: e => { it.name = e.target.value; ctx.changed(); } }),
+            h('div', { class: 'ct__countries' }, refsField({ ...SCHEMA.collections.cities.fields.countries, label: '' }, it, 'countries', ctx)),
+            h('span', { class: 'ct__uses' }, n ? `${n} ${n > 1 ? 'stories' : 'story'}` : '—'),
+            h('button', { class: 'icon danger', type: 'button', disabled: n ? true : null,
+              title: n ? `Used by ${n} post${n > 1 ? 's' : ''}: remove it from ${n > 1 ? 'them' : 'it'} first` : `Delete ${it.name}`,
+              onclick: () => { items = items.filter(x => x !== it); ctx.changed(); draw(); } }, '✕'));
+        }) : h('div', { class: 'empty' }, `No city matches "${q}".`));
+    };
+    const save = async () => {
+      try {
+        items = await api('PUT', '/api/collections/cities', items);
+        COLS.cities = items; errors = null; setDirty(false); draw(); toast('Saved');
+      } catch (e) { errors = e; draw(); toast('Some fields need fixing', true); }
+    };
+    const addNew = () => {
+      const go = () => createItem('cities').then(c => { if (c) { items = [...COLS.cities]; draw(); } });
+      if (!dirty) return go();
+      modal('Save your changes first?', h('p', {}, 'Adding a city saves it straight away. Save the changes on this page first so they are not lost.'),
+        close => [h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Cancel'),
+          h('button', { class: 'btn btn--ink', type: 'button', onclick: async () => { close(); await save(); if (!dirty) go(); } }, 'Save and continue')]);
+    };
+    fill(app, h('div', { class: 'page', style: 'max-width:900px' },
+      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Cities'), h('p', {}, 'Tag posts with these. Each country page builds its route from them.')),
+        h('div', { style: 'display:flex;gap:10px;align-items:center' }, stateEl(), h('button', { class: 'btn btn--ink', type: 'button', onclick: save }, 'Save'))),
+      h('div', { class: 'ct__bar' },
+        h('input', { class: 'ct__search', type: 'search', placeholder: 'Search cities or countries', oninput: e => { q = e.target.value; draw(); } }),
+        count, h('button', { class: 'btn', type: 'button', onclick: addNew }, '+ New city')),
+      h('div', { class: 'ct__head' }, h('span', {}, 'City'), h('span', {}, 'Countries'), h('span', {}, 'Used in'), h('span')),
+      box));
+    draw();
+  }
+
   // ---------- routing ----------
   let current = location.hash;
   async function route() {
     if (skipHash) { skipHash = false; current = location.hash; return; }
     if (dirty) {
       const to = location.hash; skipHash = true; location.hash = current;
-      modal('Leave without saving?', h('p', {}, 'You have unsaved changes on this post.'), close => [
+      modal('Leave without saving?', h('p', {}, 'You have unsaved changes on this page.'), close => [
         h('button', { class: 'btn btn--ghost', type: 'button', onclick: close }, 'Stay'),
         h('button', { class: 'btn', type: 'button', onclick: () => { close(); setDirty(false); location.hash = to; } }, 'Leave')]);
       return;
@@ -1084,8 +1405,9 @@
     const [, view, id] = (location.hash.replace(/^#\/?/, '') || 'posts').split('/').reduce((a, x) => (a.push(x), a), ['']);
     try {
       if (view === 'posts' && id) await editorView(decodeURIComponent(id)); // 'new' opens a blank post
-      else if (view === 'countries' && id) await countryView(id);
+      else if (view === 'countries' && id) await editorView(id, 'country');
       else if (view === 'countries' || (view === 'collections' && id === 'countries')) await countriesView();
+      else if (view === 'collections' && id === 'cities') await citiesView();
       else if (view === 'collections' && id) await collectionView(id);
       else await listView();
     } catch (e) { fill(app, h('div', { class: 'page' }, errorsBox(e))); }

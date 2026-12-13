@@ -11,7 +11,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Lima, Peru",
   "countries": [
     "peru"
   ],
@@ -537,5 +536,8 @@
   },
   "createdAt": "2026-07-14T23:52:23.005Z",
   "updatedAt": "2026-07-31T19:01:25.992Z",
-  "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know."
+  "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
+  "cities": [
+    "lima"
+  ]
 }

@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Phu Quoc",
   "countries": [
     "vietnam"
   ],
@@ -831,5 +830,8 @@
   "related": [
     "explore-hoi-an",
     "things-to-do-ho-chi-minh-city"
+  ],
+  "cities": [
+    "phu-quoc"
   ]
 }

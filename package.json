@@ -2,7 +2,7 @@
   "name": "niv-travels-cms",
   "private": true,
   "version": "0.1.0",
-  "description": "Custom CMS for niv.travel: edit locally, publish a static site. No dependencies.",
+  "description": "Custom CMS for niv.travel: edit locally, publish a static site. The only dependency (Anthropic SDK) is used by the editor's Generate buttons.",
   "scripts": {
     "start": "node server.js",
     "check:seo": "node scripts/seo-check.js",
@@ -12,5 +12,8 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
   }
 }

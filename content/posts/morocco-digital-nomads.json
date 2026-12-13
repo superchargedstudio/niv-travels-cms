@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Morocco",
   "countries": [
     "morocco"
   ],
@@ -652,5 +651,15 @@
       "lastUpdated": "2025-04-18T22:41:12.614Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "marrakesh",
+    "agafay",
+    "tangier",
+    "casablanca",
+    "fez",
+    "essaouira",
+    "taghazout",
+    "chefchaouen"
+  ]
 }

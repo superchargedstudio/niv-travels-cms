@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Belfast",
   "countries": [
     "ireland",
     "united-kingdom"
@@ -553,5 +552,8 @@
       "lastUpdated": "2025-04-18T22:41:07.839Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "belfast"
+  ]
 }

@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "essay",
-  "city": "India",
   "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to book my next Jungli retreat. Cheers!*",
   "body": [
     {
@@ -216,5 +215,8 @@
       "lastUpdated": "2025-05-02T05:50:09.451Z"
     },
     "oldUrls": []
-  }
+  },
+  "countries": [
+    "india"
+  ]
 }

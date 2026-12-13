@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Albania",
   "countries": [
     "albania"
   ],
@@ -443,5 +442,14 @@
       "lastUpdated": "2026-02-18T00:04:49.550Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "saranda",
+    "tirana",
+    "ksamil",
+    "himara",
+    "durres",
+    "shkoder",
+    "gjirokaster"
+  ]
 }

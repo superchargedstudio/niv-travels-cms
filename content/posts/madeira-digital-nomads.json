@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Madeira",
   "countries": [
     "portugal"
   ],
@@ -672,5 +671,8 @@
       "lastUpdated": "2025-04-18T22:41:11.848Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "madeira"
+  ]
 }

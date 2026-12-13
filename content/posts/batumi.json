@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Batumi",
   "countries": [
     "georgia"
   ],
@@ -287,5 +286,8 @@
       "lastUpdated": "2025-04-18T22:41:11.854Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "batumi"
+  ]
 }

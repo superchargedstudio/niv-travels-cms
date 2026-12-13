@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Nusa Penida",
   "countries": [
     "indonesia"
   ],
@@ -369,5 +368,8 @@
   "related": [
     "bali-base-canggu-ubud-uluwatu",
     "ubud-culture-growth"
+  ],
+  "cities": [
+    "nusa-penida"
   ]
 }

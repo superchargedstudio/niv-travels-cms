@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Hanoi",
   "countries": [
     "vietnam"
   ],
@@ -639,5 +638,8 @@
       "lastUpdated": "2025-04-18T22:41:08.391Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "hanoi"
+  ]
 }

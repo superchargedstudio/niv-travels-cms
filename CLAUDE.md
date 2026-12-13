@@ -1,6 +1,7 @@
 # Niv Travels CMS: rules for every change
 
-Plain Node.js, no dependencies. Posts are edited on the laptop (`node server.js`: editor at /admin plus a local preview of
+Plain Node.js. The one dependency is Anthropic's SDK (`@anthropic-ai/sdk`), loaded only by the editor's
+Generate buttons (`lib/generate.js`, local only: they need `ant auth login` or `ANTHROPIC_API_KEY`). The site and build use none. Posts are edited on the laptop (`node server.js`: editor at /admin plus a local preview of
 the site). The live site is static files: `scripts/build.js` renders every public page with the same template
 functions into `dist/`, and Cloudflare serves them (`wrangler.jsonc`). `npm run publish` checks, builds, commits and pushes.
 See README.md for how the pieces fit together.
@@ -60,6 +61,16 @@ continue otherwise). Warnings are content to tidy in the editor.
   address, since there are no redirects. `legacy.oldUrls` is kept for reference only.
 - A post tagged with more than 3 countries shows "Worldwide" instead (`countryLabel()` in `lib/render.js`). Use it
   wherever country tags are shown.
+- Posts have Countries and Cities (the `cities` collection; a city can belong to several countries, e.g. Belfast).
+  The location tag on cards, posts, the homepage, search and link-in-bio always comes from `locationLabel()` in
+  `lib/render.js`: the post's Location tag field (stored as `city`) if filled, else 1 city → the city, else 1 country →
+  the country, else Worldwide. The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
+- A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
+- `/destinations` (`renderDestinations` in `lib/pages.js`) shows every country with published posts as a postcard: up to 3
+  stories (starred top picks first, topped up with the newest) and an Explore button. Like the country pages it is local
+  preview only until it is added to `build.js`, `seo.PATHS` and the sitemap.
+- In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
+  and a country's cities are linked, unlinked and created from its Cities panel. City IDs are hidden: set once from the name.
 
 ### 3. Every `<head>` comes from `seo.headTags()`
 - Templates describe the page (`title`, `description`, `canonical`, `image`, `type`, `noindex`, `ld`...) and call

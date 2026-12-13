@@ -1,0 +1,451 @@
+[
+  {
+    "name": "Lima",
+    "id": "lima",
+    "countries": [
+      "peru"
+    ]
+  },
+  {
+    "name": "Cusco",
+    "id": "cusco",
+    "countries": [
+      "peru"
+    ]
+  },
+  {
+    "name": "Arequipa",
+    "id": "arequipa",
+    "countries": [
+      "peru"
+    ]
+  },
+  {
+    "name": "Puno",
+    "id": "puno",
+    "countries": [
+      "peru"
+    ]
+  },
+  {
+    "name": "Huacachina",
+    "id": "huacachina",
+    "countries": [
+      "peru"
+    ]
+  },
+  {
+    "name": "Tokyo",
+    "id": "tokyo",
+    "countries": [
+      "japan"
+    ]
+  },
+  {
+    "name": "Medellin",
+    "id": "medellin",
+    "countries": [
+      "colombia"
+    ]
+  },
+  {
+    "name": "Hanoi",
+    "id": "hanoi",
+    "countries": [
+      "vietnam"
+    ]
+  },
+  {
+    "name": "Hoi An",
+    "id": "hoi-an",
+    "countries": [
+      "vietnam"
+    ]
+  },
+  {
+    "name": "Ho Chi Minh City",
+    "id": "ho-chi-minh-city",
+    "countries": [
+      "vietnam"
+    ]
+  },
+  {
+    "name": "Phu Quoc",
+    "id": "phu-quoc",
+    "countries": [
+      "vietnam"
+    ]
+  },
+  {
+    "name": "Lisbon",
+    "id": "lisbon",
+    "countries": [
+      "portugal"
+    ]
+  },
+  {
+    "name": "Porto",
+    "id": "porto",
+    "countries": [
+      "portugal"
+    ]
+  },
+  {
+    "name": "Madeira",
+    "id": "madeira",
+    "countries": [
+      "portugal"
+    ]
+  },
+  {
+    "name": "Saranda",
+    "id": "saranda",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Tirana",
+    "id": "tirana",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Ksamil",
+    "id": "ksamil",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Himara",
+    "id": "himara",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Durrës",
+    "id": "durres",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Shkodër",
+    "id": "shkoder",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Gjirokaster",
+    "id": "gjirokaster",
+    "countries": [
+      "albania"
+    ]
+  },
+  {
+    "name": "Dublin",
+    "id": "dublin",
+    "countries": [
+      "ireland"
+    ]
+  },
+  {
+    "name": "Belfast",
+    "id": "belfast",
+    "countries": [
+      "ireland",
+      "united-kingdom"
+    ]
+  },
+  {
+    "name": "Tbilisi",
+    "id": "tbilisi",
+    "countries": [
+      "georgia"
+    ]
+  },
+  {
+    "name": "Batumi",
+    "id": "batumi",
+    "countries": [
+      "georgia"
+    ]
+  },
+  {
+    "name": "Penang",
+    "id": "penang",
+    "countries": [
+      "malaysia"
+    ]
+  },
+  {
+    "name": "Canggu",
+    "id": "canggu",
+    "countries": [
+      "indonesia"
+    ]
+  },
+  {
+    "name": "Ubud",
+    "id": "ubud",
+    "countries": [
+      "indonesia"
+    ]
+  },
+  {
+    "name": "Uluwatu",
+    "id": "uluwatu",
+    "countries": [
+      "indonesia"
+    ]
+  },
+  {
+    "name": "Nusa Penida",
+    "id": "nusa-penida",
+    "countries": [
+      "indonesia"
+    ]
+  },
+  {
+    "name": "Malaga",
+    "id": "malaga",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Bilbao",
+    "id": "bilbao",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Madrid",
+    "id": "madrid",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Valencia",
+    "id": "valencia",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Granada",
+    "id": "granada",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Barcelona",
+    "id": "barcelona",
+    "countries": [
+      "spain"
+    ]
+  },
+  {
+    "name": "Athens",
+    "id": "athens",
+    "countries": [
+      "greece"
+    ]
+  },
+  {
+    "name": "Bangkok",
+    "id": "bangkok",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Chiang Mai",
+    "id": "chiang-mai",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Phuket",
+    "id": "phuket",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Pattaya",
+    "id": "pattaya",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Koh Phangan",
+    "id": "koh-phangan",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Koh Samui",
+    "id": "koh-samui",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Koh Tao",
+    "id": "koh-tao",
+    "countries": [
+      "thailand"
+    ]
+  },
+  {
+    "name": "Tashkent",
+    "id": "tashkent",
+    "countries": [
+      "uzbekistan"
+    ]
+  },
+  {
+    "name": "Samarkand",
+    "id": "samarkand",
+    "countries": [
+      "uzbekistan"
+    ]
+  },
+  {
+    "name": "Bukhara",
+    "id": "bukhara",
+    "countries": [
+      "uzbekistan"
+    ]
+  },
+  {
+    "name": "Khiva",
+    "id": "khiva",
+    "countries": [
+      "uzbekistan"
+    ]
+  },
+  {
+    "name": "Playa del Carmen",
+    "id": "playa-del-carmen",
+    "countries": [
+      "mexico"
+    ]
+  },
+  {
+    "name": "Tulum",
+    "id": "tulum",
+    "countries": [
+      "mexico"
+    ]
+  },
+  {
+    "name": "Istanbul",
+    "id": "istanbul",
+    "countries": [
+      "turkey"
+    ]
+  },
+  {
+    "name": "Marrakesh",
+    "id": "marrakesh",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Agafay",
+    "id": "agafay",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Tangier",
+    "id": "tangier",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Casablanca",
+    "id": "casablanca",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Fez",
+    "id": "fez",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Essaouira",
+    "id": "essaouira",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Taghazout",
+    "id": "taghazout",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Chefchaouen",
+    "id": "chefchaouen",
+    "countries": [
+      "morocco"
+    ]
+  },
+  {
+    "name": "Almaty",
+    "id": "almaty",
+    "countries": [
+      "kazakhstan"
+    ]
+  },
+  {
+    "name": "Belgrade",
+    "id": "belgrade",
+    "countries": [
+      "serbia"
+    ]
+  },
+  {
+    "name": "Kotor",
+    "id": "kotor",
+    "countries": [
+      "montenegro"
+    ]
+  },
+  {
+    "name": "Budva",
+    "id": "budva",
+    "countries": [
+      "montenegro"
+    ]
+  },
+  {
+    "name": "Panama City",
+    "id": "panama-city",
+    "countries": [
+      "panama"
+    ]
+  }
+]

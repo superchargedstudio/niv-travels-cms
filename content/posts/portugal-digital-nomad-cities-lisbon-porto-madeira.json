@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "travel-guide",
-  "city": "Lisbon Porto Madeira",
   "countries": [
     "portugal"
   ],
@@ -243,5 +242,10 @@
       "lastUpdated": "2025-04-28T04:29:38.689Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "lisbon",
+    "porto",
+    "madeira"
+  ]
 }

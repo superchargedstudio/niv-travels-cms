@@ -14,7 +14,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Marrakesh",
   "countries": [
     "morocco"
   ],
@@ -683,5 +682,8 @@
       "lastUpdated": "2025-04-18T22:41:14.166Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "marrakesh"
+  ]
 }

@@ -357,5 +357,13 @@
       "lastUpdated": "2025-05-21T22:02:22.883Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "porto",
+    "playa-del-carmen",
+    "saranda",
+    "essaouira",
+    "phuket",
+    "barcelona"
+  ]
 }

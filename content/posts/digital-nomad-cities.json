@@ -219,5 +219,12 @@
       "lastUpdated": "2024-11-02T00:10:41.921Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "athens",
+    "playa-del-carmen",
+    "lisbon",
+    "medellin",
+    "chiang-mai"
+  ]
 }

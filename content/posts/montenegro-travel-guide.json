@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Montenegro",
   "countries": [
     "montenegro"
   ],
@@ -466,5 +465,9 @@
       "lastUpdated": "2025-04-18T22:41:08.372Z"
     },
     "oldUrls": []
-  }
+  },
+  "cities": [
+    "kotor",
+    "budva"
+  ]
 }

@@ -13,7 +13,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Tbilisi",
   "countries": [
     "georgia"
   ],
@@ -398,5 +397,8 @@
   "related": [
     "tbilisi-georgia-digital-nomads",
     "tbilisi-travel-guide"
+  ],
+  "cities": [
+    "tbilisi"
   ]
 }
