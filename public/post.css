@@ -13,8 +13,8 @@
 .progress { position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: var(--clay); transform-origin: 0 50%; transform: scaleX(0); z-index: 70; }
 
 /* ===== HERO: full-bleed photo under a black wash, shrinks into a frame as you scroll ===== */
-.p-hero { position: relative; height: 210vh; height: 210lvh; background: var(--ink); }
-.p-stage { position: sticky; top: 0; height: 100vh; height: 100lvh; min-height: 600px; overflow: hidden; color: var(--paper); }
+.p-hero { position: relative; height: 210vh; height: 210lvh; height: calc(var(--vh, 1lvh) * 210); background: var(--ink); }
+.p-stage { position: sticky; top: 0; height: 100vh; height: 100lvh; height: calc(var(--vh, 1lvh) * 100); min-height: 600px; overflow: hidden; color: var(--paper); }
 .p-photo { position: absolute; inset: 0; will-change: clip-path; --o: 1; }
 .p-photo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); will-change: transform; }
 .p-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.7), rgba(0,0,0,.45) 45%, rgba(0,0,0,.82)); opacity: var(--o); }
@@ -266,4 +266,9 @@
 .more + .more { padding-top: 0; }
 @media (max-width: 600px) {
   .more--n2 .posts, .more--n4 .posts { grid-template-columns: 1fr; }
+}
+/* Phones: the bio's social links stack, at twice the size */
+@media (max-width: 640px) {
+  .bio .socials { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .bio .socials a { font-size: 48px; line-height: 1.05; }
 }

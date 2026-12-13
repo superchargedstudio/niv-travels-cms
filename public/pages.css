@@ -9,7 +9,7 @@
 .pg-note { margin: 18px 0 0; font-family: var(--f-serif); font-size: 22px; line-height: 1.15; color: var(--clay); }
 /* Hero photo: a print with a paper border, the whole photo at its own shape, the caption written on the border */
 .pg-portrait { margin: 0; padding: 12px 12px 0; background: #fbf8f2; rotate: 2deg; box-shadow: 0 40px 70px -40px rgba(11,42,46,.7), 0 2px 8px rgba(11,42,46,.08); }
-.pg-portrait img { display: block; width: 100%; height: auto; max-height: 70vh; max-height: 70svh; object-fit: cover; }
+.pg-portrait img { display: block; width: 100%; height: auto; max-height: 70vh; max-height: 70svh; max-height: calc(var(--vh, 1svh) * 70); object-fit: cover; }
 .pg-portrait--land { rotate: -1.5deg; }
 .pg-portrait figcaption { margin: 0 !important; padding: 12px 4px 14px; rotate: 0deg !important; }
 .pg-portrait figcaption, .pg-fig figcaption { font-family: var(--f-serif); font-size: 22px; line-height: 1.1; color: var(--ink); margin-top: 10px; rotate: -1deg; }

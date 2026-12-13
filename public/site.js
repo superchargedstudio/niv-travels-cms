@@ -1,4 +1,13 @@
 // Shared behaviour: nav theme switching, reveal on scroll.
+// Screen height, locked: --vh is 1% of the window height when the page opens, and changes only when the width
+// does (rotating the phone). In-app browsers like DuckDuckGo resize the whole page as their toolbars slide in and
+// out, which changes vh, lvh and innerHeight alike; tall sections sized with --vh don't move when that happens.
+(function () {
+  let w = 0;
+  const lock = () => { if (innerWidth === w) return; w = innerWidth; document.documentElement.style.setProperty('--vh', innerHeight / 100 + 'px'); };
+  lock();
+  addEventListener('resize', lock);
+})();
 (function () {
   const nav = document.querySelector('.nav');
   const ticker = document.querySelector('.ticker');
