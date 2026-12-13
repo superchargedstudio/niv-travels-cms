@@ -2,10 +2,12 @@
   "name": "niv-travels-cms",
   "private": true,
   "version": "0.1.0",
-  "description": "Custom CMS for niv.travel. No dependencies.",
+  "description": "Custom CMS for niv.travel: edit locally, publish a static site. No dependencies.",
   "scripts": {
     "start": "node server.js",
-    "check:seo": "node scripts/seo-check.js"
+    "check:seo": "node scripts/seo-check.js",
+    "build": "node scripts/seo-check.js && node scripts/build.js",
+    "publish": "node scripts/publish.js"
   },
   "engines": {
     "node": ">=20"

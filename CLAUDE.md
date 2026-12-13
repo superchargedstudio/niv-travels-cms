@@ -1,12 +1,23 @@
 # Niv Travels CMS: rules for every change
 
-Plain Node.js, no dependencies, no build step (`node server.js`). Every page is rendered on the server as a
-complete HTML string. See README.md for how the pieces fit together.
+Plain Node.js, no dependencies. Posts are edited on the laptop (`node server.js`: editor at /admin plus a local preview of
+the site). The live site is static files: `scripts/build.js` renders every public page with the same template
+functions into `dist/`, and Cloudflare Pages serves them. `npm run publish` checks, builds, commits and pushes.
+See README.md for how the pieces fit together.
+
+## Keep the local server and the static build in step
+- Every public page, redirect and header exists in both: `server.js` (local) and `scripts/build.js` (live).
+  A new public route, redirect or header goes in both, or the live site will not have it.
+- Pages must render from content alone, with no request data (no cookies, query strings or per-visitor output):
+  the live site is pre-built files.
+- Redirects on the live site come from `dist/_redirects`, headers from `dist/_headers`, both written by build.js.
+- Never ship the editor: build.js copies only `public/*.css` and `public/*.js`, never `public/admin/`.
 
 ## SEO rules (do not break these)
 
-Run `npm run check:seo` after any change to templates (`lib/render.js`, `lib/home.js`), the schema, `lib/seo.js`
-or `server.js`. It must finish with **0 errors**. Warnings are content to tidy in the editor.
+Run `npm run check:seo` after any change to templates (`lib/render.js`, `lib/home.js`), the schema, `lib/seo.js`,
+`server.js` or `scripts/build.js`. It must finish with **0 errors** (`npm run build` and `npm run publish` refuse to
+continue otherwise). Warnings are content to tidy in the editor.
 
 ### 1. Server-rendered content only
 - Every word, link and image that matters for search is in the HTML the server sends: post text, headings,
@@ -19,8 +30,10 @@ or `server.js`. It must finish with **0 errors**. Warnings are content to tidy i
 - The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
   env var for staging). Every canonical, `og:url`, sitemap `<loc>` and JSON-LD URL is built with `seo.absUrl()`
   from it, never from the request host.
-- No trailing slashes. `server.js` 301s `/path/` to `/path`, and `niv.travel` or plain http to
-  `https://www.niv.travel` in one hop. Keep both in `canonicalRedirect()`.
+- No trailing slashes. Live: Cloudflare Pages serves `posts/<slug>.html` at `/posts/<slug>` and redirects
+  `/posts/<slug>/` there. Pages are always written as `<path>.html`, never `<path>/index.html` (that would add a
+  trailing slash). `niv.travel` → `https://www.niv.travel` is a Cloudflare redirect rule. Locally, `server.js`
+  imitates all of this in `canonicalRedirect()`.
 - URLs match Webflow exactly. Paths live in `seo.PATHS`: `/` (home), `/latest-posts` (all posts),
   `/posts/<slug>` (each post). `/posts` and `/blog` 301 to `/latest-posts`. Do not change a path without a 301
   from the old one.
@@ -52,10 +65,12 @@ or `server.js`. It must finish with **0 errors**. Warnings are content to tidy i
   **and** drops the post from `/sitemap.xml`. Both come from `seo.isIndexable()`. Never check noindex anywhere else.
 - Drafts, `?preview` pages and `/api/preview` are always `noindex` (meta tag plus an `X-Robots-Tag` header).
   `/admin` and `/api` send `X-Robots-Tag: noindex`.
-- `/sitemap.xml` is built on every request from published, indexable posts (`lastmod` = `updatedAt`), plus `/`
+- `/sitemap.xml` is built (on every request locally, on every build live) from published, indexable posts (`lastmod` = `updatedAt`), plus `/`
   and `/latest-posts`. A post whose canonical points elsewhere is left out. Never list drafts, `/admin` or `/api`.
   When a new public page type is added, add it to `seo.sitemapXml()`.
 - `/robots.txt` allows everything except `/admin`, `/api` and `?preview` URLs, and points to the sitemap.
+- `BLOCK_INDEXING=1` (staging builds only) makes robots.txt disallow everything, every page `noindex, nofollow`,
+  and adds an `X-Robots-Tag` header for every URL in `_headers`. Never set it for the live site.
 
 ### 5. Structured data (JSON-LD)
 - Home: `WebSite` + `Person` (Niv Travels is a personal blog, so the publisher is the Person `#person`).

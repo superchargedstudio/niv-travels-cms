@@ -1,4 +1,5 @@
-// Niv Travels CMS. Zero dependencies: `node server.js`.
+// Niv Travels CMS: the editor and a local preview of the site. Zero dependencies: `node server.js`.
+// The live site is static files built by scripts/build.js from the same templates; keep the two in step.
 //   /, /latest-posts, /posts/<slug>   public site, rendered on the server from content/ (Webflow's exact URLs)
 //   /sitemap.xml, /robots.txt         built from the published posts (lib/seo.js)
 //   /admin                the editor
@@ -10,15 +11,16 @@ const path = require('path');
 const crypto = require('crypto');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
-const { renderPost, renderIndex, readingTime } = require('./lib/render');
+const { renderPost, renderIndex, renderNotFound, readingTime } = require('./lib/render');
 const { renderHome } = require('./lib/home');
 const seo = require('./lib/seo');
 
 const PORT = +process.env.PORT || 4400;
 const HOST = process.env.HOST || '127.0.0.1';
 const PASSWORD = process.env.ADMIN_PASSWORD || '';
-// On a host (Render sets RENDER), the editor stays locked until ADMIN_PASSWORD is set, so it is never left open.
-const NEEDS_PASSWORD = !PASSWORD && (!!process.env.RENDER || process.env.REQUIRE_ADMIN_PASSWORD === '1');
+// The editor only runs on the laptop (the live site is static files), but REQUIRE_ADMIN_PASSWORD=1 locks it
+// until ADMIN_PASSWORD is set, for running it anywhere else.
+const NEEDS_PASSWORD = !PASSWORD && process.env.REQUIRE_ADMIN_PASSWORD === '1';
 const PUBLIC = path.join(__dirname, 'public');
 const UPLOADS = path.join(store.ROOT, 'uploads');
 const MAX_UPLOAD = 15 * 1024 * 1024;
@@ -190,13 +192,13 @@ const server = http.createServer(async (req, res) => {
       try { post = store.getPost(parts[2]); } catch (e) { if (e.status !== 404 && e.status !== 400) throw e; }
       if (post && (post.status === 'published' || preview)) return send(res, 200, renderPost(post, context(preview)), 'text/html; charset=utf-8', preview ? { 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' } : {});
       if (!post) { const moved = store.findByOldUrl(p); if (moved) return send(res, 301, '', 'text/plain', { Location: `/posts/${moved.slug}` }); }
-      return send(res, 404, 'Not found', 'text/plain');
+      return send(res, 404, renderNotFound(context()));
     }
 
     // Old Webflow addresses keep working once listed on a post.
     const moved = store.findByOldUrl(p);
     if (moved) return send(res, 301, '', 'text/plain', { Location: `/posts/${moved.slug}` });
-    send(res, 404, 'Not found', 'text/plain');
+    send(res, 404, renderNotFound(context()));
   } catch (e) {
     const status = e.status || 500;
     if (status === 500) console.error(e);

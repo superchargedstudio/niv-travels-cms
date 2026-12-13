@@ -1,6 +1,6 @@
 # Niv Travels CMS
 
-A custom CMS for niv.travel blog posts. Plain Node.js with no dependencies and no build step.
+A custom CMS for niv.travel blog posts. Plain Node.js with no dependencies. You edit on your laptop; the live site is static files.
 
 ```
 node server.js
@@ -14,21 +14,42 @@ Then open:
 
 Run `npm run check:seo` after changing templates or the schema. **SEO rules live in [CLAUDE.md](CLAUDE.md).**
 
-Set `ADMIN_PASSWORD=...` to put the editor, the API and draft previews behind a login. Set `PORT` and `HOST` to change where it listens; by default it listens on 127.0.0.1:4400. `SITE_URL` (default `https://www.niv.travel`) is the canonical address used in every canonical tag, the sitemap and JSON-LD.
+The editor runs on your laptop only. Set `ADMIN_PASSWORD=...` to put it behind a login anyway. Set `PORT` and `HOST` to change where it listens; by default it listens on 127.0.0.1:4400. `SITE_URL` (default `https://www.niv.travel`) is the canonical address used in every canonical tag, the sitemap and JSON-LD.
 
-## Staging on Render
+## Publishing (static site on Cloudflare Pages)
 
-`render.yaml` describes the staging server. To create it: Render dashboard → **New → Blueprint** → pick this
-repository → enter an `ADMIN_PASSWORD` → **Apply**. Then add `staging.niv.travel` under the service's
-**Settings → Custom Domains** and create the DNS record Render shows you.
+The editor only runs on this laptop. The live site is plain HTML files, built from the same templates and
+served free by Cloudflare Pages.
 
-- **Content lives on the server's disk**, not in Git. On the first start the disk is filled with a copy of
-  `content/` from the repo; after that, edits made in the staging editor stay on the disk and survive deploys.
-  Changing `content/` in Git later does not change staging.
-- **`BLOCK_INDEXING=1`** keeps staging out of search engines (robots.txt blocks everything, every page is
-  noindex). Never set it on the live site.
-- **The editor is locked until `ADMIN_PASSWORD` is set** on Render, so it is never left open.
-- `SITE_URL` must match the staging address, so canonical tags and the sitemap point at it.
+1. Edit and save posts at `http://localhost:4400/admin`, and preview them at `http://localhost:4400`.
+2. Publish everything with:
+   ```
+   npm run publish
+   ```
+   It checks the SEO rules, builds the site to be sure it builds, commits and pushes to GitHub. Cloudflare sees the
+   push and rebuilds the site in a minute or two. Nothing is pushed if the check finds an error.
+
+`npm run build` writes the site to `dist/` (not in Git): every published post as `posts/<slug>.html`, `index.html`,
+`latest-posts.html`, `404.html`, `sitemap.xml`, `robots.txt`, `_redirects` (all 301s, including old URLs saved on
+posts) and `_headers`. Drafts are never built.
+
+### Cloudflare Pages settings
+
+Workers & Pages → Create → Pages → Connect to Git → this repository:
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
+| Environment variables (staging) | `SITE_URL` = `https://staging.niv.travel`, `BLOCK_INDEXING` = `1` |
+
+Then Custom domains → add `staging.niv.travel`. For the live site later: remove `BLOCK_INDEXING`, set `SITE_URL` to
+`https://www.niv.travel` (or leave it out), add `www.niv.travel`, and redirect `niv.travel` to
+`https://www.niv.travel` with a Cloudflare redirect rule. Cloudflare already redirects trailing slashes and http.
+
+`BLOCK_INDEXING=1` keeps staging out of search engines (robots.txt blocks everything, every page and file is
+noindex). Never set it on the live site.
 
 ## How it fits together
 
@@ -39,7 +60,7 @@ lib/render.js    Post data -> finished page (the post-4 design), and /latest-pos
 lib/home.js      The homepage (the home-4 design), rendered on the server; data in content/home.json
 lib/seo.js       Every <head> tag, canonical URLs, JSON-LD, sitemap.xml, robots.txt
 server.js        Routes, canonical-domain and trailing-slash redirects, old-URL redirects
-scripts/         seo-check.js: renders every public page and checks the SEO rules
+scripts/         seo-check.js (SEO rules), build.js (static site to dist/), publish.js (check, build, commit, push)
 public/          Site CSS/JS (post.css is the post-4 design) and the admin app
 content/         The data itself, one JSON file per post
 ```
