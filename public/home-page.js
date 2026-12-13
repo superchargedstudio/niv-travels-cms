@@ -66,8 +66,10 @@
   const open = document.getElementById('open'), openImg = open.querySelector('img');
   const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 
+  // Screen height from the sticky stage (100lvh), not innerHeight, which changes as mobile toolbars show and hide.
+  const stage = hero.querySelector('.hero__stage');
   function frame() {
-    const r = hero.getBoundingClientRect(), vh = innerHeight;
+    const r = hero.getBoundingClientRect(), vh = stage ? stage.offsetHeight : innerHeight;
     const p = reduce ? 1 : clamp(-r.top / (r.height - vh));
 
     // 1. full-screen photo zooms out into a centred frame, revealing the green
@@ -102,7 +104,8 @@
     feat.classList.toggle('live', ft > 0.5);
   }
   addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
-  addEventListener('resize', frame);
+  let lastW = innerWidth;
+  addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; frame(); } });
   frame();
 
   // ---------- City hover preview follows the cursor ----------

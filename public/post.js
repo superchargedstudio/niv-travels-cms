@@ -12,10 +12,14 @@
   const links = [...document.querySelectorAll('.toc ol a')];
   const heads = links.map(a => document.getElementById(a.getAttribute('href').slice(1)));
 
+  // Screen height from the sticky stage (100lvh): unlike innerHeight it stays the same while mobile browsers
+  // (DuckDuckGo, Chrome) show and hide their toolbars, so the header animation doesn't jump.
+  const stage = hero.querySelector('.p-stage');
   function frame() {
-    const vw = innerWidth, vh = Math.max(innerHeight, 600);
+    const sh = stage ? stage.offsetHeight : innerHeight;
+    const vw = innerWidth, vh = Math.max(sh, 600);
     const r = hero.getBoundingClientRect();
-    const p = reduce ? 0 : clamp(-r.top / (r.height - innerHeight));
+    const p = reduce ? 0 : clamp(-r.top / (r.height - sh));
     const W = vw <= 640 ? vw * 0.8 : Math.min(vw * 0.5, 820), Hh = W * (vw <= 640 ? 1.1 : 0.62);
     const k = ease(clamp(p / 0.8));
     photo.style.clipPath = `inset(${k * (vh - Hh) / 2}px ${k * (vw - W) / 2}px round ${k * 4}px)`;
@@ -31,7 +35,9 @@
     links.forEach((l, i) => l.classList.toggle('active', i === cur));
   }
   addEventListener('scroll', () => requestAnimationFrame(frame), { passive: true });
-  addEventListener('resize', frame);
+  // Toolbars showing/hiding change only the height: nothing to redo then.
+  let lastW = innerWidth;
+  addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; frame(); } });
   frame();
 }
 

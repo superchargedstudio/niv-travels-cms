@@ -11,12 +11,12 @@
 .sec { padding-top: clamp(90px, 11vw, 160px); padding-bottom: clamp(90px, 11vw, 160px); }
 
 /* ===== HERO: headline alone, photos fly through as you scroll, then the latest story opens from the centre ===== */
-.hero { position: relative; height: 560vh; background: var(--ink); }
+.hero { position: relative; height: 560vh; height: 560lvh; background: var(--ink); }
 /* opening photo: full screen, zooms out into a framed rectangle, then flies off like the others */
 .hero__open { position: absolute; inset: 0; z-index: 1; overflow: hidden; will-change: clip-path, transform; --o: 1; }
 .hero__open img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); will-change: transform; }
 .hero__open::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.72), rgba(0,0,0,.5) 45%, rgba(0,0,0,.78)); opacity: var(--o); }
-.hero__stage { position: sticky; top: 0; height: 100vh; overflow: hidden; color: var(--paper); }
+.hero__stage { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; color: var(--paper); }
 .hero__word { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; will-change: transform, opacity; }
 .hero__pre, .hero__post { margin: 0; font-size: clamp(26px, 3.4vw, 52px); line-height: 1; color: var(--sand); }
 .hero__big { margin: .06em 0 .1em; font-size: clamp(96px, 19vw, 330px); font-weight: 400; line-height: .9; }
@@ -125,7 +125,7 @@
 
 /* ===== HACK ===== */
 .hack { background: var(--clay); color: var(--paper); display: grid; grid-template-columns: 1fr 1fr; }
-.hack__img { position: relative; min-height: 80vh; overflow: hidden; }
+.hack__img { position: relative; min-height: 80vh; min-height: 80svh; overflow: hidden; }
 .hack__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hack__body { padding: clamp(50px, 7vw, 110px) var(--gutter); display: flex; flex-direction: column; justify-content: center; gap: 26px; }
 .hack__body .kick { color: var(--paper); }
@@ -170,7 +170,7 @@
   .gate__pic { min-height: 300px; }
   .me__grid, .hack { grid-template-columns: 1fr; }
   .me__pic { max-width: 300px; }
-  .hack__img { min-height: 55vh; }
+  .hack__img { min-height: 55vh; min-height: 55svh; }
   .postcard { grid-template-columns: 1fr; }
   .postcard__back { border-left: 0; border-top: 1px dashed rgba(14,22,21,.25); margin: 0 24px; padding: 30px 0; }
   .postcard__img { min-height: 70vw; }
