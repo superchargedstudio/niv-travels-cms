@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-06-03T13:52:06.489Z",
   "publishedAt": "2023-06-03T13:52:06.489Z",
-  "updatedAt": "2026-12-13T21:24:11.999Z",
+  "updatedAt": "2026-12-13T21:30:15.555Z",
   "title": "12 Lessons, 12 Countries, 12 Months: Lessons From Travelling For A Year",
   "intro": "In an exhilarating 12-month journey visiting 12 countries, I discovered 12 invaluable lessons that I'm excited to share with you.",
   "header": "12 Lessons, 12 Countries, 12 Months: Everything I Learnt From Travelling The World For A Year",
@@ -276,7 +276,9 @@
       "type": "video",
       "url": "https://www.instagram.com/reel/CieFZR6rj6l/",
       "cover": "/uploads/video/instagram-CieFZR6rj6l.jpg",
-      "tall": true
+      "tall": true,
+      "title": "12 Countries In 12 Months",
+      "caption": "Journey of a lifetime"
     },
     {
       "type": "paragraph",
