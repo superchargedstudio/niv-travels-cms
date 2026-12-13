@@ -193,3 +193,5 @@
 .hero__feature--long h2 { font-size: clamp(40px, 5vw, 84px); max-width: 20ch; }
 .me__links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
 .me__more { margin-top: 0; }
+/* a larger handwritten label (homepage cities: "My top picks") */
+.kick.kick--lg { font-size: 48px; margin-bottom: 4px; }

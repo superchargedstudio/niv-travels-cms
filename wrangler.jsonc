@@ -4,6 +4,10 @@
   // Must match the Worker's name in the Cloudflare dashboard.
   "name": "niv-travels",
   "compatibility_date": "2026-12-01",
+  // Live on www.niv.travel (a Custom Domain on this Worker). The workers.dev address and preview URLs stay off so
+  // no second copy of the site can be indexed. Without these lines, every deploy would switch workers.dev back on.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist",
     // posts/x.html is served at /posts/x, and /posts/x/ and /posts/x.html redirect there (no trailing slashes).

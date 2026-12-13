@@ -97,8 +97,9 @@ continue otherwise). Warnings are content to tidy in the editor.
 - `/robots.txt` allows everything except `/admin`, `/api` and `?preview` URLs, and points to the sitemap.
 - Staging switch: `seo.blockIndexing: true` in `content/settings.json` (or `BLOCK_INDEXING=1`) makes every page
   `noindex, nofollow` and adds an `X-Robots-Tag` header for every URL in `_headers`. robots.txt still allows crawling,
-  so search engines can read the noindex. It is ON while the site lives on workers.dev, so the copy never competes with
-  the live Webflow posts. **At launch, set it to false** (`BLOCK_INDEXING=0` also overrides it). Never leave it on live.
+  so search engines can read the noindex. It was on while the site lived on workers.dev. The site went live on www.niv.travel on 2026-12-13, so it is
+  **off** and must stay off (turning it on would drop the live site out of Google). workers.dev and preview URLs are
+  turned off in `wrangler.jsonc`, so there is no second copy to index.
 - `seo.googleSiteVerification` (Search Console meta tag) and `seo.googleAnalyticsId` (GA4) also live in `settings.json`.
   The GA tag is on every page but only loads on the canonical host, so staging and local previews are never counted.
 
