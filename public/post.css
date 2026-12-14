@@ -176,7 +176,7 @@
   .article-top .disclosure { margin-bottom: 0; font-size: 12px; }
   /* Phones: the contents list isn't sticky here, so it is a card you jump from rather than a rail you follow.
      Big tap rows with dividers, a down arrow saying "jumps down the page", no active state (it would always
-     show the first item), and long lists fold to 5 rows with a "Show all" button (public/post.js). */
+     show the first item), and lists of more than 9 sections fold to 7 rows with a "Show All" button (public/post.js). */
   .toc { position: static; scroll-margin-top: 90px; border: 0; margin: 8px 0 36px; padding: 20px 20px 6px; background: #fff; border-radius: 6px;
     box-shadow: 0 1px 2px rgba(14,22,21,.06), 0 14px 36px -14px rgba(14,22,21,.22); }
   .toc__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
@@ -189,7 +189,7 @@
     -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='square'%3E%3Cpath d='M12 4v15M5.5 12.5 12 19l6.5-6.5'/%3E%3C/svg%3E") center / contain no-repeat;
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='square'%3E%3Cpath d='M12 4v15M5.5 12.5 12 19l6.5-6.5'/%3E%3C/svg%3E") center / contain no-repeat; }
   .toc ol a:active { color: var(--clay); }
-  .toc--fold:not(.is-open) li:nth-child(n+6) { display: none; }
+  .toc--fold:not(.is-open) li:nth-child(n+8) { display: none; }
   .toc__more { display: flex; width: calc(100% + 40px); margin: 0 -20px; padding: 14px 20px; justify-content: center; align-items: center; gap: 8px;
     border: 0; border-top: 1px solid var(--line); background: none; font: 600 13.5px/1 var(--f-sans); letter-spacing: 0; text-transform: none; color: var(--clay); cursor: pointer; }
   .toc__more::after { content: ""; width: 10px; height: 10px; border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg; translate: 0 -3px; transition: rotate .3s var(--ease), translate .3s var(--ease); }

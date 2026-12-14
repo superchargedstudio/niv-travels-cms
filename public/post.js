@@ -54,13 +54,13 @@ document.addEventListener('click', e => {
   a.replaceWith(box);
 });
 
-// Contents list on phones: long lists show 5 rows and a "Show all" button (CSS hides the button on desktop,
+// Contents list on phones: lists of more than 9 sections show 7 rows and a "Show all" button (CSS hides the button on desktop,
 // where the list is a sticky rail). Without this script every row simply shows.
 {
   const toc = document.querySelector('.toc');
   const list = toc && toc.querySelector('ol');
   const n = list ? list.children.length : 0;
-  if (n > 6) {
+  if (n > 9) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'toc__more';
