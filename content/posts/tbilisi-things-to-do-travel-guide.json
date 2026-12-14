@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-02-17T23:42:57.920Z",
   "publishedAt": "2026-02-17T23:42:57.920Z",
-  "updatedAt": "2026-12-14T07:55:06.452Z",
+  "updatedAt": "2026-12-14T08:00:00.852Z",
   "title": "Tbilisi Travel Guide: 16 Unmissable Things To Do",
   "intro": "Travel through Tbilisi with this detailed travel guide of things to do, which covers everything from wines to day trips to explorations in Georgia's capital.",
   "header": "16 Unmissable Things To Do In Tbilisi, Georgia",
@@ -341,7 +341,7 @@
     },
     {
       "type": "embed",
-      "html": "<div\n  class=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"MultiVerticalWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-hide-powered-by=\"true\"\n  data-destination-name=\"Tbilisi\"\n  data-flights-max-children-number=\"0\"\n  data-button-colour=\"#000\"\n  data-origin-geo-lookup=\"true\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-cabin-classes=\"false\"\n  data-verticals=\"flights\"\n</div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "html": "<div\n  class=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"MultiVerticalWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-hide-powered-by=\"true\"\n  data-destination-name=\"Tbilisi\"\n  data-flights-max-children-number=\"0\"\n  data-button-colour=\"#000\"\n  data-origin-geo-lookup=\"true\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-cabin-classes=\"false\"\n  data-verticals=\"flights\">\n</div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
     },
     {
       "type": "heading",
