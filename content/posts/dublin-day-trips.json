@@ -49,7 +49,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Cliffs of Moher & Galway"
+      "text": "Cliffs of Moher & Galway",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -84,7 +85,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Howth"
+      "text": "Howth",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -111,7 +113,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Giants Causeway & Belfast"
+      "text": "Giants Causeway & Belfast",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -151,7 +154,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Aran Islands & Galway"
+      "text": "Aran Islands & Galway",
+      "numbered": true
     },
     {
       "type": "paragraph",

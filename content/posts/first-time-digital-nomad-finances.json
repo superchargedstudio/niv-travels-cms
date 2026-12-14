@@ -42,7 +42,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Know Your Numbers"
+      "text": "Know Your Numbers",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -59,7 +60,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Separate Business & Personal Expenses"
+      "text": "Separate Business & Personal Expenses",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -76,7 +78,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Choose The Right Bank & Credit Card"
+      "text": "Choose The Right Bank & Credit Card",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -93,7 +96,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Use Reliable Financial Tools"
+      "text": "Use Reliable Financial Tools",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -110,7 +114,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Understand Taxes"
+      "text": "Understand Taxes",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -123,7 +128,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Diversify Income Streams"
+      "text": "Diversify Income Streams",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -145,7 +151,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Save For Emergencies"
+      "text": "Save For Emergencies",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -154,7 +161,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "8. Get The Right Insurance"
+      "text": "Get The Right Insurance",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -171,7 +179,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "9. Factor In Connectivity Costs"
+      "text": "Factor In Connectivity Costs",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -184,7 +193,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "10. Plan Ahead"
+      "text": "Plan Ahead",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -197,7 +207,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "11. Be Currency Smart"
+      "text": "Be Currency Smart",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -210,7 +221,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "12. Think About Your Future"
+      "text": "Think About Your Future",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -223,7 +235,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "13. Review & Adjust"
+      "text": "Review & Adjust",
+      "numbered": true
     },
     {
       "type": "paragraph",

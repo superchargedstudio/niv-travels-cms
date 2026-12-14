@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-05-02T11:00:00.013Z",
   "publishedAt": "2023-05-02T11:00:00.013Z",
-  "updatedAt": "2025-04-18T22:41:07.255Z",
+  "updatedAt": "2026-12-14T11:01:31.671Z",
   "title": "Ho Chi Minh For Travellers: Top Attractions & Things To Do",
   "intro": "Explore Ho Chi Minh City in Vietnam with this travel guide, uncovering its rich history, lively street culture, and top things to do for travellers.",
   "header": "The Ultimate Ho Chi Minh City Travel Guide: 13 Must-See Attractions & Things To Do",
@@ -34,7 +34,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Ho Chi Minh Statue & City Hall"
+      "text": "Ho Chi Minh Statue & City Hall",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -56,7 +57,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. War Remnants Museum"
+      "text": "War Remnants Museum",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -83,7 +85,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Cu Chi Tunnels"
+      "text": "Cu Chi Tunnels",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -104,7 +107,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Ben Thanh Market"
+      "text": "Ben Thanh Market",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -122,7 +126,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Bui Vien Street"
+      "text": "Bui Vien Street",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -148,7 +153,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Jade Emperor Pagoda"
+      "text": "Jade Emperor Pagoda",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -161,7 +167,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Mekong River Delta"
+      "text": "Mekong River Delta",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -178,7 +185,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "8. The Cafe Apartments"
+      "text": "The Cafe Apartments",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -201,7 +209,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "9. Saigon Post Office"
+      "text": "Saigon Post Office",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -219,7 +228,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "10. Book Street"
+      "text": "Book Street",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -237,7 +247,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "11. Independence Palace"
+      "text": "Independence Palace",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -250,7 +261,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "12. Tan Dinh, The Pink Church"
+      "text": "Tan Dinh, The Pink Church",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -268,7 +280,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "13. Saigon Skydeck"
+      "text": "Saigon Skydeck",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -302,31 +315,24 @@
       "text": "Frequently Asked Questions About Ho Chi Minh City"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Ho Chi Minh worth visiting?"
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is Ho Chi Minh worth visiting?",
+          "a": "100% Ho Chi Minh city is thriving South East Asian metropolis worth visiting! There are tons of things to do in the city that will keep travellers occupied and entertained. Most importantly, Ho Chi Minh City is the best place in Vietnam to learn about the history of the country."
+        },
+        {
+          "q": "Is 3 days enough in Ho Chi Minh City?",
+          "a": "3 days is enough to experience Ho Chi Minh City. However if you have 4 days, you'll be able to take an extra day trip to explore the surrounding areas of Ho Chi Minh City such a Cu Chi Tunnels or the Mekong Delta."
+        },
+        {
+          "q": "Is Vietnam friendly to foreigners?",
+          "a": "VIetnam is one of the most friendly countries for travellers I've ever visited. The locals are very hospitable and tourist resources are easily accessible. Vietnam consistently ranks very high when in come to friendliness towards travellers."
+        }
+      ]
     },
     {
-      "type": "paragraph",
-      "text": "100% Ho Chi Minh city is thriving South East Asian metropolis worth visiting! There are tons of things to do in the city that will keep travellers occupied and entertained. Most importantly, Ho Chi Minh City is the best place in Vietnam to learn about the history of the country."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is 3 days enough in Ho Chi Minh City?"
-    },
-    {
-      "type": "paragraph",
-      "text": "3 days is enough to experience Ho Chi Minh City. However if you have 4 days, you'll be able to take an extra day trip to explore the surrounding areas of Ho Chi Minh City such a Cu Chi Tunnels or the Mekong Delta."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Vietnam friendly to foreigners?"
-    },
-    {
-      "type": "paragraph",
-      "text": "VIetnam is one of the most friendly countries for travellers I've ever visited. The locals are very hospitable and tourist resources are easily accessible. Vietnam consistently ranks very high when in come to friendliness towards travellers."
+      "type": "signoff"
     }
   ],
   "related": [

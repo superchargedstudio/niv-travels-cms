@@ -32,7 +32,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. Plov"
+      "text": "Plov",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -60,7 +61,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Shashlik"
+      "text": "Shashlik",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -87,7 +89,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Manti"
+      "text": "Manti",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -105,7 +108,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Lagman"
+      "text": "Lagman",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -119,7 +123,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Mastava"
+      "text": "Mastava",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -137,7 +142,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Samsa"
+      "text": "Samsa",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -155,7 +161,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "7. Shurpa"
+      "text": "Shurpa",
+      "numbered": true
     },
     {
       "type": "paragraph",

@@ -112,7 +112,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. Malaga"
+      "text": "Malaga",
+      "numbered": true
     },
     {
       "type": "heading",
@@ -165,7 +166,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Bilbao"
+      "text": "Bilbao",
+      "numbered": true
     },
     {
       "type": "heading",
@@ -222,7 +224,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Madrid"
+      "text": "Madrid",
+      "numbered": true
     },
     {
       "type": "heading",
@@ -275,7 +278,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Valencia"
+      "text": "Valencia",
+      "numbered": true
     },
     {
       "type": "heading",
@@ -324,7 +328,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Granada"
+      "text": "Granada",
+      "numbered": true
     },
     {
       "type": "heading",
@@ -376,7 +381,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Barcelona"
+      "text": "Barcelona",
+      "numbered": true
     },
     {
       "type": "heading",

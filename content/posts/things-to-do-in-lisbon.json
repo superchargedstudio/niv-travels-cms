@@ -47,7 +47,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Grab a Pastel de Nata Wherever You Go★"
+      "text": "Grab a Pastel de Nata Wherever You Go★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -65,7 +66,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Experience the Exciting Nightlife of Barrio Alto★"
+      "text": "Experience the Exciting Nightlife of Barrio Alto★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -82,7 +84,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Cross the Epic Vasco da Gama Bridge"
+      "text": "Cross the Epic Vasco da Gama Bridge",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -95,7 +98,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Enjoy a Tasting Menu and Live Music at Minibar"
+      "text": "Enjoy a Tasting Menu and Live Music at Minibar",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -109,7 +113,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Bar Hop in Cais de Sodre★"
+      "text": "Bar Hop in Cais de Sodre★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -122,7 +127,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Discover the Intimate World of Fado Music"
+      "text": "Discover the Intimate World of Fado Music",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -135,7 +141,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Explore the World of Food at Timeout Market"
+      "text": "Explore the World of Food at Timeout Market",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -152,7 +159,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "8. Wander the Charming Streets of Alfama★"
+      "text": "Wander the Charming Streets of Alfama★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -166,7 +174,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "9. Catch a Birds Eye View From a Miradouro★"
+      "text": "Catch a Birds Eye View From a Miradouro★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -179,7 +188,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "10. Explore the Hipster Hotspot LX Factory★"
+      "text": "Explore the Hipster Hotspot LX Factory★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -193,7 +203,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "11. Sample the Delicious Grilled Sardines at a Taberna"
+      "text": "Sample the Delicious Grilled Sardines at a Taberna",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -207,7 +218,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "12. Take a Sip of the Famous Ginjinha Sem Rival"
+      "text": "Take a Sip of the Famous Ginjinha Sem Rival",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -220,7 +232,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "13. Visit Oceanário, the Largest Aquarium in Europe"
+      "text": "Visit Oceanário, the Largest Aquarium in Europe",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -237,7 +250,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "14. Grab Sunday Brunch at Zenith"
+      "text": "Grab Sunday Brunch at Zenith",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -254,7 +268,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "15. Visit the Stunning Jerónimos Monastery★"
+      "text": "Visit the Stunning Jerónimos Monastery★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -268,7 +283,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "16. Try the Seafood at Ramiro"
+      "text": "Try the Seafood at Ramiro",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -281,7 +297,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "17. Visit the Iconic Belem Tower★"
+      "text": "Visit the Iconic Belem Tower★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -295,7 +312,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "18. Eat The Original Pastel De Nata at Patesserie de Belem★"
+      "text": "Eat The Original Pastel De Nata at Patesserie de Belem★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -308,7 +326,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "19. Sample Abade Pricos Pudding"
+      "text": "Sample Abade Pricos Pudding",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -321,7 +340,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "20. Visit the Church of St. Dominic"
+      "text": "Visit the Church of St. Dominic",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -334,7 +354,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "21. Dine at the Authentic Cantinho do Aziz"
+      "text": "Dine at the Authentic Cantinho do Aziz",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -347,7 +368,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "22. Visit the Iconic Cafe A Brasileira at Baixa Chiado Square"
+      "text": "Visit the Iconic Cafe A Brasileira at Baixa Chiado Square",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -364,7 +386,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "23. Enjoy a Sunset on the Tagus River"
+      "text": "Enjoy a Sunset on the Tagus River",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -377,7 +400,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "24. Spend a Day at the Beach in Cascais"
+      "text": "Spend a Day at the Beach in Cascais",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -390,7 +414,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "25. Take a Day Trip to Sintra★"
+      "text": "Take a Day Trip to Sintra★",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -416,7 +441,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "26. Watch The Sunset at Cabo da Roca★"
+      "text": "Watch The Sunset at Cabo da Roca★",
+      "numbered": true
     },
     {
       "type": "paragraph",

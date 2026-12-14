@@ -53,8 +53,10 @@ continue otherwise). Warnings are content to tidy in the editor.
   `page.private`, plus an `X-Robots-Tag` header in server.js and `_headers`), not in the sitemap, never linked. It renders
   the real components with the live CSS and reads colours from the stylesheets' `:root`. When you add a block type,
   a colour or a style rule, add it there too.
-- The Link highlight block (`highlight`) renders with Webflow's `linkhighlight` markup and classes, so new boxes and
-  the imported HTML-embed boxes share one style in `post.css`.
+- The Card Highlight block (`highlight`: pro tips, hotel and tour highlights) renders with Webflow's `linkhighlight` markup and
+  classes, so new cards and the imported HTML-embed boxes share one style in `post.css`. Its title and subtitle are styled text
+  (`p.lh__t`, `p.lh__s`), not headings: a card is a side note inside a section. Subtitle and button are optional; a link with
+  no label says "Book this spot". It replaced the Tip note (`tip`) block; Price tier (`tier`) was removed (unused).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
 - A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
@@ -77,11 +79,23 @@ continue otherwise). Warnings are content to tidy in the editor.
   or pasting exactly two photos makes a pair. Each photo keeps its own link. The editor body has its own undo/redo
   (⌘Z / ⌘⇧Z, snapshots in `remember()`): call `remember()` before any new block change. Clicked photos can be
   copied, cut, pasted and deleted (`cms.clip` in localStorage, so it works across posts).
+- Sign-off: the words live in the post's `signoff` field; a `{ type: 'signoff' }` body block (no fields) marks where it sits, so FAQs or
+  content lists can come after it. The editor always shows it as a block in the body (↑/↓, no ✕; empty it to hide it) and leaves it out
+  of the + menu. No block in the body: it sits at the end, as before.
+- Numbered headings: any heading can be numbered (`numbered: true`, # on the editor toolbar). `numberHeadings()` in `lib/render.js`
+  (mirrored by `numberDishes()` in admin.js) counts 01, 02… among numbered headings of the same level; a plain heading of that level or
+  higher restarts the count, and any heading restarts the levels below it. The number is real text in the heading (`.hn__n`), the same
+  size as the words, and is part of the id (`1-peru`), so sections keep the addresses they had when the number was typed into the text.
+  Numbered H2s show it in the contents list. The old Numbered item block (`dish`) is out of the insert menu; existing posts were converted.
+  Content List UI (`tours`, once "Bookable links") has a Numbered switch (`numbered: true`): the old numbered-item look: a big clay 01, 02… in the left column,
+  in place of the handwritten "best for", which moves under the name.
 - Videos (`video` block, `videoCard()` in `lib/render.js`): YouTube, Instagram and Vimeo links render as a cover in a photo
   frame with a clay play button. The card is a real link; `public/post.js` swaps in the youtube-nocookie player on click
   (Instagram has no player: it opens the reel). Shorts and reels are tall (9:16); two tall ones in a row sit side by side.
   Covers are saved to `content/uploads/video/` and YouTube titles filled on every save (`lib/videos.js`); never hot-link them.
   Don't paste YouTube or Instagram iframes into HTML embeds: paste the link on an empty line and it becomes a Video block.
+- Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
+  blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.
 - In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
   and a country's cities are linked, unlinked and created from its Cities panel. City IDs are hidden: set once from the name.
 
@@ -143,7 +157,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 - Exactly one `<h1>` per page, and it is the first heading. Posts: the Header field. Home: the hero line
   ("Inspiring you to travel a bit more than last year."). `/latest-posts`: "Fresh off the road".
 - Going down the page a heading never skips a level (h2 → h4). Body headings are h2 to h6 (an H1 pasted into the
-  body becomes an H2). Blocks with their own titles (numbered items, price tiers, bookable links) take the level
+  body becomes an H2). Blocks with their own titles (content lists) take the level
   below the heading above them; keep using `headingAbove()` / `numberItems()` for that.
 - Labels that are not section titles (footer column names, kicker lines, card meta) are not headings: use
   `<p class="label">` or `<span class="kick">`.

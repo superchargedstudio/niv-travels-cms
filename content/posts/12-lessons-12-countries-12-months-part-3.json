@@ -49,7 +49,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. Peru"
+      "text": "Peru",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -74,7 +75,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Portugal"
+      "text": "Portugal",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -99,7 +101,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. United Kingdom"
+      "text": "United Kingdom",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -120,7 +123,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Spain"
+      "text": "Spain",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -149,7 +153,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Indonesia"
+      "text": "Indonesia",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -178,7 +183,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Malaysia"
+      "text": "Malaysia",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -211,7 +217,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "7. Vietnam"
+      "text": "Vietnam",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -236,7 +243,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "8. Thailand"
+      "text": "Thailand",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -261,7 +269,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "9. Italy"
+      "text": "Italy",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -282,7 +291,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "10. France"
+      "text": "France",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -303,7 +313,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "11. Malta"
+      "text": "Malta",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -324,7 +335,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "12. Greece"
+      "text": "Greece",
+      "numbered": true
     },
     {
       "type": "quote",

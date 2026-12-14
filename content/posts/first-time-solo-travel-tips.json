@@ -36,7 +36,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. This Is Your Main Character Moment"
+      "text": "This Is Your Main Character Moment",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -62,7 +63,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. The Fun Happens Outside Your Comfort Zone"
+      "text": "The Fun Happens Outside Your Comfort Zone",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -96,7 +98,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Safety Always Comes First"
+      "text": "Safety Always Comes First",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -126,7 +129,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Capture As Many Memories As You Can"
+      "text": "Capture As Many Memories As You Can",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -152,7 +156,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. It Can Get Quiet At Times"
+      "text": "It Can Get Quiet At Times",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -182,7 +187,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. There’s A Difference Between “Alone” And “Lonely”"
+      "text": "There’s A Difference Between “Alone” And “Lonely”",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -208,7 +214,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "7. Make An Effort To Meet People"
+      "text": "Make An Effort To Meet People",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -247,7 +254,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "8. It’s Good To Make Plans, It’s Good To Break Plans"
+      "text": "It’s Good To Make Plans, It’s Good To Break Plans",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -273,7 +281,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "9. Your First Solo Trip May Not Blow Your Mind But It’s The Start To Something Amazing"
+      "text": "Your First Solo Trip May Not Blow Your Mind But It’s The Start To Something Amazing",
+      "numbered": true
     },
     {
       "type": "paragraph",

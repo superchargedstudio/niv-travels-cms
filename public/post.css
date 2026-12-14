@@ -59,8 +59,6 @@
 .article h2 { scroll-margin-top: 90px; margin: 72px 0 20px; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 5vw, 72px); line-height: 1; color: var(--ink); }
 .article h3 { margin: .9em 0 .35em; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(38px, 3.6vw, 50px); line-height: 1; letter-spacing: .005em; color: var(--ink); }
 .article strong { color: var(--ink); }
-.tip { position: relative; background: #fbf8f2; padding: 22px 24px 20px; font-size: 17px; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); rotate: -.6deg; border-left: 4px solid var(--clay); }
-.tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
 
 /* photos: framed like prints, handwritten captions */
 .fig { margin: 2.4em 0; }
@@ -86,6 +84,9 @@
 /* the item title is h2 to h6 depending on the heading above the list; it always looks the same */
 .article .dish :is(h2, h3, h4, h5, h6) { margin: 0; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 34px; line-height: 1; letter-spacing: .005em; color: var(--ink); scroll-margin-top: 90px; }
 .dish p { margin: 0; }
+/* Numbered headings: "01" in clay, the same font and size as the words; a wrapped heading lines up under the words */
+.article .hn { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .3em; align-items: baseline; }
+.hn__n { color: var(--clay); font-variant-numeric: tabular-nums; }
 
 /* price tiers and bookable links: the same rows. Handwritten "best for" on the left, name and why in the middle,
    and with links on, the arrow on the right that swings to the top right on hover. */
@@ -268,6 +269,8 @@
 .article .linkhighlight :is(h3, .lh__t) { margin: 0 0 6px; font-family: var(--f-serif); font-weight: 400; font-size: 30px; line-height: 1.05; text-transform: none; letter-spacing: 0; color: var(--clay); }
 .article .linkhighlight :is(h4, .lh__s) { margin: 0 0 10px !important; font-family: var(--f-display); font-size: 24px; font-weight: 400; line-height: 1; letter-spacing: .02em; text-transform: uppercase; color: var(--ink); }
 .article .linkhighlight h4 i { font-style: normal; }
+/* Card Highlight blocks sit in the body: room above and below, so two in a row don't touch */
+.article .linkhighlight.lh { margin: 2em 0; }
 .article .linkhighlight p { margin: 0 0 10px; }
 .article .linkhighlight p:last-child { margin-bottom: 0; }
 .article .linkhighlight a:not(.rich-text-button) { color: var(--clay); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
@@ -297,4 +300,18 @@
 @media (max-width: 640px) {
   .bio .socials { flex-direction: column; align-items: flex-start; gap: 2px; }
   .bio .socials a { font-size: 48px; line-height: 1.05; }
+}
+
+/* Numbered bookable links: the old numbered-item look. A 58px clay number on the left (in place of the handwritten
+   "best for", which sits under the name), name and text beside it. */
+.tour--num { grid-template-columns: 66px 1fr; gap: 4px 18px; align-items: start; }
+.tour--num.tour--link { grid-template-columns: 66px 1fr auto; }
+.tour--num .arr { align-self: center; }
+.tour__n { font-family: var(--f-display); font-size: 58px; line-height: 1; color: var(--clay); }
+.tour--num .for { display: block; margin: 2px 0 4px; }
+@media (max-width: 640px) {
+  .tour--num, .tour--num.tour--link { grid-template-columns: 52px 1fr auto; gap: 4px 14px; }
+  .tour--num:not(.tour--link) { grid-template-columns: 52px 1fr; }
+  .tour--num .for { grid-column: auto; }
+  .tour__n { font-size: 48px; }
 }

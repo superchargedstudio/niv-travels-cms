@@ -65,7 +65,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. United Kingdom 🇬🇧"
+      "text": "United Kingdom 🇬🇧",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -86,7 +87,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Morocco 🇲🇦"
+      "text": "Morocco 🇲🇦",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -111,7 +113,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Qatar 🇶🇦"
+      "text": "Qatar 🇶🇦",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -128,7 +131,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Uzbekistan 🇺🇿"
+      "text": "Uzbekistan 🇺🇿",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -149,7 +153,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Kazakhstan 🇰🇿"
+      "text": "Kazakhstan 🇰🇿",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -170,7 +175,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Vietnam 🇻🇳"
+      "text": "Vietnam 🇻🇳",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -195,7 +201,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "7. Georgia 🇬🇪"
+      "text": "Georgia 🇬🇪",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -212,7 +219,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "8. Albania 🇦🇱"
+      "text": "Albania 🇦🇱",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -229,7 +237,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "9. Montenegro 🇲🇪"
+      "text": "Montenegro 🇲🇪",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -246,7 +255,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "10. Serbia 🇷🇸"
+      "text": "Serbia 🇷🇸",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -267,7 +277,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "11. United States of America 🇺🇸"
+      "text": "United States of America 🇺🇸",
+      "numbered": true
     },
     {
       "type": "quote",
@@ -284,7 +295,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "12. Mexico 🇲🇽"
+      "text": "Mexico 🇲🇽",
+      "numbered": true
     },
     {
       "type": "quote",

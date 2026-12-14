@@ -72,7 +72,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Thailand 🇹🇭"
+      "text": "Thailand 🇹🇭",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -98,7 +99,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Portugal 🇵🇹"
+      "text": "Portugal 🇵🇹",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -121,7 +123,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Indonesia 🇮🇩"
+      "text": "Indonesia 🇮🇩",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -144,7 +147,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Mexico 🇲🇽"
+      "text": "Mexico 🇲🇽",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -162,7 +166,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Colombia 🇨🇴"
+      "text": "Colombia 🇨🇴",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -184,7 +189,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Spain 🇪🇸"
+      "text": "Spain 🇪🇸",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -206,7 +212,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Morocco 🇲🇦"
+      "text": "Morocco 🇲🇦",
+      "numbered": true
     },
     {
       "type": "paragraph",

@@ -43,7 +43,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. Lisbon, Portugal 🇵🇹"
+      "text": "Lisbon, Portugal 🇵🇹",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -91,7 +92,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Medellin, Colombia 🇨🇴"
+      "text": "Medellin, Colombia 🇨🇴",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -133,7 +135,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Koh Phangan, Thailand 🇹🇭"
+      "text": "Koh Phangan, Thailand 🇹🇭",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -164,7 +167,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Dublin Ireland 🇮🇪"
+      "text": "Dublin Ireland 🇮🇪",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -216,7 +220,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Istanbul, Turkey 🇹🇷"
+      "text": "Istanbul, Turkey 🇹🇷",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -260,7 +265,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Tulum & Playa del Carmen, Mexico 🇲🇽"
+      "text": "Tulum & Playa del Carmen, Mexico 🇲🇽",
+      "numbered": true
     },
     {
       "type": "paragraph",

@@ -142,7 +142,9 @@ textarea { resize: vertical; min-height: 64px; line-height: 1.5; field-sizing: c
 .add:hover { border-color: var(--ink); color: var(--ink); }
 .menu { position: fixed; z-index: 45; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 12px 32px -12px rgba(0,0,0,.3); padding: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; width: 340px; }
 .menu button { text-align: left; border: 0; background: none; padding: 8px 10px; border-radius: 4px; font-size: 13px; font-weight: 600; color: var(--ink); }
-.menu button:hover { background: var(--paper); }
+.menu button:hover, .menu button.on { background: var(--paper); }
+.menu--list { grid-template-columns: 1fr; width: 280px; max-height: 340px; overflow-y: auto; }
+.menu button[hidden] { display: none; }
 .menu button small { display: block; color: var(--muted); font-size: 11px; font-weight: 400; }
 
 /* photo slot */
@@ -244,7 +246,7 @@ input.need { border-color: var(--clay) !important; }
 .isl.is-sel, .cv-pair__side.is-sel { outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 4px; }
 .isl[data-type=image] .ph img, .cv-pair .ph img { cursor: pointer; }
 .cv-tip { background: #fbf8f2; padding: 20px 22px 18px; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); font-size: 17px; }
-.cv-tip b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
+.cv-tip > b { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 26px; line-height: 1; color: var(--clay); margin-bottom: 6px; }
 .cv-tip p { margin: 0; }
 .cv-hl__s { display: block; margin-bottom: 10px; font-family: var(--f-display); font-size: 24px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; color: #0b2a2e; }
 .cv-hl p { margin-bottom: 12px; }
@@ -460,3 +462,15 @@ select.add { width: 100%; }
 .cv-vid:not(:has(.cv-vid__title)) .ph::before { display: none; }
 .cv-vid__title { position: absolute; top: 14px; left: 16px; right: 16px; z-index: 2; pointer-events: none; font-family: var(--f-display); font-size: 26px; line-height: .98; text-transform: uppercase; color: #f2ece2; text-wrap: balance; }
 .cv-vid__play, .cv-vid__tag { z-index: 2; }
+
+/* Numbered headings: the live number (set by numberDishes) in clay before the words */
+.cv-flow > [data-num]::before { content: attr(data-n) "\00a0"; color: var(--clay); }
+.tb .tb-num { font-weight: 700; }
+/* Numbered bookable links: big clay number above each name */
+.cv-tours .cv-tour--num { grid-template-columns: 66px 1fr; gap: 4px 18px; }
+.cv-tours--links .cv-tour--num { grid-template-columns: 66px 1fr auto; }
+.cv-tour__n { font-family: var(--f-display); font-size: 58px; line-height: 1; color: var(--clay); }
+.cv-tour--num .for { display: block; margin: 2px 0 4px; }
+
+/* Card Highlight: the button only shows on the site once it has a link, so its placeholder is faded */
+.cv-hl__b:empty { opacity: .45; }

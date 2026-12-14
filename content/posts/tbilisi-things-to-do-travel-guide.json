@@ -41,7 +41,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Wander Around Tbilisi’s Charming Old Town"
+      "text": "Wander Around Tbilisi’s Charming Old Town",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -59,7 +60,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Shop From Trinkets At Meidan Bazaar"
+      "text": "Shop From Trinkets At Meidan Bazaar",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -73,7 +75,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. See The Busy Liberty Square"
+      "text": "See The Busy Liberty Square",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -87,7 +90,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Walk Across Bridge Of Peace"
+      "text": "Walk Across Bridge Of Peace",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -101,7 +105,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Relax In Rike Park"
+      "text": "Relax In Rike Park",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -110,7 +115,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Explore The Depths Of Georgian Cuisine"
+      "text": "Explore The Depths Of Georgian Cuisine",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -132,7 +138,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Sip On All Of Georgia’s Ancient Wines"
+      "text": "Sip On All Of Georgia’s Ancient Wines",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -154,7 +161,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "8. Spend An Evening In Fabrika"
+      "text": "Spend An Evening In Fabrika",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -163,7 +171,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "9. Visit The Eclectic Leaning Clock Tower Of Tbilisi"
+      "text": "Visit The Eclectic Leaning Clock Tower Of Tbilisi",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -177,7 +186,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "10. Feel The Golden Aura Of Sameba Cathedral"
+      "text": "Feel The Golden Aura Of Sameba Cathedral",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -192,7 +202,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "11. Get Lost In Time At The Chronicle of Georgia"
+      "text": "Get Lost In Time At The Chronicle of Georgia",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -210,7 +221,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "12. Day Trip To Mtskheta From Tbilisi"
+      "text": "Day Trip To Mtskheta From Tbilisi",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -223,7 +235,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "13. Enjoy A Natural Sulphur Spring Bath"
+      "text": "Enjoy A Natural Sulphur Spring Bath",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -236,7 +249,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "14. Witness The Grand Energy Of The Mother of Georgia & Narikala Fortress"
+      "text": "Witness The Grand Energy Of The Mother of Georgia & Narikala Fortress",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -254,7 +268,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "15. Day Trip To Kazbegi From Tbilisi"
+      "text": "Day Trip To Kazbegi From Tbilisi",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -267,7 +282,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "16. Explore Local Bars With The Tbilisi Pub Crawl"
+      "text": "Explore Local Bars With The Tbilisi Pub Crawl",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -289,7 +305,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "17. Take A Shot Of Chacha, Georgia’s Very Own Moonshine"
+      "text": "Take A Shot Of Chacha, Georgia’s Very Own Moonshine",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -307,7 +324,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "18. Dance The Night Away At Bassiana"
+      "text": "Dance The Night Away At Bassiana",
+      "numbered": true
     },
     {
       "type": "paragraph",

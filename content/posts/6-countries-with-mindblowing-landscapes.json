@@ -29,7 +29,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. Thailand"
+      "text": "Thailand",
+      "numbered": true
     },
     {
       "type": "image",
@@ -43,7 +44,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Ireland"
+      "text": "Ireland",
+      "numbered": true
     },
     {
       "type": "image",
@@ -57,7 +59,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Switzerland"
+      "text": "Switzerland",
+      "numbered": true
     },
     {
       "type": "image",
@@ -71,7 +74,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "4. Colombia"
+      "text": "Colombia",
+      "numbered": true
     },
     {
       "type": "image",
@@ -85,7 +89,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "5. Scotland"
+      "text": "Scotland",
+      "numbered": true
     },
     {
       "type": "image",
@@ -99,7 +104,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "6. Mexico"
+      "text": "Mexico",
+      "numbered": true
     },
     {
       "type": "image",

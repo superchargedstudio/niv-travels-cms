@@ -35,7 +35,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "1. Tajine"
+      "text": "Tajine",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -53,7 +54,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "2. Couscous"
+      "text": "Couscous",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -67,7 +69,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "3. Batbout"
+      "text": "Batbout",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -81,7 +84,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "4. Mint Tea"
+      "text": "Mint Tea",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -95,7 +99,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "5. Pastilla"
+      "text": "Pastilla",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -109,7 +114,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "6. Harira"
+      "text": "Harira",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -118,7 +124,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "7. Kefta"
+      "text": "Kefta",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -132,7 +139,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "8. Brochettes"
+      "text": "Brochettes",
+      "numbered": true
     },
     {
       "type": "paragraph",

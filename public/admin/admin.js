@@ -342,9 +342,32 @@
   }
 
   // A small popup menu of choices, placed under an anchor element.
-  function popMenu(anchor, items) {
+  // opts.keys: arrow keys move, Enter picks, Esc closes (the caret stays where it is). m.filter(q) narrows the list.
+  function popMenu(anchor, items, opts = {}) {
     document.querySelector('.menu')?.remove();
-    const m = h('div', { class: 'menu' }, items.map(([label, hint, fn]) => h('button', { type: 'button', onmousedown: e => e.preventDefault(), onclick: () => { m.remove(); fn(); } }, label, hint ? h('small', {}, hint) : null)));
+    const m = h('div', { class: 'menu' + (opts.keys ? ' menu--list' : '') }, items.map(([label, hint, fn]) => h('button', { type: 'button', 'data-q': label.toLowerCase(), onmousedown: e => e.preventDefault(), onclick: () => { m.remove(); fn(); } }, label, hint ? h('small', {}, hint) : null)));
+    if (opts.keys) {
+      let at = 0;
+      const shown = () => [...m.children].filter(b => !b.hidden);
+      const mark = () => { shown().forEach((b, i) => b.classList.toggle('on', i === at)); shown()[at]?.scrollIntoView({ block: 'nearest' }); };
+      const key = e => {
+        if (!m.isConnected) return removeEventListener('keydown', key, true);
+        const list = shown();
+        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { at = (at + (e.key === 'ArrowDown' ? 1 : -1) + list.length) % list.length; mark(); }
+        else if (e.key === 'Enter' && !e.shiftKey) list[at]?.click();
+        else if (e.key === 'Escape') { m.remove(); opts.onClose?.(); }
+        else return;
+        e.preventDefault(); e.stopImmediatePropagation();
+      };
+      addEventListener('keydown', key, true);
+      // Words in a label are matched from their start: "vid" finds Social Video, "faq" finds FAQ.
+      m.filter = q => {
+        q = q.trim().toLowerCase();
+        [...m.children].forEach(b => b.hidden = !!q && !b.dataset.q.split(/[\s/]+/).some(w => w.startsWith(q)) && !b.dataset.q.startsWith(q));
+        at = 0; mark(); return shown().length;
+      };
+      mark();
+    }
     const r = anchor.getBoundingClientRect();
     Object.assign(m.style, { position: 'fixed', left: Math.min(r.left, innerWidth - 340) + 'px', top: Math.min(r.bottom + 6, innerHeight - 360) + 'px' });
     document.body.append(m);
@@ -491,6 +514,25 @@
     // ----- inline editable text -----
     const noEnter = e => { if (e.key === 'Enter') e.preventDefault(); };
     const pastePlain = e => { e.preventDefault(); e.stopPropagation(); document.execCommand('insertText', false, clean(e.clipboardData.getData('text/plain'))); };
+    // Text boxes inside blocks hold one paragraph with links, bold and italic: pasted HTML keeps those, and
+    // paragraphs, headings and list items join into one line.
+    const pasteRich = e => {
+      e.preventDefault(); e.stopPropagation();
+      const html = e.clipboardData.getData('text/html');
+      if (!html) return document.execCommand('insertText', false, clean(e.clipboardData.getData('text/plain')));
+      const doc = new DOMParser().parseFromString(cleanPaste(html), 'text/html');
+      const walk = node => [...node.childNodes].map(n => {
+        if (n.nodeType === 3) return esc(n.nodeValue);
+        if (n.nodeType !== 1) return '';
+        const t = n.tagName, inner = walk(n);
+        if (t === 'A') return `<a href="${esc(n.getAttribute('href'))}">${inner}</a>`;
+        if (t === 'B' || t === 'I') return `<${t.toLowerCase()}>${inner}</${t.toLowerCase()}>`;
+        if (t === 'BR') return ' ';
+        return /^(P|H[1-6]|LI|BLOCKQUOTE|UL|OL)$/.test(t) ? ` ${inner} ` : inner;
+      }).join('');
+      const out = walk(doc.body).replace(/\s+/g, ' ').trim();
+      if (out) document.execCommand('insertHTML', false, out);
+    };
     function plainEdit(tag, cls, obj, key, ph, after) {
       const el = h(tag, { class: 'ed-t ' + (cls || ''), contenteditable: 'plaintext-only', 'data-ph': ph, onkeydown: noEnter, onpaste: pastePlain });
       el.textContent = obj[key] || '';
@@ -503,7 +545,7 @@
       return el;
     }
     function richEdit(tag, cls, obj, key, ph) {
-      const el = h(tag, { class: 'ed-t ' + (cls || ''), contenteditable: 'true', 'data-rich': 'inline', 'data-ph': ph, onkeydown: noEnter, onpaste: pastePlain });
+      const el = h(tag, { class: 'ed-t ' + (cls || ''), contenteditable: 'true', 'data-rich': 'inline', 'data-ph': ph, onkeydown: noEnter, onpaste: pasteRich });
       el.innerHTML = mdToHtml(obj[key] || '');
       el.addEventListener('input', () => {
         const v = clean(htmlToMd(el));
@@ -634,7 +676,7 @@
 
     const TEXT_TYPES = ['heading', 'paragraph', 'quote', 'list'];
     function textEl(b) {
-      if (b.type === 'heading') { const el = h(/^h[2-6]$/.test(b.level) ? b.level : 'h2'); el.textContent = b.text || ''; if (b.tocLabel) el.dataset.toc = b.tocLabel; return el; }
+      if (b.type === 'heading') { const el = h(/^h[2-6]$/.test(b.level) ? b.level : 'h2'); el.textContent = b.text || ''; if (b.tocLabel) el.dataset.toc = b.tocLabel; if (b.numbered) el.dataset.num = ''; return el; }
       if (b.type === 'paragraph') { const el = h('p'); el.innerHTML = mdToHtml(b.text); return el; }
       if (b.type === 'quote') { const el = h('blockquote'); el.innerHTML = mdToHtml(b.text); return el; }
       const el = h(b.ordered ? 'ol' : 'ul');
@@ -689,20 +731,25 @@
     }
     function drawIsland(el, b) {
       const redraw = () => { drawIsland(el, b); sync(); };
-      // Price tiers and bookable links share one editor: header bar (with an "Includes links" switch), then cards.
+      // Content lists use one editor: header bar (with an "Includes links" switch), then cards.
       function cardsIsland(b, list, keys, links, extra, ph) {
         const sub = t => plainEdit('span', 'for', t, keys.sub, ph.sub);
+        const numbered = ph.numbered && b.numbered === true;
         return h('div', { class: 'cv-tours' + (links ? ' cv-tours--links' : ' cv-tours--plain') },
           h('div', { class: 'cv-tours__head' }, ph.name ? h('span', { class: 'lvl', 'data-lvl': 'head' }) : null, ph.name ? plainEdit('h3', '', b, 'name', ph.name) : h('span', { class: 'cv-tours__sp' }), extra,
             h('label', { class: 'cv-switch', title: 'Turn on to give each row a link with the arrow' },
               h('input', { type: 'checkbox', checked: links, onchange: e => { b.links = e.target.checked; redraw(); } }),
-              h('span', { class: 'cv-switch__ui' }), 'Includes links')),
-          rows(list, t => h('div', { class: 'cv-tour' },
-            links ? sub(t) : null,
+              h('span', { class: 'cv-switch__ui' }), 'Includes links'),
+            ph.numbered ? h('label', { class: 'cv-switch', title: 'Turn on to show a big 01, 02, 03… above each name' },
+              h('input', { type: 'checkbox', checked: numbered, onchange: e => { remember(); if (e.target.checked) b.numbered = true; else delete b.numbered; redraw(); } }),
+              h('span', { class: 'cv-switch__ui' }), 'Numbered') : null),
+          rows(list, (t, k) => h('div', { class: 'cv-tour' + (numbered ? ' cv-tour--num' : '') },
+            // Numbered: the number takes the left column in place of "best for", which moves under the name.
+            numbered ? h('span', { class: 'cv-tour__n' }, pad(k + 1)) : links ? sub(t) : null,
             h('div', {},
               h('div', { class: 'cv-tour__t' }, h('span', { class: 'lvl', 'data-lvl': 'name' }), plainEdit('h5', '', t, keys.title, ph.title),
                 h('button', { type: 'button', class: 'pick' + (t.pick ? ' on' : ''), title: "Mark as Niv's pick", onclick: () => { t.pick = !t.pick; if (!t.pick) delete t.pick; redraw(); } }, "Niv's pick")),
-              links ? null : sub(t),
+              links && !numbered ? null : sub(t),
               richEdit('p', '', t, 'text', ph.text),
               links ? h('input', { type: 'url', class: 'cv-url', value: t.url || '', placeholder: 'Link  https://', oninput: e => { const v = e.target.value.trim(); if (v) t.url = v; else delete t.url; changed(); } }) : null),
             links ? h('span', { class: 'arr' }, '→') : null), ph.add, redraw));
@@ -758,19 +805,19 @@
             fig(b[sd], '4 / 5', true))));
           break;
         case 'highlight': body = h('div', { class: 'cv-tip cv-hl' },
-          plainEdit('b', '', b, 'title', 'Title, e.g. Studio Santorini'),
-          plainEdit('span', 'cv-hl__s', b, 'subtitle', 'Subtitle, e.g. Canggu rental recommendation'),
-          richEdit('p', '', b, 'text', 'Why you recommend it'),
-          h('div', { class: 'cv-hl__btn' }, plainEdit('span', 'cv-hl__b', b, 'button', 'Button label'),
+          plainEdit('b', '', b, 'title', 'Title, e.g. Pro tip or Studio Santorini'),
+          plainEdit('span', 'cv-hl__s', b, 'subtitle', 'Subtitle (optional), e.g. Canggu rental recommendation'),
+          richEdit('p', '', b, 'text', 'The tip, or why you recommend it'),
+          h('div', { class: 'cv-hl__btn' }, plainEdit('span', 'cv-hl__b', b, 'button', 'Book this spot'),
             h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'Button link  https://', oninput: e => { const v = e.target.value.trim(); if (v) b.url = v; else delete b.url; changed(); } })));
           break;
-        case 'tip': body = h('div', { class: 'cv-tip' }, plainEdit('b', '', b, 'label', 'Pro tip'), richEdit('p', '', b, 'text', 'The tip itself')); break;
         case 'dish': body = h('div', { class: 'cv-dish' }, h('span', { class: 'n' }, '00'), h('span', { class: 'lvl', title: 'Heading level of the title, set by the heading above this list' }), plainEdit('h3', '', b, 'name', 'Name'), richEdit('p', '', b, 'text', 'What it is and where to get it')); break;
-        case 'tours': b.items ||= []; body = cardsIsland(b, b.items, { title: 'title', sub: 'for' }, b.links !== false, null, { name: null, title: 'Name (optional)', sub: 'Best for…', text: 'One or two lines on why', add: '+ Add row' }); break;
-        case 'tier': b.spots ||= []; body = cardsIsland(b, b.spots, { title: 'name', sub: 'area' }, b.links === true, null, { name: null, title: 'Place', sub: 'Area…', text: 'What to order and why', add: '+ Add place' }); break;
+        case 'tours': b.items ||= []; body = cardsIsland(b, b.items, { title: 'title', sub: 'for' }, b.links !== false, null, { name: null, title: 'Name (optional)', sub: 'Best for…', text: 'One or two lines on why', add: '+ Add row', numbered: true }); break;
         case 'faq': b.items ||= [];
           body = h('div', { class: 'cv-faq' }, rows(b.items, q => h('div', { class: 'cv-q' }, plainEdit('div', 'cv-q__q', q, 'q', 'Question'), richEdit('p', '', q, 'a', 'Answer')), '+ Add question', redraw));
           break;
+        // The sign-off's words are the post's Sign-off field; this block only says where it sits.
+        case 'signoff': body = plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'); break;
         default: body = h('p', { class: 'hint' }, `Unknown block "${b.type}"`);
       }
       fill(el, 
@@ -778,7 +825,7 @@
           b.type === 'imagePair' ? h('button', { class: 'icon', type: 'button', title: 'Swap left and right', onclick: swap }, '⇄') : null,
           h('button', { class: 'icon', type: 'button', title: b.type === 'imagePair' ? 'Move the pair up' : b.type === 'image' ? 'Move up (onto a photo: makes a pair)' : 'Move up', onclick: () => moveIsland(el, -1) }, '↑'),
           h('button', { class: 'icon', type: 'button', title: b.type === 'imagePair' ? 'Move the pair down' : b.type === 'image' ? 'Move down (onto a photo: makes a pair)' : 'Move down', onclick: () => moveIsland(el, 1) }, '↓'),
-          b.type === 'imagePair' ? null : h('button', { class: 'icon danger', type: 'button', title: 'Remove block', onclick: kill }, '✕')),
+          b.type === 'imagePair' || b.type === 'signoff' ? null : h('button', { class: 'icon danger', type: 'button', title: 'Remove block', onclick: kill }, '✕')),
         body);
     }
 
@@ -798,7 +845,7 @@
         if (/^H[1-6]$/.test(t)) {
           const text = clean(n.textContent);
           // The page's only H1 is the Header field, so an H1 in the body becomes an H2.
-          if (text) push({ type: 'heading', level: t === 'H1' ? 'h2' : t.toLowerCase(), text, ...((t === 'H1' || t === 'H2') && n.dataset.toc ? { tocLabel: n.dataset.toc } : {}) }, n);
+          if (text) push({ type: 'heading', level: t === 'H1' ? 'h2' : t.toLowerCase(), text, ...(n.hasAttribute('data-num') ? { numbered: true } : {}), ...((t === 'H1' || t === 'H2') && n.dataset.toc ? { tocLabel: n.dataset.toc } : {}) }, n);
         } else if (t === 'BLOCKQUOTE') {
           const text = cleanML(htmlToMd(n));
           if (text) push({ type: 'quote', text }, n);
@@ -825,6 +872,15 @@
     // and every heading starts the count again at 01.
     function numberDishes() {
       let last = 1, parent = null, n = 0;
+      // Numbered headings: same rule as numberHeadings() in lib/render.js. The number shows through data-n.
+      const count = {};
+      for (const el of flow.children) {
+        if (!/^H[1-6]$/.test(el.tagName) || !el.textContent.trim()) { if (/^H[1-6]$/.test(el.tagName)) el.removeAttribute('data-n'); continue; }
+        const l = el.tagName === 'H1' ? 2 : +el.tagName[1];
+        for (const k of Object.keys(count)) if (+k > l) delete count[k];
+        if (el.hasAttribute('data-num')) el.dataset.n = pad(count[l] = (count[l] || 0) + 1);
+        else { delete count[l]; el.removeAttribute('data-n'); }
+      }
       for (const el of flow.children) {
         if (/^H[1-6]$/.test(el.tagName) && el.textContent.trim()) {
           last = el.tagName === 'H1' ? 2 : +el.tagName[1];
@@ -833,7 +889,7 @@
           if (parent === null) { parent = last; n = 0; }
           el.querySelector('.n').textContent = pad(++n);
           el.querySelector('.lvl').textContent = 'H' + Math.min(parent + 1, 6);
-        } else if (['tier', 'tours'].includes(islands.get(el)?.type)) {
+        } else if (islands.get(el)?.type === 'tours') {
           // Same rule as the site: the header is one level below the heading above; card names one below that.
           const b = islands.get(el), head = Math.min(last + 1, 6), name = Math.min(last + 1, 6);
           el.querySelectorAll('.lvl[data-lvl=head]').forEach(x => x.textContent = 'H' + head);
@@ -856,14 +912,30 @@
       }
       const b = { type, ...defaults(BL[type].fields) };
       if (type === 'tours' || type === 'faq') b.items = [{}];
-      if (type === 'tier') b.spots = [{}];
       const el = island(b);
       at.replaceWith(el);
       ensureSpots(); sync(); hidePlus();
       if (type === 'image') el.querySelector('.ph').pick();
       else ([...el.querySelectorAll('.ed-t, textarea, input[type=url]')].find(n => !(n.value ?? n.textContent)) || el.querySelector('.ed-t'))?.focus();
     }
-    const MENU = () => [['Heading', 'H2, shows in the contents list', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t) && t !== 'imagePair').map(([t, s]) => [s.label, s.hint || '', t])];
+    const MENU = () => [['Heading', '', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t) && t !== 'imagePair' && t !== 'dish' && t !== 'signoff').map(([t, s]) => [s.label, ['video', 'embed'].includes(t) ? '' : s.hint || '', t])];
+    // "/" typed on an empty line opens the block menu; letters after it filter the list. Esc closes it and leaves the text.
+    // A line that is "/" plus a word (no spaces) shows the menu; after Esc it stays shut until the "/" is gone.
+    let slash = null, slashOff = null;
+    const isSlash = el => /^\/\S*$/.test(el.textContent);
+    function slashCheck() {
+      const s = getSelection(), blk = s.isCollapsed ? topBlock(s.anchorNode) : null;
+      if (slashOff && (!slashOff.isConnected || !isSlash(slashOff))) slashOff = null;
+      if (slash) {
+        if (!slash.blk.isConnected || blk !== slash.blk || !isSlash(blk) || !slash.menu.isConnected || !slash.menu.filter(blk.textContent.slice(1))) { slash.menu.remove(); slash = null; }
+        return;
+      }
+      if (!blk || blk.tagName !== 'P' || isIsl(blk) || blk === slashOff || !isSlash(blk)) return;
+      const at = blk;
+      const menu = popMenu(at, MENU().map(([l, hnt, t]) => [l, hnt, () => { slash = null; at.innerHTML = '<br>'; insertBlock(t, at); }]), { keys: true, onClose: () => { slash = null; slashOff = at; } });
+      slash = { blk: at, menu };
+      if (!menu.filter(at.textContent.slice(1))) { menu.remove(); slash = null; }
+    }
     const openInsert = (anchor, at) => popMenu(anchor, MENU().map(([l, hnt, t]) => [l, hnt, () => insertBlock(t, at)]));
 
     async function dropPhotos(files, after) {
@@ -953,6 +1025,7 @@
       islands = new Map();
       flow = h('div', { class: 'cv-flow', contenteditable: 'true', 'data-rich': 'flow', spellcheck: 'true' });
       (post[K.bodyKey] || []).forEach(b => flow.append(TEXT_TYPES.includes(b.type) ? textEl(b) : island(b)));
+      if (!isC && !(post[K.bodyKey] || []).some(b => b.type === 'signoff')) flow.append(island({ type: 'signoff' }));
       ensureSpots();
       flow.addEventListener('beforeinput', () => { if (Date.now() - lastType > 1500) remember(); lastType = Date.now(); });
       flow.addEventListener('mousedown', e => {
@@ -963,7 +1036,7 @@
         e.preventDefault();
         selectPhoto(isl, b.type === 'imagePair' ? e.target.closest('[data-side]')?.dataset.side || null : null);
       });
-      flow.addEventListener('input', e => { if (e.target !== flow) return; changed(); clearTimeout(syncT); syncT = setTimeout(() => { ensureSpots(); sync(); }, 250); });
+      flow.addEventListener('input', e => { if (e.target !== flow) return; slashCheck(); changed(); clearTimeout(syncT); syncT = setTimeout(() => { ensureSpots(); sync(); }, 250); });
       flow.addEventListener('keydown', e => {
         if (e.target !== flow) return;
         // Enter at the end of a quote starts a normal paragraph, not another quote.
@@ -1035,10 +1108,20 @@
       TB.style.left = x + 'px'; TB.style.top = Math.max(8, rect.top - TB.offsetHeight - 10) + 'px';
     }
     function blockFmt(tag) {
-      const blk = topBlock(getSelection().anchorNode); const cur = blk?.tagName.toLowerCase();
+      const blk = topBlock(getSelection().anchorNode); const cur = blk?.tagName.toLowerCase(), num = blk?.hasAttribute('data-num');
       if (tag === 'ul' || tag === 'ol') return cmd(tag === 'ul' ? 'insertUnorderedList' : 'insertOrderedList');
       if (cur === 'ul' || cur === 'ol') document.execCommand(cur === 'ul' ? 'insertUnorderedList' : 'insertOrderedList');
       cmd('formatBlock', `<${cur === tag ? 'p' : tag}>`);
+      // A numbered heading stays numbered when its level changes.
+      const now = topBlock(getSelection().anchorNode);
+      if (num && now && /^H[2-6]$/.test(now.tagName)) { now.dataset.num = ''; sync(); drawTB(); }
+    }
+    // # on the toolbar: number this heading (01, 02, 03… among numbered headings of its level).
+    function toggleNum() {
+      const blk = topBlock(getSelection().anchorNode); if (!blk || !/^H[1-6]$/.test(blk.tagName)) return;
+      remember();
+      if (blk.hasAttribute('data-num')) blk.removeAttribute('data-num'); else blk.dataset.num = '';
+      sync(); drawTB();
     }
     function drawTB() {
       if (TB.classList.contains('link')) return;
@@ -1055,6 +1138,7 @@
           b('H2', 'Big heading (in contents list)', tag === 'H2', () => blockFmt('h2')),
           b('H3', 'Small heading', tag === 'H3', () => blockFmt('h3')),
           b('H4', 'Smaller heading', tag === 'H4', () => blockFmt('h4')),
+          /^H[1-6]$/.test(tag || '') ? b('#', 'Numbered heading (01, 02, 03…)', blk.hasAttribute('data-num'), toggleNum, 'tb-num') : null,
           b('“ ”', 'Quote', tag === 'BLOCKQUOTE', () => blockFmt('blockquote')),
           b('¶', 'Paragraph', tag === 'P', () => blockFmt('p')),
           b('• List', 'Bulleted list', tag === 'UL', () => blockFmt('ul')),
@@ -1127,8 +1211,7 @@
             const btn = e.currentTarget;
             const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
-          } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd,
-          isC ? null : h('div', { class: 'cv-end' }, h('span', { class: 'cv-end__lab' }, 'Sign-off'), plainEdit('p', 'cv-signoff', post, 'signoff', 'Optional handwritten sign-off. Leave empty to hide it.'))),
+          } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd),
         h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();

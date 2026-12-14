@@ -37,7 +37,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "1. The Alchemist by Paulo Coelho"
+      "text": "The Alchemist by Paulo Coelho",
+      "numbered": true
     },
     {
       "type": "image",
@@ -51,7 +52,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "2. Tuesdays with Morrie by Mitch Albom"
+      "text": "Tuesdays with Morrie by Mitch Albom",
+      "numbered": true
     },
     {
       "type": "image",
@@ -73,7 +75,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "3. Hippie by Paulo Coelho"
+      "text": "Hippie by Paulo Coelho",
+      "numbered": true
     },
     {
       "type": "image",
