@@ -131,7 +131,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   SEO title, link, guid, description, publish date, card image as `media:content` / `media:thumbnail`. Every page links
   to it and to the icons in `public/root/` (served from the site root: `favicon.ico` 16/32/48, `icon.svg`,
   `apple-touch-icon.png` 180, `icon-192/512.png`, maskable `icon-mask.png`, `manifest.webmanifest`). The icon is "NIV" in
-  League Gothic, paper on deep green with a clay bar, letters as outlines so it needs no font. These head links come from `seo.headTags()` like everything else.
+  League Gothic, paper on clay orange with a deep green bar, letters as outlines so it needs no font. These head links come from `seo.headTags()` like everything else.
 - `/robots.txt` allows everything except `/admin`, `/api` and `?preview` URLs, and points to the sitemap.
 - Staging switch: `seo.blockIndexing: true` in `content/settings.json` (or `BLOCK_INDEXING=1`) makes every page
   `noindex, nofollow` and adds an `X-Robots-Tag` header for every URL in `_headers`. robots.txt still allows crawling,
