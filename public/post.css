@@ -42,6 +42,8 @@
 .article-top, .layout > .article { grid-column: 2; }
 .article-top { width: 100%; max-width: 760px; justify-self: center; }
 .article-top .disclosure { margin: 0; }
+/* The article's first heading sits close under the intro and disclosure instead of a full section gap */
+.article-top + .article > :first-child { margin-top: 32px; }
 .toc .kick { color: var(--clay); display: block; margin-bottom: 12px; }
 .toc__more { display: none; }
 .toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
