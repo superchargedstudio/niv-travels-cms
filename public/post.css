@@ -41,7 +41,7 @@
 /* The intro and disclosure sit above the article on the right; on small screens they come before the contents list. */
 .article-top, .layout > .article { grid-column: 2; }
 .article-top { width: 100%; max-width: 760px; justify-self: center; }
-.article-top .disclosure { margin: 0; }
+.article-top .disclosure { margin: 0 0 24px; }
 /* The article's first heading sits close under the intro and disclosure instead of a full section gap */
 .article-top + .article > :first-child { margin-top: 32px; }
 .toc .kick { color: var(--clay); display: block; margin-bottom: 12px; }
@@ -162,7 +162,7 @@
 .more .post:hover h3 { color: var(--sand); }
 
 @media (max-width: 1180px) {
-  .layout { grid-template-columns: 200px minmax(0, 1fr); gap: 48px; }
+  .layout { grid-template-columns: 200px minmax(0, 1fr); gap: 0 48px; }
 }
 @media (max-width: 860px) {
   .layout { grid-template-columns: 1fr; grid-template-rows: none; gap: 0; }
@@ -173,7 +173,7 @@
   .toc { order: -2; }
   .article-top .disclosure { order: -1; }
   .toc { margin-bottom: 0; }
-  .article-top .disclosure { margin-bottom: 0; font-size: 12px; }
+  .article-top .disclosure { font-size: 12px; }
   /* Phones: the contents list isn't sticky here, so it is a card you jump from rather than a rail you follow.
      Big tap rows with dividers, a down arrow saying "jumps down the page", no active state (it would always
      show the first item), and lists of more than 9 sections fold to 7 rows with a "Show All" button (public/post.js). */
