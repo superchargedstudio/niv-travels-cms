@@ -53,3 +53,28 @@ document.addEventListener('click', e => {
   const box = document.createElement('div'); box.className = 'vid__frame is-playing'; box.append(f);
   a.replaceWith(box);
 });
+
+// Contents list on phones: long lists show 5 rows and a "Show all" button (CSS hides the button on desktop,
+// where the list is a sticky rail). Without this script every row simply shows.
+{
+  const toc = document.querySelector('.toc');
+  const list = toc && toc.querySelector('ol');
+  const n = list ? list.children.length : 0;
+  if (n > 6) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toc__more';
+    btn.setAttribute('aria-expanded', 'false');
+    const label = () => { btn.textContent = toc.classList.contains('is-open') ? 'Show Less' : 'Show All'; };
+    btn.addEventListener('click', () => {
+      const open = toc.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+      label();
+      // Folding back up: keep the card in view instead of leaving the reader further down the page.
+      if (!open && toc.getBoundingClientRect().top < 0) toc.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+    label();
+    toc.classList.add('toc--fold');
+    list.after(btn);
+  }
+}
