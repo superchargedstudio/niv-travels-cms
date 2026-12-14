@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-05T00:09:36.644Z",
   "publishedAt": "2025-05-05T00:09:36.644Z",
-  "updatedAt": "2026-12-13T21:10:56.229Z",
+  "updatedAt": "2026-12-14T13:20:02.941Z",
   "title": "Nusa Penida Day Trip from Bali: Full Itinerary & Tips",
   "intro": "Plan an unforgettable day trip to Nusa Penida from Bali with highlights like T-Rex Beach and Diamond Beach. Includes tour links, vlog, ferry info, and more.",
   "header": "Plan A Day Trip to Nusa Penida from Bali: Itinerary, Tips, Tours, Vlog, And More!",
@@ -17,40 +17,6 @@
     "indonesia"
   ],
   "body": [
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Table Of Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Why You Should Take A Day Trip From Bali To Nusa Penida"
-        },
-        {
-          "text": "How To Get From Bali To Nusa Penida"
-        },
-        {
-          "text": "Things To Do In Nusa Penida: East & West"
-        },
-        {
-          "text": "Tour Recommendation For A Day Trip To Nusa Penida"
-        },
-        {
-          "text": "Other Tours & Experiences In Nusa Penida"
-        },
-        {
-          "text": "If You Have More Time To Explore Nusa Penida"
-        },
-        {
-          "text": "Get Travel Insurance Before Adventuring"
-        },
-        {
-          "text": "And That's A Wrap!"
-        }
-      ]
-    },
     {
       "type": "heading",
       "level": "h2",
@@ -113,20 +79,26 @@
       "text": "From Sanur Harbour, it’s a 30 - 45 minute fast boat to Nusa Penida and the tickets will cost approximately 125,000 IDR."
     },
     {
-      "type": "paragraph",
-      "text": "A few quick tips:"
+      "type": "heading",
+      "level": "h3",
+      "text": "A few quick tips"
     },
     {
-      "type": "list",
+      "type": "tours",
+      "links": false,
+      "numbered": true,
       "items": [
         {
+          "title": "Book Your Ferry",
           "text": "Book your ferry or tour at least a day in advance."
         },
         {
-          "text": "Bring motion sickness tablets if you're sensitive. The ride can get choppy depending on the time of year."
+          "text": "Bring motion sickness tablets if you're sensitive. The ride can get choppy depending on the time of year.",
+          "title": "Motion sickness is a thing"
         },
         {
-          "text": "Don’t forget your ID. Some ferry counters check it. Or at least keep a photo on your phone."
+          "text": "Don’t forget your ID. Some ferry counters check it. Or at least keep a photo on your phone.",
+          "title": "Carry your ID"
         }
       ]
     },
@@ -354,7 +326,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Nusa Penida is a long and action-packed journey from Bali, and it’s totally worth the visit! Honestly, it was a good break from Bali, to escape for a bit and see another Indonesian island and experience the natural beauty it had to offer. I’m so glad I said yes to the early start and long day. I hope you have a similar experience too!"
+      "text": "Nusa Penida is a long and action-packed journey from Bali, and it’s totally worth the visit! Honestly, it was a good break from Bali, to escape for a bit and see another Indonesian island and experience the natural beauty it had to offer. I’m so glad I said yes to the early start and long day."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and on next Bali experiences. Cheers!",
@@ -373,5 +348,6 @@
   ],
   "cities": [
     "nusa-penida"
-  ]
+  ],
+  "signoff": "Hope you enjoy Nusa Penida!"
 }
