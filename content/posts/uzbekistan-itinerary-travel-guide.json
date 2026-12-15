@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-13T12:36:38.109Z",
+  "updatedAt": "2026-12-15T00:45:39.780Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -17,40 +17,6 @@
     "uzbekistan"
   ],
   "body": [
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Page Content"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Welcome To Uzbekistan"
-        },
-        {
-          "text": "Tashkent"
-        },
-        {
-          "text": "Samarkand"
-        },
-        {
-          "text": "Bukhara"
-        },
-        {
-          "text": "Khiva"
-        },
-        {
-          "text": "Food In Uzbekistan"
-        },
-        {
-          "text": "Getting To Uzbekistan By Flight"
-        },
-        {
-          "text": "And That's A Wrap!"
-        }
-      ]
-    },
     {
       "type": "heading",
       "level": "h2",
@@ -105,39 +71,51 @@
       "text": "Top Attractions In Tashkent"
     },
     {
-      "type": "list",
+      "type": "tours",
+      "links": false,
+      "numbered": true,
       "items": [
         {
-          "text": "Hazrati Imam Complex: A serene spiritual hub showcasing stunning Islamic architecture and Uzbekistan’s most sacred Quran manuscript."
+          "title": "Hazrati Imam Complex",
+          "text": "A serene spiritual hub showcasing stunning Islamic architecture and Uzbekistan’s most sacred Quran manuscript."
         },
         {
-          "text": "Amir Temur Square: The symbolic heart of Tashkent where history, pride, and national identity converge beneath the imposing statue of a legendary ruler."
+          "title": "Amir Temur Square",
+          "text": "The symbolic heart of Tashkent where history, pride, and national identity converge beneath the imposing statue of a legendary ruler."
         },
         {
-          "text": "Hotel Uzbekistan & National Library: A modern centre of literature and culture where Soviet-era nostalgia and intellectual charm come together."
+          "title": "Hotel Uzbekistan & National Library",
+          "text": "A modern centre of literature and culture where Soviet-era nostalgia and intellectual charm come together."
         },
         {
-          "text": "Chorsu Bazaar: A mesh of local life where spices, silk, and tradition come together under a turquoise dome."
+          "title": "Chorsu Bazaar",
+          "text": "A mesh of local life where spices, silk, and tradition come together under a turquoise dome."
         },
         {
-          "text": "Minor Mosque: A gleaming marble sanctuary beside the river, perfect for golden hour reflection and quiet moments."
+          "title": "Minor Mosque",
+          "text": "A gleaming marble sanctuary beside the river, perfect for golden hour reflection and quiet moments."
         },
         {
-          "text": "Tashkent TV Tower: Skip the dining, but head to the top of this tower for panoramic views of the city’s scale, symmetry, and Soviet-meets-modern skyline."
+          "title": "Tashkent TV Tower",
+          "text": "Skip the dining, but head to the top of this tower for panoramic views of the city’s scale, symmetry, and Soviet-meets-modern skyline."
         },
         {
-          "text": "Navoi Theatre: A legacy of artistry built by Japanese prisoners of war, where culture and craftsmanship take centre stage."
+          "text": "A legacy of artistry built by Japanese prisoners of war, where culture and craftsmanship take centre stage.",
+          "title": "Navoi Theatre"
         }
       ]
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Tours & Experiences In Tashkent"
+      "type": "paragraph",
+      "text": "To get a sense of what Tashkent has to offer, check out some of these activities you could dive into from our partners at"
     },
     {
       "type": "paragraph",
-      "text": "To get a sense of what Tashkent has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan&deeplink_id=68c66413-f2fe-5570-88ce-01d7b861f54b&page_id=23b5246d-d684-5a10-8488-1bd8a999592e)."
+      "text": "GetYourGuide"
+    },
+    {
+      "type": "paragraph",
+      "text": "."
     },
     {
       "type": "embed",
@@ -193,23 +171,23 @@
       "links": true,
       "items": [
         {
-          "for": "The Popular Choice",
+          "for": "The popular choice",
           "text": "A top-rated favourite for many travellers, offering reliable comfort and a central location.",
           "url": "https://booking.tp.st/avgewoRg",
           "title": "Mercure Tashkent",
           "pick": true
         },
         {
-          "for": "Residence Style",
+          "for": "Residence style",
           "url": "https://booking.tp.st/LGdZdXlP",
           "title": "Stylo Residences",
           "text": "The ideal \"opt-in\" if you prefer high-end apartment living over a traditional hotel room."
         },
         {
-          "for": "More Options",
+          "for": "More options",
           "title": "Explore More Tashkent Accommodations",
           "url": "https://booking.tp.st/iHtSGaWL",
-          "text": "See what other properties and booking options available in Tashkent."
+          "text": "See what other properties and booking options are available in Tashkent."
         }
       ]
     },
@@ -233,28 +211,37 @@
       "text": "Top Attractions In Samarkand"
     },
     {
-      "type": "list",
+      "type": "tours",
+      "links": false,
+      "numbered": true,
       "items": [
         {
-          "text": "Registan Square: Three madrasahs facing off in perfect symmetry, it’s the kind of place that makes silence feel right. The highlight of Uzbekistan."
+          "title": "Registan Square",
+          "text": "Three madrasahs facing off in perfect symmetry, it’s the kind of place that makes silence feel right. The highlight of Uzbekistan."
         },
         {
-          "text": "Gur-e-Amir Mausoleum: Amir Temur’s resting place. A bold, understated, and oddly intimate given the weight of history it holds."
+          "title": "Gur-e-Amir Mausoleum",
+          "text": "Amir Temur’s resting place. A bold, understated, and oddly intimate given the weight of history it holds."
         },
         {
-          "text": "Shah-i-Zinda Necropolis: A narrow walkway of tilework and tombs named after a dead shah who came back to life, more moving than any museum could ever be."
+          "title": "Shah-i-Zinda Necropolis",
+          "text": "A narrow walkway of tilework and tombs named after a dead shah who came back to life, more moving than any museum could ever be."
         },
         {
-          "text": "Bibi Khanym Mosque: Once one of the largest in the Islamic world, now a beautiful reminder of ambition, love, and time’s erosion."
+          "text": "Once one of the largest in the Islamic world, now a beautiful reminder of ambition, love, and time’s erosion.",
+          "title": "Bibi Khanym Mosque"
         },
         {
-          "text": "Hazrat Khizr Mosque: Perched just high enough for a view, it’s quiet, active, and still part of the city’s living faith."
+          "text": "Perched just high enough for a view, it’s quiet, active, and still part of the city’s living faith.",
+          "title": "Hazrat Khizr Mosque"
         },
         {
-          "text": "Islam Karimov Memorial: Politically loaded, yes, but worth a visit if you're curious about how Uzbekistan frames its modern identity."
+          "text": "Politically loaded, yes, but worth a visit if you're curious about how Uzbekistan frames its modern identity.",
+          "title": "Islam Karimov Memorial"
         },
         {
-          "text": "Siob Bazaar: Not just for produce, but it’s where the locals actually are. Best explored slow, with your phone down."
+          "title": "Siob Bazaar",
+          "text": "Not just for produce, but it’s where the locals actually are. Best explored slow, with your phone down."
         }
       ]
     },
@@ -326,8 +313,39 @@
       "alt": "a bedroom with a large bed with two pillows on it at Continental Hotel Samarkand in Samarkand"
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight no-top-margin'>\n\n<h3>Recommended Hotels In Samarkand</h3>\n\n<p>I spent three wonderful nights in Samarkand—here is my personal top pick along with other highly-rated alternatives.</p>\n\n<p>🏨 <b>My Top Recommendation:</b> <a href='https://booking.tp.st/PpsCJFlo' target='_blank'>Continental Hotel</a> – This is my \"tried and tested\" favorite for a perfect, reliable stay in the city.</p>\n\n<p>🏨 <b>Premium Choice:</b> <a href='https://booking.tp.st/b5nxIHHi' target='_blank'>DiliMah Premium</a> – A fantastic, high-end option known for its excellent service and style.</p>\n\n<p>🏨 <b>Great Alternative:</b> <a href='https://booking.tp.st/L1QZGNNI' target='_blank'>Zarafshon Parkside</a> – A highly-rated spot that is definitely worth exploring for your trip.</p>\n\n<p>🏨 <b>Browse More:</b> <a href='https://booking.tp.st/FJRvhybZ' target='_blank'>Explore Samarkand Accommodations →</a></p>\n\n</div>"
+      "type": "paragraph",
+      "text": "I spent three wonderful nights in Samarkand. Here is my personal top pick along with other highly-rated alternatives."
+    },
+    {
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "for": "Top recommendation",
+          "pick": true,
+          "title": "Continental Hotel",
+          "url": "https://booking.tp.st/PpsCJFlo",
+          "text": "This is my \"tried and tested\" favorite for a perfect, reliable stay in the city."
+        },
+        {
+          "text": "A fantastic, high-end option known for its excellent service and style.",
+          "url": "https://booking.tp.st/b5nxIHHi",
+          "title": "DiliMah Premium",
+          "for": "Premium choice"
+        },
+        {
+          "text": "A highly-rated spot that is definitely worth exploring for your trip.",
+          "for": "Alternative pick",
+          "url": "https://booking.tp.st/L1QZGNNI",
+          "title": "Zarafshon Parkside"
+        },
+        {
+          "text": "See what other properties and booking options are available in Samarkand.",
+          "for": "More options",
+          "url": "https://booking.tp.st/FJRvhybZ",
+          "title": "See More Samarkand Stays"
+        }
+      ]
     },
     {
       "type": "heading",
@@ -361,40 +379,53 @@
       "text": "Top Attractions In Bukhara"
     },
     {
-      "type": "list",
+      "type": "tours",
+      "links": false,
+      "numbered": true,
       "items": [
         {
-          "text": "Poi Kalon Complex: A towering minaret, an active mosque, and two madrasahs that create Bukhara’s most powerful open space."
+          "text": "A towering minaret, an active mosque, and two madrasahs that create Bukhara’s most powerful open space.",
+          "title": "Poi Kalon Complex"
         },
         {
-          "text": "The Ark Fortress: Once the command centre of an empire. What’s left tells you just enough to imagine the rest."
+          "title": "The Ark Fortress",
+          "text": "Once the command centre of an empire. What’s left tells you just enough to imagine the rest."
         },
         {
-          "text": "Ulugbek & Abdulaziz Khan Madrasas: One is refined, the other is flamboyant. Together, they show how taste evolved with time and power."
+          "text": "One is refined, the other is flamboyant. Together, they show how taste evolved with time and power.",
+          "title": "Ulugbek & Abdulaziz Khan Madrasas"
         },
         {
-          "text": "Lyabi Hauz: A pool framed by old trees and tea houses. Still the city’s social core, not just a photo stop."
+          "text": "A pool framed by old trees and tea houses. Still the city’s social core, not just a photo stop.",
+          "title": "Lyabi Hauz"
         },
         {
-          "text": "Chor Minor: Quirky, compact, and completely unique. You won’t expect much but you’ll remember it."
+          "text": "Quirky, compact, and completely unique. You won’t expect much but you’ll remember it.",
+          "title": "Chor Minor"
         },
         {
-          "text": "Samanid Mausoleum: Stripped-back and precise. Built over a thousand years ago, and still quietly perfect."
+          "text": "Stripped-back and precise. Built over a thousand years ago, and still quietly perfect.",
+          "title": "Samanid Mausoleum"
         },
         {
-          "text": "Bolo Hauz Mosque: Slender wooden columns mirrored in water. Not loud, just graceful."
+          "text": "Slender wooden columns mirrored in water. Not loud, just graceful.",
+          "title": "Bolo Hauz Mosque"
         },
         {
-          "text": "Magoki Attori Mosque: Half-sunk into the ground. Feels more like a forgotten passage than a holy place."
+          "text": "Half-sunk into the ground. Feels more like a forgotten passage than a holy place.",
+          "title": "Magoki Attori Mosque"
         },
         {
-          "text": "Chashmai Ayub: Linked to an old prophet’s legend. Feels more like folklore than architecture."
+          "text": "Linked to an old prophet’s legend. Feels more like folklore than architecture.",
+          "title": "Chashmai Ayub"
         },
         {
-          "text": "Toqi Zargaron (Trading Dome): Jewellery stalls sit beneath curved brick ceilings. Still a working market, not a frozen exhibit."
+          "text": "Jewellery stalls sit beneath curved brick ceilings. Still a working market, not a frozen exhibit.",
+          "title": "Toqi Zargaron (Trading Dome)"
         },
         {
-          "text": "Nodir Devonbegi Madrasa: Built to teach, used for trade and performance. One of those places that adapted instead of fading."
+          "text": "Built to teach, used for trade and performance. One of those places that adapted instead of fading.",
+          "title": "Nodir Devonbegi Madrasa"
         }
       ]
     },
@@ -459,8 +490,28 @@
       "alt": "a lobby of a hotel with tables and chairs at Mercure Bukhara Old Town in Bukhara"
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight no-top-margin'>\n\n<h3>Where to Stay in Bukhara</h3>\n\n<p>If you only take one recommendation from this guide, let it be this one—this was hands down the best stay of our entire trip!</p>\n\n<p>🏨 <b>Our Top Pick:</b> <a href='https://booking.tp.st/W5sHI2rf' target='_blank'>Mercure Bukhara Old Town</a> – Simply perfect. Between the incredible location, amazing food, and high-quality rooms, it’s the ultimate choice for your Bukhara stay.</p>\n\n<p>🏨 <b>Browse More:</b> <a href='https://booking.tp.st/4XityrMo' target='_blank'>Explore Bukhara Accommodations →</a></p>\n\n</div>"
+      "type": "paragraph",
+      "text": "If you only take one recommendation from this guide, let it be this one—this was hands down the best stay of our entire trip!"
+    },
+    {
+      "type": "tours",
+      "links": true,
+      "numbered": false,
+      "items": [
+        {
+          "for": "Luxury",
+          "text": "Simply perfect. Between the incredible location, amazing food, and high-quality rooms, it’s the ultimate choice for your Bukhara stay.",
+          "url": "https://booking.tp.st/W5sHI2rf",
+          "title": "Mercure Bukhara Old Town",
+          "pick": true
+        },
+        {
+          "for": "More options",
+          "title": "See More Bukhara Stays",
+          "text": "See what other properties and booking options are available in Bukhara.",
+          "url": "https://booking.tp.st/4XityrMo"
+        }
+      ]
     },
     {
       "type": "heading",
@@ -496,31 +547,41 @@
       "text": "Top Attractions In Khiva"
     },
     {
-      "type": "list",
+      "type": "tours",
+      "links": false,
+      "numbered": true,
       "items": [
         {
-          "text": "Itchan Kala: The walled inner city where mudbrick meets majesty. Walkable, compact, and surreal in golden light."
+          "text": "The walled inner city where mudbrick meets majesty. Walkable, compact, and surreal in golden light.",
+          "title": "Itchan Kala"
         },
         {
-          "text": "Kunya Ark: The old fortress residence with layers of power, punishment, and pause. Step inside for the views, stay for the silence."
+          "text": "The old fortress residence with layers of power, punishment, and pause. Step inside for the views, stay for the silence.",
+          "title": "Kunya Ark"
         },
         {
-          "text": "Kalta Minor Minaret: Short, unfinished, and oddly striking. What it lacks in height, it makes up for in bold tilework."
+          "text": "Short, unfinished, and oddly striking. What it lacks in height, it makes up for in bold tilework.",
+          "title": "Kalta Minor Minaret"
         },
         {
-          "text": "Islam Khodja Minaret & Madrassa: The tallest point in Khiva. Climb it for the full sweep of the city’s tight geometry."
+          "text": "The tallest point in Khiva. Climb it for the full sweep of the city’s tight geometry.",
+          "title": "Islam Khodja Minaret & Madrassa"
         },
         {
-          "text": "Juma Mosque: A forest of carved wooden pillars holding up calm and shadow. Unlike any other mosque you’ll see."
+          "text": "A forest of carved wooden pillars holding up calm and shadow. Unlike any other mosque you’ll see.",
+          "title": "Juma Mosque"
         },
         {
-          "text": "Tosh-Hovli Palace: A maze of courtyards, each more detailed than the last. Built to impress and to isolate."
+          "text": "A maze of courtyards, each more detailed than the last. Built to impress and to isolate.",
+          "title": "Tosh-Hovli Palace"
         },
         {
-          "text": "Ishrat Hovli: Less restored, more real. Wander through and you’ll feel the past, not just see it."
+          "text": "Less restored, more real. Wander through and you’ll feel the past, not just see it.",
+          "title": "Ishrat Hovli"
         },
         {
-          "text": "Pahlavon Mahmoud Mausoleum: A sacred site with Sufi spirit and rich turquoise domes. Still active, still respected."
+          "text": "A sacred site with Sufi spirit and rich turquoise domes. Still active, still respected.",
+          "title": "Pahlavon Mahmoud Mausoleum"
         }
       ]
     },
@@ -565,8 +626,28 @@
       "alt": "a hotel lobby with a pool with chairs and windows at Farovon Khiva Hotel in Khiva"
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight no-top-margin'>\n\n<h3>Recommended Hotels In Khiva</h3>\n\n<p>When it comes to staying in Khiva, one property consistently stands out as the gold standard for travelers.</p>\n\n<p>🏨 <b>The Unanimous Top Choice:</b> <a href='https://booking.tp.st/fKwUrKvd' target='_blank'>Farovon Khiva Hotel</a> – Widely rated as the #1 hotel in Khiva across almost every booking platform for its unmatched quality and service.</p>\n\n<p>🏨 <b>Browse More:</b> <a href='https://booking.tp.st/Lp5j0LAJ' target='_blank'>Explore Khiva Accommodations →</a></p>\n\n</div>"
+      "type": "paragraph",
+      "text": "When it comes to staying in Khiva, one property consistently stands out as the gold standard for travelers."
+    },
+    {
+      "type": "tours",
+      "links": true,
+      "numbered": false,
+      "items": [
+        {
+          "for": "Top choice",
+          "pick": true,
+          "text": "Widely rated as the #1 hotel in Khiva across almost every booking platform for its unmatched quality and service.",
+          "title": "Farovon Khiva Hotel",
+          "url": "https://booking.tp.st/fKwUrKvd"
+        },
+        {
+          "text": "Explore more hotels and stays in Khiva.",
+          "url": "https://booking.tp.st/Lp5j0LAJ",
+          "title": "More Khiva stays",
+          "for": "More options"
+        }
+      ]
     },
     {
       "type": "heading",
@@ -587,8 +668,12 @@
       "text": "Uzbek food is extremely meat-heavy and occasionally contains local delicacies like horsemeat in some dishes. Vegetarians might have a hard time, whereas hardcore carnivores would thrive with the high-quality meat the country has to offer."
     },
     {
-      "type": "paragraph",
-      "text": "If you want to learn more about Uzbek dishes, check out these [7 Uzbek Dishes You Must Try](https://www.niv.travel/posts/food-in-uzbekistan)."
+      "type": "highlight",
+      "title": "7 Uzbek Dishes You Must Try.",
+      "subtitle": "Recommended Blog Post",
+      "url": "https://www.niv.travel/posts/food-in-uzbekistan",
+      "text": "If you want to learn more about Uzbek dishes, check out these 7 uzbek dishes you must try ranging from manti to plov.",
+      "button": "Read The Blog"
     },
     {
       "type": "heading",
@@ -636,11 +721,14 @@
     },
     {
       "type": "paragraph",
-      "text": "Uzbekistan may not be the first place that comes to mind when planning a trip, but it’s exactly that element of surprise that makes it so special. Over just 7 to 10 days, you can uncover centuries of history, architectural brilliance, and rich culture that rivals the world’s most iconic destinations without the crowds. Uzbekistan offers the kind of travel experience that hits deeper. I hope this guide helps you craft your own unforgettable journey across this underrated gem. And who knows, you might just find yourself asking, like I did, *“How did I end up here?”* but with the biggest smile on your face."
+      "text": "Uzbekistan may not be the first place that comes to mind when planning a trip, but it’s exactly that element of surprise that makes it so special. Over just 7 to 10 days, you can uncover centuries of history, architectural brilliance, and rich culture that rivals the world’s most iconic destinations without the crowds. Uzbekistan offers the kind of travel experience that hits deeper. And who knows, you might just find yourself asking, like I did, *“How did I end up here?”* but with the biggest smile on your face."
     },
     {
       "type": "paragraph",
-      "text": "If you're planning to head somewhere else after Uzbekistan, considering exploring [Almaty, Kazakhstan for a couple of days](https://www.niv.travel/posts/almaty-kazakhstan-travel-guide). It's a beautiful and underrated city that will show you a different side of Central Asia."
+      "text": "If you're planning to head somewhere else after Uzbekistan, consider exploring [Almaty, Kazakhstan for a couple of days](https://www.niv.travel/posts/almaty-kazakhstan-travel-guide). It's a beautiful and underrated city that will show you a different side of Central Asia."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and on my next Central Asia experience. Cheers!",
@@ -662,5 +750,6 @@
     "samarkand",
     "bukhara",
     "khiva"
-  ]
+  ],
+  "signoff": "I hope this guide helps you craft your own unforgettable journey across this underrated gem."
 }
