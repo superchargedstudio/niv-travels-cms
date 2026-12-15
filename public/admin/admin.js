@@ -155,6 +155,11 @@
     if (countries.length === 1) return countries[0];
     return countries.length > 1 || cities.length > 1 ? 'Worldwide' : '';
   };
+  // Mirrors countryLabel() in lib/render.js: more than 3 countries show as Worldwide.
+  const countryLine = p => { const n = (p.countries || []).map(c => (COLS.countries || []).find(x => x.id === c)?.name).filter(Boolean); return n.length > 3 ? ((COLS.countries || []).find(x => x.id === 'worldwide')?.name || 'Worldwide') : n.join(', '); };
+  // Mirrors textOf() / readingTime() in lib/render.js.
+  const textOf = v => typeof v === 'string' ? v + ' ' : Array.isArray(v) ? v.map(textOf).join('') : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => !['src', 'url', 'href', 'link', 'html', 'type', 'level', 'label'].includes(k)).map(([, x]) => textOf(x)).join('') : '';
+  const readMins = p => Math.max(1, Math.round(textOf([p.intro, p.body, p.signoff]).split(/\s+/).filter(Boolean).length / 220));
   const summaryOf = v => {
     if (!v || typeof v !== 'object') return '';
     const t = v.text || v.title || v.name || v.label || v.q || v.slug || v.path || '';
@@ -569,14 +574,20 @@
       const hero = post.hero || {};
       const heroSync = () => { if (Object.values(hero).some(Boolean)) post.hero = hero; else delete post.hero; };
       const crumbs = h('div', { class: 'cv-hero__crumbs' });
-      const drawCrumbs = () => crumbs.textContent = ['Journal', (post.countries || []).map(id => COLS.countries.find(c => c.id === id)?.name).filter(Boolean).join(', '), COLS.categories.find(c => c.id === post.category)?.name].filter(Boolean).join('   ·   ');
+      // Same line and bar as the page (renderPost): Journal · countries · type, then Where / Type / Reading time / Written by.
+      const meta = h('div', { class: 'cv-hero__meta' });
+      const drawCrumbs = () => {
+        const cat = COLS.categories.find(c => c.id === post.category)?.name, where = post.city || autoLocation(post), author = COLS.authors.find(a => a.id === post.author)?.name;
+        crumbs.textContent = ['Journal', countryLine(post), cat].filter(Boolean).join(' · ');
+        fill(meta, ...[['Where', where], ['Type', cat], ['Reading time', readMins(post) + ' min'], ['Written by', author]].filter(([, v]) => v).map(([k, v]) => h('div', {}, h('span', {}, k), h('b', {}, v))));
+      };
       drawCrumbs(); hooks.push(drawCrumbs);
       const title = plainEdit('h1', 'cv-hero__title', post, 'header', 'Header (H1)');
       const alt = h('input', { type: 'text', value: hero.alt || '', placeholder: 'Optional: describe the photo', oninput: e => { hero.alt = e.target.value.trim(); if (!hero.alt) delete hero.alt; heroSync(); changed(); } });
       return [
         h('div', { class: 'cv-hero' },
           photo(hero, 'src', () => { heroSync(); changed(); }, { cover: true }),
-          h('div', { class: 'cv-hero__text' }, crumbs, title)),
+          h('div', { class: 'cv-hero__text' }, crumbs, title), meta),
         h('div', { class: 'cv-herometa' },
           h('label', {}, h('span', {}, 'Header photo alt text'), alt),
           h('label', {}, h('span', {}, 'Photo caption'), h('input', { type: 'text', value: hero.caption || '', placeholder: 'Optional handwritten caption', oninput: e => { hero.caption = e.target.value.trim(); if (!hero.caption) delete hero.caption; heroSync(); changed(); } }))),
