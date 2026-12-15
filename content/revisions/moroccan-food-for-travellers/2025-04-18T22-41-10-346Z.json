@@ -1,0 +1,177 @@
+{
+  "name": "Moroccan Food For Travellers",
+  "slug": "moroccan-food-for-travellers",
+  "status": "published",
+  "createdAt": "2024-11-07T00:28:03.533Z",
+  "publishedAt": "2024-11-07T00:28:03.533Z",
+  "updatedAt": "2025-04-18T22:41:10.346Z",
+  "title": "8 Traditional Moroccan Dishes Every Traveller Must Try",
+  "intro": "Discover 8 must-try dishes that capture the essence of Morocco's rich flavours and culture – perfect for your next culinary adventure in Morocco!",
+  "header": "The Taste Of Morocco: 8 Traditional Dishes You Must Try When Travelling In Morocco",
+  "hero": {
+    "src": "/uploads/webflow/672c0dc2b7e399488198118c-moroccan-food.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "morocco"
+  ],
+  "disclosure": "*‍Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Moroccan tajines. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "What Is Moroccan Cuisine Like?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds fulfilled. Moroccan food has tons of dishes that are extremely rich in flavour! Here's a run down of some iconic Moroccan plates that left a mark on my palette."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "8 Foods To You Must Try In Morocco"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Tajine",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "A tajine is a type of slow-cooked stew or casserole that originated in North Africa. It is made by combining meat and vegetables with spices, then simmering slowly in a shallow, terracotta pot with a conical lid. Traditionally, tajines are cooked over an open flame, but they can also be made in a slow cooker or oven."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55633ccf8fbadb74f16c4-6404346a472efb64a8fbb904-beef-prunes-tajine.jpg",
+      "caption": "Beef & Prunes Tajine"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tajines are available in a diverse range of styles, including beef and prunes, chicken and lime, lamb, kefta, and vegetable varieties, among others. If you’re by the coast in cities like [Essaouira](https://www.niv.travel/posts/explore-essaouira), you even get the opportunity to order fish tajines and calamari tajines. Each option is undoubtedly worth trying!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Couscous",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Couscous is a high-protein grain that is often served with meat and vegetables mixed in. It’s a staple in Moroccan cuisine and is extremely delicious. The light, fluffy texture of couscous pairs perfectly with the rich flavours of the accompanying stew or meat. Personally, couscous is one of my favourite grains out there!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55d62ba2243c3ecee9097-66a55c34b41bed76cd086029-couscous.jpg",
+      "caption": "Couscous & Vegetables"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Batbout",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Batbout is a type of Moroccan flatbread, similar to pita, that is often enjoyed as a street food. It can be filled with a variety of ingredients like meats, cheeses, or vegetables. Batbout is soft, fluffy, and perfect for a quick snack or a light meal."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55633ccf8fbadb74f16d0-640434bed39581000ee4a8d1-aubergine-batbout-moroccan-mint-tea.jpg",
+      "caption": "Aubergine Batbout & Moroccan Mint Tea"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Mint Tea",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Mint tea is a classic Moroccan beverage and an integral part of the culture. You'll see people sipping Moroccan mint tea at restaurants and cafes everywhere. It's extremely delicious and refreshing. Be sure to try it at Foundouk Gargaa if you’re around the medina."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55633ccf8fbadb74f16c7-6404344de2cfd96acbede9b7-mint-lemonade.jpg",
+      "caption": "Moroccan Mint Lemonade"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Pastilla",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Pastilla is a traditional Moroccan dish that consists of a savory pie made with thin layers of dough. I tried the chicken variation and the seafood variation when I was there. I was not a fan of the chicken flavour as it had a sweet taste to it, however, the seafood pastilla was one of the best things I ate during my trip."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55633ccf8fbadb74f16a3-6404348aa2b653597e5b2bb3-pastilla.jpg",
+      "caption": "Pastilla"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Harira",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Harira is a traditional Moroccan soup made with tomatoes, lentils, chickpeas, and lamb. It’s a staple during Ramadan but enjoyed year-round. Its hearty, rich flavour is reminiscent of Indian daal if you've ever had that."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Kefta",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Kefta are Moroccan meatballs, which can be served dry or as part of a tajine dish with a spiced tomato-based sauce. They are typically made from ground beef or lamb, mixed with spices and herbs."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55633ccf8fbadb74f16cb-66297f2535756fe54cab13bd-bus-station.jpg",
+      "caption": "Kefta"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Brochettes",
+      "numbered": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Brochettes are skewers of marinated meat, typically lamb, beef, or chicken, grilled to perfection. The marinade usually includes a mix of spices, garlic, herbs, and olive oil, giving the kebabs a rich and savoury flavour. They are often served with fresh bread and a side of tangy dipping sauce."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a55d62ba2243c3ecee9075-66a55c285402b6b7b1559481-brochettes.jpg",
+      "caption": "Brochettes"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That's A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Moroccan cuisine is a journey all on its own across all its spiced tajines and the refreshing sips of mint tea in a busy medina. Each dish has its own story, flavour, and place in Moroccan culture. Make sure to get a taste of all these iconic dishes when you’re in Morocco. Your taste buds – and maybe even your soul – will thank you!"
+    }
+  ],
+  "related": [
+    "marrakesh-travel-guide",
+    "explore-essaouira"
+  ],
+  "legacy": {
+    "webflowId": "672c09935ed9da0656418c1b",
+    "webflowDates": {
+      "createdOn": "2024-11-07T00:28:03.533Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:10.346Z"
+    },
+    "oldUrls": []
+  }
+}

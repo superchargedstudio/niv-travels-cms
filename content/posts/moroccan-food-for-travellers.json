@@ -4,9 +4,9 @@
   "status": "published",
   "createdAt": "2024-11-07T00:28:03.533Z",
   "publishedAt": "2024-11-07T00:28:03.533Z",
-  "updatedAt": "2025-04-18T22:41:10.346Z",
+  "updatedAt": "2026-12-15T10:18:52.651Z",
   "title": "8 Traditional Moroccan Dishes Every Traveller Must Try",
-  "intro": "Discover 8 must-try dishes that capture the essence of Morocco's rich flavours and culture – perfect for your next culinary adventure in Morocco!",
+  "intro": "Dishes like tajine and couscous that capture the essence of Morocco's rich flavours – perfect for your next culinary adventure in Morocco!",
   "header": "The Taste Of Morocco: 8 Traditional Dishes You Must Try When Travelling In Morocco",
   "hero": {
     "src": "/uploads/webflow/672c0dc2b7e399488198118c-moroccan-food.jpg"
@@ -158,7 +158,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Moroccan cuisine is a journey all on its own across all its spiced tajines and the refreshing sips of mint tea in a busy medina. Each dish has its own story, flavour, and place in Moroccan culture. Make sure to get a taste of all these iconic dishes when you’re in Morocco. Your taste buds – and maybe even your soul – will thank you!"
+      "text": "Moroccan cuisine is a journey all on its own across all its spiced tajines and the refreshing sips of mint tea in a busy medina. Each dish has its own story, flavour, and place in Moroccan culture. Make sure to get a taste of all these iconic dishes when you’re in Morocco."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
@@ -173,5 +176,6 @@
       "lastUpdated": "2025-04-18T22:41:10.346Z"
     },
     "oldUrls": []
-  }
+  },
+  "signoff": "Your taste buds, and maybe even your soul, will thank you!"
 }
