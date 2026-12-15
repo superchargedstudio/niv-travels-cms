@@ -397,6 +397,11 @@
     {
       "type": "heading",
       "level": "h2",
+      "text": "Siargao Travel Resources"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
       "text": "Tours & Experiences To Book In Siargao"
     },
     {
@@ -409,7 +414,7 @@
     },
     {
       "type": "heading",
-      "level": "h2",
+      "level": "h3",
       "text": "Booking Your Flight To Siargao"
     },
     {
@@ -426,6 +431,6 @@
     }
   ],
   "createdAt": "2026-12-15T21:34:44.952Z",
-  "updatedAt": "2026-12-15T22:02:43.861Z",
+  "updatedAt": "2026-12-15T22:04:39.205Z",
   "publishedAt": "2026-12-15T21:59:08.041Z"
 }
