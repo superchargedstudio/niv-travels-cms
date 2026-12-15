@@ -220,9 +220,10 @@
     return new Promise(resolve => {
       const isCity = collection === 'cities', item = {};
       if (isCity && preset.countries?.length) item.countries = [...preset.countries];
+      if (preset.name) item.name = preset.name;
       const errBox = h('div');
       const sub = { changed: () => {} };
-      const nameIn = h('input', { type: 'text', placeholder: isCity ? 'e.g. Chiang Mai' : 'e.g. Japan', oninput: e => { item.name = e.target.value; } });
+      const nameIn = h('input', { type: 'text', placeholder: isCity ? 'e.g. Chiang Mai' : 'e.g. Japan', value: preset.name || '', oninput: e => { item.name = e.target.value; } });
       const body = h('div', { class: 'newitem' }, errBox,
         h('div', { class: 'f' }, h('label', {}, 'Name', h('em', {}, ' *')), nameIn),
         isCity
@@ -257,13 +258,64 @@
     });
   }
 
+  // A searchable picker: type to filter, arrows to move, Enter to pick, Esc to close.
+  // options(): [{ value, label, hint, img }]. onNew(query) adds an "+ New …" row at the end, prefilled with what was typed.
+  const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  function searchPick({ placeholder = '+ Add', options, onPick, newLabel, onNew, cls = '' }) {
+    const input = h('input', { type: 'search', class: 'pick__in', placeholder, autocomplete: 'off', spellcheck: 'false', 'aria-label': placeholder });
+    const list = h('div', { class: 'pick__list', role: 'listbox' });
+    const wrap = h('div', { class: 'pick ' + cls }, input);
+    let at = 0, rows = [];
+    const close = () => { list.remove(); input.value = ''; };
+    const choose = r => { close(); input.blur(); r.fn(); };
+    const draw = () => {
+      const q = fold(input.value.trim());
+      rows = options().filter(o => !q || fold(o.label + ' ' + (o.hint || '')).includes(q)).slice(0, 60)
+        .map(o => ({ ...o, fn: () => onPick(o.value) }));
+      if (onNew) rows.push({ label: input.value.trim() ? `${newLabel.replace('…', '')} "${input.value.trim()}"` : newLabel, isNew: true, fn: () => onNew(input.value.trim()) });
+      at = Math.min(at, Math.max(rows.length - 1, 0));
+      fill(list, rows.length ? rows.map((r, i) => h('button', { type: 'button', role: 'option', class: (r.isNew ? 'pick__new' : '') + (i === at ? ' on' : ''),
+          onmousedown: e => e.preventDefault(), onmousemove: () => { if (at !== i) { at = i; mark(); } }, onclick: () => choose(r) },
+        r.img !== undefined ? (r.img ? h('img', { src: r.img, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' })) : null,
+        h('span', {}, r.label, r.hint ? h('small', {}, r.hint) : null))) : h('div', { class: 'pick__none' }, 'Nothing matches'));
+      if (!list.isConnected) wrap.append(list);
+    };
+    const mark = () => [...list.children].forEach((b, i) => { b.classList.toggle('on', i === at); if (i === at) b.scrollIntoView({ block: 'nearest' }); });
+    input.addEventListener('focus', () => { at = 0; draw(); });
+    input.addEventListener('input', () => { at = 0; draw(); });
+    input.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== input) list.remove(); }, 120));
+    input.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!rows.length) return; at = (at + (e.key === 'ArrowDown' ? 1 : -1) + rows.length) % rows.length; mark(); }
+      else if (e.key === 'Enter') { if (rows[at]) choose(rows[at]); }
+      else if (e.key === 'Escape') { close(); input.blur(); }
+      else return;
+      e.preventDefault(); e.stopPropagation();
+    });
+    return wrap;
+  }
+
+  // Recommended posts show as the cards readers will see: photo, location and type, title and intro.
+  const INTROS = {};
+  function postCard(p, controls) {
+    const intro = h('p', { class: 'rc__intro' }, INTROS[p.slug] ?? '');
+    if (INTROS[p.slug] === undefined) api('GET', '/api/posts/' + encodeURIComponent(p.slug)).then(full => { INTROS[p.slug] = full.intro || ''; intro.textContent = INTROS[p.slug]; }).catch(() => {});
+    const cat = COLS.categories?.find(c => c.id === p.category)?.name || '';
+    return h('div', { class: 'rc' },
+      h('a', { class: 'rc__img', href: '#/posts/' + encodeURIComponent(p.slug), title: 'Open this post' }, p.image ? h('img', { src: p.image, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' }),
+        p.status !== 'published' ? h('span', { class: 'pill draft', title: "Drafts don't show as recommendations until they're published" }, 'draft') : null),
+      h('div', { class: 'rc__body' },
+        h('small', { class: 'rc__meta' }, [p.city || autoLocation(p), cat].filter(Boolean).join('  ·  ')),
+        h('b', { class: 'rc__title' }, p.title || p.name || p.slug), intro),
+      h('div', { class: 'rc__ctl' }, controls));
+  }
+
   function refsField(def, obj, key, ctx) {
     const wrap = h('div', { class: 'f' }, h('span', { class: 'lab' }, def.label));
     const opts = () => def.collection === 'posts'
       ? POSTS.filter(p => p.slug !== ctx.self).map(p => [p.slug, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')])
       : (COLS[def.collection] || []).map(i => [i.id, i.name])
         .sort((x, y) => def.collection === 'cities' || def.collection === 'countries' ? x[1].localeCompare(y[1]) : 0);
-    const box = h('div', { class: 'chips' });
+    const box = h('div', { class: def.collection === 'posts' ? 'chips chips--posts' : 'chips' });
     const draw = () => {
       const arr = obj[key] || [], all = opts(), name = id => all.find(o => o[0] === id)?.[1] || id;
       const commit = next => {
@@ -274,17 +326,26 @@
         }
         if (next.length) obj[key] = next; else delete obj[key]; ctx.changed(); draw(); ctx.onRefs?.(key);
       };
-      fill(box, arr.map((id, i) => h('span', { class: 'chip' }, name(id),
-          i > 0 ? h('button', { type: 'button', title: 'Move earlier', onclick: () => { const n = [...arr]; [n[i - 1], n[i]] = [n[i], n[i - 1]]; commit(n); } }, '←') : null,
-          h('button', { type: 'button', title: 'Remove', onclick: () => commit(arr.filter(x => x !== id)) }, '✕'))),
-        h('select', { class: 'chips__add', onchange: e => {
-            const v = e.target.value; e.target.value = '';
-            if (v === '__new') createItem(def.collection, { countries: def.collection === 'cities' ? obj.countries : undefined }).then(item => item && commit([...(obj[key] || []), item.id]));
-            else if (v) commit([...arr, v]);
-          } },
-          h('option', { value: '' }, '+ Add'),
-          NEW_LABEL[def.collection] ? h('option', { value: '__new' }, NEW_LABEL[def.collection]) : null,
-          all.filter(([v]) => !arr.includes(v)).map(([v, t]) => h('option', { value: v }, t))));
+      const isPosts = def.collection === 'posts';
+      const ctl = (id, i) => [
+        i > 0 ? h('button', { type: 'button', class: isPosts ? 'icon' : null, title: 'Move earlier', onclick: () => { const n = [...arr]; [n[i - 1], n[i]] = [n[i], n[i - 1]]; commit(n); } }, '←') : null,
+        h('button', { type: 'button', class: isPosts ? 'icon danger' : null, title: 'Remove', onclick: () => commit(arr.filter(x => x !== id)) }, '✕')];
+      const cityHint = id => (COLS.cities || []).find(x => x.id === id)?.countries?.map(c => COLS.countries.find(x => x.id === c)?.name || c).join(', ');
+      const picker = searchPick({
+        placeholder: isPosts ? '+ Add a post (type to search)' : `+ Add ${def.collection === 'cities' ? 'a city' : def.collection === 'countries' ? 'a country' : ''}`.trim(),
+        cls: isPosts ? 'pick--wide' : '',
+        options: () => isPosts
+          ? POSTS.filter(p => p.slug !== ctx.self && !arr.includes(p.slug)).map(p => ({ value: p.slug, label: p.name || p.title, hint: [p.status !== 'published' ? 'Draft' : null, p.city || autoLocation(p)].filter(Boolean).join(' · '), img: p.image || '' }))
+          : all.filter(([v]) => !arr.includes(v)).map(([v, t]) => ({ value: v, label: t, hint: def.collection === 'cities' ? cityHint(v) : '' })),
+        onPick: v => commit([...(obj[key] || []), v]),
+        newLabel: NEW_LABEL[def.collection],
+        onNew: NEW_LABEL[def.collection] ? q => createItem(def.collection, { name: q, countries: def.collection === 'cities' ? obj.countries : undefined }).then(item => item && commit([...(obj[key] || []), item.id])) : null
+      });
+      if (isPosts) fill(box, arr.length ? h('div', { class: 'rcards' }, arr.map((slug, i) => {
+          const p = POSTS.find(x => x.slug === slug);
+          return p ? postCard(p, ctl(slug, i)) : h('div', { class: 'rc rc--missing' }, h('div', { class: 'rc__body' }, h('b', { class: 'rc__title' }, slug), h('small', {}, 'This post no longer exists')), h('div', { class: 'rc__ctl' }, ctl(slug, i)));
+        })) : null, picker);
+      else fill(box, arr.map((id, i) => h('span', { class: 'chip' }, name(id), ctl(id, i))), picker);
     };
     draw();
     wrap.append(box);
@@ -1317,9 +1378,9 @@
         fill(box,
           h('p', { class: 'hint' }, `Star up to 3 posts to show them as "My top picks" (${stars.length} of 3 starred). With none starred, the newest posts show. Linking or unlinking saves that post straight away; stars save with the country.`),
           ordered.length ? h('div', { class: 'lp-list' }, ordered.map(row)) : h('div', { class: 'empty' }, `No posts are tagged with ${post.name || 'this country'} yet.`),
-          h('select', { class: 'lp__add', onchange: e => { const v = e.target.value; e.target.value = ''; if (v) setLink(v, true); } },
-            h('option', { value: '' }, '+ Link a post to ' + (post.name || 'this country')),
-            others.map(p => h('option', { value: p.slug }, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')))));
+          searchPick({ placeholder: '+ Link a post to ' + (post.name || 'this country'), cls: 'pick--wide',
+            options: () => others.map(p => ({ value: p.slug, label: p.name || p.title, hint: [p.status !== 'published' ? 'Draft' : null, p.city || autoLocation(p)].filter(Boolean).join(' · '), img: p.image || '' })),
+            onPick: v => setLink(v, true) }));
       };
       draw();
       const count = h('small');
@@ -1369,11 +1430,10 @@
             return h('span', { class: 'cl__city' }, h('b', {}, c.name), h('small', {}, n ? `${n} ${n > 1 ? 'stories' : 'story'}` : 'no stories'),
               h('button', { class: 'icon danger', type: 'button', title: `Unlink ${c.name}`, onclick: () => unlink(c) }, '✕')); }))
             : h('div', { class: 'empty' }, `No cities in ${post.name || 'this country'} yet.`),
-          h('select', { class: 'lp__add', onchange: e => { const v = e.target.value; e.target.value = '';
-              if (v === '__new') createItem('cities', { countries: [orig] }).then(c => c && draw()); else if (v) link(v); } },
-            h('option', { value: '' }, '+ Add a city to ' + (post.name || 'this country')),
-            h('option', { value: '__new' }, '+ New city…'),
-            rest.map(c => h('option', { value: c.id }, c.name + ' (' + (c.countries || []).map(id => COLS.countries.find(x => x.id === id)?.name || id).join(', ') + ')'))));
+          searchPick({ placeholder: '+ Add a city to ' + (post.name || 'this country'), cls: 'pick--wide',
+            options: () => rest.map(c => ({ value: c.id, label: c.name, hint: (c.countries || []).map(id => COLS.countries.find(x => x.id === id)?.name || id).join(', ') })),
+            onPick: v => link(v),
+            newLabel: '+ New city…', onNew: q => createItem('cities', { name: q, countries: [orig] }).then(c => c && draw()) }));
       };
       draw();
       return h('section', { class: 'pn pn--cities' }, h('h3', {}, 'Cities', count), box);
@@ -1542,13 +1602,13 @@
   async function countriesView() {
     markNav('countries');
     [COLS.countries, POSTS] = await Promise.all([api('GET', '/api/collections/countries'), api('GET', '/api/posts')]);
-    const rows = h('div', { class: 'rows rows--plain' });
+    const rows = h('div', { class: 'rows rows--plain' }), count = h('span', { class: 'ct__count' });
     const used = id => POSTS.filter(p => (p.countries || []).includes(id)).length;
-    const input = h('input', { type: 'text', placeholder: 'Add a country, e.g. Mexico', onkeydown: e => { if (e.key === 'Enter') add(); } });
-    // A new country needs a subheading and an image (as in Webflow), so adding opens its page with the name filled in.
+    let q = '';
+    // Add country opens a popup (name, subheading and photo, required as in Webflow) and saves straight away.
     function add() {
-      const name = input.value.trim(); if (!name) return input.focus();
-      location.hash = '#/countries/new?name=' + encodeURIComponent(name);
+      const words = fold(q.trim()), match = words && COLS.countries.some(c => fold([c.name, c.id, c.subheading].join(' ')).includes(words));
+      createItem('countries', { name: match ? '' : q.trim() }).then(c => { if (c) { draw(); toast(`Added ${c.name}. Click it to add fun facts and a write-up.`); } });
     }
     // Only countries with no posts can be deleted (the server checks too), and only after confirming.
     function confirmRemove(c) {
@@ -1561,16 +1621,24 @@
       try { await api('DELETE', '/api/collections/countries/' + c.id); COLS.countries = await api('GET', '/api/collections/countries'); draw(); toast(`Deleted ${c.name}`); }
       catch (e) { toast(e.details ? `${c.name} is still tagged on: ${e.details.join(', ')}` : e.message, true); }
     }
-    const draw = () => fill(rows, ...(COLS.countries.length ? [...COLS.countries].sort((a, b) => a.name.localeCompare(b.name)).map(c => {
+    const draw = () => {
+      const words = fold(q.trim());
+      const shown = [...COLS.countries].filter(c => !words || fold([c.name, c.id, c.subheading].join(' ')).includes(words)).sort((a, b) => a.name.localeCompare(b.name));
+      count.textContent = words ? `${shown.length} of ${COLS.countries.length}` : `${COLS.countries.length} countries`;
+      fill(rows, ...(shown.length ? shown.map(c => {
       const n = used(c.id);
       return h('div', { class: 'row row--country' },
         h('a', { href: '#/countries/' + encodeURIComponent(c.id) }, c.image?.src ? h('img', { src: c.image.src, alt: '', loading: 'lazy', class: 'row__thumb' }) : null, h('b', {}, c.name)),
         h('span', { class: 'meta' }, n ? `${n} post${n === 1 ? '' : 's'}` : 'Not used yet'),
         h('button', { class: 'icon danger', type: 'button', title: n ? 'Remove it from its posts first' : `Delete ${c.name}`, disabled: !!n, onclick: () => confirmRemove(c) }, '✕'));
-    }) : [h('div', { class: 'empty' }, 'No countries yet.')]));
+    }) : [h('div', { class: 'empty' }, COLS.countries.length ? `No country matches "${q.trim()}".` : 'No countries yet.')]));
+    };
     fill(app, h('div', { class: 'page', style: 'max-width:720px' },
-      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Countries'), h('p', {}, "The countries posts can be tagged with (Webflow's Destinations). Click one to edit it."))),
-      h('div', { class: 'addrow' }, input, h('button', { class: 'btn btn--ink', type: 'button', onclick: add }, 'Add')),
+      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Countries'), h('p', {}, "The countries posts can be tagged with (Webflow's Destinations). Click one to edit it.")),
+        h('button', { class: 'btn', type: 'button', onclick: add }, '+ Add country')),
+      h('div', { class: 'ct__bar' },
+        h('input', { class: 'ct__search', type: 'search', placeholder: 'Search countries', oninput: e => { q = e.target.value; draw(); } }),
+        count),
       rows));
     draw();
   }
@@ -1671,6 +1739,7 @@
     }
     current = location.hash; cleanup(); cleanup = () => {}; setDirty(false);
     document.querySelector('.menu')?.remove();
+    document.querySelectorAll('.modal').forEach(m => m.remove()); // a popup belongs to the page it was opened on
     const [, view, id] = (location.hash.replace(/^#\/?/, '') || 'posts').split('/').reduce((a, x) => (a.push(x), a), ['']);
     try {
       if (view === 'posts' && id) await editorView(decodeURIComponent(id)); // 'new' opens a blank post

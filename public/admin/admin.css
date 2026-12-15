@@ -479,3 +479,35 @@ select.add { width: 100%; }
 
 /* Card Highlight: the button only shows on the site once it has a link, so its placeholder is faded */
 .cv-hl__b:empty { opacity: .45; }
+
+/* Searchable picker (searchPick in admin.js): tags, recommended posts, a country's posts and cities */
+.pick { position: relative; display: inline-block; min-width: 170px; }
+.pick--wide { display: block; width: 100%; margin-top: 8px; }
+.pick__in { padding: 5px 10px !important; font-size: 13px; border-radius: 999px !important; border-style: dashed !important; background: transparent !important; }
+.pick--wide .pick__in { padding: 8px 12px !important; border-radius: 4px !important; }
+.pick__in:focus { border-style: solid !important; background: #fff !important; }
+.pick__list { position: absolute; z-index: 46; left: 0; top: calc(100% + 4px); width: max(100%, 280px); max-height: 300px; overflow-y: auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 12px 32px -12px rgba(0,0,0,.3); padding: 4px; }
+.pick__list button { display: flex; gap: 10px; align-items: center; width: 100%; text-align: left; border: 0; background: none; padding: 7px 9px; border-radius: 4px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.pick__list button.on { background: var(--paper); }
+.pick__list button small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; }
+.pick__list img, .pick__list .noimg { width: 44px; height: 30px; flex: none; object-fit: cover; border-radius: 3px; background: var(--paper-2); }
+.pick__list .pick__new { color: var(--clay); border-top: 1px solid var(--line); border-radius: 0 0 4px 4px; }
+.pick__none { padding: 8px 10px; color: var(--muted); font-size: 13px; }
+
+/* Recommended posts as cards */
+.chips--posts { display: block; }
+.rcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.rc { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.rc__img { position: relative; display: block; aspect-ratio: 3 / 2; background: var(--paper-2); }
+.rc__img img, .rc__img .noimg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rc__img .pill { position: absolute; top: 8px; left: 8px; background: var(--clay); color: #fff; }
+.rc__body { padding: 10px 12px 4px; flex: 1; }
+.rc__meta { display: block; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.rc__title { display: block; margin-top: 4px; font-family: var(--f-display); font-weight: 400; font-size: 21px; line-height: 1.05; text-transform: uppercase; color: var(--ink); }
+.rc__intro { margin: 6px 0 0; color: var(--muted); font-size: 12.5px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.rc__ctl { display: flex; justify-content: flex-end; gap: 2px; padding: 2px 6px 6px; }
+.rc--missing { opacity: .7; }
+
+/* New country / city popup: a shorter photo box so Add and Cancel stay in view */
+.newitem .ph { aspect-ratio: 3 / 1.4 !important; min-height: 0; }
+.modal__box { max-height: calc(100vh - 40px); }

@@ -2132,7 +2132,7 @@
     "name": "Philippines",
     "subheading": "Over 7,000 islands of warm smiles, slow sunsets, and island rhythm",
     "image": {
-      "src": "/uploads/2026/12/siargao-sunset-secret-beach.avif",
+      "src": "/uploads/2026/12/tuazon-siargao-1-1f1cd2.avif",
       "alt": "Outrigger boats resting in the shallows at sunset, Siargao"
     },
     "facts": [
@@ -2150,33 +2150,37 @@
       },
       {
         "label": "Must eat",
-        "value": "Sisig"
+        "value": "Kinilaw"
       },
       {
         "label": "Islands",
         "value": "7,600+"
       },
       {
-        "label": "Siargao nickname",
-        "value": "Surfing Capital"
+        "label": "Star Athlete",
+        "value": "MANNY PACQUIAO"
       },
       {
-        "label": "Drive on the",
-        "value": "Right"
+        "label": "Iconic Fruit",
+        "value": "CALAMANSI"
       },
       {
         "label": "Time zone",
-        "value": "GMT+8"
+        "value": "UTC+8"
       }
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "The Philippines is a country of over 7,000 islands, warm smiles and slow sunsets. After six busy weeks in Japan, I flew into Siargao on a one-way ticket with 10 days booked and ended up staying a full month."
+        "text": "The Philippines is a country of over 7,000 islands, warm smiles and slow sunsets. It embraces island life to the max in the most wholesome way."
       },
       {
         "type": "paragraph",
-        "text": "This is where I’m collecting my stories and guides from the Philippines. More are on the way!"
+        "text": "And I can't say enough good things about Filipinos. They're filled with joy, energy, humour, kindness, and warmth. And man, they're so much fun to be around!"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you're looking for a great spot to go island hopping, The Philippines will guarantee to fulfil that desire."
       },
       {
         "type": "heading",
@@ -2192,6 +2196,11 @@
         "text": "It’s all in my [Siargao photo journal](/posts/siargao-philippines-photo-journal), along with where I stayed and why 10 days turned into a month."
       },
       {
+        "type": "image",
+        "src": "/uploads/2026/12/moonrise-34e730.avif",
+        "caption": "Moonrise in Siargao"
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Eating Local"
@@ -2199,6 +2208,11 @@
       {
         "type": "paragraph",
         "text": "Filipino food was one of the highlights of my month. Fresh kinilaw, sizzling sisig, and the Dynamite lumpia, a crispy roll stuffed with a whole green chili, melted cheese and pork. Wash it all down with a cold Red Horse or San Miguel."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/kinilaw-74db55.avif",
+        "caption": "Kinilaw"
       }
     ],
     "topPosts": [
