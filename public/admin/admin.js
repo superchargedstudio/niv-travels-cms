@@ -1039,6 +1039,15 @@
       flow.addEventListener('input', e => { if (e.target !== flow) return; slashCheck(); changed(); clearTimeout(syncT); syncT = setTimeout(() => { ensureSpots(); sync(); }, 250); });
       flow.addEventListener('keydown', e => {
         if (e.target !== flow) return;
+        // ⌘⌥2…⌘⌥6 make the line a heading of that level, ⌘⌥0 makes it body text (as in Google Docs and Notion).
+        // e.code, because Option changes the character e.key reports on a Mac.
+        const lvl = (e.metaKey || e.ctrlKey) && e.altKey && !e.shiftKey && /^(Digit|Numpad)[02-6]$/.test(e.code) ? e.code.slice(-1) : null;
+        if (lvl) {
+          e.preventDefault();
+          const tag = lvl === '0' ? 'p' : 'h' + lvl, cur = topBlock(getSelection().anchorNode)?.tagName.toLowerCase();
+          if (cur && cur !== tag) { remember(); blockFmt(tag); sync(); }
+          return;
+        }
         // Enter at the end of a quote starts a normal paragraph, not another quote.
         if (e.key === 'Enter' && !e.shiftKey) {
           const s = getSelection(), blk = s.isCollapsed && topBlock(s.anchorNode);

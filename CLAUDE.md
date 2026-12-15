@@ -94,6 +94,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   (Instagram has no player: it opens the reel). Shorts and reels are tall (9:16); two tall ones in a row sit side by side.
   Covers are saved to `content/uploads/video/` and YouTube titles filled on every save (`lib/videos.js`); never hot-link them.
   Don't paste YouTube or Instagram iframes into HTML embeds: paste the link on an empty line and it becomes a Video block.
+- Editor shortcuts: ⌘⌥2…⌘⌥6 make a line H2…H6, ⌘⌥0 body text (`e.code`, since Option changes `e.key` on a Mac).
 - Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
   blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.
 - In the editor, cities and countries can be created from any picker ("+ New city…" / "+ New country…", `createItem()`),
