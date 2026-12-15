@@ -31,7 +31,11 @@
     },
     {
       "type": "paragraph",
-      "text": "I flew into Siargao on a one-way ticket with only 10 days booked. A month later, I was still there."
+      "text": "I flew into Siargao on a one-way ticket with only 10 days booked."
+    },
+    {
+      "type": "paragraph",
+      "text": "A month later, I was still there."
     },
     {
       "type": "paragraph",
@@ -431,7 +435,7 @@
     }
   ],
   "createdAt": "2026-12-15T21:34:44.952Z",
-  "updatedAt": "2026-12-15T22:34:05.194Z",
+  "updatedAt": "2026-12-15T22:38:30.029Z",
   "publishedAt": "2026-12-15T21:59:08.041Z",
   "cardImage": "/uploads/2026/12/18-img-8936-8d81e8.jpg",
   "seo": {
