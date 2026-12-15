@@ -45,7 +45,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT-5"
+        "value": "UTC -5"
       }
     ],
     "content": [
@@ -135,7 +135,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+9"
+        "value": "UTC +9"
       }
     ],
     "content": [
@@ -206,7 +206,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT-5"
+        "value": "UTC -5"
       }
     ],
     "content": [
@@ -337,7 +337,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+7"
+        "value": "UTC +7"
       },
       {
         "label": "Regions",
@@ -437,7 +437,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+0"
+        "value": "UTC +0"
       }
     ]
   },
@@ -482,7 +482,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -614,7 +614,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+0"
+        "value": "UTC +0"
       }
     ]
   },
@@ -704,7 +704,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+4"
+        "value": "UTC +4"
       }
     ]
   },
@@ -752,7 +752,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+8"
+        "value": "UTC +8"
       }
     ],
     "content": [
@@ -819,7 +819,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+0"
+        "value": "UTC +0"
       }
     ],
     "content": [
@@ -901,7 +901,7 @@
       },
       {
         "label": "Bali time",
-        "value": "GMT+8"
+        "value": "UTC +8"
       }
     ],
     "content": [
@@ -986,7 +986,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1059,7 +1059,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+2"
+        "value": "UTC +2"
       }
     ],
     "content": [
@@ -1126,7 +1126,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+7"
+        "value": "UTC +7"
       }
     ],
     "content": [
@@ -1206,7 +1206,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+5"
+        "value": "UTC +5"
       }
     ],
     "content": [
@@ -1363,7 +1363,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+3"
+        "value": "UTC +3"
       }
     ],
     "content": [
@@ -1464,7 +1464,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ]
   },
@@ -1509,7 +1509,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+0"
+        "value": "UTC +0"
       }
     ],
     "content": [
@@ -1567,7 +1567,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+5"
+        "value": "UTC +5"
       }
     ],
     "content": [
@@ -1634,7 +1634,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1701,7 +1701,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1755,7 +1755,7 @@
       },
       {
         "label": "Getting around",
-        "value": "Auto rickshaw"
+        "value": "Auto"
       },
       {
         "label": "Official languages",
@@ -1763,7 +1763,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+5:30"
+        "value": "UTC +5:30"
       }
     ]
   },
@@ -1806,7 +1806,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1868,7 +1868,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1930,7 +1930,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -1992,7 +1992,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+8"
+        "value": "UTC +8"
       }
     ],
     "content": [
@@ -2050,7 +2050,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT+1"
+        "value": "UTC +1"
       }
     ],
     "content": [
@@ -2108,7 +2108,7 @@
       },
       {
         "label": "Time zone",
-        "value": "GMT-5"
+        "value": "UTC -5"
       }
     ],
     "content": [
@@ -2166,7 +2166,7 @@
       },
       {
         "label": "Time zone",
-        "value": "UTC+8"
+        "value": "UTC +8"
       }
     ],
     "content": [
