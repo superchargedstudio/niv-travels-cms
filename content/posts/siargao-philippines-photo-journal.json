@@ -305,7 +305,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Kinilaw blew my mind."
+      "text": "*Kinilaw* blew my mind."
     },
     {
       "type": "paragraph",
@@ -319,11 +319,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Then there’s sisig, sizzling on a hot plate with an egg, a red chili, and calamansi on the side."
+      "text": "Then there’s *sisig*, sizzling on a hot plate with an egg, a red chili, and calamansi on the side."
     },
     {
       "type": "paragraph",
-      "text": "The one I still think about is the Dynamite lumpia: crispy fried and stuffed with a whole green chili, melted cheese, and pork. It starts off savoury and cheesy before the heat sneaks up on you. Easily one of the best street snacks on the island, if you can handle spice."
+      "text": "The one I still think about is the *'dynamite' lumpia*: crispy fried and stuffed with a whole green chili, melted cheese, and pork. It starts off savoury and cheesy before the heat sneaks up on you. Easily one of the best street snacks on the island, if you can handle spice."
     },
     {
       "type": "image",
@@ -381,11 +381,23 @@
     },
     {
       "type": "paragraph",
-      "text": "Somewhere between reef mornings, bamboo cafe workdays, sunsets on the bridge, and karaoke on empty roads, the island gave me back a sense of ease I hadn’t realised was missing."
+      "text": "I felt it in reef sunsets, at bohemian cafes, at the streetside karaoke sessions, and while zipping through the island on a scooter."
     },
     {
       "type": "paragraph",
-      "text": "Maybe that’s the real Siargao Curse. You don’t just stay longer than planned. You leave slower, softer, smiling more, and already wondering when you’ll be back."
+      "text": "The island gave me back a sense of ease I hadn’t realised was missing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maybe that’s the real *Siargao Curse*."
+    },
+    {
+      "type": "paragraph",
+      "text": "You don’t just stay longer than planned."
+    },
+    {
+      "type": "paragraph",
+      "text": "You leave slower, softer, smiling more, and already wondering when you’ll be back."
     },
     {
       "type": "paragraph",
@@ -435,7 +447,7 @@
     }
   ],
   "createdAt": "2026-12-15T21:34:44.952Z",
-  "updatedAt": "2026-12-15T22:39:14.308Z",
+  "updatedAt": "2026-12-15T22:43:14.811Z",
   "publishedAt": "2026-12-15T21:59:08.041Z",
   "cardImage": "/uploads/2026/12/18-img-8936-8d81e8.jpg",
   "seo": {
