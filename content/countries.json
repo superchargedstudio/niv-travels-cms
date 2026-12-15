@@ -2126,5 +2126,83 @@
         "text": "While nomads in Latin America often head to Costa Rica, Mexico, Peru and Colombia, Panama is often overlooked. Panama City is a modern urban hub with an excellent quality of life, a bustling blend of Latin culture, amazing nightlife and beautiful architecture. Use it as a base to explore Bocas del Toro and the San Blas Islands. Just note it's a little pricier than its neighbours. Panama City is one of my [underrated cities for digital nomads](/posts/hidden-gems-for-digital-nomads)."
       }
     ]
+  },
+  {
+    "id": "philippines",
+    "name": "Philippines",
+    "subheading": "Over 7,000 islands of warm smiles, slow sunsets, and island rhythm",
+    "image": {
+      "src": "/uploads/2026/12/siargao-sunset-secret-beach.avif",
+      "alt": "Outrigger boats resting in the shallows at sunset, Siargao"
+    },
+    "facts": [
+      {
+        "label": "Capital",
+        "value": "Manila"
+      },
+      {
+        "label": "Say thanks",
+        "value": "Salamat"
+      },
+      {
+        "label": "Currency",
+        "value": "Peso"
+      },
+      {
+        "label": "Must eat",
+        "value": "Sisig"
+      },
+      {
+        "label": "Islands",
+        "value": "7,600+"
+      },
+      {
+        "label": "Siargao nickname",
+        "value": "Surfing Capital"
+      },
+      {
+        "label": "Drive on the",
+        "value": "Right"
+      },
+      {
+        "label": "Time zone",
+        "value": "GMT+8"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "The Philippines is a country of over 7,000 islands, warm smiles and slow sunsets. After six busy weeks in Japan, I flew into Siargao on a one-way ticket with 10 days booked and ended up staying a full month."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is where I’m collecting my stories and guides from the Philippines. More are on the way!"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Island Life In Siargao"
+      },
+      {
+        "type": "paragraph",
+        "text": "They say Siargao is what Bali used to be 20 years ago: an island shaped by local Filipino culture and passed along by word of mouth rather than mass tourism. Think reef mornings, open-air bamboo cafes, 5 PM sunsets on the bridge, and nights out under the palms."
+      },
+      {
+        "type": "paragraph",
+        "text": "It’s all in my [Siargao photo journal](/posts/siargao-philippines-photo-journal), along with where I stayed and why 10 days turned into a month."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Eating Local"
+      },
+      {
+        "type": "paragraph",
+        "text": "Filipino food was one of the highlights of my month. Fresh kinilaw, sizzling sisig, and the Dynamite lumpia, a crispy roll stuffed with a whole green chili, melted cheese and pork. Wash it all down with a cold Red Horse or San Miguel."
+      }
+    ],
+    "topPosts": [
+      "siargao-philippines-photo-journal"
+    ]
   }
 ]

@@ -447,5 +447,12 @@
     "countries": [
       "panama"
     ]
+  },
+  {
+    "id": "siargao",
+    "name": "Siargao",
+    "countries": [
+      "philippines"
+    ]
   }
 ]
