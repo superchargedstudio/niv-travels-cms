@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-15T00:45:39.780Z",
+  "updatedAt": "2026-12-15T11:08:32.922Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -107,19 +107,11 @@
     },
     {
       "type": "paragraph",
-      "text": "To get a sense of what Tashkent has to offer, check out some of these activities you could dive into from our partners at"
-    },
-    {
-      "type": "paragraph",
-      "text": "GetYourGuide"
-    },
-    {
-      "type": "paragraph",
-      "text": "."
+      "text": "To get a sense of what Tashkent has to offer, check out these activities from our partners at [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan)."
     },
     {
       "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1418\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/tashkent-l1418/\">GetYourGuide</a></span></div>"
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1418\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/tashkent-l1418/\">GetYourGuide</a></span></div>"
     },
     {
       "type": "heading",
@@ -261,7 +253,7 @@
     },
     {
       "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32506\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/samarkand-l32506/\">GetYourGuide</a></span></div>"
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32506\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/samarkand-l32506/\">GetYourGuide</a></span></div>"
     },
     {
       "type": "heading",
@@ -440,7 +432,7 @@
     },
     {
       "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"143829\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bukhara-l143829/\">GetYourGuide</a></span></div>"
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"143829\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bukhara-l143829/\">GetYourGuide</a></span></div>"
     },
     {
       "type": "heading",
@@ -596,7 +588,7 @@
     },
     {
       "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"179618\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/khiva-l179618/\">GetYourGuide</a></span></div>"
+      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"179618\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/khiva-l179618/\">GetYourGuide</a></span></div>"
     },
     {
       "type": "heading",
