@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-04-15T19:30:13.780Z",
   "publishedAt": "2023-04-15T19:30:13.780Z",
-  "updatedAt": "2026-12-16T22:21:49.750Z",
+  "updatedAt": "2026-12-16T22:23:15.572Z",
   "title": "7 Traditional Must-Try Dishes In Uzbekistan For Travellers",
   "intro": "Discover the flavours of Uzbekistan! From meat-heavy dishes like Plov to savoury pastries like Samsa, preview these 7 must-try foods.",
   "header": "Uzbekistan Cuisine Unveiled: 7 Mouthwatering Traditional Foods You Have to Taste",
@@ -180,7 +180,7 @@
     },
     {
       "type": "paragraph",
-      "text": "From the hearty plov to the savory samsa to the soupy mastava, Uzbekistan offers a range of flavors and textures that are sure to satisfy your taste buds. Whether you're a meat lover or a vegetarian, there's something for everyone in Uzbekistan's diverse cuisine. So, if you're planning a trip to this beautiful country, make sure to add these 7 must-try foods to your list and enjoy the culinary adventure that awaits you."
+      "text": "From the hearty plov to the savoury samsa to the soupy mastava, Uzbekistan offers a range of flavours and textures that are sure to satisfy your taste buds. Whether you're a meat lover or a vegetarian, there's something for everyone in Uzbekistan's diverse cuisine. So, if you're planning a trip to this beautiful country, make sure to add these 7 must-try foods to your list."
     },
     {
       "type": "signoff"
@@ -194,5 +194,6 @@
       "lastUpdated": "2025-04-18T22:41:05.669Z"
     },
     "oldUrls": []
-  }
+  },
+  "signoff": "Enjoy the culinary adventure that awaits you!"
 }
