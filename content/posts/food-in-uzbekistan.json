@@ -4,8 +4,8 @@
   "status": "published",
   "createdAt": "2023-04-15T19:30:13.780Z",
   "publishedAt": "2023-04-15T19:30:13.780Z",
-  "updatedAt": "2026-12-13T20:57:05.309Z",
-  "title": "7 Traditional Foods Travellers Have To Try In Uzbekistan",
+  "updatedAt": "2026-12-16T22:21:49.750Z",
+  "title": "7 Traditional Must-Try Dishes In Uzbekistan For Travellers",
   "intro": "Discover the flavours of Uzbekistan! From meat-heavy dishes like Plov to savoury pastries like Samsa, preview these 7 must-try foods.",
   "header": "Uzbekistan Cuisine Unveiled: 7 Mouthwatering Traditional Foods You Have to Taste",
   "hero": {
@@ -19,11 +19,11 @@
   "body": [
     {
       "type": "paragraph",
-      "text": "I recently returned from a 10-day trip in Uzbekistan where I tried to eat as much local food as possible. Uzbek cuisine originates from a blend of Central Asian, Persian, and Russian culinary traditions. The food in Uzbekistan is rich in flavour and extremely delicious. Their dishes are bound to leave a lasting impression on anyone who tries them."
+      "text": "I recently returned from a [10-day trip in Uzbekistan](/posts/uzbekistan-itinerary-travel-guide) where I tried to eat as much local food as possible. Uzbek cuisine originates from a blend of Central Asian, Persian, and Russian culinary traditions. The food in Uzbekistan is rich in flavour and extremely delicious. Their dishes are bound to leave a lasting impression on anyone who tries them."
     },
     {
       "type": "paragraph",
-      "text": "Uzbek food is extremely meat heavy and occasionally contains local delicacies like horsemeat in some dishes. Vegetarians might have a hard time, whereas hardcore carnivores would thrive with the high-quality meat the country has to offer."
+      "text": "Uzbek food is extremely meat-heavy and occasionally contains local delicacies like horsemeat in some dishes. Vegetarians might have a hard time, whereas hardcore carnivores would thrive with the high-quality meat the country has to offer."
     },
     {
       "type": "paragraph",
@@ -181,6 +181,9 @@
     {
       "type": "paragraph",
       "text": "From the hearty plov to the savory samsa to the soupy mastava, Uzbekistan offers a range of flavors and textures that are sure to satisfy your taste buds. Whether you're a meat lover or a vegetarian, there's something for everyone in Uzbekistan's diverse cuisine. So, if you're planning a trip to this beautiful country, make sure to add these 7 must-try foods to your list and enjoy the culinary adventure that awaits you."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "legacy": {
