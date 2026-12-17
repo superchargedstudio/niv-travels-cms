@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-06-15T22:04:31.010Z",
   "publishedAt": "2023-06-15T22:04:31.010Z",
-  "updatedAt": "2026-12-13T21:10:46.492Z",
+  "updatedAt": "2026-12-17T21:32:59.256Z",
   "title": "4 Adventurous And Scenic Day Trips from Dublin",
   "intro": "The Isle of Ireland boasts some of the most beautiful landscapes I have ever seen. Here are 4 of the best scenic day trips you can take from Dublin!",
   "header": "Adventurous And Scenic Day Trips from Dublin: Explore 4 Superb Destinations in Ireland",
@@ -226,6 +226,9 @@
     {
       "type": "paragraph",
       "text": "Also, for things to do in the city of Dublin, you can check out my personal travel guide. This guide covers everything from attractions and nightlife to where to stay and Irish slang."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
@@ -242,6 +245,9 @@
     "oldUrls": []
   },
   "cities": [
-    "dublin"
+    "dublin",
+    "galway",
+    "howth",
+    "belfast"
   ]
 }
