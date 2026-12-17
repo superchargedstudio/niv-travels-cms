@@ -67,6 +67,12 @@
         "text": "Peru has a diverse mix of traditional and modern across its cities, and it offers excellent value for money compared to the USA or Western Europe. You'll find reliable internet, cosy cafés and plenty of coworking spaces in the big cities, especially in Lima's trendy neighbourhoods like Miraflores and Barranco. In smaller towns, things can get a bit... rustic, shall we say?"
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66f9b3761eebf91c3708341d-66f9b04b635e3fc5c91f0ad6-alpacas.jpg",
+        "alt": "Feeding Alpacas In Cusco, Peru",
+        "caption": "Feeding Alpacas In Cusco, Peru"
+      },
+      {
         "type": "paragraph",
         "text": "Lima is the heartbeat of the country's digital nomad scene, with its unique mix of urban charm and coastal vibes. If you're weighing up where to base yourself, I compare Lima, Cusco, Arequipa, Puno, and Huacachina in my [guide to Peru for digital nomads](/posts/peru-digital-nomads), and go deep on the capital in my [Lima digital nomad guide](/posts/lima-digital-nomads)."
       },
@@ -80,6 +86,12 @@
         "text": "Lima is the undisputed gastronomic capital of Latin America. The food here layers indigenous Andean roots with Spanish, African, Chinese and Japanese influences in a way nowhere else on the planet does. Think citrusy ceviche at a tiny counter, smoky anticuchos from a street cart, and Chifa and Nikkei cooking you won't find anywhere else."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/6a56c9399f469d1a255bff19-lima-ceviche-peruvian-national-dish.webp",
+        "alt": "Ceviche, Lima",
+        "caption": "Ceviche, Lima"
+      },
+      {
         "type": "paragraph",
         "text": "I came to Lima expecting to eat well. I did not expect to fall in love. My [Lima food guide](/posts/lima-food-guide) covers the dishes, drinks, food tours and restaurants you absolutely cannot skip."
       },
@@ -91,6 +103,12 @@
       {
         "type": "paragraph",
         "text": "Just off Lima's rugged coastline near Callao, you can swim with wild sea lions in the open ocean. It's one of the craziest and most exhilarating things I've ever done, and it's only a 30-minute drive from Miraflores. Here's [what to expect and how to book](/posts/swimming-with-sea-lions-callao-lima-peru)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/676c98da8d6d7f73da95997b-676c919de75a6e3bdd5ab637-swimming-with-sea-lions.jpg",
+        "alt": "Swimming With Sea Lions In Lima",
+        "caption": "Swimming With Sea Lions In Lima"
       }
     ]
   },
@@ -145,6 +163,10 @@
       },
       {
         "type": "paragraph",
+        "text": "Those six weeks were intense and energetic, a season of big personal changes, the kind that travels with you from city to city."
+      },
+      {
+        "type": "paragraph",
         "text": "This is where I'm collecting my stories and guides from Japan. More are on the way!"
       },
       {
@@ -154,11 +176,55 @@
       },
       {
         "type": "paragraph",
-        "text": "My first home in Japan was the Shiba Park Hotel, a concept library hotel in Minato City with thousands of books gathered across 12 floors, all wrapped in a clean Japanese aesthetic. It's one of the quieter, more polished corners of Tokyo, while still being close to everything."
+        "text": "My first home in Japan was the Shiba Park Hotel, a concept library hotel in Minato City with thousands of books gathered across 12 floors, all wrapped in a clean Japanese aesthetic. Walls of bookcases rise two stories high around the main staircase, and walking down those steps is one of the easiest ways to fall in love with the place."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6b1c5479cae1dbfbc9c3cc3f-shiba-park-hotel-staircase.jpg",
+        "alt": "Walls Of Books In Shiba Park Hotel, Tokyo",
+        "caption": "Walls Of Books In Shiba Park Hotel, Tokyo"
       },
       {
         "type": "paragraph",
-        "text": "It's also a great spot to work remotely from, thanks to its library lounge. Read my full [Shiba Park Hotel review](/posts/shiba-park-hotel-tokyo-review) to see if it's the right base for your Tokyo trip."
+        "text": "Day one, bags barely down, I settled into a reading nook and picked up *Tokyo Ghoul*. It felt almost poetic, and I hadn't even left the hotel yet. Read my full [Shiba Park Hotel review](/posts/shiba-park-hotel-tokyo-review) to see if it's the right base for your Tokyo trip."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Working Remotely In Tokyo"
+      },
+      {
+        "type": "paragraph",
+        "text": "As a digital nomad who runs a design studio, finding a place where I can do real deep work matters as much as the bed. The hotel's library lounge delivered: comfortable chairs, the right tables and excellent Wi-Fi."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6b1c5626e273404e256286a3-shiba-park-hotel-tokyo-ghoul.jpg",
+        "alt": "Reading Tokyo Ghoul In The Library Lounge",
+        "caption": "Reading Tokyo Ghoul In The Library Lounge"
+      },
+      {
+        "type": "paragraph",
+        "text": "Surrounded by beautiful books, modern furniture and strong art direction, my brain just settled into focused work. If you work from a laptop, it's a proper remote-work base, not an afterthought."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Tokyo's Quiet Side"
+      },
+      {
+        "type": "paragraph",
+        "text": "You picture Tokyo as this big, loud city, and it is, in places. But Minato has pockets of literal pin-drop silence, just a short walk from Shiba Park, Zōjō-ji Temple and Tokyo Tower."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg",
+        "alt": "Tokyo Tower, Tokyo",
+        "caption": "Tokyo Tower, Tokyo"
+      },
+      {
+        "type": "paragraph",
+        "text": "For a first stop in Japan, that contrast was a gift. Arriving somewhere calm helped me ease into the culture: I could take in Tokyo on my own terms, then return to silence at the end of a loud day. If you'd rather be in the middle of the noise, Shibuya or Shinjuku are your neighbourhoods."
       }
     ]
   },
@@ -228,6 +294,16 @@
         "text": "Colombians are some of the friendliest people in the world, and it's always heartwarming to travel here. Medellín rightfully claims its place as Colombia's most popular city, famous for its wild nightlife, mouthwatering food scene and welcoming atmosphere. It also has excellent year-round weather, though you should watch out for the rain, which keeps the whole city lush and green."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66a556e226701df7d482c6af-65f768a0a05c1a62919738d8-medellin-city-view.jpg",
+        "alt": "Bird's Eye View Of Medellín",
+        "caption": "Bird's Eye View Of Medellín"
+      },
+      {
+        "type": "paragraph",
+        "text": "My favourite experience by far was the day trip to Piedra del Peñol in Guatapé, 2–3 hours from Medellín and one of the most breathtaking views you'll ever experience."
+      },
+      {
         "type": "paragraph",
         "text": "My [Medellín solo travel guide](/posts/medellin-travel-guide) covers things to do, safety, where to stay and where to eat."
       },
@@ -241,6 +317,16 @@
         "text": "Colombia is known for its excellent quality of life, low cost of living and solid infrastructure across its top nomad hubs of Medellín, Cartagena and Bogotá. It's an artsy and expressive country, and the local art, graffiti and dance culture are bound to fuel your creativity while you work. Colombia made my list of the [best countries for digital nomads](/posts/best-digital-nomad-countries-2025), and Medellín is one of my [favourite digital nomad cities](/posts/digital-nomad-cities)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66a556e226701df7d482c6bd-65f768b4f33ea969edfd3071-comuna-13-mural.jpg",
+        "alt": "Mural In Comuna 13, Medellín",
+        "caption": "Mural In Comuna 13, Medellín"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comuna 13 is the best example: once Medellín's most dangerous neighbourhood, it transformed itself through the power of art. A graffiti tour there is a must."
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Nightlife In Medellín"
@@ -248,6 +334,16 @@
       {
         "type": "paragraph",
         "text": "Medellín is the world capital of reggaeton, and Colombians love to party everywhere: in the clubs, on the streets and up on the rooftops. Poblado and Provenza are where the bars and clubs are at. See why it made my list of [party cities for solo travellers](/posts/party-cities-with-wild-nightlife-for-solo-travellers)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66a556e226701df7d482c6cd-65f77021b8bd31222e58e999-el-poblado.jpg",
+        "alt": "El Poblado, Medellín",
+        "caption": "El Poblado, Medellín"
+      },
+      {
+        "type": "paragraph",
+        "text": "And no trip to Colombia is complete without learning to dance salsa with the locals. This is a rule for each visitor. Don't @ me."
       }
     ]
   },
@@ -277,12 +373,14 @@
         "text": "Vietnam is an excellent destination for digital nomads due to its affordable cost of living and vibrant urban areas. Major cities like Ho Chi Minh City, Hanoi, and Da Nang offer a variety of work-friendly environments such as cafes and coworking spaces, as well as fast and reliable internet. This makes it easy for digital nomads to find a productive place to work and collaborate online. Additionally, everyday expenses such as food, accommodation, and transportation are budget-friendly, allowing nomads to stretch their funds further."
       },
       {
-        "type": "paragraph",
-        "text": "The country is rich in culture and natural beauty, offering digital nomads the opportunity to explore its history and traditions during their downtime. From ancient temples and historical sites to lush rice terraces and sandy beaches, Vietnam has much to offer in terms of adventure and sightseeing. Digital nomads can immerse themselves in the local culture, try the delicious cuisine, and take in the breathtaking landscapes that the country is known for."
+        "type": "image",
+        "src": "/uploads/webflow/66b155124e9368b3f5497651-64bad60d440984ae9fd4b929-cafes-for-digital-nomads-in-hoi-an.jpg",
+        "alt": "Cafes & Workspaces For Digital Nomads In Hoi An",
+        "caption": "Cafes & Workspaces For Digital Nomads In Hoi An"
       },
       {
         "type": "paragraph",
-        "text": "Vietnam also boasts a warm and welcoming local population, making it easy for digital nomads to connect with others and build a sense of community. The country's convenient location in Southeast Asia makes it a great base for exploring other countries in the region. With its growing number of coworking spaces and opportunities to network with like-minded individuals, Vietnam provides a unique and enriching experience for digital nomads looking for a blend of work, culture, and adventure."
+        "text": "Vietnam also boasts a warm and welcoming local population, making it easy for digital nomads to connect with others and build a sense of community. With its growing number of coworking spaces and opportunities to network with like-minded individuals, Vietnam provides a unique and enriching experience for digital nomads looking for a blend of work, culture, and adventure."
       },
       {
         "type": "heading",
@@ -294,12 +392,37 @@
         "text": "Vietnam is an ideal destination for solo travelers due to its vibrant culture, rich history, and stunning natural beauty. The country offers a wide variety of experiences, from bustling cities like Ho Chi Minh City and Hanoi to serene countryside areas such as Sapa and Ninh Binh. Solo travelers can explore ancient temples, historic sites, and bustling markets while also enjoying the peaceful landscapes of rice paddies, mountains, and beaches."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66addb9b5c3859e0f86fe917-6470ab4fa61024d9b32d3978-lunch-at-train-street-in-hanoi.jpg",
+        "alt": "Bun Cha For Lunch At Train Street, Hanoi",
+        "caption": "Bun Cha For Lunch At Train Street, Hanoi"
+      },
+      {
         "type": "paragraph",
         "text": "The friendly and welcoming nature of the Vietnamese people makes it easy for solo travelers to feel safe and comfortable as they explore the country. Locals are often happy to help with directions, recommendations, and even share stories about their culture. Solo travelers can enjoy the local cuisine, such as pho and banh mi, and connect with others at cafes, markets, and community events."
       },
       {
         "type": "paragraph",
         "text": "Vietnam's affordability also makes it an attractive destination for solo travelers. Accommodations such as hostels and guesthouses offer budget-friendly options, and public transportation is efficient and inexpensive. With its convenient location in Southeast Asia, Vietnam serves as a great base for solo travelers to explore other nearby countries. Overall, Vietnam provides a unique and fulfilling experience for solo travellers seeking adventure, cultural immersion, and a sense of independence."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "North To South"
+      },
+      {
+        "type": "paragraph",
+        "text": "I started up north in Hanoi, which is bustling but less intense than Ho Chi Minh City. Four days is enough to cover the main attractions, and it's the perfect base for the natural beauty of northern Vietnam, like Ha Long Bay. Here's my [Hanoi solo travel guide](/posts/hanoi-travel-guide)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66addb9b5c3859e0f86fe911-653b1f49e78207a80fdfff04-kayaking-in-ha-long-bay.jpg",
+        "alt": "Kayaking In Ha Long Bay",
+        "caption": "Kayaking In Ha Long Bay"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the centre, Hoi An was by far the most charming city in the whole country, arguably in all of Southeast Asia, with culture, colours and happiness oozing from every corner ([Hoi An travel guide](/posts/explore-hoi-an)). Down south, Ho Chi Minh City completely captivated me, blending the old with the new ([13 things to do in Ho Chi Minh City](/posts/things-to-do-ho-chi-minh-city)). And for a lazy island finale, there's Phu Quoc, with sandy beaches, insane sunsets and approachable luxury at lower-than-Thailand prices ([Phu Quoc travel guide](/posts/phu-quoc-travel-guide))."
       }
     ],
     "topPosts": [
@@ -358,9 +481,17 @@
         "text": "If you haven't been to Portugal yet, I recommend you put it near the top of your list. It's definitely one of my favourite countries in the world and I'm sure you'll be charmed by it too."
       },
       {
-        "type": "image",
-        "src": "/uploads/webflow/640cf28eaa58d3758b4e8baa-alfama-in-lisbon.jpg",
-        "caption": "Alfama, Lisbon, Portugal"
+        "type": "paragraph",
+        "text": "Throughout my time in Portugal, I was struck by the country's blend of tradition and modernity, from the historic architecture of Lisbon and Porto to the local community in Madeira. The culture, safety and welcoming nature of its people made it an ideal place to visit, and it became a benchmark for the rest of my travels."
+      },
+      {
+        "type": "paragraph",
+        "text": "Portugal taught me the importance of embracing new beginnings and the value of community. It's a country that encourages you to slow down, savour each moment, and connect deeply with your surroundings."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Lisbon, Where It All Began"
       },
       {
         "type": "paragraph",
@@ -368,8 +499,22 @@
       },
       {
         "type": "image",
+        "src": "/uploads/webflow/640cf28eaa58d3758b4e8baa-alfama-in-lisbon.jpg",
+        "caption": "Alfama, Lisbon, Portugal"
+      },
+      {
+        "type": "paragraph",
+        "text": "There's plenty more where that came from in my [26 memorable things to do in Lisbon](/posts/things-to-do-in-lisbon)."
+      },
+      {
+        "type": "image",
         "src": "/uploads/webflow/6802e0d7e173e30b68627189-pena-palace-in-sintra-lisbon.jpg",
         "caption": "Sintra, Portugal"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Porto, A Hidden Gem"
       },
       {
         "type": "paragraph",
@@ -382,6 +527,15 @@
       },
       {
         "type": "paragraph",
+        "text": "My [Porto solo travel guide](/posts/porto-travel-guide) has everything to see, and [the taste of Porto](/posts/taste-of-porto) covers the food, wine and cafés."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Madeira, Dramatically Beautiful"
+      },
+      {
+        "type": "paragraph",
         "text": "A few years later, my journey took me to Madeira, an island that felt like a world unto itself. Its rugged cliffs, lush forests, and serene beaches are a testament to its breathtaking natural beauty. After visiting Madeira, I had no doubt in my mind that this planet was solely designed to be dramatically beautiful. I can easily get behind the slow island culture, glistening ocean, dramatic cliffs, foggy forests, delicious seafood, and shining sun."
       },
       {
@@ -391,11 +545,16 @@
       },
       {
         "type": "paragraph",
-        "text": "Throughout my time in Portugal, I was struck by the country's blend of tradition and modernity across the historic architecture of Lisbon and Porto to the local community in Madeira. The culture, safety, and welcoming nature of its people made it an ideal place to visit. As I reflect on my experiences, it's clear that Portugal became a benchmark for the rest of my travels."
+        "text": "Here's my guide to [Madeira for digital nomads](/posts/madeira-digital-nomads), Portugal's slowmad island paradise."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Portugal For Digital Nomads"
       },
       {
         "type": "paragraph",
-        "text": "Portugal taught me the importance of embracing new beginnings and the value of community. It's a country that encourages you to slow down, savour each moment, and connect deeply with your surroundings."
+        "text": "Portugal is one of the most popular destinations for digital nomads, thanks to its strong nomad community, coastal culture, great weather and solid internet. It compares favourably on cost of living with big cities like Toronto, New York and London, and it's one of the safest places to live and work remotely. Wondering which base suits you? I compare them in [Lisbon, Madeira or Porto: the best hub for digital nomads](/posts/portugal-digital-nomad-cities-lisbon-porto-madeira)."
       }
     ],
     "topPosts": [
@@ -504,6 +663,12 @@
         "text": "With its lower cost of living, Albania is a refreshing alternative for anyone tired of overpriced Mediterranean hotspots. It's close to Greece and has easy access to North Macedonia and Montenegro, which makes it a great stop on a Balkan trip. Find the city that suits your vibe in my guide to [travelling in Albania across 7 cities](/posts/albania-cities-for-travellers)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66adde128210ff216581652b-64dfedf813e6510b1c06197f-tirana-albania-min.jpg",
+        "alt": "Tirana, Albania",
+        "caption": "Tirana, Albania"
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Albania For Digital Nomads"
@@ -513,6 +678,12 @@
         "text": "Albania is becoming an increasingly popular base for remote workers, with a summery seaside and prices that let your money stretch further. I break down the vibes of each city for nomads in my [guide to the digital nomad lifestyle in Albania](/posts/albania-digital-nomad-cities)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66adde128210ff2165816521-64dfee3d829fe440243ddf53-durres-albania-min.jpg",
+        "alt": "Durrës, Albania",
+        "caption": "Durrës, Albania"
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Saranda, The Heart Of The Riviera"
@@ -520,6 +691,12 @@
       {
         "type": "paragraph",
         "text": "Saranda is the heart and soul of the Albanian Riviera, with good vibes, scenic landscapes, delicious seafood and a buzzing seaside culture. It's one of the few places in the world that truly stole my heart. On clear days you can see the Greek island of Corfu, just a 30-minute ferry ride away. Saranda features in my lists of [coastal cities for digital nomads](/posts/coastal-digital-nomad-cities) and [underrated hidden gems](/posts/hidden-gems-for-digital-nomads)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67256708e4cb32d859031543-64d1d92eb63687bac0a0f63d-saranda-albania-min.jpg",
+        "alt": "Promenade In Saranda, Albania",
+        "caption": "Promenade In Saranda, Albania"
       }
     ],
     "topPosts": [
@@ -536,12 +713,30 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Ireland wasn’t a country I’d always dreamt of visiting, but it ended up surprising me in all the best ways. My journey began in Belfast, a city that doesn’t scream for attention but quietly wins you over. It’s a bit slower, sure, but the locals are full of heart and humour. One night, I found myself deep in conversation at a cosy pub with locals who treated me like a regular. That kind of easy connection isn’t something you find everywhere. Belfast feels like a cheerful grandfather: a bit old-school, full of stories, and always ready for a pint. It instantly became one of my favourite cities in the UK (yes, even more than London, and that’s saying something)."
+        "text": "Ireland wasn’t a country I’d always dreamed of visiting, but it surprised me in all the best ways."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ireland has something for every kind of traveller. It might not be the cheapest destination (especially Dublin), but it's absolutely worth every euro. And if you're travelling solo and working remotely like I was, you’ll find that it has a way of making you feel right at home."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Belfast, A Cheerful Grandfather"
+      },
+      {
+        "type": "paragraph",
+        "text": "My journey began in Belfast, a city that doesn’t scream for attention but quietly wins you over. It’s a bit slower, sure, but the locals are full of heart and humour. One night, I found myself deep in conversation at a cozy pub with locals who treated me like a regular. That kind of easy connection isn’t something you find everywhere. Belfast feels like a cheerful grandfather: a bit old-school, full of stories, and always ready for a pint. It instantly became one of my favourite cities in the UK (yes, even more than London, and that’s saying something). All my favourite spots are in my [Belfast solo travel guide](/posts/belfast-travel-guide)."
       },
       {
         "type": "image",
         "src": "/uploads/webflow/6801080681f4f8f0e0469818-st-georges-market-in-belfast-northern-ireland.jpg",
         "caption": "St George's Market, Belfast"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "The Giant's Causeway"
       },
       {
         "type": "paragraph",
@@ -553,8 +748,13 @@
         "caption": "The Giant's Causeway, Northern Ireland"
       },
       {
+        "type": "heading",
+        "level": "h2",
+        "text": "Dublin Has A Pulse"
+      },
+      {
         "type": "paragraph",
-        "text": "After a few days, I made my way to Dublin, where things picked up in energy. This city has a pulse. Between the live music in Temple Bar, the buzz of young travellers, and the history tucked into every corner, Dublin is electric. It’s also a bit of a solo traveller’s playground since it's easy to meet people, easy to get around, and full of places that make you want to slow down and take it all in. I spent hours wandering through Trinity College, journalling in cafés, and even caught a few late-night pub sessions that turned into long, meaningful conversations."
+        "text": "After a few days, I made my way to Dublin, where things picked up in energy. This city has a pulse. Between the live music in Temple Bar, the buzz of young travellers, and the history tucked into every corner, Dublin is electric. It’s also a bit of a solo traveller’s playground since it's easy to meet people, easy to get around, and full of places that make you want to slow down and take it all in. I spent hours wandering through Trinity College, journalling in cafés, and even caught a few late-night pub sessions that turned into long, meaningful conversations. Here's everything I recommend in my [guide to exploring Dublin](/posts/explore-dublin)."
       },
       {
         "type": "image",
@@ -562,17 +762,18 @@
         "caption": "Dublin Castle, Dublin"
       },
       {
+        "type": "heading",
+        "level": "h2",
+        "text": "Day Trips From Dublin"
+      },
+      {
         "type": "paragraph",
-        "text": "As a base, Dublin also makes it incredibly easy to explore more of the country. I took a day trip out to the Cliffs of Moher, one of the most breathtaking places I’ve ever laid eyes on. Standing there, wind in my face, cliffs dropping off into the sea, I genuinely felt small in the best possible way. Ireland does that to you. Times like these reminds you how wild and ancient the world really is. It’s not just beautiful, it’s grounding."
+        "text": "As a base, Dublin also makes it incredibly easy to explore more of the country. I took a day trip out to the Cliffs of Moher, one of the most breathtaking places I’ve ever laid eyes on. Standing there, wind in my face, cliffs dropping off into the sea, I genuinely felt small in the best possible way. Ireland does that to you. Times like these remind you how wild and ancient the world really is. For more ideas, here are my favourite [day trips from Dublin](/posts/dublin-day-trips)."
       },
       {
         "type": "image",
         "src": "/uploads/webflow/68010866be9ce75ae1139877-cliffs-of-moher.jpg",
         "caption": "Cliffs Of Moher, Ireland"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ireland has something for every kind of traveller. It might not be the cheapest destination (especially Dublin), but it's absolutely worth every euro. And if you're travelling solo and working remotely like I was, you’ll find that it has a way of making you feel right at home."
       }
     ],
     "topPosts": [
@@ -632,7 +833,34 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Georgia is a culturally rich Eurasian country that’s perfect for travellers looking to explore a new destination off the beaten path. This captivating country, rich in beauty and artsy charisma, has a timeless appeal that’s rooted in art, culture, and warm hospitality. In addition to all of that, the food and the wine will blow your mind!"
+        "text": "Georgia is a culturally rich Eurasian country that's perfect for travellers looking to explore somewhere off the beaten path. This captivating country, rich in beauty and artsy charisma, has a timeless appeal that's rooted in art, culture and warm hospitality. And on top of all that, the food and the wine will blow your mind!"
+      },
+      {
+        "type": "paragraph",
+        "text": "I spent two weeks between Tbilisi and Batumi, and Georgia turned out to be an incredibly welcoming place to travel. Georgians are exceptionally friendly, always striking up conversations and enthusiastically recommending their favourite local dishes and wines (usually with a shot of chacha to go with them)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Georgia was also a canvas for my unspoken complexities. I arrived deep in an emotional hole, and the Georgians' loud way of life, open-armed hospitality and eclectic artistry helped me express myself through different avenues. In the heart of Georgia, I found a safe and healthy space to start letting things go, one of the [12 lessons from my second year around the world](/posts/12-lessons-12-countries-12-months-part-2)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Tbilisi, Georgia's Artsy Capital"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tbilisi is the heart and soul of the country: cobbled streets, orthodox churches and modern art installations, with a timeless (and slightly absurd) charm. Think a leaning clock tower that looks like a Picasso painting, an underground steampunk flea market, and the Mother of Georgia towering over the city with a bowl of wine for her guests and a sword for her enemies."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67256756397941a52c24e691-66a9cde9d3e41c129a052bd6-65af098a3416c344d9a5283d-mother-of-georg.jpg",
+        "alt": "The Mother Of Georgia Statue, Tbilisi",
+        "caption": "The Mother Of Georgia Statue, Tbilisi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spend your days soaking in the sulphur baths (I saved mine for my last day of travel exhaustion, and it was so rejuvenating) and your evenings bar-hopping in Fabrika, the hip neighbourhood where locals and travellers are more than happy to share a drink. For half a day out of the city, Mtskheta, Georgia's ancient capital, is just a short cab ride away. My [Tbilisi solo travel guide](/posts/tbilisi-travel-guide) covers it all, and my [16 unmissable things to do in Tbilisi](/posts/tbilisi-things-to-do-travel-guide) is the quick version."
       },
       {
         "type": "heading",
@@ -641,28 +869,49 @@
       },
       {
         "type": "paragraph",
-        "text": "The cost of living in Georgia is relatively affordable, and the city is beautiful of course! Tbilisi, in particular, stands out as an artsy hub, likely to spark the inspiration of digital nomads seeking a vibrant and culturally stimulating environment for their work and lifestyle."
+        "text": "Tbilisi is an artsy hub that's bound to spark the inspiration of digital nomads looking for a vibrant, culturally stimulating place to live and work. The cost of living is affordable, with much better value than Western Europe, and passport holders from 94 countries can live here visa free for up to a year."
       },
       {
         "type": "paragraph",
-        "text": "Georgia stands out as an attractive destination for remote business owners considering its favorable tax perspective. The country's tax laws offer an enticing opportunity for many foreigners to qualify for a low 1% income tax, making it a potentially advantageous choice for international business setups."
-      },
-      {
-        "type": "paragraph",
-        "text": "Adding to its appeal, is its accessible visa policy that allows passport holders from 94 countries to live there visa free."
+        "text": "Georgia is also an attractive base for remote business owners: its tax laws let many foreigners qualify for a low 1% income tax. I break down the cost of living, neighbourhoods, coworking spaces and more in my [guide to Tbilisi for digital nomads](/posts/tbilisi-georgia-digital-nomads), and it made my list of [hidden gems for digital nomads](/posts/hidden-gems-for-digital-nomads)."
       },
       {
         "type": "heading",
         "level": "h2",
-        "text": "Georgian Cuisine"
+        "text": "Georgian Food And Wine"
       },
       {
         "type": "paragraph",
-        "text": "Georgian cuisine is one of the most underrated cuisines in the whole world and undoubtedly deserves more global recognition! I had the pleasure of spending two weeks in Tbilisi and Batumi exploring the depths of Georgian cuisine across hole-in-the-wall eateries to high-end traditional Georgian restaurants. From my experience, I can confidently say that a trip to Georgia is incomplete without diving into its diverse cuisine."
+        "text": "Georgian cuisine is one of the most underrated cuisines in the whole world and undoubtedly deserves more global recognition! I explored it across Tbilisi and Batumi, from hole-in-the-wall eateries to high-end traditional restaurants, and it's easily one of my top 5 cuisines ever."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6725677206388229472257cd-65b5a86733df825a1068ad73-khinkali.jpg",
+        "alt": "Khinkali, Georgia",
+        "caption": "Khinkali, Georgia"
       },
       {
         "type": "paragraph",
-        "text": "From traditional Khinkalis to cheese-filled Khachapuris, Georgian dishes promise a mouthwatering experience. Additionally, as the inventors of wine, the artistry of Georgia’s winemaking enhances every meal, guaranteeing a satiating dining experience."
+        "text": "Start with khinkali, soup-filled dumplings as big as your palm that you eat upside down, and khachapuri adjarian, a boat of bread, cheese, butter and egg that you stir into glorious goo. Wash it all down with Georgian wine (they did invent it, after all). My guide to [11 Georgian dishes you must taste](/posts/georgia-food) has the full menu."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Batumi, An Honest Take"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every stop is a love story. Batumi was designed to be the Las Vegas of the Black Sea, but it fell short of my expectations as a solo traveller and a digital nomad, with its half-abandoned buildings, casinos and a lack of character in places."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6725677e7ad05427969bb423-65b6edee0ee72a952f69ec42-botanical-garden-black-sea-compressify-i.jpg",
+        "alt": "View Of The Black Sea From Batumi's Botanical Garden",
+        "caption": "View Of The Black Sea From Batumi's Botanical Garden"
+      },
+      {
+        "type": "paragraph",
+        "text": "That said, the botanical garden, the coastal weather and the food are lovely. If you're short on time, I'd save it for Tbilisi and other parts of Georgia. Here's my [raw and honest take on Batumi](/posts/batumi)."
       }
     ],
     "topPosts": [
@@ -758,20 +1007,72 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Malaysia is a country of multicultural charm, lush jungles and futuristic cities that all blend together with ease. As part of my 100-day Southeast Asian adventure in early 2025, I spent a week and a half in Penang."
+        "text": "Malaysia is a country of multicultural charm, lush jungles and futuristic cities that all blend together with ease. As part of my 100-day Southeast Asian adventure in early 2025, I spent a week and a half in Penang, a strong cocktail of Malay, Chinese and Tamil cultures."
+      },
+      {
+        "type": "paragraph",
+        "text": "Malaysia also became the hinge on which my entire year turned. I had my next destination all mapped out, then met Alex, a fellow traveller who told me about Vietnam's Nomad Fest happening in just one week. Within 24 hours I'd flipped my plans, and that leap of faith opened the door to a summer across the Mediterranean."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sometimes the universe sends exactly the right person at exactly the right moment. You just have to be brave enough to listen. It's one of my [12 lessons from my third world tour](/posts/12-lessons-12-countries-12-months-part-3)."
       },
       {
         "type": "heading",
         "level": "h2",
-        "text": "Penang Through My Lens"
+        "text": "George Town, An Open-Air Gallery"
       },
       {
         "type": "paragraph",
-        "text": "Penang proudly upholds Malaysia's multiracial and multicultural identity, a strong cocktail of Malay, Chinese and Tamil cultures. I happened to be there during a particularly special week, when I got to experience Thaipusam and Chap Goh Mei, two major celebrations for the Tamil and Chinese communities."
+        "text": "The heart and soul of Penang lie in George Town, its colourful capital that oozes old-world energy. Penang is said to be Asia's street art capital, and you could spend days getting lost in its murals, sculptures and installations."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67b34c4fe362896dfae26557-street-art.jpg",
+        "alt": "Street Art In George Town, Penang",
+        "caption": "Street Art In George Town, Penang"
       },
       {
         "type": "paragraph",
-        "text": "From the colours of George Town and its street art to night markets, Hin Bus Depot and the views from Penang Hill, it's all in my [Penang photo journal](/posts/penang-malaysia-solo-photo-journal)."
+        "text": "As a designer, I was constantly in awe: every corner, every wall, every alley had something visually striking. See it all in my [Penang photo journal](/posts/penang-malaysia-solo-photo-journal)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Thaipusam And Chap Goh Mei"
+      },
+      {
+        "type": "paragraph",
+        "text": "I happened to be in Penang during a particularly special week, with Thaipusam and Chap Goh Mei, two major celebrations for the Tamil and Chinese communities. Devotees dressed in yellow made their way up to the hilltop temple for Thaipusam, carrying offerings and performing extreme acts of devotion. The energy was colourful, intense and powerful."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67b34ca847e616083c51ad20-thaipusam-ganesh.jpg",
+        "alt": "Thaipusam In Penang",
+        "caption": "Thaipusam In Penang"
+      },
+      {
+        "type": "paragraph",
+        "text": "A few days later, on Chap Goh Mei, the final night of Lunar New Year, I made my way to Kek Lok Si, Malaysia's largest Buddhist temple. Seeing it illuminated that night was nothing short of magical."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Penang After Dark And Hin Bus Depot"
+      },
+      {
+        "type": "paragraph",
+        "text": "Penang comes to life at night, from Macallum and Batu Ferringhi night markets to street bars and live rock bands on Love Lane and Chulia Street, plus hidden speakeasies and sky-high rooftop lounges."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67b36c4b06d971a678c6c632-hin-bus.jpg",
+        "alt": "Hin Bus Depot, Penang",
+        "caption": "Hin Bus Depot, Penang"
+      },
+      {
+        "type": "paragraph",
+        "text": "If I had to pick a favourite spot, though, it'd be Hin Bus Depot, a former bus depot turned creative hub for artists, designers and indie brands. On weekends it transforms into Hin Market, buzzing with handmade crafts, vintage clothes and so much good food."
       }
     ]
   },
@@ -829,7 +1130,11 @@
       },
       {
         "type": "paragraph",
-        "text": "The UK taught me that travelling doesn't have to be all about yourself. It can be about building a deeper connection with the people you care about. Here are my guides and stories from the UK."
+        "text": "What I treasure most about the UK is all the people from different chapters of my life (family, friends, university mates and fellow travellers) who ended up here. I even kicked off my second trip around the world in London, right before Christmas, because they make the cold, dark months feel warm and light."
+      },
+      {
+        "type": "paragraph",
+        "text": "The UK taught me that travelling doesn't have to be all about yourself. It can be about building a deeper connection with the people you care about. Read more in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months) and its [second chapter](/posts/12-lessons-12-countries-12-months-part-2)."
       },
       {
         "type": "heading",
@@ -838,20 +1143,55 @@
       },
       {
         "type": "paragraph",
-        "text": "Belfast, the capital of Northern Ireland, is an ancient city steeped in deep history and vibrant culture. It gives me the vibe of a cheerful grandfather: the life of the party, loved by everyone. The locals are incredibly friendly and they sure know how to have a good time. I can confidently declare Belfast my favourite city in the UK. Yes, even more than London, and that's a bold statement!"
+        "text": "Belfast, the capital of Northern Ireland, is an ancient city steeped in deep history and vibrant culture. It gives me the vibe of a cheerful grandfather: the life of the party, loved by everyone. The locals are incredibly friendly and they sure know how to have a good time. I can confidently declare Belfast my favourite city in the UK. Yes, even more than London!"
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66b077f50f886d4557326539-6535f484c3ba19b43f684dda-duke-of-york-neon-in-belfast-northern-ir.jpg",
+        "alt": "Cathedral Quarter, Belfast",
+        "caption": "Cathedral Quarter, Belfast"
       },
       {
         "type": "paragraph",
-        "text": "Three to four days is ample time to savour the city. From pub crawls in the Cathedral Quarter to the Peace Walls, it's all in my [Belfast solo travel guide](/posts/belfast-travel-guide)."
+        "text": "Three to four days is ample time to savour the city, from the restaurants and pubs of Cathedral Quarter, the heartbeat of Belfast, to a riverside stroll along the Lagan. It's all in my [Belfast solo travel guide](/posts/belfast-travel-guide)."
       },
       {
         "type": "heading",
         "level": "h2",
-        "text": "Lessons From The Road"
+        "text": "Peace Walls And The Troubles"
       },
       {
         "type": "paragraph",
-        "text": "I kicked off my second trip around the world in London, right before Christmas. Read about what the UK taught me in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months) and its [second chapter](/posts/12-lessons-12-countries-12-months-part-2)."
+        "text": "The Peace Walls were built after the start of the Troubles in 1969 to ease tensions between the Loyalist and Nationalist communities. Today they're covered in murals, and Belfast's streets are a vibrant canvas of street art and graffiti from artists around the world."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66b077f50f886d455732656f-6535f4d97ecc65ca6b58b519-peace-wall-in-belfast-northern-ireland.jpg",
+        "alt": "Peace Wall, Belfast",
+        "caption": "Peace Wall, Belfast"
+      },
+      {
+        "type": "paragraph",
+        "text": "For the full story, take the one-hour Black Cab Tour through the political history of Northern Ireland, from the back of a classic black cab. Then visit the Titanic Museum: the world's most famous ship was built right here in Belfast."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Pints, Pub Crawls And Irish Coffee"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Belfast Pub Crawl was one of the most enjoyable experiences I had in the city, and an awesome way to make friends and explore the nightlife."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66b077f50f886d455732654c-6535f4b93268205b9f283c14-belfast-pub-crawl-in-belfast-northern-ir.jpg",
+        "alt": "Belfast Pub Crawl",
+        "caption": "Belfast Pub Crawl"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you like beer, you owe it to Belfast to have a pint of Guinness at the Duke of York, the city's most iconic pub. And if you enjoy a coffee and a drink, order an Irish coffee: hot coffee, Jameson, sugar and cream. Surely the best of both worlds."
       }
     ]
   },
@@ -910,6 +1250,14 @@
         "text": "Indonesia is a country of thousands of islands, full of temples, volcanoes, surf and deep cultural roots. I started my 100-day Southeast Asian adventure in early 2025 by spending a month on the Island of the Gods, Bali, splitting my time between Canggu, Ubud and Uluwatu."
       },
       {
+        "type": "paragraph",
+        "text": "Ubud crept up on me like the best kind of surprise, revealing a piece of myself I didn't even know was missing. It allowed me to witness a culture so deeply rooted, so beautifully preserved, that it made me rethink everything I thought I knew about identity and belonging."
+      },
+      {
+        "type": "paragraph",
+        "text": "There's something powerful about how the Balinese cherish their culture alongside growing tourism: their connection to their land, each other, rituals, faith, traditions, and even to visitors like me. It's one of my [12 lessons from my third world tour](/posts/12-lessons-12-countries-12-months-part-3)."
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Indonesia For Digital Nomads"
@@ -917,6 +1265,12 @@
       {
         "type": "paragraph",
         "text": "Bali is famously known as the digital nomad capital of the world. Nomad life here is centred around a wellness-based culture with a strong spiritual side, and there's accommodation for every budget, from guesthouses to upscale villas. Heads up though: Bali has been dealing with heavy tourism, so factor that into your plans. Indonesia made my list of the [best countries for digital nomads](/posts/best-digital-nomad-countries-2025)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67afc1a20fd380a88e9d299c-digital-nomad-in-bali.jpg",
+        "alt": "Digital Nomad Life In Bali",
+        "caption": "Digital Nomad Life In Bali"
       },
       {
         "type": "paragraph",
@@ -932,6 +1286,12 @@
         "text": "I was convinced I'd thrive in Canggu's social buzz, but it was Ubud's culture, connection and spiritual energy that transformed my trip. Read the story in my [Ubud photo journal](/posts/ubud-culture-growth)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/67afc1e5874ede07fa581bb4-rice-terraces-ubud.jpg",
+        "alt": "Rice Terraces In Ubud, Bali",
+        "caption": "Rice Terraces In Ubud, Bali"
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Beyond Bali"
@@ -939,6 +1299,12 @@
       {
         "type": "paragraph",
         "text": "A day trip to Nusa Penida is the best way to see another side of Indonesia: dramatic cliffs, sandy beaches and that iconic T-Rex-shaped peninsula. It's wild, beautiful and far less developed than Bali. Here's how to [plan a day trip to Nusa Penida](/posts/nusa-penida-day-trip-from-bali)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/681809273edba4f99a318387-t-rex-beach.jpg",
+        "alt": "T-Rex Beach, Nusa Penida",
+        "caption": "T-Rex Beach, Nusa Penida"
       }
     ]
   },
@@ -995,6 +1361,10 @@
         "text": "Spain is all about tapas trails, seaside escapes and lively cities bursting with energy and art. With its vibrant culture, rich history and laid-back lifestyle, it's an excellent combo of work and play. Personally, I think it's hard to beat the siesta and fiesta culture the country offers!"
       },
       {
+        "type": "paragraph",
+        "text": "The Spanish way of life is essentially a manifesto written in sangria and seafood. Dinner doesn't start until 9pm, markets overflow with colour and noise and the smell of jamón, and beaches are treated as serious destinations, not afterthoughts."
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Spain For Digital Nomads"
@@ -1002,6 +1372,12 @@
       {
         "type": "paragraph",
         "text": "Spain is a top choice for digital nomads thanks to its warm weather, stunning coastlines, flavourful cuisine and a cost of living that's more affordable than most major European countries. Remote work friendly cafés and coworking spots are dotted all around its big cities, and there's a strong nomad community to plug into. It made my list of the [best countries for digital nomads](/posts/best-digital-nomad-countries-2025)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66f9a82a49279bcda2021a13-64640495c2f9ae6a4c340477-bilbao-guggenheim.jpg",
+        "alt": "Bilbao, Spain",
+        "caption": "Bilbao, Spain"
       },
       {
         "type": "paragraph",
@@ -1014,7 +1390,36 @@
       },
       {
         "type": "paragraph",
-        "text": "Barcelona, the Catalan capital, is known for its beaches, museums and strong artistic tradition, plus a thriving tech scene with plenty of coworking spaces. It's pricier than other Spanish cities and can get crowded in peak season, so plan ahead. See why it's one of my [coastal cities for digital nomads](/posts/coastal-digital-nomad-cities)."
+        "text": "Barcelona hit me like lightning when I was twelve: music spilling from balconies, art on every corner, and culture you breathed in the alleys rather than visited in museums. A decade and a half later, I almost didn't go back, not wanting to ruin a perfect memory. Instead, I discovered something even more beautiful: love that evolves. It'll always be the first destination I ever fell in love with. This one's for twelve-year-old me. Read the story in [12 lessons from my third world tour](/posts/12-lessons-12-countries-12-months-part-3)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6734befa6f794472d45458ca-6734bedaf58b524b56f3f2a9-barcelona.jpg",
+        "alt": "Barcelona, Spain",
+        "caption": "Barcelona, Spain"
+      },
+      {
+        "type": "paragraph",
+        "text": "For nomads, the Catalan capital has beaches, museums, a strong artistic tradition and a thriving tech scene with plenty of coworking spaces. It's pricier than other Spanish cities and can get crowded in peak season, so plan ahead. See why it's one of my [coastal cities for digital nomads](/posts/coastal-digital-nomad-cities)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Eating Your Way Through Spain"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Mediterranean coast is exactly as good as everyone says, but San Sebastián is where anyone with a serious food obsession should go first. Hopping from bar to bar for pintxos, tiny perfect things, is one of the most genuinely pleasurable travel experiences I've ever had."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/68d8f0c171fc36b84459b991-spain.jpg",
+        "alt": "Girona & A Seaside Lunch In Catalonia",
+        "caption": "Girona & A Seaside Lunch In Catalonia"
+      },
+      {
+        "type": "paragraph",
+        "text": "For free tapas with your drinks, head to Granada, a smaller city famous for its beautiful Islamic architecture. See which other Spanish dishes and cities made the cut in [the best countries for Taurus travel](/posts/taurus-travel-countries)."
       }
     ]
   },
@@ -1065,7 +1470,34 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Greece is a country of sun-drenched islands, ancient ruins and warm, welcoming village life. I explored its ancient wonders on a week-long December stopover, and stumbled upon a hidden secret: the magic of travelling off season. Uncrowded streets and a quieter side of Greece that only a few get to see."
+        "text": "Greece is a country of sun-drenched islands, ancient ruins and warm, welcoming village life. It strips travel back to its essentials: water this shade of blue, food this fresh, and light that goes a particular shade of gold in the late afternoon."
+      },
+      {
+        "type": "paragraph",
+        "text": "I've been twice: first on a week-long December stopover, then island-hopping as the grand finale of my third year around the world."
+      },
+      {
+        "type": "paragraph",
+        "text": "Everything here is unhurried. The pace isn't slow because nothing works, it's slow because everyone has decided together that this is the better way to live."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Island Hopping In The Cyclades"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mykonos, Naxos and Santorini each reflected a different side of me. Mykonos brought out my energetic social side, with new friends and celebrations that lasted until sunrise. Naxos felt like finding my village, spending a week with fifty other nomads and creating community wherever we went."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/68d8f11dc2936843e81b39ea-greece.jpg",
+        "alt": "Mykonos, Greece",
+        "caption": "Mykonos, Greece"
+      },
+      {
+        "type": "paragraph",
+        "text": "Then Santorini, my solo finale, where I wandered famous viewpoints and hidden hiking trails, lost in reflection about the year behind me. Every island has its own personality: Crete for food and history, Naxos for authentic island life without the crowds, Milos for landscapes out of a dream. Read the whole story in [12 lessons from my third world tour](/posts/12-lessons-12-countries-12-months-part-3)."
       },
       {
         "type": "heading",
@@ -1074,11 +1506,36 @@
       },
       {
         "type": "paragraph",
-        "text": "Athens is a charming city with bustling culture, good weather, vibey rooftop bars, delicious food and rich history. It's close to the Greek islands and the rest of Europe and Asia, and it's quite easy on the pocket. If you're after a longer stay, Greece also offers a digital nomad visa for non-EU citizens. Athens is one of my [5 favourite digital nomad cities](/posts/digital-nomad-cities)."
+        "text": "Athens is a charming city with bustling culture, good weather, vibey rooftop bars, delicious food and rich history. It's close to the Greek islands and the rest of Europe and Asia, and it's quite easy on the pocket."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/672566210638822947218262-641456c65e109e552b3bf17a-athens-greece-min.jpg",
+        "alt": "Athens, Greece",
+        "caption": "Athens, Greece"
       },
       {
         "type": "paragraph",
-        "text": "Read about what Greece taught me in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
+        "text": "For a productive work sesh, I recommend hotdesking from Selina Theatrou, a great place to meet others too. If you're after a longer stay, Greece also offers a digital nomad visa for non-EU citizens. Athens is one of my [5 favourite digital nomad cities](/posts/digital-nomad-cities)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Greece Off Season"
+      },
+      {
+        "type": "paragraph",
+        "text": "On my first trip, while exploring the ancient wonders of Greece on a week-long December stopover, I stumbled upon a hidden secret: the magic of travelling off season."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/672566e79b5ca75c00b6d9aa-648265d0760ea5a50d041d79-greece.jpg",
+        "alt": "The Acropolis, Athens",
+        "caption": "The Acropolis, Athens"
+      },
+      {
+        "type": "paragraph",
+        "text": "Embrace the tranquillity, relish the uncrowded streets, and witness a quieter side of Greece that only a few get to see. Read about what it taught me in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
       }
     ]
   },
@@ -1139,6 +1596,10 @@
         "text": "Thailand has something for every type of traveller: solo, adventure, luxury, family, couple, budget. You name it and Thailand will deliver. Here are my guides and stories from the Land of Smiles."
       },
       {
+        "type": "paragraph",
+        "text": "Thailand does something clever: it gives you the luxury resort *and* the street food cart, and somehow neither one cancels the other out. Stay somewhere with an infinity pool overlooking the jungle, walk fifteen minutes, and eat the best pad krapao of your life for the price of a coffee back home."
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Thailand For Digital Nomads"
@@ -1146,6 +1607,12 @@
       {
         "type": "paragraph",
         "text": "Year-round tropical weather, affordability, ocean access, electric nightlife and mouthwatering food. Thailand has been a favourite for remote workers since the beginning of the digital nomad wave, and it's well equipped with coworking spaces, work-friendly cafés and fast internet. Find your city in my guide to [the digital nomad life in Thailand across 7 destinations](/posts/thailand-digital-nomad-cities)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/673844551b7da7852946f1d5-673840d012ab66f45bb61cfb-chiang-mai-doi-suthep.jpg",
+        "alt": "Chiang Mai, Thailand",
+        "caption": "Chiang Mai, Thailand"
       },
       {
         "type": "paragraph",
@@ -1159,6 +1626,35 @@
       {
         "type": "paragraph",
         "text": "With beautiful jungles, stunning beaches and lush mountains, Thailand is home to a wealth of natural wonders, and hopping between its islands is the best way to see them. Every full moon, the beach of Haad Rin in Koh Phangan glows with neon energy for the Full Moon Party. It's one for the bucket list, and you can see why in my [party cities for solo travellers](/posts/party-cities-with-wild-nightlife-for-solo-travellers)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66fa3fc32b220f297fadb484-64046fcf156eb101b1bd1539-full-moon-party-koh-phangan-thailand.jpg",
+        "alt": "Full Moon Party In Koh Phangan",
+        "caption": "Full Moon Party In Koh Phangan"
+      },
+      {
+        "type": "paragraph",
+        "text": "And when you need to recover, the spa culture is world-class and affordable in ways that feel almost unreasonable. A four-hour traditional Thai massage on Koh Samui will reset something in your body that you didn't know was broken."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Coming Full Circle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Growing up, my parents took me to Thailand multiple times, the family trips that shaped my love for travel and adventure. Years later, I flew them out and got to be the one planning the itinerary, choosing the restaurants and showing them hidden gems."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/68d8f0ec7043925d3b1353c4-thailand.jpg",
+        "alt": "Wat Pho, Bangkok",
+        "caption": "Wat Pho, Bangkok"
+      },
+      {
+        "type": "paragraph",
+        "text": "There's something magical about switching roles and giving back to the people who first showed you the world. Sometimes the best travel memories are about sharing beloved destinations with the people who matter most. Read more in [12 lessons from my third world tour](/posts/12-lessons-12-countries-12-months-part-3)."
       }
     ]
   },
@@ -1228,8 +1724,33 @@
         "text": "The symmetrical architecture and tilework had me awestruck, and as a designer, I really vibed with the dominant colours of green, blue and cream that are present everywhere. Uzbekistan's geometric patterns even left a mark on [how I design](/posts/how-my-digital-nomad-life-made-me-a-better-designer)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/682e31e77e52665c8cbcb8e3-bukhara.jpg",
+        "alt": "Ulugbek Madrasah, Bukhara",
+        "caption": "Ulugbek Madrasah, Bukhara"
+      },
+      {
         "type": "paragraph",
-        "text": "My [Uzbekistan itinerary and travel guide](/posts/uzbekistan-itinerary-travel-guide) covers 7 to 10 days across Tashkent, Samarkand, Bukhara and Khiva, with things to do, where to stay and how to get around."
+        "text": "My [Uzbekistan itinerary and travel guide](/posts/uzbekistan-itinerary-travel-guide) covers 7 to 10 days across Tashkent, Samarkand, Bukhara and Khiva, with things to do, where to stay and how to get around. Getting between Tashkent, Samarkand and Bukhara is easy on the fast, clean Afrosiyob bullet train, around 2 hours a hop."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Samarkand, The Heart Of The Silk Road"
+      },
+      {
+        "type": "paragraph",
+        "text": "Samarkand was hands down my favourite city in Uzbekistan. It has an equal balance of mind-blowing ancient beauty and the modern amenities you need for a comfortable stay."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/682e317745cb3841d63dc861-reigstan.jpg",
+        "alt": "Registan, Samarkand",
+        "caption": "Registan, Samarkand"
+      },
+      {
+        "type": "paragraph",
+        "text": "From the Registan to the tiled tombs of Shah-i-Zinda and Gur-e-Amir, it has the most to see in the country. I recommend spending 3 nights here and exploring every corner of the city in depth."
       },
       {
         "type": "heading",
@@ -1239,6 +1760,16 @@
       {
         "type": "paragraph",
         "text": "Uzbek cuisine is a blend of Central Asian, Persian and Russian traditions, rich in flavour and extremely meat heavy. Vegetarians might have a hard time, but carnivores will thrive. I tried as much local food as possible on my 10-day trip, and these are the [7 traditional Uzbek foods you have to taste](/posts/food-in-uzbekistan)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6725663ac9421257b57447e7-643b05ef354c78068c6791b9-plov-2.jpg",
+        "alt": "Plov At The Plov, Bukhara",
+        "caption": "Plov At The Plov, Bukhara"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with plov, the #1 Uzbek dish, then work your way through streetside shashliks, manti dumplings with sour cream, and samsa fresh out of the tandoor. As someone who loves dumplings and momos, manti was the perfect starter."
       }
     ]
   },
@@ -1308,6 +1839,31 @@
         "text": "Good weather, sandy beaches, flamboyant cities, rich culture, killer parties and mindblowing food. Mexico's nomad hubs go coast to coast, from beachside paradises like Playa del Carmen and Puerto Vallarta to cultured cities like Oaxaca and Mexico City. It made my list of the [best countries for digital nomads](/posts/best-digital-nomad-countries-2025)."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/6725660617a38866ab0915aa-64046f1cbac136429c83ca25-tulum-mexico.jpg",
+        "alt": "Tulum, Mexico",
+        "caption": "Tulum, Mexico"
+      },
+      {
+        "type": "paragraph",
+        "text": "Being in the heart of the Americas makes your money stretch further if you're coming from up north, all in the same time zone. And the growing expat and nomad communities mean networking events, meetups and collaborations."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Playa del Carmen, Work By The Waves"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tacos, sunshine and the Caribbean on your doorstep: what more do you need? Playa del Carmen is an hour from both Cancún and Tulum, and it's bigger, with much better city facilities, than either of them."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/67256708e4cb32d85903153d-64d1d91fa1c16dc450b239ef-playa-del-carmen-mexico.jpg",
+        "alt": "Playa del Carmen, Mexico",
+        "caption": "Playa del Carmen, Mexico"
+      },
+      {
         "type": "paragraph",
         "text": "Playa del Carmen sits between Cancún and Tulum on the Caribbean coast, with a growing nomad community and plenty of cafés and coworking spaces. See why it's one of my [favourite digital nomad cities](/posts/digital-nomad-cities) and [coastal cities for digital nomads](/posts/coastal-digital-nomad-cities)."
       },
@@ -1319,6 +1875,16 @@
       {
         "type": "paragraph",
         "text": "If social media was a place on earth, it would undoubtedly take the shape of Tulum. Amidst its boho-chic aesthetics and stunning beaches, Tulum is known for wild parties that feel like a fever dream. I've partied there twice, and here's [where to party in Tulum and when](/posts/tulum-nightlife-and-party-spots). Tulum and Playa both made my list of [party cities for solo travellers](/posts/party-cities-with-wild-nightlife-for-solo-travellers)."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/672567460503f5d73e92ae22-6560c514914b06c00e8bc26b-gitano-tulum.jpg",
+        "alt": "Gitano, Tulum",
+        "caption": "Gitano, Tulum"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gitano, with its old-school disco ball over an open-air dance floor, was my favourite spot. Plot twist: Santino's rooftop in Tulum Centro takes the crown. It's always lit, and full of backpackers and locals."
       }
     ]
   },
@@ -1369,7 +1935,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Turkey is where ancient wonders meet modern vibrance, from bustling bazaars to sunny beaches. Turkey taught me that there's always beauty in chaos. Get lost in the backstreets, talk to the locals, and experience a place in all its messy glory."
+        "text": "Turkey is where ancient wonders meet modern vibrance, from bustling bazaars to sunny beaches. Turkey taught me that there's always beauty in chaos: get lost in the backstreets, talk to the locals, and experience a place in all its messy glory. It's one of my [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Turkey is the sensory one. It hits you from every direction at once and somehow feels comforting rather than overwhelming. Istanbul's Grand Bazaar smells of spice and leather and something sweet you can't identify, the food is layered, rich and generous, and a hammam is a non-negotiable. It made my list of [the best countries for Taurus travel](/posts/taurus-travel-countries)."
       },
       {
         "type": "heading",
@@ -1379,10 +1949,6 @@
       {
         "type": "paragraph",
         "text": "Istanbul's nightlife is legendary and completely underrated. Most people would never guess how hard Istanbul goes, and it sure surprised me! My first night there included a party bus, a burning bar and a rooftop club. Read more in my [party cities for solo travellers](/posts/party-cities-with-wild-nightlife-for-solo-travellers)."
-      },
-      {
-        "type": "paragraph",
-        "text": "And read about what Turkey taught me in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
       }
     ]
   },
@@ -1396,7 +1962,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Morocco is a highly sought-after travel destination with a vast culture to explore and plenty of activities to keep travellers engaged. I spent a month exploring Morocco and had an unforgettable experience that left me charmed and inspired and I couldn’t recommend it enough."
+        "text": "Morocco is a highly sought-after travel destination with a vast culture to explore and plenty of activities to keep travellers engaged. I spent a month exploring Morocco and had an unforgettable experience that left me charmed and inspired, and I couldn't recommend it enough."
+      },
+      {
+        "type": "paragraph",
+        "text": "I welcomed in the new year with a bang, amidst Morocco's colourful medinas, flavourful alleys, raw desert and open ocean. It taught me to find that thing that makes my heart skip a beat and just go do it. You'll feel a little more unstoppable than you did yesterday, I promise. It's one of my [12 lessons from my second year around the world](/posts/12-lessons-12-countries-12-months-part-2)."
+      },
+      {
+        "type": "paragraph",
+        "text": "What I loved most about Morocco was the fusion of French, Spanish, Arab and African cultures found throughout the country. This unique blend of cultures gives Morocco its distinctive touch."
       },
       {
         "type": "heading",
@@ -1418,11 +1992,58 @@
       },
       {
         "type": "paragraph",
+        "text": "Morocco is also relatively affordable compared to its European neighbours just to the north, with a buzzing community of locals and travellers and solid internet. I break down 8 cities and their vibes in my [digital nomad guide to Morocco](/posts/morocco-digital-nomads)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Marrakesh, Medinas And 5 AM Beats"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marrakesh, Morocco's most popular city, is a bustling, energetic metropolis that blends old traditional culture with a modern outlook, from the Old Medina to the picturesque Jardin Majorelle and the Yves Saint Laurent museum."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66a55633ccf8fbadb74f16be-66284f909fd8936ffe3eb6b0-jardin-majorelle.jpg",
+        "alt": "Jardin Majorelle, Marrakesh",
+        "caption": "Jardin Majorelle, Marrakesh"
+      },
+      {
+        "type": "paragraph",
         "text": "In most cities, there is a balanced presence of conservative and liberal ideologies reflecting the theme old versus new theme in everyday Moroccan life. In global Moroccan cities such as Marrakech, Casablanca, and Tangier, the nightlife is poppin’ with parties and alcohol flowing until 5 AM. However, in more traditional places like Fez and Chefchaouen, most places tend to wind down by 10 PM."
       },
       {
         "type": "paragraph",
-        "text": "What I loved most about Morocco was the fusion of French, Spanish, Arab, and African cultures found throughout the country. This unique blend of cultures gives Morocco its distinctive touch."
+        "text": "What truly stood out to me about the nightlife was the music: a blend of French, African and Arabic beats that go hard till 5am. My [Marrakesh solo travel guide](/posts/marrakesh-travel-guide) has where to go, plus day trips to the desert and the Atlas Mountains."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Essaouira, A Bohemian Seaside Haven"
+      },
+      {
+        "type": "paragraph",
+        "text": "Essaouira is Morocco's perfect little bohemian seaside haven, straight out of a fever dream: lively markets, cafés, spice-scented lanes, art galleries and a harbour lined with colourful fishing boats. After the hustle of Marrakesh or Fez, its laid-back coastal culture is a striking contrast."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66a5620073ee81ae7886c684-641e30dd915522f5337455b3-essaouira-harbour.jpg",
+        "alt": "The Harbour In Essaouira",
+        "caption": "The Harbour In Essaouira"
+      },
+      {
+        "type": "paragraph",
+        "text": "It's a great spot for digital nomads after a quaint, hippie experience, with coworking at NOQTA Space. Here's [my essential travel guide to Essaouira](/posts/explore-essaouira), and why it's one of my [hidden gems for digital nomads](/posts/hidden-gems-for-digital-nomads)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "The Taste Of Morocco"
+      },
+      {
+        "type": "paragraph",
+        "text": "Moroccan cuisine is an absolute gem, often overlooked by many, with rich flavours, aromatic spices and vibrant colours. From slow-cooked tajines and couscous to pastilla and endless glasses of mint tea, here are [8 traditional dishes you must try in Morocco](/posts/moroccan-food-for-travellers)."
       }
     ],
     "topPosts": [
@@ -1573,7 +2194,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Kazakhstan is a land of vast steppes, modern cities, breathtaking landscapes and nomadic roots. It was meant to be a stopover, and it ended up stealing the limelight from my original destination. That's the beauty of life: it delights you with unexpected gifts."
+        "text": "Kazakhstan is a land of vast steppes, modern cities, breathtaking landscapes and nomadic roots. It was meant to be a stopover, and it ended up stealing the limelight from my original destination. That's the beauty of life: it delights you with unexpected gifts, one of my [12 lessons from my second year around the world](/posts/12-lessons-12-countries-12-months-part-2)."
+      },
+      {
+        "type": "paragraph",
+        "text": "I'd say Almaty is one of those hidden gems for tourists, digital nomads and solo travellers worldwide. And I have a feeling it'll stay a hidden gem for a while, so make the most of it before it gets discovered."
       },
       {
         "type": "heading",
@@ -1585,8 +2210,52 @@
         "text": "I'm all for Almaty's vibes! It's a modern metropolis tucked into the Zailiysky Alatau mountains, with city life that's both chic and laid-back, plus incredible restaurants, bars and cafés. It gave me the feel of a classic Western European city minus the tourist bustle. Now isn't that the dream?"
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/6712678fbe4558dee383ebd6-6510c53af5f5d64b82f48c56-koke-tobe-in-almaty-kazakhstan.jpg",
+        "alt": "View From Koke Tobe, Almaty",
+        "caption": "View From Koke Tobe, Almaty"
+      },
+      {
         "type": "paragraph",
-        "text": "And there's a reason Kazakhstan is called the Switzerland of Asia. The mountain landscapes will blow your mind. My [Almaty travel guide](/posts/almaty-kazakhstan-travel-guide) covers things to do, day trips and where to stay, and Almaty is one of my [underrated cities for digital nomads](/posts/hidden-gems-for-digital-nomads)."
+        "text": "Panfilov Street is the heartbeat of the city, full of art installations, local artists and musicians. Ride the cable car up to Koke Tobe for the best sunset in town, then grab a cocktail with a view at Barfly, atop Hotel Kazakhstan. My [Almaty travel guide](/posts/almaty-kazakhstan-travel-guide) covers it all, and Almaty is one of my [underrated cities for digital nomads](/posts/hidden-gems-for-digital-nomads)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Into The Mountains"
+      },
+      {
+        "type": "paragraph",
+        "text": "There's a reason Kazakhstan is called the Switzerland of Asia: the mountain landscapes will blow your mind. Big Almaty Lake is just an hour's drive from the city. I made my way up in early April, when the lake was completely frozen over, and that icy natural beauty made my trip!"
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6712678fbe4558dee383ebe5-6510c46b256c06db0b479a11-big-almaty-lake-in-almaty-kazakhstan-2.jpg",
+        "alt": "Freezing At Big Almaty Lake",
+        "caption": "Freezing At Big Almaty Lake"
+      },
+      {
+        "type": "paragraph",
+        "text": "Almaty is sunny in winter and not too cold either, and Shymbulak Mountain Resort is just an hour away for the perfect ski day. Charyn Canyon is still on my list for next time. And if you're flying in or out, book the window seat!"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Kazakh Food, Art And Culture"
+      },
+      {
+        "type": "paragraph",
+        "text": "No matter where I go, I try to sample the depths of the local cuisine. At Sandyq, that meant horse meat stew and beef liver lavash. For more local flavour, wander Green Bazaar, a market dating back to 1875 that's packed with spices, prepared foods and antiques."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/6712678fbe4558dee383ebe2-6510c57733a997b6eb390f17-sandyq-in-almaty-kazakhstan.jpg",
+        "alt": "Beef Liver Lavash & Horse Meat Stew At Sandyq, Almaty",
+        "caption": "Beef Liver Lavash & Horse Meat Stew At Sandyq, Almaty"
+      },
+      {
+        "type": "paragraph",
+        "text": "I also had a wonderful time at the Abylkhan Kasteev State Museum of Arts, with its balanced blend of traditional pieces and modern creations, and at Zenkov's Cathedral, a golden, glittering cathedral in the heart of the city."
       }
     ]
   },
@@ -1640,7 +2309,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Serbia is all about electric nightlife, scenic escapes and rich culture in the heart of the Balkans. I spent about two weeks travelling solo and working remotely in Belgrade, taking in the culture at a relaxed pace."
+        "text": "Serbia is all about electric nightlife, scenic escapes and rich culture in the heart of the Balkans. I spent about two weeks travelling solo and working remotely in Belgrade, taking in the culture at a relaxed pace, without the overwhelming tourist hustle of most big European cities."
+      },
+      {
+        "type": "paragraph",
+        "text": "In my native culture, there's a saying that roughly translates to \"guests are akin to god\". I felt at the receiving end of it in Serbia, thanks to the friendships I made there. My Serbian friends introduced me to local traditions and welcomed me into their homes as their own (big shoutout to Nikola!). Serbia reminded me of a core value of life: building meaningful connections with people, one of my [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months-part-2)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Almost all of my time here was spent in Belgrade, so that's where this page lives: kafanas, rakija, raves and all."
       },
       {
         "type": "heading",
@@ -1652,8 +2329,61 @@
         "text": "Sitting on the banks of the Danube, Belgrade is a safe and affordable city with hospitable locals, an underrated food scene, great nightlife and a deep political history. Its architecture is a fascinating mix of brutalist, Viennese and modern styles, and the streets tell the story of everything the city has lived through."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/66b9c501215f1b18c41c685b-66b9c1511a0687eb4cba082b-belgrade-view.jpg",
+        "alt": "Kalemegdan Park, Belgrade",
+        "caption": "Kalemegdan Park, Belgrade"
+      },
+      {
         "type": "paragraph",
-        "text": "Three days is enough to see the main sights, but Belgrade is also great for travelling slow, with a high quality of life at a lower price than most big European cities. Everything you need is in my [Belgrade solo travel guide](/posts/belgrade-solo-travel-guide), from food and nightlife to where to stay and Belgrade for digital nomads."
+        "text": "Three days is enough to see the main sights, but Belgrade is also great for travelling slow, with a high quality of life at a lower price than most big European cities. Everything you need is in my [Belgrade solo travel guide](/posts/belgrade-solo-travel-guide), from things to do and day trips to where to stay."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Kafanas, Rakija And Serbian Food"
+      },
+      {
+        "type": "paragraph",
+        "text": "Serbian cuisine might not be the boldest in flavours, but it's seriously underrated: simple ingredients done to perfection, and a paradise for bakery lovers and hardcore carnivores alike. I completely fell in love with Belgrade's *kafanas*, traditional taverns with checkered tablecloths and live music, where time slows down and the conversation flows late into the night."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66b9c501215f1b18c41c683f-66b9bf771a0687eb4cb7c357-kafana-vibes-in-belgrade.jpg",
+        "alt": "Kafana Vibes In Belgrade",
+        "caption": "Kafana Vibes In Belgrade"
+      },
+      {
+        "type": "paragraph",
+        "text": "Order a *pljeskavica* (the Serbian burger), grab a *burek* from a bakery that's open way too late, and don't leave without trying *knedle*, plum dumplings that are one of the best things I've tried in this world. Expect a shot or two of *rakija*, the local moonshine, along the way. My [Belgrade guide](/posts/belgrade-solo-travel-guide) lists all my favourite dishes."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Belgrade After Dark"
+      },
+      {
+        "type": "paragraph",
+        "text": "Belgrade is a true party city, often making lists of the best clubbing in Europe. Savamala, Ada and bohemian Skadarlija are the hotspots, electronic music lovers have a serious rave culture to tap into, and Exit Festival is just an hour away in Novi Sad. My favourite was Silosi, a hip spot in a reconstructed warehouse by the port, covered in incredible murals."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/66b9c501215f1b18c41c683c-66b9bef4bb34d2d622bae5fa-street-art-in-silosi-belgrade.jpg",
+        "alt": "Street Art In Silosi, Belgrade",
+        "caption": "Street Art In Silosi, Belgrade"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pub and club crawls are one of the best ways to make friends while travelling solo, and Belgrade's are a riot. More of my tips in [how to make friends while travelling solo](/posts/how-to-make-friends-while-travelling-solo)."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Belgrade For Digital Nomads"
+      },
+      {
+        "type": "paragraph",
+        "text": "Belgrade is a fantastic base for remote work: affordable, easy to live in, and full of cosy cafés and modern coworking spaces. Zona Industriale and Norma quickly became my go-to work spots. The tech and creative scene is thriving too, and some of my favourite design collaborators are based here."
       }
     ]
   },
@@ -1710,6 +2440,14 @@
         "text": "Montenegro is an underrated summer destination on the Balkan coast, with Adriatic beaches, medieval towns and rugged mountains all in one small country. I spent two weeks travelling solo here and enjoyed every moment of it."
       },
       {
+        "type": "paragraph",
+        "text": "I'm usually one to work-hard-play-hard on my digital nomad journey, but this time I needed a breather, with less focus on work and more focus on play, and Montenegro was the perfect answer. I let go without a worry in the world, and it was worth every moment."
+      },
+      {
+        "type": "paragraph",
+        "text": "It has superyacht marinas sitting right next to medieval stone towns that have barely changed in five centuries. The contrast shouldn't work, and it completely does. Go now, before everyone else figures it out."
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Montenegro For Solo Travellers"
@@ -1719,8 +2457,52 @@
         "text": "You can drive Montenegro end to end in about four hours, so it's easy to see all the major spots on a short trip. It's safe, welcoming and easy to get around. In many ways it's a refreshingly different take on its popular neighbour, Croatia, and it's slightly more affordable than most EU coastal destinations."
       },
       {
+        "type": "image",
+        "src": "/uploads/webflow/673127e6c034f24469cf0f72-673125e163c551ccda446e18-adriatic-sea-in-budva.jpg",
+        "alt": "Coast Of Montenegro",
+        "caption": "Coast Of Montenegro"
+      },
+      {
         "type": "paragraph",
-        "text": "Kotor and Budva are the best bases for solo travellers. My [Montenegro solo travel guide](/posts/montenegro-travel-guide) covers where to stay, the top places to visit and how to make friends along the way."
+        "text": "Kotor and Budva are the best bases for solo travellers, and they're just 30 minutes apart. My [Montenegro solo travel guide](/posts/montenegro-travel-guide) covers where to stay, the top places to visit and how to make friends along the way."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Kotor, A Medieval Stone Town"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kotor Old Town is one of the most charming small towns I've ever been to: a historic, walled medieval town crafted almost entirely from stone, with winding streets that lead you to local restaurants and cafés."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/673127e6c034f24469cf0f9b-67312625811dfb48936bf51b-streets-of-old-town-kotor.jpg",
+        "alt": "Streets Of Old Town Kotor",
+        "caption": "Streets Of Old Town Kotor"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Bay of Kotor from above, with tiny boats on water so still it looks painted and mountains that drop straight into the sea, is one of the more beautiful things I've seen anywhere. And the crowds are still a fraction of what you'd find in Croatia or Greece."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Budva, Beaches And Boat Parties"
+      },
+      {
+        "type": "paragraph",
+        "text": "Just 30 minutes from Kotor, Budva is Montenegro's lively hub for nightlife, beach vibes and water sports. It's bigger and busier than Kotor, with better beaches, old-town charm and all-day, all-night parties."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/webflow/673127e6c034f24469cf0f6f-673126c0dbe5afc04a9a88f4-boat-party-in-kotor-bay.jpg",
+        "alt": "Boat Party In Kotor Bay",
+        "caption": "Boat Party In Kotor Bay"
+      },
+      {
+        "type": "paragraph",
+        "text": "Montenegro's energetic summer party culture makes it a fun and easy place to meet other solo travellers. Hostels and tour companies host regular boat parties, pub crawls and group dinners. For a slower day, go kayaking on Lake Skadar."
       }
     ]
   },
@@ -1998,6 +2780,10 @@
     "content": [
       {
         "type": "paragraph",
+        "text": "Singapore is a city that appreciates when things are done properly. It's immaculate, genuinely green, and one of the safest and most comfortable cities on earth."
+      },
+      {
+        "type": "paragraph",
         "text": "Singapore wasn't originally a strong contender when I was planning my travels, but the opportunity came up and I said yes. It welcomed me with open arms and taught me to open up to the world, so the world can open up to me. Read more in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
       },
       {
@@ -2007,7 +2793,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The city is immaculate, genuinely green and completely obsessed with food. Hawker centre culture means you can eat Michelin-recognised dishes for under ten dollars at a plastic table, and Gardens by the Bay is not a tourist trap: it's actually extraordinary. It's also one of the safest and most comfortable cities on earth, which is why it made my list of [the best countries for Taurus travel](/posts/taurus-travel-countries)."
+        "text": "The city is completely obsessed with food. Hawker centre culture means you can eat Michelin-recognised dishes for under ten dollars at a plastic table, and Gardens by the Bay is not a tourist trap: it's actually extraordinary. It made my list of [the best countries for Taurus travel](/posts/taurus-travel-countries)."
       }
     ]
   },
@@ -2057,6 +2843,10 @@
       {
         "type": "paragraph",
         "text": "Switzerland is a stunning country known for its picturesque landscapes, snow-capped peaks and crystal-clear lakes. The lakes and the mountains paired together make an unforgettable sight, which is why it's on my list of [countries with mindblowing landscapes](/posts/6-countries-with-mindblowing-landscapes)."
+      },
+      {
+        "type": "paragraph",
+        "text": "From the breathtaking Swiss Alps to the rolling hills of the Swiss Plateau, there's beauty and awe at every turn. And the cheese and chocolate alone justify the cost of the trip, if you're willing to lean into the cliché."
       },
       {
         "type": "heading",
@@ -2114,7 +2904,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Out of all the countries I visited on my first year around the world, Panama caught me by surprise. I had zero expectations and plans when I arrived, and it unveiled itself as the most underrated destination of the trip. Read about it in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
+        "text": "Out of all the countries I visited on my first year around the world, Panama caught me by surprise. I had zero expectations and plans when I arrived, and it unveiled itself as the most underrated destination of the trip."
+      },
+      {
+        "type": "paragraph",
+        "text": "It taught me that the most remarkable surprises await us when we least expect them. Panama reminded me to stay open and curious, because the world is full of delights. Read about it in [12 lessons from 12 countries](/posts/12-lessons-12-countries-12-months)."
       },
       {
         "type": "heading",
@@ -2199,6 +2993,25 @@
         "type": "image",
         "src": "/uploads/2026/12/moonrise-34e730.avif",
         "caption": "Moonrise in Siargao"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Siargao For Digital Nomads"
+      },
+      {
+        "type": "paragraph",
+        "text": "Some of my best work days happened inside Siargao's open-air cafes: woven ceilings, arched windows framing banana leaves, and an iced coffee sweating beside my laptop. They fill up with remote workers from across the world and across the Philippines, all wanting to be laid back while working at their own pace."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/siargao-bamboo-cafe-remote-work.avif",
+        "alt": "Working Remotely From A Bamboo Cafe In Siargao",
+        "caption": "Working Remotely From A Bamboo Cafe In Siargao"
+      },
+      {
+        "type": "paragraph",
+        "text": "As a designer, I found deep work felt lighter here. It's hard to feel boxed in when the breeze comes straight through."
       },
       {
         "type": "heading",
