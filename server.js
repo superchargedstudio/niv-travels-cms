@@ -283,6 +283,7 @@ const server = http.createServer(async (req, res) => {
     }
     if (parts[1] === 'api') {
       if (!authorized(req)) return askLogin(res);
+      if (parts[2] === 'gyg-lab') return json(res, 200, await require('./lib/gyg-lab').handle(url)); // PROTOTYPE, local only
       return await api(req, res, parts);
     }
 

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-08-11T07:41:34.713Z",
   "publishedAt": "2024-08-11T07:41:34.713Z",
-  "updatedAt": "2026-12-17T22:06:27.256Z",
+  "updatedAt": "2026-12-18T00:52:59.438Z",
   "title": "Belgrade, Serbia For Solo Travellers: A Must-See Guide",
   "intro": "Planning a solo trip to Belgrade? Discover the best places to visit, where to eat, and how to make the most of your time with this solo travel guide.",
   "header": "Belgrade For Solo Travellers: Things To Do, Cuisine, Nightlife, Attractions, Where To Stay, And More!",
@@ -22,69 +22,11 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Belgrade For Solo Travellers"
-        },
-        {
-          "text": "Things To Do In Belgrade"
-        },
-        {
-          "text": "Day Trips From Belgrade"
-        },
-        {
-          "text": "Tours & Experiences To Book In Belgrade"
-        },
-        {
-          "text": "Cuisine, Food, And Drinks In Belgrade"
-        },
-        {
-          "text": "Where To Stay In Belgrade"
-        },
-        {
-          "text": "Getting To Belgrade"
-        },
-        {
-          "text": "Is Belgrade Expensive For Solo Travellers?"
-        },
-        {
-          "text": "Nightlife For Solo Travellers In Belgrade"
-        },
-        {
-          "text": "Meeting People In Belgrade"
-        },
-        {
-          "text": "Getting To Belgrade"
-        },
-        {
-          "text": "Getting Around Belgrade"
-        },
-        {
-          "text": "Safety In Belgrade For Solo Travellers"
-        },
-        {
-          "text": "Belgrade For Digital Nomads"
-        },
-        {
-          "text": "Getting A SIM In Belgrade"
-        },
-        {
-          "text": "FAQs About Travelling Solo In Belgrade"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Belgrade For Solo Travellers"
     },
     {
       "type": "paragraph",
-      "text": "Situated on the banks of the Danube, Belgrade is a buzzing city right in the heart of the Balkans. Belgrade is a great stop for anyone travelling through Eastern Europe and wants a taste of Balkan big city energy. Belgrade is a safe and affordable metropolis that has hospitable locals, an underrated food scene, great nightlife, and a deep political history."
+      "text": "Situated on the banks of the Danube, Belgrade is a buzzing city right in the heart of the Balkans. Belgrade is a great stop for anyone travelling through Eastern Europe who wants a taste of Balkan big city energy. Belgrade is a safe and affordable metropolis that has hospitable locals, an underrated food scene, great nightlife, and a deep political history."
     },
     {
       "type": "paragraph",
@@ -101,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "No matter the time of day, you'll always find people relaxing at cafes or *kafanas* (traditional patio restobars), enjoying drinks or hearty Serbian dishes that will put you to sleep after the last bite. Local favourites like *pljaskavica* and *knedle* are simply iconic."
+      "text": "At any hour, you'll find people relaxing at cafes or *kafanas* (traditional patio restobars), enjoying drinks or hearty Serbian dishes that will put you to sleep after the last bite. Local favourites like *pljaskavica* and *knedle* are simply iconic."
     },
     {
       "type": "paragraph",
@@ -119,7 +61,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Belgrade Fortress & Kalemegdan Park"
+      "text": "Belgrade Fortress & Kalemegdan Park",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -142,7 +85,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Skadarlija"
+      "text": "Skadarlija",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -151,7 +95,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Kneza Mihaila Street & Republic Square"
+      "text": "Kneza Mihaila Street & Republic Square",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -169,7 +114,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "National Museum Of Serbia"
+      "text": "National Museum Of Serbia",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -183,7 +129,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Saint Sava Church"
+      "text": "Saint Sava Church",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -197,7 +144,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ada Medjica"
+      "text": "Ada Medjica",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -206,7 +154,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Nikola Tesla Museum"
+      "text": "Nikola Tesla Museum",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -215,7 +164,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Zemun"
+      "text": "Zemun",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -229,7 +179,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Street Art In Belgrade"
+      "text": "Street Art In Belgrade",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -243,7 +194,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Hotel Moskva"
+      "text": "Hotel Moskva",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -256,7 +208,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Yugoslavia Museum"
+      "text": "Yugoslavia Museum",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -505,7 +458,7 @@
     },
     {
       "type": "paragraph",
-      "text": "If you’d like a fun a guided tour of the nightlife where you could meet other travellers looking for a fun night out, I recommend signing up for [Belgrade’s Nightlife Tour](https://www.viator.com/en-CA/tours/Belgrade/Bar-Tour/d22817-131887P1?pid=P00117825&mcid=42383&medium=link&campaign=Belgrade). I've found pub and club crawls to be one of the best ways to make new friends while travelling solo."
+      "text": "If you’d like a fun guided tour of the nightlife where you could meet other travellers looking for a fun night out, I recommend signing up for [Belgrade’s Nightlife Tour](https://www.viator.com/en-CA/tours/Belgrade/Bar-Tour/d22817-131887P1?pid=P00117825&mcid=42383&medium=link&campaign=Belgrade). I've found pub and club crawls to be one of the best ways to make new friends while travelling solo."
     },
     {
       "type": "paragraph",
@@ -565,7 +518,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Taking Ubers in Belgrade were pretty inexpensive in comparison to North America are were in line with the lower prices of Eastern Europe. Though a lot of place in Belgrade are walkable from the city centre, you could find yourself relying on cabs, Ubers, and public transport to get to different spots. It’s cheap and easily accessible though so it’s no big concern."
+      "text": "Taking Ubers in Belgrade were pretty inexpensive in comparison to North America are were in line with the lower prices of Eastern Europe. Though a lot of place in Belgrade are walkable from the city centre, you could find yourself relying on cabs, Ubers, and public transport to get to different spots. It’s cheap and easily accessible though, so it’s no big concern."
     },
     {
       "type": "heading",
@@ -681,6 +634,9 @@
     {
       "type": "paragraph",
       "text": "Belgrade is more affordable compared to most European tourist hubs, making it perfect for solo travellers on a budget. From accommodation to food, you can enjoy a high quality of life without breaking the bank, which was one of the things I loved most about the city."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
