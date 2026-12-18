@@ -25,10 +25,9 @@
 
   .gyg__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
   .gyg__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
-  .gyg__by { font: 600 10.5px/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
-  .gyg__row { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(240px, 24%, 330px); gap: clamp(14px, 1.6vw, 24px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 6px; padding: 6px 6px 34px; margin: 0 -6px -14px; scrollbar-width: thin; scrollbar-color: var(--sand) transparent; }
-  .gyg[data-n="2"] .gyg__row { grid-auto-columns: calc(50% - 12px); }
-  .gyg[data-n="3"] .gyg__row { grid-auto-columns: calc((100% - 2 * clamp(14px, 1.6vw, 24px)) / 3); }
+  /* desktop: every tour on screen, wrapping into rows (no sideways scroll) */
+  .gyg__row { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: clamp(16px, 1.8vw, 26px); }
+  .gyg[data-n="2"] .gyg__row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
   .gyg__card { scroll-snap-align: start; display: flex; flex-direction: column; background: #fbf8f2; color: var(--ink); text-decoration: none; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
   .gyg__card:hover { transform: translateY(-4px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
   .gyg__ph { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
@@ -53,16 +52,10 @@
   .gyg__price small { font-size: 12px; line-height: 1; }
   .gyg__price b { font-family: var(--f-display); font-weight: 400; font-size: 30px; line-height: .9; color: var(--clay); }
   .gyg__go, .gyg__more { display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 19px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); white-space: nowrap; text-decoration: none; transition: color .25s; }
-  .gyg__more { font-size: 21px; color: var(--clay); }
+  .gyg__more { font-size: 20px; color: var(--clay); }
   .gyg__go::after, .gyg__more::after { content: ""; width: .6em; height: .6em; margin-left: .12em; translate: 0 -.08em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .3s var(--ease); }
   .gyg__card:hover .gyg__go { color: var(--clay); }
   .gyg__card:hover .gyg__go::after, .gyg__more:hover::after { transform: translate(3px, -3px); }
-  .gyg__nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; }
-  .gyg__btns { display: flex; gap: 8px; margin-left: auto; }
-  .gyg__btns[hidden] { display: none; }
-  .gyg__btn { width: 42px; height: 42px; display: grid; place-items: center; padding: 0 0 3px; border: 1.5px solid var(--clay); border-radius: 50%; background: none; color: var(--clay); font: 400 26px/1 var(--f-sans); cursor: pointer; transition: background .25s, color .25s, opacity .25s; }
-  .gyg__btn:hover:not(:disabled) { background: var(--clay); color: var(--paper); }
-  .gyg__btn:disabled { opacity: .3; cursor: default; }
   /* one tour: a wide card, photo left */
   .gyg--one { max-width: 860px; }
   .gyg--one .gyg__row { display: block; overflow: visible; padding: 0; margin: 0; }
@@ -71,7 +64,10 @@
   .gyg__card--wide .gyg__body { padding: 20px 22px; }
   .gyg__card--wide .gyg__t { font-size: clamp(26px, 2.4vw, 32px); }
   @media (max-width: 640px) {
-    .gyg__row, .gyg[data-n] .gyg__row { grid-auto-columns: min(80%, 300px); }
+    /* phone: a sideways row that snaps card by card, scrollbar hidden; the next card peeks in */
+    .gyg__row, .gyg[data-n] .gyg__row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(80%, 300px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 30px; margin: 0 calc(-1 * var(--gutter)) -16px; scrollbar-width: none; }
+    .gyg__row::-webkit-scrollbar { display: none; }
+    .gyg__card { scroll-snap-align: start; }
     .gyg__card--wide { flex-direction: column; rotate: none; }
     .gyg__card--wide .gyg__ph { flex: none; aspect-ratio: 16 / 9; min-height: 0; }
   }
@@ -119,18 +115,7 @@
     if (r.error) { out.innerHTML = ''; say(`${r.kind ? r.kind + ': ' : ''}${r.error}`, true); return; }
     say(`${r.kind} · ${r.count} tour${r.count === 1 ? '' : 's'} · prices in ${r.currency}${r.note ? ` (${r.note})` : ''} · query ${new URLSearchParams(r.query)}`);
     out.innerHTML = r.html; // prototype only: the real site renders this on the server
-    arrows();
     history.replaceState(null, '', `?${new URLSearchParams({ q: input.value, n: n.value })}`);
-  }
-
-  // ‹ › only when the row is wider than the screen
-  function arrows() {
-    const row = out.querySelector('.gyg__row'), btns = out.querySelector('.gyg__btns');
-    if (!row || !btns) return;
-    const [prev, next] = btns.querySelectorAll('button');
-    const update = () => { btns.hidden = row.scrollWidth <= row.clientWidth + 4; prev.disabled = row.scrollLeft < 4; next.disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 4; };
-    btns.onclick = e => { const b = e.target.closest('button'); const c = row.querySelector('.gyg__card'); if (b) row.scrollBy({ left: +b.dataset.dir * (c ? c.offsetWidth + 20 : 300), behavior: 'smooth' }); };
-    row.onscroll = update; window.onresize = update; update();
   }
 
   f.addEventListener('submit', e => { e.preventDefault(); show(); });
