@@ -1,8 +1,8 @@
 {
-  "name": "Lima Food Guide (from Webflow)",
-  "slug": "lima-food-guide-webflow",
+  "name": "Lima Food Guide",
+  "slug": "lima-food-guide",
   "status": "published",
-  "publishedAt": "2026-08-05T03:43:33.276Z",
+  "publishedAt": "2026-07-14T23:52:23.005Z",
   "title": "Lima Food Guide: Best Dishes, Restaurants & Tours",
   "intro": "A foodie's guide on the food scene in Lima. Explore Chifa, Nikkei, and Incan cuisines from street eats to high end restaurants like Maido and Central.",
   "header": "The Best Lima Food Guide: Local Dishes, Delicacies, Cuisines & Restaurants",
@@ -11,7 +11,6 @@
   },
   "author": "niv",
   "category": "destinations",
-  "city": "Lima, Peru",
   "countries": [
     "peru"
   ],
@@ -537,5 +536,8 @@
   },
   "createdAt": "2026-07-14T23:52:23.005Z",
   "updatedAt": "2026-07-31T19:01:25.992Z",
-  "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know."
+  "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
+  "cities": [
+    "lima"
+  ]
 }

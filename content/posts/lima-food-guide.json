@@ -50,7 +50,8 @@
       "text": "Peruvians eat generously. Portions in Lima are consistently larger than what I'd expected, especially at mid-budget and criollo spots. One main dish is often enough for two people, particularly at places like Isolina or Panchita."
     },
     {
-      "type": "paragraph",
+      "type": "highlight",
+      "title": "Pro tip",
       "text": "Pro tip: order fewer plates than you think, or come very hungry. You'll thank me."
     },
     {
@@ -522,6 +523,9 @@
     {
       "type": "paragraph",
       "text": "If you take one thing from this guide, let it be this: don't just book [Central](https://centralrestaurante.com.pe) and call it a day. Lima's soul lives in its markets, its street carts, its criollo aunties ladling out ají de gallina at lunchtime. Eat everything. Come hungry. Bring stretchier trousers than you think you'll need."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to spend it on some delicious Peruvian chilcanos. Cheers!",
@@ -535,7 +539,7 @@
     }
   },
   "createdAt": "2026-07-14T23:52:23.005Z",
-  "updatedAt": "2026-07-31T19:01:25.992Z",
+  "updatedAt": "2026-12-18T01:10:41.023Z",
   "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
   "cities": [
     "lima"
