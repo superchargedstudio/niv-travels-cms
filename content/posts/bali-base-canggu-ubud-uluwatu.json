@@ -146,8 +146,47 @@
       "text": "To get a sense of what experiences Canggu has to offer, check out some of these activities from our partners at [GetYourGuide](https://www.getyourguide.com/bali-l347/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"85375\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/canggu-l85375/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"85375\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 651913,
+          "title": "Surabaya or Malang: Tumpak Sewu Bromo & Ijen 3-Day Trip",
+          "text": "Explore East Java on a 3-day, 2-night tour starting from Surabaya or Malang. Visit Tumpak Sewu Waterfall, watch sunrise at Mount Bromo, and hike to the Mount Ijen crater area with a local guide.",
+          "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1483,
+          "duration": "3 days"
+        },
+        {
+          "id": 448158,
+          "title": "From Yogyakarta or Bali: Bromo & Ijen 3D2N w/ Multi Drop-Off",
+          "text": "Join a 3D2N adventure to Mount Bromo and Ijen Crater from Yogyakarta or Bali. Enjoy sunrise views, volcanic hikes, and multiple drop-off options based on your selected booking",
+          "url": "https://www.getyourguide.com/surabaya-l348/from-yogyakarta-or-bali-bromo-ijen-3d2n-with-bali-drop-off-t448158/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/63ff2be8211dd.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 1102,
+          "duration": "3 - 4 days"
+        },
+        {
+          "id": 1435724,
+          "title": "Canggu: Atlas Beach Club NYE Party with Quavo Live (31 Dec)",
+          "text": "Celebrate New Year’s Eve at Atlas Beach Club in Canggu with Quavo live. Enjoy a beachfront party, live entertainment, and the countdown to 2027 on 31 December 2026.",
+          "url": "https://www.getyourguide.com/kerobokan-l166476/canggu-atlas-beach-club-nye-party-with-quavo-live-31-dec-t1435724/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/f643f47137fd5200e98edab77e7fd6d44d7509ab2c4e0ee35e8ca69a7f5b7687.png/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": ""
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/malang-l153180/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"85375\"}",
+      "fetchedAt": "2026-12-19T20:04:11.010Z"
     },
     {
       "type": "heading",
@@ -246,8 +285,47 @@
       "text": "To get a sense of what experiences Ubud has to offer, check out some of these activities from our partners at [GetYourGuide](https://www.getyourguide.com/bali-l347/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32246\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/ubud-l32246/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32246\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 651913,
+          "title": "Surabaya or Malang: Tumpak Sewu Bromo & Ijen 3-Day Trip",
+          "text": "Explore East Java on a 3-day, 2-night tour starting from Surabaya or Malang. Visit Tumpak Sewu Waterfall, watch sunrise at Mount Bromo, and hike to the Mount Ijen crater area with a local guide.",
+          "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1483,
+          "duration": "3 days"
+        },
+        {
+          "id": 451088,
+          "title": "Bali, Yogyakarta, Surabaya or Malang: Tumpak Sewu, Bromo Ijen Tour",
+          "text": "Discover the Tumpak Sewu Waterfall, see the sunrise at Mount Bromo, and hike at Ijen in search of its blue flames on a multiday adventure trip from Yogyakarta, Bali, Surabaya or Malang.",
+          "url": "https://www.getyourguide.com/yogyakarta-l349/yogyakarta-surabaya-or-malang-tumpak-sewu-bromo-ijen-tour-t451088/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/64109219171ce.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 529,
+          "duration": "3 - 5 days"
+        },
+        {
+          "id": 489945,
+          "title": "Bali: Ubud Gorilla Face ATV and Ayung Rafting Trip with Meal",
+          "text": "Experience Ubud's vibrant nature with a combo 2.5-hour Ayung River rafting trip and a 1.5-hour ATV jungle tour through Gorilla Face Cave and rice paddies. Enjoy lunch and an option transfer from Bali.",
+          "url": "https://www.getyourguide.com/bali-l347/bali-ubud-gorilla-face-atv-ayung-river-rafting-with-lunch-t489945/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/2afe7caf59feeb0d.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 7862,
+          "duration": "3 - 8 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/malang-l153180/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"32246\"}",
+      "fetchedAt": "2026-12-19T20:04:11.310Z"
     },
     {
       "type": "heading",
@@ -329,8 +407,47 @@
       "text": "To get a sense of what experiences Uluwatu has to offer, check out some of these activities from our partners at [GetYourGuide](https://www.getyourguide.com/bali-l347/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"105742\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/uluwatu-l105742/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"105742\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Bali_Base\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 1088422,
+          "title": "Bali: Uluwatu Temple Kecak & Fire Dance Show Ticket",
+          "text": "Watch the iconic Kecak & Fire Dance at Uluwatu Temple, a stunning Balinese cultural performance set against the backdrop of a dramatic sunset by the Indian Ocean.",
+          "url": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg/146.jpg",
+          "stars": 4.2,
+          "reviews": 2159,
+          "duration": "1 hour"
+        },
+        {
+          "id": 448158,
+          "title": "From Yogyakarta or Bali: Bromo & Ijen 3D2N w/ Multi Drop-Off",
+          "text": "Join a 3D2N adventure to Mount Bromo and Ijen Crater from Yogyakarta or Bali. Enjoy sunrise views, volcanic hikes, and multiple drop-off options based on your selected booking",
+          "url": "https://www.getyourguide.com/surabaya-l348/from-yogyakarta-or-bali-bromo-ijen-3d2n-with-bali-drop-off-t448158/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/63ff2be8211dd.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 1102,
+          "duration": "3 - 4 days"
+        },
+        {
+          "id": 857112,
+          "title": "Uluwatu: Mud ATV Quad Bike Adventure Guided Tour",
+          "text": "Feel the adrenaline rush as you ride an ATV through Uluwatu's adventurous tracks. Conquer challenging terrains and enjoy the exhilarating Uluwatu Swing, all guided by an experienced professional.",
+          "url": "https://www.getyourguide.com/uluwatu-l105742/uluwatu-mud-atv-quad-bike-adventure-guided-tour-t857112/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/71fe1e6696e00abd8bd5724214e7f7d0522763d75909a6288f0985c92770f505.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 576,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/bali-l347/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"105742\"}",
+      "fetchedAt": "2026-12-19T20:04:11.725Z"
     },
     {
       "type": "heading",

@@ -151,8 +151,77 @@
       "text": "For more tours, check out these options"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lima_Food\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Lima Food\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/s/%3Fq=Lima&amp;lc=39&amp;et=164478&amp;searchSource=3&amp;src=search_bar\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lima_Food\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Lima Food\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 164493,
+          "title": "Lima: Historic Center Street Food, Market, and Eateries Tour",
+          "text": "Discover Lima’s historic sites and architectural gems on this walking food tour while sampling local favorites at popular spots loved by Limeños, such as pan con chicharrón, anticuchos and picarones.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-historic-center-street-food-experience-t164493/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/75763b760eb1bb848722c7835cb7ffa989b6c9d7af04e64a1d5a734d42cd379c.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 410,
+          "duration": "4 hours"
+        },
+        {
+          "id": 658378,
+          "title": "Lima: Food Tour at a Local Market",
+          "text": "Experience nine of Peru's most beloved snacks, crafted by local vendors. Our Lima Food Tour is tailored to introduce visitors to the authentic flavors of Lima, offering a genuine taste of the city.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-food-tour-on-local-market-t658378/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/1e1d5b2a11a55b6e4cb6b7de4feee94f3392d316a0c6044bc1cb60a5fc69608c.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 8,
+          "duration": "3 hours"
+        },
+        {
+          "id": 1570615,
+          "title": "Lima: Local Food Tour – Street Food",
+          "text": "Discover the authentic flavors of Lima by visiting a traditional market. Sample delicious Peruvian specialties and enjoy a culinary experience like a true local.",
+          "url": "https://www.getyourguide.com/lima-l39/food-tour-of-a-local-market-street-food-t1570615/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/96acf8a0e74580829d5f5e57ca9155e14d25cf9a32b68f3f0a5438ccc478e3a5.png/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "2 hours"
+        },
+        {
+          "id": 557703,
+          "title": "Lima: Walking Food Tour - Local Market Food",
+          "text": "Our Lima Market Food Tour is the #10 Best Tour in all of Peru, and it is a one-of-a-kind experience to enjoy Peruvian cuisine by visiting Central Market, Chinatown and street food vendors.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-local-market-food-walking-food-tour-t557703/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/411910a4b7a4a93e.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 25,
+          "duration": "3 hours"
+        },
+        {
+          "id": 671575,
+          "title": "Lima: Best Street Food Tour With A Local Guide.",
+          "text": "Join us on our 3-hour Food Walking Tour of Lima. Led by a knowledgeable local guide, you'll explore the bustling streets of the city while satisfying yourself with delectable treats.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-best-street-food-tour-with-a-local-guide-t671575/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/d0b09f4363eeea6b4aaf1f7f39d21e25399acef44a6c0af8a6765a13304fefeb.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "3 hours"
+        },
+        {
+          "id": 526389,
+          "title": "Lima: Evening Food Tour Experience with Tastings",
+          "text": "Explore Lima's landmarks, savor 13 local delights, and immerse in the city's vibrant market on a culinary journey of history and flavors.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-gourmet-food-tour-evening-experience-t526389/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/fc8105d4f560ff9e.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Lima%20Food&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Lima_Food\",\"q\":\"Lima Food\"}",
+      "fetchedAt": "2026-12-19T20:04:20.077Z"
     },
     {
       "type": "heading",

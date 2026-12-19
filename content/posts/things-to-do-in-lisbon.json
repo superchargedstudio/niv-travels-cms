@@ -431,8 +431,47 @@
       "text": "If you're interested, here are some tours of Sintra you can book via [GetYourGuide](https://www.getyourguide.com/sintra-l99/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon):"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Lisbon\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Sintra\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/sintra-l99/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Lisbon\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Sintra\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 79596,
+          "title": "Sintra: Pena Palace and Park Entrance Ticket",
+          "text": "Marvel at Pena Palace, one of the most magnificent and recognisable tourist attractions of Portugal. The palace exemplifies the 19th century Romanticism style of architecture and stands atop a rocky peak, which is the second highest point in Sintra Hills.",
+          "url": "https://www.getyourguide.com/sintra-l99/pena-palace-park-skip-the-line-entrance-ticket-t79596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/4091db92aa4fe9d9.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 22479,
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 623626,
+          "title": "Quinta da Regaleira: Skip-the-Line Ticket and Audio Guide",
+          "text": "Explore the Quinta da Regaleira in Sintra at your own pace with a skip-the-ticket line entry and an engaging self-guided audio tour on your smartphone. Learn about the palace, garden, and fountains.",
+          "url": "https://www.getyourguide.com/sintra-l99/quinta-da-regaleira-skip-the-line-ticket-and-audioguide-t623626/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/346730669b92d34fbcee3c29dc046a6107fea4d6d87780a1a28d19dd91dd97a4.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 5479,
+          "duration": "80 minutes"
+        },
+        {
+          "id": 440176,
+          "title": "Lisbon: Sintra, Pena, Regaleira & Cabo da Roca & Cascais Coast",
+          "text": "Discover the magic of Sintra with the iconic Pena Palace and Quinta da Regaleira, with free time at Cabo da Roca and panoramic views of Cascais, Guincho Beach and Estoril. An unforgettable experience!",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-sintra-pena-regaleira-cabo-da-roca-cascais-t440176/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/63c56ca916676.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 25373,
+          "duration": "9.5 - 10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Sintra&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Lisbon\",\"q\":\"Sintra\"}",
+      "fetchedAt": "2026-12-19T20:04:36.201Z"
     },
     {
       "type": "paragraph",
@@ -463,8 +502,77 @@
       "text": "If you're interested in some of the most popular activities for travellers in Lisbon, check out some of these tours offered through [GetYourGuide](https://www.getyourguide.com/lisbon-l42/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon):"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"42\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lisbon\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/lisbon-l42/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"42\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lisbon\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 440176,
+          "title": "Lisbon: Sintra, Pena, Regaleira & Cabo da Roca & Cascais Coast",
+          "text": "Discover the magic of Sintra with the iconic Pena Palace and Quinta da Regaleira, with free time at Cabo da Roca and panoramic views of Cascais, Guincho Beach and Estoril. An unforgettable experience!",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-sintra-pena-regaleira-cabo-da-roca-cascais-t440176/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/63c56ca916676.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 25373,
+          "duration": "9.5 - 10 hours"
+        },
+        {
+          "id": 490146,
+          "title": "Lisbon: Sintra, Pena, Regaleira, Cabo da Roca Coast & Cascais",
+          "text": "Discover Sintra and Cascais in one epic tour. Explore Pena Palace, visit Regaleira, marvel at Cabo da Roca’s coastline, and unwind in Cascais. History, breathtaking views, and adventure—all in a day!",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-sintra-pena-regaleira-cabo-da-roca-coast-cascai-t490146/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/e45499e87af44f8c182de520e5098331aaa89150e5b18e67f1248a4b6d189752.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 13201,
+          "duration": "9 hours"
+        },
+        {
+          "id": 407586,
+          "title": "Lisbon: Pastel de Nata Baking Class",
+          "text": "Learn to bake your very own Pastel de Nata from scratch in a hands-on pastry class in a fun environment with a chef. Taste your fresh-out-of-the-oven Pastel de Nata while you savor local drinks.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-pastel-de-nata-baking-class-with-drinks-t407586/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/6187eb6f97bff.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 3421,
+          "duration": "2 hours"
+        },
+        {
+          "id": 796161,
+          "title": "Lisbon: Fátima, Nazaré, Óbidos & Batalha Full Day",
+          "text": "Discover Fátima’s sacred sites, the towering waves of Nazaré, the medieval charm of Óbidos, and the majestic Monastery of Batalha on an unforgettable day trip from Lisbon.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-fatima-and-santarem-day-of-spirituality-and-history-t796161/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/196a9587a3a6088b23548f04d490c15de8ac383d5c19b0e96aa516653501df76.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 3252,
+          "duration": "10 hours"
+        },
+        {
+          "id": 424720,
+          "title": "Lisbon: São Jorge Castle Fast-track Ticket and Audio Guide",
+          "text": "Explore Saint George's Castle with entry and a self-guided audio tour on your phone in Lisbon. Discover the monumental treasures within the castle walls as you listen to powerful storytelling.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-sao-jorge-castle-e-ticket-and-audio-guide-t424720/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/08a7b3825d1d57d6c9bfba1943a01bc16d426b29463a8c60f77283791ad5ade2.jpg/146.jpg",
+          "stars": 4.4,
+          "reviews": 2766,
+          "duration": "1 - 4 hours"
+        },
+        {
+          "id": 973449,
+          "title": "Sporting Clube de Portugal - Stadium and Museum Tour",
+          "text": "Experience the thrill of a visit to the José Alvalade Stadium in a unique experience. Discover the history of Sporting CP at the newly renovated Museum in Lisbon and gain access to exclusive areas of the Stadium.",
+          "url": "https://www.getyourguide.com/lisbon-l42/sporting-clube-de-portugal-stadium-tour-t973449/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+          "photo": "https://cdn.getyourguide.com/img/tour/86945b7cf713e1723dcfb1fa9beb6f5cebdcce6cbd095e72fff856ddce0082c3.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 1446,
+          "duration": "1 hour"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/lisbon-l42/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lisbon",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Lisbon\",\"location_id\":\"42\"}",
+      "fetchedAt": "2026-12-19T20:04:36.466Z"
     },
     {
       "type": "heading",

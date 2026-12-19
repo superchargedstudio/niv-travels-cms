@@ -111,8 +111,57 @@
       "text": "To get a sense of what Malaga has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"402\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/malaga-l402/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"402\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 207921,
+          "title": "Caminito del Rey Guided Tour & Welcome Pack from Málaga",
+          "text": "Experience the extraordinary Caminito del Rey with transportation from Málaga and a local guide. Enjoy the scenery, the river, the flora and fauna, and learn interesting facts on this unique walk.",
+          "url": "https://www.getyourguide.com/malaga-l402/caminito-del-rey-guided-tour-welcome-pack-from-malaga-t207921/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/61f1759a1d8d0.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 19892,
+          "duration": "6.5 - 7 hours"
+        },
+        {
+          "id": 448209,
+          "title": "From Málaga: Ronda & Setenil with little train + wine & tapas",
+          "text": "Discover Ronda and Setenil at your own pace or with a guide,with an audio guide available in your language. You can also book our additional wine and tapas option to enjoy the local cuisine even more.",
+          "url": "https://www.getyourguide.com/malaga-l402/ronda-and-setenil-tour-with-free-time-from-malaga-t448209/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/dbab36502e1e16228153249c4bf09a80e1fa4350fba78958a69369baff89d739.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 9726,
+          "duration": "10 hours"
+        },
+        {
+          "id": 405297,
+          "title": "Malaga: Authentic Flamenco Show at El Gallo Ronco",
+          "text": "Immerse yourself in traditional Spanish culture with a flamenco performance in the center of Malaga.",
+          "url": "https://www.getyourguide.com/malaga-l402/malaga-flamenco-live-show-admission-ticket-t405297/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/7412f5b0f3962c9d68765d60064708f2dadcec2dd41f8813778329a7c2b7e8ba.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 1388,
+          "duration": "1 hour"
+        },
+        {
+          "id": 32477,
+          "title": "Málaga: Museo Picasso Málaga Entry Ticket",
+          "text": "Explore collections that provide a great overview of Picasso’s art at Museo Picasso Málaga. Admire 141 works by the creator of Cubism as well as exciting exhibitions.",
+          "url": "https://www.getyourguide.com/malaga-l402/museo-picasso-malaga-permanent-collection-t32477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/609e356928799.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 14500,
+          "duration": ""
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/malaga-l402/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"402\"}",
+      "fetchedAt": "2026-12-19T20:04:29.677Z"
     },
     {
       "type": "heading",
@@ -169,8 +218,57 @@
       "text": "To get a sense of what Bilbao has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"93\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bilbao-l93/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"93\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 414027,
+          "title": "Bilbao: Gaztelugatxe, Bermeo, Mundaka, Gernika, & Wine Tour",
+          "text": "Discover Dragonstone in San Juan de Gaztelugatxe on an unforgettable scenic trip from Bilbao. Visit essential towns in Biscay such as Bermeo, Mundaka and Gernika, and enjoy txakoli at Berroja Winery.",
+          "url": "https://www.getyourguide.com/bilbao-l93/bilbao-gaztelugatxe-bermeo-mundaka-gernika-wine-t414027/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/6447b5e38602003299c13565d51ff20bcd1eb2aace0bae2f012a8c6c65ff4035.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 3511,
+          "duration": "10 hours"
+        },
+        {
+          "id": 350146,
+          "title": "From Bilbao: Gaztelugatxe, Mundaka, and Guernica Tour",
+          "text": "Explore the nature, culture, and history of the Basque Country on this guided tour from Bilbao. Admire Dragonstone/San Juan de Gaztelugatxe, explore the fishing village of Mundaka, and visit Guernica.",
+          "url": "https://www.getyourguide.com/bilbao-l93/from-bilbao-gaztelugatxe-gernika-and-mundaka-t350146/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/5e159c739ef9e.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2559,
+          "duration": "6 hours"
+        },
+        {
+          "id": 208590,
+          "title": "1-Hour Bilbao City Boat Tour or 2-Hour Cruise to Portugalete",
+          "text": "Set off on a one- or two-hour boat tour from the Pío Baroja Pier and discover Bilbao from the water. Cruise past the city's most iconic landmarks while listening to an informative audio guide.",
+          "url": "https://www.getyourguide.com/bilbao-l93/1-hour-bilbao-city-boat-tour-or-2-hour-cruise-to-portugalete-t208590/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/79dc83c06b4523f2.jpeg/146.jpg",
+          "stars": 4.2,
+          "reviews": 3527,
+          "duration": "1 - 2 hours"
+        },
+        {
+          "id": 874342,
+          "title": "From Bilbao: Excursion to San Sebastian, Hondarribia, Hendaye, and Getaria",
+          "text": "Two countries, one unforgettable day! Discover the Basque Country and the French coast.",
+          "url": "https://www.getyourguide.com/bilbao-l93/from-bilbao-excursion-to-san-sebastian-hondarribia-and-getaria-t874342/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/65f974cfc3ec036b137d880dbd07feaf75ce8973c39d445c57921534a87aa089.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1139,
+          "duration": "10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/bilbao-l93/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"93\"}",
+      "fetchedAt": "2026-12-19T20:04:29.899Z"
     },
     {
       "type": "heading",
@@ -223,8 +321,57 @@
       "text": "To get a sense of what Madrid has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"46\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/madrid-l46/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"46\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 194657,
+          "title": "Madrid: Tour Bernabéu Entry Ticket",
+          "text": "Step inside Real Madrid’s iconic home, explore interactive exhibits, and enjoy exclusive access to the changing rooms and benches. Capture panoramic views and discover the club’s legendary history.",
+          "url": "https://www.getyourguide.com/madrid-l46/madrid-tour-bernabeu-entry-ticket-t194657/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/c1547be86dcd0c5c67bb45d16de822a5f4bbade047559e5f68a91e29fca2e32d.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 27856,
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 591591,
+          "title": "Madrid: Royal Palace Skip-the-line Guided Tour",
+          "text": "Join a guided tour of the Royal Palace in Madrid with skip-the-line entry. Explore the Private Royal Apartments and freely wander the Royal Gardens as you uncover their history.",
+          "url": "https://www.getyourguide.com/madrid-l46/royal-palace-madrid-skip-the-line-guided-tour-t591591/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/fe92da1f78c26c312ede607db9559c8b4b72c4843797d50258ccac79d3520032.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 5941,
+          "duration": "2 hours"
+        },
+        {
+          "id": 198766,
+          "title": "Teatro Flamenco Madrid: Live the Flamenco Experience",
+          "text": "Get a ticket to a live flamenco show in Madrid and let yourself be captivated by a passionate performance in the heart of Madrid. Feel the magic of Andalusian dance, singing, and emotion.",
+          "url": "https://www.getyourguide.com/madrid-l46/madrid-emociones-live-flamenco-performance-t198766/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/b0204a81788285b5b437363d21c0fdd9c27130b0066e213d323d9d8e21836c38.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 16195,
+          "duration": ""
+        },
+        {
+          "id": 231452,
+          "title": "Madrid: Royal Palace Expert Guided Tour with Skip-the-Line",
+          "text": "Discover the history of Madrid's Royal Palace. Visit the Private Royal Apartments, and get the chance to explore the Royal Gardens on your own.",
+          "url": "https://www.getyourguide.com/madrid-l46/madrid-royal-palace-expert-guided-tour-with-skip-the-line-t231452/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/3ace2ccb02e6b645.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 9723,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/madrid-l46/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"46\"}",
+      "fetchedAt": "2026-12-19T20:04:30.171Z"
     },
     {
       "type": "heading",
@@ -273,8 +420,57 @@
       "text": "To get a sense of what Valencia has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"49\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/valencia-l49/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"49\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 1026094,
+          "title": "Valencia: Oceanogràfic & Science Museum Combo",
+          "text": "Discover the City of Arts and Sciences of Valencia with a combo ticket that includes entrance to the Oceanogràfic aquarium and the Science Museum.",
+          "url": "https://www.getyourguide.com/valencia-l49/valencia-oceanografic-science-museum-combo-t1026094/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/5cacb8962d6aa.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 3116,
+          "duration": ""
+        },
+        {
+          "id": 413877,
+          "title": "Valencia: Oceanogràfic Entry Ticket",
+          "text": "Explore the largest sea life center in Europe with an entry ticket to Oceanogràfic. Discover different ocean environments as you marvel at fish, sharks, whales, and other marine species.",
+          "url": "https://www.getyourguide.com/valencia-l49/valencia-l-oceanografic-sea-life-center-ticket-t413877/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/c59b74ebfb42d78f.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 11819,
+          "duration": "1 day"
+        },
+        {
+          "id": 538363,
+          "title": "Valencia: Christmas Boat Tour with Santa Claus & Wizard King.",
+          "text": "Enjoy a fantastic Christmas on the \"Christmas boat\"\nDeliver your letter to Santa Claus and his helper the elf until December 25 and to the Wizard King and the royal page from December 25 to January 4",
+          "url": "https://www.getyourguide.com/valencia-l49/valencia-chistmas-boat-tour-with-santa-claus-grinch-t538363/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/9f630973e02c059c0095a0254a26deef79899f72ad206ecc6e13b814b0e41145.jpg/146.jpg",
+          "stars": 4.1,
+          "reviews": 113,
+          "duration": "45 minutes"
+        },
+        {
+          "id": 828748,
+          "title": "Valencia: Bioparc Valencia Admission Ticket",
+          "text": "Explore the heart of Africa without leaving Europe with an entrance ticket to Bioparc Valencia. See lions, giraffes, lemurs, and hippopotamus in areas dedicated to different ecosystems.",
+          "url": "https://www.getyourguide.com/valencia-l49/valencia-bioparc-valencia-admission-ticket-t828748/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/2a6016ce53d7120682eef1766df667b2d039f0fe0dcafa91e036831befba79f5.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 3181,
+          "duration": ""
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/valencia-l49/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"49\"}",
+      "fetchedAt": "2026-12-19T20:04:30.396Z"
     },
     {
       "type": "heading",
@@ -326,8 +522,57 @@
       "text": "To get a sense of what Valencia has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"207\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/granada-l207/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"207\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 54011,
+          "title": "Granada: Alhambra & Nasrid Palaces Tour with Tickets",
+          "text": "Discover the Alhambra on a small guided tour. Enjoy priority access to the Alhambra, including the Nasrid Palaces, El Generalife, the Alhambra Gardens, the Medina, and the Alcazaba.",
+          "url": "https://www.getyourguide.com/granada-l207/skip-the-line-alhambra-and-generalife-guided-tour-t54011/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/4d9dcddd2b8d52f0.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 24802,
+          "duration": "3 hours"
+        },
+        {
+          "id": 75398,
+          "title": "Granada: Alhambra and Nasrid Palaces Entry Ticket",
+          "text": "Discover the breathtaking Alhambra and the Nasrid Palaces. Visit the Alcazaba, the Generalife, and the Mosque Baths as well.",
+          "url": "https://www.getyourguide.com/granada-l207/alhambra-general-with-nasrid-palaces-ticket-t75398/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/ab969eb7e59381c8.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 18422,
+          "duration": "3 hours"
+        },
+        {
+          "id": 902183,
+          "title": "Granada: Alhambra, Generalife & Nasrid Palaces Guided Tour",
+          "text": "Discover the Alhambra and Generalife Gardens with a guided tour. Skip the long lines and explore the Nasrid Palaces, Generalife Gardens and Palace of Charles V.",
+          "url": "https://www.getyourguide.com/granada-l207/granada-alhambra-generalife-nasrid-palaces-guided-tour-t902183/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/7fd47789adcfdfddbf06b01544d231c9b9357c6c5b1915f60aad266725a6ee18.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1176,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 142380,
+          "title": "Alhambra: Nasrid Palaces & Generalife Gardens 3-Hour Tour",
+          "text": "Explore the Alhambra Palace complex on a guided tour. Admire the exquisite fusion of Islamic art and culture in one of the world's top attractions.",
+          "url": "https://www.getyourguide.com/granada-l207/the-shortest-line-alhambra-and-generalife-guided-tour-t142380/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/d36fe6df5e16abf05f4ec743544091b7e549460b53c1d2f781103493cbf87d69.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1936,
+          "duration": "3 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/granada-l207/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"207\"}",
+      "fetchedAt": "2026-12-19T20:04:30.697Z"
     },
     {
       "type": "heading",
@@ -372,8 +617,57 @@
       "text": "To get a sense of what Barcelona has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"45\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/barcelona-l45/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"45\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Spain\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 50027,
+          "title": "Barcelona: Sagrada Familia Entry Ticket with Audio Guide",
+          "text": "Gain access to Gaudi's unfinished masterpiece, the Sagrada Familia, and explore Barcelona's most-visited landmark at your own pace with an informative audio guide.",
+          "url": "https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-ticket-t50027/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/14741ef037920f92740fe26b75333da037a99aad64f3b253723f3fb8da70121c.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 124088,
+          "duration": ""
+        },
+        {
+          "id": 53791,
+          "title": "Barcelona: Park Güell Admission Ticket",
+          "text": "Visit Park Güell, one of Gaudí’s major works in Barcelona. Take in spectacular views of Barcelona and explore this stunning green space that’s surrounded by modernist architecture.",
+          "url": "https://www.getyourguide.com/barcelona-l45/skip-the-line-park-guell-entrance-ticket-t53791/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/93473fd2896a1e0e.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 93102,
+          "duration": ""
+        },
+        {
+          "id": 398519,
+          "title": "Barcelona: Casa Batlló Entry with Self-Audioguide Tour",
+          "text": "Discover Casa Batlló, a UNESCO World Heritage Site, in an immersive experience. Explore one of Gaudí’s masterpieces while learning about him.",
+          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-casa-batllo-10d-experience-t398519/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/aa3ab6c4aaa9cc0c.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 34060,
+          "duration": ""
+        },
+        {
+          "id": 449261,
+          "title": "Barcelona: FC Barcelona Museum \"Barça Immersive Tour\" Ticket",
+          "text": "Travel through the past, present, and future of Barça with this entry ticket to the Barça Immersive Exhibition. Enjoy a completely interactive experience and feel what it's like to be on the field.",
+          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-barca-immersive-exhibition-ticket-t449261/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+          "photo": "https://cdn.getyourguide.com/img/tour/6482d923576aa.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 15595,
+          "duration": ""
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/barcelona-l45/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Spain",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Spain\",\"location_id\":\"45\"}",
+      "fetchedAt": "2026-12-19T20:04:30.913Z"
     },
     {
       "type": "heading",

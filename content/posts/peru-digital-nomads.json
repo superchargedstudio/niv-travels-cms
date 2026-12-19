@@ -109,8 +109,77 @@
       "text": "To get a sense of what Lima has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"39\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/lima-l39/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"39\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 313598,
+          "title": "Lima: Paracas & Huacachina Premium Day Trip and Sunset Toast",
+          "text": "Explore Paracas and Huacachina by luxury bus on a day trip from Lima with hotel pickup. Enjoy a Ballestas Islands tour, visit a pisco vineyard, ride dune buggies, sandboard, and enjoy a desert sunset.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 3075,
+          "duration": "1 day"
+        },
+        {
+          "id": 796007,
+          "title": "Lima: Paracas and Huacachina Day Tour with Vineyard & Sunset",
+          "text": "Enjoy a day trip from Lima: explore Paracas and the Ballestas Islands, visit a vineyard for a pisco tasting, and experience the thrill of dune buggies and sandboarding on Huacachina’s stunning dunes.",
+          "url": "https://www.getyourguide.com/paracas-l32470/from-lima-paracas-and-huacachina-oasis-full-day-guided-tour-t796007/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/267c17337c701f5b734900be46a4ac3c0613ffd184d1cd73c66b92d39a07ff9c.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 3543,
+          "duration": "18 hours"
+        },
+        {
+          "id": 283287,
+          "title": "From Lima: Palomino Islands, Sea Lions Swim & Yacht Tour",
+          "text": "Journey to the Palomino Islands aboard a comfortable yacht and observe penguins and seabirds on the protected coastline. Jump into the water and swim next to sea lions.",
+          "url": "https://www.getyourguide.com/lima-l39/from-lima-palomino-islands-sea-lions-swim-yacht-tour-t283287/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/d1a63d0d2ff5ebba382ab058ca69272eebbddf46fb9cb3c5196bc5f39bf8d5b6.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1951,
+          "duration": "3.5 - 6.5 hours"
+        },
+        {
+          "id": 1464596,
+          "title": "Machu Picchu: Official Ticket – Choose Circuit 1, 2 or 3",
+          "text": "Official Machu Picchu entrance ticket with the option to choose Circuit 1, 2 or 3, subject to official availability.",
+          "url": "https://www.getyourguide.com/cusco-l359/shore-excursion-machu-picchu-3d2n-with-train-transfers-t1464596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/264d713a6b425fdd9dd4f4760355d6aba4d194b665119f0ca91d8423ce2e22de.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 16,
+          "duration": "2.5 - 7 hours"
+        },
+        {
+          "id": 433353,
+          "title": "Lima: #1 Rated Cooking Class with Best Dishes & Pisco Sour",
+          "text": "Step into a vibrant Lima kitchen and improve your culinary skills with a hands-on cooking class. Uncover the unique history behind Peruvian cuisine and indulge with a delicious lunch that you create.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-1-rated-cooking-class-with-best-dishes-pisco-sour-t433353/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/512a7f315adf484a6b2618a619b047ab35e04d3ca14d292036a8e44ccd5886e8.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 917,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 164478,
+          "title": "Lima: Ultimate Peruvian Food Tour",
+          "text": "Taste a variety of up to 14 Peruvian flavors in one of the most colorful districts of Lima. Take part in interactive workshops and learn how to prepare ceviche, lomo saltado and pisco sour.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/636fd80e6ac5e.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 974,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/lima-l39/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Peru\",\"location_id\":\"39\"}",
+      "fetchedAt": "2026-12-19T20:04:26.506Z"
     },
     {
       "type": "heading",
@@ -180,8 +249,77 @@
       "text": "To get a sense of what Cusco has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"359\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/cusco-l359/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"359\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 590957,
+          "title": "Machu Picchu: Official Ticket – Choose Circuit 1, 2 or 3",
+          "text": "Book your official Machu Picchu ticket and choose Circuit 1, 2 or 3. We handle the booking process with the Ministry of Culture and send your entry ticket as a PDF via WhatsApp and email.",
+          "url": "https://www.getyourguide.com/urubamba-l164518/machu-picchu-entrance-ticket-to-circuit-2-t590957/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/23368dd1a6cbed1e0cf9f9948e85356c015816e18e12caadd46105dd7b8cc0b8.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 376,
+          "duration": "2.5 - 6 hours"
+        },
+        {
+          "id": 822038,
+          "title": "Cusco: #1 Rainbow Mountain & Red Valley Day Trip with Meals",
+          "text": "Beat the crowds with early access to Rainbow Mountain on this full-day guided tour from Cusco. Admire the vibrant colors of this Andean gem, and relax with a delicious buffet lunch after your hike.",
+          "url": "https://www.getyourguide.com/cusco-l359/cusco-rainbow-mountain-red-valley-early-access-with-meals-t822038/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/774ae4c27deb77dc760c0d2be7a861034233c550e5ed4863ee5fc6d7366347bf.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 4018,
+          "duration": "12 hours"
+        },
+        {
+          "id": 696969,
+          "title": "From Cusco: Rainbow Mountain and Red Valley ATV Tour.",
+          "text": "Embark on a thrilling ATV adventure in the Red Valley and hike to Rainbow Mountain on this tour from Cusco. Marvel at the colorful landscape, and enjoy a local buffet lunch.",
+          "url": "https://www.getyourguide.com/cusco-l359/from-cusco-rainbow-mountain-and-red-valley-atv-tour-t696969/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/b1c3e15aa5ae063a6c651d32487fb5a52bb171525ad9a48d78d0c4ce428ff20a.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1336,
+          "duration": "12 - 14 hours"
+        },
+        {
+          "id": 407150,
+          "title": "From Cusco: Full-Day Group Tour of Machu Picchu",
+          "text": "Explore the wonders of Machu Picchu on a guided tour that will transport you through time and connect you with history and nature in one place. Learn all about the region from your expert guide.",
+          "url": "https://www.getyourguide.com/cusco-l359/from-cusco-full-day-group-tour-of-machu-picchu-t407150/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/b6bf9be24e2cecad.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2453,
+          "duration": "12 hours"
+        },
+        {
+          "id": 783129,
+          "title": "Cusco: Sacred Valley, Pisac, Ollantaytambo, Moray and Maras Salt Mines",
+          "text": "Experience the magic of the Sacred Valley of the Incas, where breathtaking landscapes and ancient history await. Explore Moray, the Salt Mines, Ollantaytambo, and Pisac on an unforgettable journey.",
+          "url": "https://www.getyourguide.com/cusco-l359/cusco-sacred-valley-pisac-ollantaytambo-salt-mines-moray-t783129/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/5a73291450b07e725679f9315112f7ec3dc5f90fb7746a4157d05640ddb22ea1.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2786,
+          "duration": "9 - 12 hours"
+        },
+        {
+          "id": 317787,
+          "title": "Cusco: Sacred Valley & Salt Mines Tour with buffet Lunch",
+          "text": "Travel through beautiful landscapes and visit famous archeological sites along the Sacred Valley of the Incas. See Moray, Salt Mines of Maras, Pisaq, Urubamba, and the stunning town of Ollantaytambo.",
+          "url": "https://www.getyourguide.com/ollantaytambo-l93095/from-cusco-sacred-valley-and-moray-salt-mines-t317787/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/5d2cf62449facaeeeab1edfaae97205c53f5f868148e3d6bde103554f6375392.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 4219,
+          "duration": "12 - 12.5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/urubamba-l164518/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Peru\",\"location_id\":\"359\"}",
+      "fetchedAt": "2026-12-19T20:04:26.852Z"
     },
     {
       "type": "heading",
@@ -247,8 +385,77 @@
       "text": "To get a sense of what Arequipa has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"2859\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/arequipa-l2859/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"2859\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 633161,
+          "title": "From Arequipa: Colca Canyon Full-Day Guided Tour with Meals",
+          "text": "Discover the Colca Canyon on a day trip from Arequipa. See the Andean condor in its natural habitat at the Condor's Cross, and enjoy a buffet lunch of traditional Andean dishes.",
+          "url": "https://www.getyourguide.com/arequipa-l2859/from-arequipa-colca-canyon-full-day-guided-tour-with-meals-t633161/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/495d40be6dd2377c66ad38c139d718f0ff015e0e9c6ecb875729c7697743ff26.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1878,
+          "duration": "14 hours"
+        },
+        {
+          "id": 790645,
+          "title": "Arequipa:Chili River White Water Rafting with Pickup & Snack",
+          "text": "Experience exciting white water rafting on the Río Chili!!\nEnjoy professional guides, certified equipment, and unforgettable rapids near Arequipa",
+          "url": "https://www.getyourguide.com/arequipa-l2859/arequipa-chili-river-white-water-rafting-pickup-snack-t790645/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/5bf33a7261b1adc44af2f34d608137f16281c217ed0ced892b210f6bcde7c662.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 791,
+          "duration": "3 hours"
+        },
+        {
+          "id": 865022,
+          "title": "2-Day Colca Canyon Tour from Arequipa Ending in Puno",
+          "text": "A charming and comfortable experience that does not require physical effort to calmly visit the main viewpoints of the Colca Canyon, thermal baths and the main town of Colca where we spent the night",
+          "url": "https://www.getyourguide.com/chivay-l129313/2-day-tour-colca-canyon-in-arequipa-with-end-in-puno-t865022/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/f7ea0c653de8b532b0ef7b35d4d6fd25683236395e237d1a86250a9ff3524edb.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 842,
+          "duration": "2 days"
+        },
+        {
+          "id": 829094,
+          "title": "All-Inclusive Rafting Tour in Arequipa at a Promotional Price",
+          "text": "Experience the thrill of white water rafting on the \"Chili\" River in the Chilina Valley. Professional guides, modern equipment and safety for you to enjoy to the fullest, at a promotional price.",
+          "url": "https://www.getyourguide.com/arequipa-l2859/all-inclusive-rafting-tour-in-arequipa-at-a-promotional-pric-t829094/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/59fdfb1de939f27f90338210c69597ad60eea013709080d6cce0b53be896276d.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 605,
+          "duration": "3 hours"
+        },
+        {
+          "id": 1096596,
+          "title": "Sightseeing tour of the Salinas Lagoon and Salt Flat by 4WD, small group of 6 people.",
+          "text": "Discover the Salinas Lagoon, enjoying the panoramic view of the volcanoes of Arequipa, such as Misti, Chachani, Pichupichu, and the Ubinas Volcano (Moquegua).",
+          "url": "https://www.getyourguide.com/arequipa-l2859/laguna-and-salar-de-salinas-with-a-panoramic-view-of-the-misti-and-chachani-volcanoes-t1096596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/d13a7e67aeae1df5e1333bd57b1f2ef1911e4f1473ea759ab6f933562b819d7c.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 231,
+          "duration": "7 hours"
+        },
+        {
+          "id": 660817,
+          "title": "Tour to the Salinas Lagoon and National Reserve in Arequipa",
+          "text": "A perfect excursion in a comfortable, luxury minivan that lets you enjoy every part of the trip; it returns at midday and features a small group limited to a maximum of 18 people.",
+          "url": "https://www.getyourguide.com/arequipa-l2859/tour-to-the-salinas-reserve-and-lagoon-from-arequipa-8-hours-t660817/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/6a49bfc47cf822caf2e48d30d3f8d569f029fe78e51be2231f071ff8fb20ab11.jpg/146.jpg",
+          "stars": 4.4,
+          "reviews": 944,
+          "duration": "8 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/arequipa-l2859/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Peru\",\"location_id\":\"2859\"}",
+      "fetchedAt": "2026-12-19T20:04:27.074Z"
     },
     {
       "type": "heading",
@@ -296,8 +503,77 @@
       "text": "To get a sense of what Puno has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32157\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/puno-l32157/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32157\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 865022,
+          "title": "2-Day Colca Canyon Tour from Arequipa Ending in Puno",
+          "text": "A charming and comfortable experience that does not require physical effort to calmly visit the main viewpoints of the Colca Canyon, thermal baths and the main town of Colca where we spent the night",
+          "url": "https://www.getyourguide.com/chivay-l129313/2-day-tour-colca-canyon-in-arequipa-with-end-in-puno-t865022/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/f7ea0c653de8b532b0ef7b35d4d6fd25683236395e237d1a86250a9ff3524edb.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 842,
+          "duration": "2 days"
+        },
+        {
+          "id": 1036964,
+          "title": "Puno: Uros & Taquile Full-Day Speedboat Small-Group Tour",
+          "text": "Explore the Uros Floating Islands and Taquile by shared speedboat from Puno. Enjoy a small-group guided experience and savor a traditional local lunch on Taquile Island.",
+          "url": "https://www.getyourguide.com/puno-l32157/from-puno-uros-and-taquile-speed-boat-tour-full-day-vr-t1036964/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/93f614a8ddeffdab18bd4e122cb41868d4a778123e8bafb64af249b4d6b42d42.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 974,
+          "duration": "8.5 - 9 hours"
+        },
+        {
+          "id": 387995,
+          "title": "From Puno: Uros, Amantaní & Taquile Islands 2-Day Tour",
+          "text": "Embark on a 2-day boat trip to discover the islands of Uros, Amantaní, and Taquile. Learn about the islanders who inhabit Lake Titicaca.",
+          "url": "https://www.getyourguide.com/puno-l32157/from-puno-uros-amantani-taquile-islands-2-day-tour-t387995/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/5eccee2bce7e0.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 797,
+          "duration": "2 days"
+        },
+        {
+          "id": 663878,
+          "title": "Puno: Lake Titicaca with Uros & Taquile Speedboat Tour",
+          "text": "Embark on an unforgettable journey through the enchanting wonders of Lake Titicaca by speed boat with our meticulously crafted tour itinerary.",
+          "url": "https://www.getyourguide.com/puno-l32157/puno-lake-titicaca-with-uros-taquile-speedboat-tour-t663878/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/f75c9abdfdd6a5250d9887950512dadbf984f441425b07d85404dde6e76041d7.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 1533,
+          "duration": "9 hours - 1 day"
+        },
+        {
+          "id": 611161,
+          "title": "From Arequipa: Colca Canyon Day Trip with Transfer to Puno",
+          "text": "Visit the most interesting points of the Arequipa Colca Canyon route and finish in Puno – a perfect day to enjoy spectacular views. Learn about the culture and traditions of the remote villages.",
+          "url": "https://www.getyourguide.com/arequipa-l2859/from-arequipa-colca-canyon-day-trip-with-transfer-to-puno-t611161/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/871d59c2e7c5b9eca36c84c0e9590d278db3c92d90fe58682032c95de0eaf34b.jpg/146.jpg",
+          "stars": 4.4,
+          "reviews": 607,
+          "duration": "1 day"
+        },
+        {
+          "id": 1064678,
+          "title": "Puno: 3-Hour Excursion to the Uros Floating Islands - Small Group",
+          "text": "Enjoy a fabulous experience visiting the famous floating islands of Uros on Lake Titicaca on a 3-hour guided excursion in a small group.",
+          "url": "https://www.getyourguide.com/puno-l32157/puno-half-day-excursion-to-the-floating-island-of-uros-virtual-reality-t1064678/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/8f4a0b6807b9bfa4439207d834466ca065d73bee5dd0ae07b356d7cb59db0869.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 485,
+          "duration": "3 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/chivay-l129313/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Peru\",\"location_id\":\"32157\"}",
+      "fetchedAt": "2026-12-19T20:04:27.299Z"
     },
     {
       "type": "heading",
@@ -346,8 +622,77 @@
       "text": "To get a sense of what Puno has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"112067\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/huacachina-l112067/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"112067\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Peru\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 313598,
+          "title": "Lima: Paracas & Huacachina Premium Day Trip and Sunset Toast",
+          "text": "Explore Paracas and Huacachina by luxury bus on a day trip from Lima with hotel pickup. Enjoy a Ballestas Islands tour, visit a pisco vineyard, ride dune buggies, sandboard, and enjoy a desert sunset.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 3075,
+          "duration": "1 day"
+        },
+        {
+          "id": 782590,
+          "title": "Huacachina: Real Sandboarding/Sandskiing, Dune Buggy, Après-Ski, and Sunset Bonfire",
+          "text": "Experience the ultimate Huacachina adventure!\nExtreme dune buggy, professional sandskiing or sandboarding, professional instructors, sunset with snacks, cocktails, and après-ski!",
+          "url": "https://www.getyourguide.com/ica-l1608/huacachina-real-sandboardsandski-experience-at-sunset-on-a-crazy-dune-buggy-t782590/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/d27740dc1c1a5130476c2b2d33dc33212deab2b3d8a169a82bf082d68d667400.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 756,
+          "duration": "4 hours"
+        },
+        {
+          "id": 1026192,
+          "title": "Huacachina: Sandboarding, skiing, sunset, bonfire, drone videos, and 4WD dune buggy",
+          "text": "Videos with an Avata 2 drone and footage of sandboarding or sand-skiing on the dunes with professional gear, ending with the sunset and a bonfire with typical drinks in the Ica desert. Free for 4 hours.",
+          "url": "https://www.getyourguide.com/ica-l1608/huacachina-sandboardingsand-skiingsunset-videos-with-drone-and-4wd-dune-buggy-t1026192/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/012836b88333511a96a638904ae1a0bf86f57a696968b67adac700bed200387e.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 365,
+          "duration": "4 hours"
+        },
+        {
+          "id": 796007,
+          "title": "Lima: Paracas and Huacachina Day Tour with Vineyard & Sunset",
+          "text": "Enjoy a day trip from Lima: explore Paracas and the Ballestas Islands, visit a vineyard for a pisco tasting, and experience the thrill of dune buggies and sandboarding on Huacachina’s stunning dunes.",
+          "url": "https://www.getyourguide.com/paracas-l32470/from-lima-paracas-and-huacachina-oasis-full-day-guided-tour-t796007/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/267c17337c701f5b734900be46a4ac3c0613ffd184d1cd73c66b92d39a07ff9c.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 3543,
+          "duration": "18 hours"
+        },
+        {
+          "id": 840908,
+          "title": "Huacachina or Ica: Dune Buggy, Sandboarding, Sunset, Bonfire, and Cocktail Experience",
+          "text": "Sunset dune buggy adventure over golden dunes, with stops for sandboarding and spectacular sunset views in Huacachina. Adrenaline and unforgettable scenery!",
+          "url": "https://www.getyourguide.com/ica-l1608/dune-buggy-tour-in-the-huacachina-desert-sunset-and-sandboardingsledding-t840908/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/de6a20c5559e97b35168bbfd1ef7c2fe5460573284d84e7a433f186ff5a6cb0c.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 790,
+          "duration": "2 - 3.5 hours"
+        },
+        {
+          "id": 841997,
+          "title": "Ica/Huacachina: Extreme Dune Buggy, Sandboarding, Sunset, Bonfire, and Cocktails",
+          "text": "Feel the adrenaline rush on the dunes of Huacachina in a 4WD dune buggy, slide down the dunes on a sandboard, and enjoy a unique sunset in the real desert, with a bonfire, snacks, and drinks.",
+          "url": "https://www.getyourguide.com/ica-l1608/icahuacachina-4x4-dune-buggy-in-the-dunes-at-sunset-sandsled-t841997/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2d9a4b3e8d420ff961a03ae755cbf36734860a57364dafee33dd86ffce07922.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 272,
+          "duration": "3.5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/lima-l39/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Peru\",\"location_id\":\"112067\"}",
+      "fetchedAt": "2026-12-19T20:04:27.553Z"
     },
     {
       "type": "heading",

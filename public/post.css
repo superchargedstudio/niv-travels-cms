@@ -435,3 +435,81 @@
   .flight .flight__sel--month { grid-column: 2 / 5; grid-row: 7; align-self: start; }
   .flight .flight__go { grid-column: 2 / 5; grid-row: 8; align-self: end; width: 100%; margin: 0; }
 }
+
+/* ---------- Tours block (gygCard() in lib/render.js; ← → run by site.js): GetYourGuide tours in our own style, written into
+   the page on Save (lib/gyg.js). Full cards for 1–3 tours on a desktop (1–2 on a phone), compact cards in rows of 3 for 4+,
+   a sideways snapping row for 3+ on a phone. Under 761px wide the phone layout applies (the article column is too narrow for 3). */
+/* header: handwritten kicker and "All tours"; on a phone the ← → buttons sit under the row, on the right */
+.gyg { margin: 1em 0 2em; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 14px; row-gap: 16px; }
+.gyg__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
+.gyg__row { grid-column: 1 / -1; }
+.gyg__more { grid-column: 3; display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); white-space: nowrap; text-decoration: none; }
+.gyg__nav { grid-column: 2; display: none; gap: 8px; }
+/* the site's ↗ mark, on "All tours" and Book */
+.gyg__more::after, .gyg__go::after { content: ""; display: inline-block; width: .6em; height: .6em; margin-left: .2em; translate: 0 -.06em; background: currentColor; flex: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .3s var(--ease); }
+.gyg__more:hover::after, .gyg__card:hover .gyg__go::after{ transform: translate(3px, -3px); }
+
+/* ---- full cards (desktop 1–3, phone 1–2): stacked, photo left, everything shown ---- */
+.gyg__row { display: grid; gap: clamp(16px, 1.8vw, 24px); }
+.gyg__card { display: flex; background: #fbf8f2; color: var(--ink); text-decoration: none; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
+.gyg__card:hover { transform: translateY(-3px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
+.gyg__ph { position: relative; display: block; flex: 0 0 38%; min-height: 220px; overflow: hidden; background: var(--paper-2); }
+.gyg__ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.gyg__card:hover .gyg__ph img { transform: scale(1.04); }
+.gyg__body { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: clamp(16px, 2vw, 24px); }
+.gyg__rate { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
+.gyg__rate svg { width: 14px; height: 14px; fill: var(--clay); translate: 0 -1px; }
+.gyg__rate b { font-weight: 600; color: var(--ink); }
+.gyg__meta { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.gyg__n { color: var(--muted); }
+.gyg__dur { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
+.gyg__dur svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; flex: none; }
+.gyg__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
+.gyg__t { font-family: var(--f-display); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; transition: color .3s; }
+.gyg__card:hover .gyg__t { color: var(--clay); }
+.gyg__x { font: 15px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* Book: the site's clay button (as on the Flights card) */
+.gyg__foot { margin-top: auto; align-self: stretch; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 6px; }
+.gyg__go { display: inline-flex; align-items: center; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; color: var(--paper); background: var(--clay); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+.gyg__card:hover .gyg__go { background: transparent; color: var(--clay); }
+
+/* ---- compact cards (4+ on a desktop): photo on top, no description, rows of 3 with the leftover row first ---- */
+@media (min-width: 761px) {
+  .gyg--grid .gyg__row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .gyg--grid .gyg__card { grid-column: span 2; flex-direction: column; border-left: 0; }
+  .gyg--grid .gyg__card--half { grid-column: span 3; }
+  .gyg--grid .gyg__ph { flex: none; min-height: 0; aspect-ratio: 4 / 3; }
+  .gyg--grid .gyg__card--half .gyg__ph { aspect-ratio: 2 / 1; } /* as tall as a third-wide 4:3 photo */
+  .gyg--grid .gyg__body { padding: 14px 16px 18px; }
+  .gyg--grid .gyg__x { display: none; }
+  .gyg--grid .gyg__t { font-size: clamp(22px, 1.9vw, 26px); }
+  .gyg--grid .gyg__go, .gyg--grid .gyg__card:hover .gyg__go { padding: 0 0 2px; font-size: 20px; background: none; border: 0; color: var(--clay); } /* rows of 3: a Book ↗ link, not a button */
+}
+@media (max-width: 760px) {
+  .gyg { grid-template-columns: minmax(0, 1fr) auto; }
+  .gyg__more { grid-column: 2; grid-row: 1; font-size: 19px; }
+  .gyg__nav { grid-column: 1 / -1; grid-row: 3; justify-self: end; }
+  /* full cards on a phone: photo on top */
+  .gyg__card { flex-direction: column; border-left: 0; } /* the clay line is for desktop full cards only */
+  .gyg__ph { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
+  /* 3 or more: a sideways row that snaps card by card, scrollbar hidden, the next card peeking in, ← → in the header */
+  .gyg--scroll .gyg__nav { display: flex; }
+  .gyg--scroll .gyg__row { grid-auto-flow: column; grid-auto-columns: min(74%, 280px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 26px; margin: 0 calc(-1 * var(--gutter)) -10px; scrollbar-width: none; }
+  .gyg--scroll .gyg__row::-webkit-scrollbar { display: none; }
+  .gyg--scroll .gyg__card { scroll-snap-align: start; border-left: 0; }
+  .gyg--scroll .gyg__ph { aspect-ratio: 4 / 3; }
+  .gyg--scroll .gyg__body { padding: 12px 14px 16px; }
+  .gyg--scroll .gyg__x { display: none; }
+  .gyg--scroll .gyg__t { font-size: 22px; }
+  .gyg--scroll .gyg__go { padding: 10px 16px 8px; font-size: 18px; }
+}
+/* the ← → buttons: round, clay outline; dimmed at either end */
+.gyg__arrow { width: 38px; height: 38px; display: grid; place-items: center; padding: 0; background: none; border: 1.5px solid var(--clay); border-radius: 50%; color: var(--clay); cursor: pointer; transition: opacity .2s, background .2s, color .2s; }
+.gyg__arrow::before { content: ""; width: 14px; height: 14px; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat; }
+.gyg__arrow[data-dir="-1"]::before { rotate: 180deg; }
+.gyg__arrow:hover:not(:disabled) { background: var(--clay); color: var(--paper); }
+.gyg__arrow:disabled { opacity: .3; cursor: default; }

@@ -134,8 +134,77 @@
       "text": "To get a sense of what Tbilisi offers, check out some of these activities you could sign up for with our partners at [GetYourGuide](https://www.getyourguide.com/tbilisi-l1379/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad&recommended_activities=542712%2C488105%2C213765%2C571329%2C763907%2C213894%2C465021%2C159059%2C683160&deeplink_id=b0a50e4e-78c1-56f3-8a12-648e2a84ccda&page_id=2635210d-afce-5821-b899-701f1cb8b412)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1379\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"TbilisiDigitalNomad\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/tbilisi-l1379/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1379\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"TbilisiDigitalNomad\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 573712,
+          "title": "From Tbilisi to Kazbegi, Ananuri, Gudauri & Gergeti",
+          "text": "Embark on a full-day tour from Tbilisi to the Caucasus Mountains. Explore Ananuri Fortress, visit Gergeti Church, enjoy stunning views from Gudauri, and experience traditional Georgian honey tasting",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/from-tbilisi-to-kazbegi-ananuri-gudauri-gergeti-t573712/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/118201313bc23c24ae26248e5cd5e0205aff46a3e1a0da02407bab5bde72e2ff.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 7674,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 734955,
+          "title": "Transfer from Tbilisi to Yerevan",
+          "text": "Group transfer from Tbilisi to Yerevan",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/transfer-from-tbilisi-to-yerevan-t734955/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/1b357b3d1259397d86cf3d258d64bc488a0bed8cc6878f4052fe5cf578afe1bc.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 282,
+          "duration": "6 hours"
+        },
+        {
+          "id": 708074,
+          "title": "Transfer from Yerevan to Tbilisi",
+          "text": "Group transfer from Yerevan to Tbilisi",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/transfer-from-yerevan-to-tbilisi-t708074/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/1b357b3d1259397d86cf3d258d64bc488a0bed8cc6878f4052fe5cf578afe1bc.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 260,
+          "duration": "6 hours"
+        },
+        {
+          "id": 465021,
+          "title": "Tbilisi: Khinkali & Khachapuri Cooking Class with Wine",
+          "text": "Make Khinkali. Bake Khachapuri. Sip Georgian Wine. Fall in love with Georgia! Looking for things to do in Tbilisi or fun indoor activities? Join a Georgian cooking class at St.Bunny.",
+          "url": "https://www.getyourguide.com/georgia-l169103/sooking-slass-khinkali-khachapuri-in-tbilisi-t465021/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/c92674e9217ad67e.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1725,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 1431482,
+          "title": "From Tbilisi: Kazbegi & Gudauri Tour with Flexible Return",
+          "text": "Visit Zhinvali, Ananuri Fortress, Gudauri, and Gergeti. Travel with your luggage, stay in Gudauri or Kazbegi (Stepantsminda), and return to Tbilisi on your chosen date from Gudauri or Kazbegi!",
+          "url": "https://www.getyourguide.com/stepantsminda-l2762/from-tbilisi-kazbegi-gudauri-tour-with-flexible-return-t1431482/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/7e9f6833f4716149e1fa5bd6dc658160ea889bde40fc195e10886e14bd2dcd35.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 522,
+          "duration": "8 hours"
+        },
+        {
+          "id": 465573,
+          "title": "Mtskheta, Jvari, Bazaar, Chronicles of Georgia & Wine Cellar",
+          "text": "A 5-hour soulful journey through UNESCO sites, calm views, bazaar tastes, and quiet emotions. Not a history lesson, but inner peace, connection, and unforgettable sacred moments.",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-mtskheta-jvari-bazaar-chronicles-of-georgia-wine-t465573/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/c8fed9d81fddd3899956fb0bc2cf8fd8e468b22df5e9fb2b61640ded7332f80e.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 2266,
+          "duration": "5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/tbilisi-l1379/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=TbilisiDigitalNomad",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"TbilisiDigitalNomad\",\"location_id\":\"1379\"}",
+      "fetchedAt": "2026-12-19T20:04:31.767Z"
     },
     {
       "type": "heading",

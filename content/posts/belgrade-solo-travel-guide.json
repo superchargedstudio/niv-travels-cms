@@ -234,8 +234,47 @@
       "text": "A day trip to Novi Sad, Serbia's charming second city, is the perfect mix of history, culture, and laid-back vibes. Just an hour away by train, you can dive into the city’s lively atmosphere, explore the old town, and mingle with the young, hip crowd in the vibrant newer areas."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"464432\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Belgrade Novi Sad Day Trip\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t404895\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"464432\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Belgrade Novi Sad Day Trip\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 404895,
+          "title": "From Belgrade: Novi Sad and Sremski Karlovci Day Trip",
+          "text": "Embark on a day trip from Belgrade to explore some of the fascinating sights of Northern Serbia. See Liberty Square, Petrovaradin Fortress, and the town of Sremski Karlovci in one convenient day tour",
+          "url": "https://www.getyourguide.com/novi-sad-l2642/from-belgrade-novi-sad-day-trip-t404895/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/6133a0ac211a3.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "8 hours"
+        },
+        {
+          "id": 464432,
+          "title": "From Belgrade: Novi Sad and Petrovaradin Fortress Secret Tunnel",
+          "text": "Step aboard a fast train to Novi Sad on a guided half-day trip from Belgrade. Discover stunning churches, old town's charming buildings, and the Petrovaradin Fortress with a secret abandoned tunnel",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-novi-sad-petrovaradin-fortress-trip-t464432/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/645d3709503b2.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 14,
+          "duration": "2.5 - 7 hours"
+        },
+        {
+          "id": 209739,
+          "title": "From Belgrade: Novi Sad, Subotica and Lake Palic",
+          "text": "Discover the beauty of Northern Serbia on a day trip from Belgrade. Visit Lake Palic, explore the Art Nouveau city of Subotica, and see the historic Petrovaradin Fortress in Novi Sad.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/novi-sad-wine-tasting-tour-t209739/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/386df0672d50715a.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 11,
+          "duration": "12 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Belgrade%20Novi%20Sad%20Day%20Trip&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Belgrade\",\"q\":\"Belgrade Novi Sad Day Trip\"}",
+      "fetchedAt": "2026-12-19T20:04:12.877Z"
     },
     {
       "type": "heading",
@@ -247,8 +286,37 @@
       "text": "A day trip to Uvac is an adventure into Serbia's wild beauty, where nature truly takes centre stage. Though it’s a bit of a journey from Belgrade, the stunning, dramatic landscapes make it well worth the effort. Perfect for nature lovers, this trip promises breathtaking views and a peaceful escape."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Uvac Belgrade\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t509126\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Uvac Belgrade\">",
+      "count": 2,
+      "tours": [
+        {
+          "id": 602547,
+          "title": "From Belgrade: Uvac Nature Reserve Tour",
+          "text": "Uvac Canyon is without doubt one of Western Serbia's top secret places with unimaginable nature that will be revealed to you on this amazing tour.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-uvac-nature-reserve-tour-t602547/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/4ea43ae67508c3e39a9351f4b34f3a9c7784fdbc4ec140c89f7d88ecb7993af8.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 18,
+          "duration": "15 hours"
+        },
+        {
+          "id": 509126,
+          "title": "From Belgrade: Uvac Canyon Full-Day Trip",
+          "text": "Explore Uvac Canyon and see the spectacular meandering river",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-uvac-canyon-full-day-trip-t509126/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/f7887867cab3982d.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "14 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Uvac%20Belgrade&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Belgrade\",\"q\":\"Uvac Belgrade\"}",
+      "fetchedAt": "2026-12-19T20:04:13.111Z"
     },
     {
       "type": "heading",
@@ -260,8 +328,77 @@
       "text": "Explore additional tours and experiences in Belgrade from our partners at [GetYourGuide](http://getyourguide.com?partner_id=S2DTQS4&utm_medium=online_publisher). Check these out to make the most of your stay here. Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging in Belgrade."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1688\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/belgrade-l1688/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1688\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Belgrade\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 139223,
+          "title": "From Belgrade: Novi Sad & Sremski Karlovci Full-Day Tour",
+          "text": "Explore the highlights of northern Serbia on this full-day tour from Belgrade. Discover the charming town of Sremski Karlovci, the historic city of Novi Sad, the unique taste of Bermet wine, and more.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-full-day-northern-serbia-pannonia-legacy-tour-t139223/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/5e6a5802aa21c.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1449,
+          "duration": "8 hours"
+        },
+        {
+          "id": 209859,
+          "title": "From Belgrade: Gems of Eastern Serbia Tour",
+          "text": "Visit the medieval monastery, Manasija. Take a stroll through an 80-million-year-old Resava Cave and unwind in the pristine natural beauty surrounding Veliki Buk Waterfall and Krupaj Spring.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-gems-of-eastern-serbia-tour-t209859/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/a575233d228a36b6.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 651,
+          "duration": "10 hours"
+        },
+        {
+          "id": 483500,
+          "title": "Belgrade: Private Airport Transfer with Meet & Greet Service",
+          "text": "Skip the stress! Your private Belgrade airport transfer includes a professional driver, meet & greet at arrivals, and a comfortable ride to your hotel.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-private-airport-transfer-with-meet-greet-service-t483500/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/761078bcaa058b9059cebec461868500a850288beb70dbf4f512153c210d1be4.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 68,
+          "duration": "1 hour"
+        },
+        {
+          "id": 202822,
+          "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
+          "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-golubac-fortress-and-iron-gate-gorge-tour-t202822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/fb393d0d78ef5f27.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 389,
+          "duration": "10 - 12 hours"
+        },
+        {
+          "id": 529906,
+          "title": "Belgrade: Street Food and Drinks Tour with 20+ Tastings",
+          "text": "Delight your senses with local flavors immersed in stories and local people on a guided food tour of Belgrade. Learn how Serbian cuisine blends global flavors with authentic dishes.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 332,
+          "duration": "3.5 hours"
+        },
+        {
+          "id": 1416961,
+          "title": "Belgrade: Legendary Pub Crawl with Free Shots & Club Entry",
+          "text": "From the first shot to the final dance floor, experience Belgrade’s legendary nightlife with lively local bars, karaoke, games, free shots at every stop, and one of the city’s most famous clubs.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-social-pub-crawl-for-travelers-with-club-entry-t1416961/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/b681d7c70aa04af30a9df9ee2e78eed020b180c4af53874a0003eecc5aed7768.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 107,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/belgrade-l1688/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belgrade\",\"location_id\":\"1688\"}",
+      "fetchedAt": "2026-12-19T20:04:13.436Z"
     },
     {
       "type": "heading",

@@ -177,8 +177,23 @@
       "text": "Whenever I embark on a solo adventure, my mission is to discover the pulse of the city through a lively pub crawl, and boy, did I strike gold with this one! Drawing in a diverse crowd of 50 fellow travelers from across the globe, this pub crawl unfolded across four distinct spots by the night's end. We kicked off at Temple Bar, where the pace was leisurely, allowing us to forge new connections over drinks. The Old Storehouse transformed into a lively stage for singing and dancing to infectious live music. A unique highlight was the Silent Disco—a delightful experience for anyone yet to partake. Wrapping up the night at Copperface Jacks, we delved into a classic club scene, marking the perfect finale to a night of camaraderie and exploration."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"65712\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Dublin\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"65712\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Dublin\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 65712,
+          "title": "Dublin: Generation Pub Crawl",
+          "text": "Experience the heart of Dublin's nightlife on this guided pub crawl; visit fantastic pubs, enjoy free Guinness, free shots, drink discounts, great live music, skip the lines, and VIP nightclub entry.",
+          "url": "https://www.getyourguide.com/dublin-l31/the-backpacker-pubcrawl-dublin-t65712/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/57cfcb6e0a0a5.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 3930,
+          "duration": "5 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Dublin\",\"tour_ids\":\"65712\"}",
+      "fetchedAt": "2026-12-19T20:04:17.270Z"
     },
     {
       "type": "heading",
@@ -212,8 +227,23 @@
       "text": "If you’re already planning to add a handful of these to your itinerary, you’ll quickly make up the cost of it via the Dublin Pass. Additionally, you’ll get access to the Hop On Hop Off bus making transportation across the city much easier."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"50032\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Dublin\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"50032\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Dublin\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 50032,
+          "title": "Dublin: The Dublin Pass with Tickets to 40+ Attractions",
+          "text": "Save up to 50%* on unlimited entry to 40+ Dublin attractions with the Dublin Pass by Go City. Visit the Guinness Storehouse, hop on a bus tour, visit EPIC The Irish Emigration Museum, and more.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-pass-save-up-to-50-includes-guinness-storehouse-t50032/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/11ecdc9651469e7e.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 1934,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Dublin\",\"tour_ids\":\"50032\"}",
+      "fetchedAt": "2026-12-19T20:04:17.460Z"
     },
     {
       "type": "heading",
@@ -225,8 +255,77 @@
       "text": "Explore additional tours and experiences in Dublin from our partners at [GetYourGuide](https://www.getyourguide.com/dublin-l31/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin). Check these out to make the most of your stay in here. Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging in Dublin."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"31\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Dublin\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"31\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Dublin\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 45105,
+          "title": "Dublin: Guinness Storehouse Experience",
+          "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
+          "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 27685,
+          "duration": ""
+        },
+        {
+          "id": 91047,
+          "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+          "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 28694,
+          "duration": "13 hours"
+        },
+        {
+          "id": 427062,
+          "title": "Dublin: Cliffs of Moher, Galway & Burren day tour",
+          "text": "Discover the Cliffs of Moher, the colorful city of Galway and the Burren National Park – a perfect blend of nature, history, and Irish culture in one unforgettable trip!",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 2899,
+          "duration": "13 hours"
+        },
+        {
+          "id": 1057582,
+          "title": "DUB Dublin International Airport Lounge Access",
+          "text": "Enjoy access to a variety of airport lounges in Dublin International Airport. Relax in comfort and style before your flight with a range of amenities.",
+          "url": "https://www.getyourguide.com/dublin-l31/dub-dublin-international-airport-the-liffey-lounge-access-t1057582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/5f2ba6da733566419b345e675ff49139e49f84cb030becbe44413fe878b4c7fb.jpeg/146.jpg",
+          "stars": 4.2,
+          "reviews": 31,
+          "duration": "3 hours"
+        },
+        {
+          "id": 96594,
+          "title": "Dublin: Jameson Whiskey Distillery Tour with Tastings",
+          "text": "Learn the secrets of making Irish whiskey on a fully guided tour of the historic Jameson Distillery in Dublin. Then, enjoy a comparative whiskey tasting!",
+          "url": "https://www.getyourguide.com/dublin-l31/guided-tour-and-tastings-at-the-jameson-whisky-distillery-t96594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/5de8ee1e4ed09.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8103,
+          "duration": "45 minutes"
+        },
+        {
+          "id": 1254147,
+          "title": "Experience Glasnevin Cemetery Guided Irish History Tour",
+          "text": "Learn of the stories of the figures involved in Irish history's key events.\nFrom humanitarians and revolutionaries, to poets and singers.\nExplore the 1.6 million stories of those buried here.",
+          "url": "https://www.getyourguide.com/dublin-l31/experience-glasnevin-cemetery-guided-tours-t1254147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+          "photo": "https://cdn.getyourguide.com/img/tour/42807bfe51a94c90215638133bfb36213447a322e4d568c7a195dc4d9586de41.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 189,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/dublin-l31/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Dublin\",\"location_id\":\"31\"}",
+      "fetchedAt": "2026-12-19T20:04:17.692Z"
     },
     {
       "type": "heading",
@@ -251,8 +350,47 @@
       "text": "Here are some day trips you could book:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"dublin_blog\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"from%20dublin\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"dublin_blog\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"from%20dublin\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 91047,
+          "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+          "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=dublin_blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 28694,
+          "duration": "13 hours"
+        },
+        {
+          "id": 1553632,
+          "title": "From Dublin: Glendalough and Dublin City Shore Excursion",
+          "text": "Explore the Wicklow Mountains, Glendalough Monastic Site, and Dublin's city center on a guided shore excursion from Dublin. Enjoy port pickup and drop-off and free time to explore.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-glendalough-and-dublin-city-shore-excursion-t1553632/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=dublin_blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/4bfa1b0316537b06adb8b6fcd50787b031b275fb2e7f3367ae4a253e640d6f54.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "7 hours"
+        },
+        {
+          "id": 235457,
+          "title": "From Dublin: Galway and Cliffs of Moher Day Tour",
+          "text": "Discover Galway city and the Cliffs of Moher on this day tour from Dublin. Drive along the Burren Coastal Route and enjoy lunch and drinks in the delightful village of Liscannor.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-galway-and-cliffs-of-moher-day-trip-t235457/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=dublin_blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/5cbb44f39a279.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 377,
+          "duration": "13 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=from%2520dublin&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=dublin_blog",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"dublin_blog\",\"q\":\"from%20dublin\"}",
+      "fetchedAt": "2026-12-19T20:04:17.953Z"
     },
     {
       "type": "paragraph",

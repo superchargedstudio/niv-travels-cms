@@ -86,8 +86,57 @@
       "text": "To get a sense of what Lisbon's nightlife has to offer for solo travellers, check out some of these activities from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru&deeplink_id=fc5b0b6a-4d92-5120-925e-ff80ed699388&page_id=3715dc77-0487-5b94-bde9-f292abea0731&recommended_activities=59626%2C68687%2C92538%2C141240%2C184232%2C63774%2C60149%2C86657%2C440176%2C225711%2C848419%2C137750)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Lisbon Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t801707\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Lisbon Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 801707,
+          "title": "Lisbon: Bairro Alto Nightlife Tour with Drinks",
+          "text": "Experience the vibrant nightlife of Lisbon's Bairro Alto neighborhood on a guided tour. Visit a variety of bars and clubs, enjoy a drink, and learn everything about Lisbon.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-bairro-alto-nightlife-tour-with-drinks-t801707/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/196b01bb86bf2342dda6ba09826c37493dfca3e52ee5091557499ef1a7a0d9d9.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "3.5 hours"
+        },
+        {
+          "id": 1523143,
+          "title": "Lisbon: Drag Show, Billiards and Nightlife Tour",
+          "text": "Experience Lisbon's nightlife with a billiards game and a drag show. Meet fellow travelers and locals, explore the city's lively neighborhoods, and enjoy a live drag show.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-drag-show-billiards-and-nightlife-tour-t1523143/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/6e32e1f48bfabedd007752cf6fb46925a3175d089d9c77bf0fa312174a6cc5de.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "3 hours"
+        },
+        {
+          "id": 1292263,
+          "title": "Lisbon: Women‑Led Nightlife Bar Crawl with Games & Entry",
+          "text": "Experience Lisbon's nightlife with a women-led experience. Visit local bars, play interactive drinking games, and enjoy club entry at the end of the night.",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-women-led-nightlife-bar-crawl-with-games-entry-t1292263/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/26686cae87cb3d9d7495cbb769483ea0996e6ab316e593a16722aa021532b8f2.png/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "3.5 hours"
+        },
+        {
+          "id": 697619,
+          "title": "Lisbon Nightlife Adventure: Pub Crawl, Shots, and Games",
+          "text": "Join our Lisbon Pub Crawl for an unforgettable night out! Enjoy vibrant bars, exciting drinking games, complimentary shots and skip the lines at the hottest club!",
+          "url": "https://www.getyourguide.com/lisbon-l42/lisbon-nightlife-adventure-pub-crawl-shots-and-games-t697619/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/f3c07b06c3e52c85b0adf23fe8c1af573a34074f1f5c4b0222332663f0f822d3.png/146.jpg",
+          "stars": 2.5,
+          "reviews": 4,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Lisbon%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Lisbon Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:24.598Z"
     },
     {
       "type": "heading",
@@ -129,8 +178,57 @@
       "text": "Also, I highly recommend checking out some of the nightlife tours and bar crawls Medellin has to offer. As a solo traveller, I feel this is the best way to make new friends in the city."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"503930\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Medellin Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t801707\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"503930\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Medellin Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 975270,
+          "title": "Medellín Nightlife Party Tour: Clubs, Bars, Reggaeton & More",
+          "text": "Dive into Medellín’s steamy nightlife with a wild tour of hot clubs and local vibes—party to sunrise. This Medellín nightlife adventure is your ticket to an unforgettable vibrant nightlife experience.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-nightlife-party-tour-clubs-bars-reggaeton-more-t975270/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/adf4980ec79ce7abefeb721c7d8d4fc679752de6224cd245081956a5ad25251e.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": ""
+        },
+        {
+          "id": 1264777,
+          "title": "Medellín Nightlife Tour: Bars & Clubs with Local Guides",
+          "text": "Experience Medellín’s nightlife like a local—mixing culture, music, and party vibes. Visit authentic bars and lively clubs with expert guides in a safe, social, and unforgettable night.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-nightlife-tour-bars-clubs-with-local-guides-t1264777/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/4a689d6af5aad82e2d6ef27ae83ba8dbc3f15b6c26b2d008beb36eecdfe7e32a.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "6 hours"
+        },
+        {
+          "id": 1466388,
+          "title": "Medellín: Local Nightlife on La 70",
+          "text": "An authentic night out in La 70, visiting 3–4 iconic bars and clubs, where you can experience Medellín's true party scene.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-local-nightlife-on-la-70-t1466388/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/114e6af55cbb85fc3faffc133ccbf7d99286b42d1d8e17023b578110b4281ac2.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "4 hours"
+        },
+        {
+          "id": 887282,
+          "title": "Medellin: Nightlife Tour with Local Guide and Hotel Pickup",
+          "text": "Join a local guide on a night tour of Medellín. Enjoy a walking tour of the Sabaneta Park, take in panoramic views of the city, and explore the local culture of Envigado Park.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-nightlife-tour-with-local-guide-and-hotel-pickup-t887282/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/db9109e46e66f7ce3f2389a4d4011629118e362b3795908d98ab37b86db2c793.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Medellin%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Medellin Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:24.931Z"
     },
     {
       "type": "heading",
@@ -161,8 +259,57 @@
       "text": "To get a sense of what Koh Phangan's nightlife has to offer for solo travellers, check out some of these activities from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru&deeplink_id=fc5b0b6a-4d92-5120-925e-ff80ed699388&page_id=3715dc77-0487-5b94-bde9-f292abea0731&recommended_activities=59626%2C68687%2C92538%2C141240%2C184232%2C63774%2C60149%2C86657%2C440176%2C225711%2C848419%2C137750)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"503930\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Koh Phangan Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t801707\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"503930\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Koh Phangan Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 1609925,
+          "title": "Koh Samui: Koh Phangan Party with Speedboat Transfer",
+          "text": "Experience Koh Phangan's iconic nightlife with round-trip speedboat transfers from Koh Samui. Choose from OXA, Jungle Experience, Utopia, Full Moon Party, and the spectacular Countdown Party.",
+          "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-samui-koh-phangan-party-with-speedboat-transfer-t1609925/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/43e7f7f8da4a355d188c325c24dfbd05ffa54b3bde6ba7fd00ab50ee9800aaab.png/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "8 - 10 hours"
+        },
+        {
+          "id": 1225257,
+          "title": "Koh Phangan: OXA Jungle Party Entry Ticket",
+          "text": "Dance all night at OXA Koh Phangan, an open-air jungle party with 3 dance floors, top DJs, and breathtaking fire shows. Arrive early to enjoy hammocks and chill-out spots before the music peaks.",
+          "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-phangan-oxa-jungle-party-official-entry-ticket-t1225257/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/7ee29cb92344b1766299dc05a27263fd7fb962f12a01c13a11274b2418f9c593.jpeg/146.jpg",
+          "stars": 4,
+          "reviews": 98,
+          "duration": ""
+        },
+        {
+          "id": 937594,
+          "title": "Koh Phangan: Halfmoon Festival (Party Tickets)",
+          "text": "Dance the night away at the Halfmoon Festival in Koh Phangan. Enjoy a beachfront celebration at Harmony Beach Club and party in the jungle at Magical Forest.",
+          "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-phangan-halfmoon-party-festival-day-pass-tickets-t937594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2dd699e38a0a6cdd6dd3e741546151c0d64872373f4d351db6ecaf2345ad7db.jpg/146.jpg",
+          "stars": 3.9,
+          "reviews": 141,
+          "duration": "9 hours"
+        },
+        {
+          "id": 1603328,
+          "title": "Koh Phangan: Reef Shark Watching Guided Shore Snorkeling",
+          "text": "Experience the ultimate Koh Phangan afternoon combining guided shore-entry snorkeling to spot blacktip reef sharks, a beach club visit, and your choice of an iconic sunset spot. Pro gear, 4x4 pickup.",
+          "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-phangan-reef-shark-watching-guided-shore-snorkeling-t1603328/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/c498ad90b9aac76c32ae13a650bb45ed4c45fa5d479797707899136334c2f205.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "7 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Koh%20Phangan%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Koh Phangan Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:25.211Z"
     },
     {
       "type": "heading",
@@ -214,8 +361,57 @@
       "text": "To get a sense of what Dublin's nightlife has to offer for solo travellers, check out some of these activities from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru&deeplink_id=fc5b0b6a-4d92-5120-925e-ff80ed699388&page_id=3715dc77-0487-5b94-bde9-f292abea0731&recommended_activities=59626%2C68687%2C92538%2C141240%2C184232%2C63774%2C60149%2C86657%2C440176%2C225711%2C848419%2C137750)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Dublin Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t801707\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Dublin Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 65712,
+          "title": "Dublin: Generation Pub Crawl",
+          "text": "Experience the heart of Dublin's nightlife on this guided pub crawl; visit fantastic pubs, enjoy free Guinness, free shots, drink discounts, great live music, skip the lines, and VIP nightclub entry.",
+          "url": "https://www.getyourguide.com/dublin-l31/the-backpacker-pubcrawl-dublin-t65712/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/57cfcb6e0a0a5.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 3930,
+          "duration": "5 hours"
+        },
+        {
+          "id": 1249080,
+          "title": "Dublin: Guided Pub Tour, Jameson Distillery & Live Music",
+          "text": "Discover Dublin's nightlife on a guided tour with whiskey tastings, historic pubs, and live Irish music. Visit the Jameson Distillery, sip on a pint of Guinness, and enjoy traditional music.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-guided-pub-tour-jameson-distillery-live-music-t1249080/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/8c417b9afc51f4ec908dbc9b1b1c20ef6da7785c0dc876f4189c0d23700eeec6.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 10,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 484731,
+          "title": "Dublin: Irish Night Dinner & Show at the Merry Ploughboy Pub",
+          "text": "A must-see show at Dublin's famous Merry Ploughboy Pub, uniquely owned by musicians. Enjoy a three-course dinner and authentic Irish music & Irish dancing by champion dancers at an award-winning pub.",
+          "url": "https://www.getyourguide.com/dublin-l31/irish-night-at-the-merry-ploughboy-pub-dublin-t484731/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/c0efe5025d89cbcfa58215d00730fa3e15ec205f123dc71f00c420a626d9dad1.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 379,
+          "duration": "3.5 hours"
+        },
+        {
+          "id": 883512,
+          "title": "Dublin: New Year's Eve Pub Crawl with Nightclub Entry",
+          "text": "Ring in 2027 on the Dublin City Pub Crawl! Drink on arrival, 2 free shots, VIP entry, live music, amazing guide, and a bubbly at midnight at the exclusive Black Door late night venue.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-new-year-s-eve-pub-crawl-with-nightclub-entry-t883512/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/2161d3512f91b36fd374c2fb088b81603c8deefc7e7000a70b437d02bd8098b7.jpg/146.jpg",
+          "stars": 4,
+          "reviews": 6,
+          "duration": "1 day"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Dublin%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Dublin Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:25.456Z"
     },
     {
       "type": "heading",
@@ -259,8 +455,57 @@
       "text": "To get a sense of what Istanbul's nightlife has to offer for solo travellers, check out some of these activities from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru&deeplink_id=fc5b0b6a-4d92-5120-925e-ff80ed699388&page_id=3715dc77-0487-5b94-bde9-f292abea0731&recommended_activities=59626%2C68687%2C92538%2C141240%2C184232%2C63774%2C60149%2C86657%2C440176%2C225711%2C848419%2C137750)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Istanbul Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t457350\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Istanbul Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 1000894,
+          "title": "Explore Istanbul Nightlife: Pub Crawl",
+          "text": "Explore Istanbul's nightlife on a guided pub crawl. Visit 4 bars and clubs, enjoy welcome shots, and meet new people in a fun, relaxed environment.",
+          "url": "https://www.getyourguide.com/istanbul-l56/explore-istanbul-night-life-pub-crawl-t1000894/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/0f28c583d9eb4720f3dc1080ee13cc547c9d642545b0a18cc863be484db3387f.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 62,
+          "duration": "6 hours"
+        },
+        {
+          "id": 1490352,
+          "title": "Istanbul: Guided Pub Crawl with Welcome Shots and Games",
+          "text": "Experience Istanbul's nightlife like a local on a guided pub crawl. Visit unique bars, local favorites, and hidden gems, and enjoy a welcome drink and fun group games.",
+          "url": "https://www.getyourguide.com/istanbul-l56/istanbul-guided-pub-crawl-with-welcome-drink-and-games-t1490352/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/b00eeb94282aaeebd59b5888ff4543e9c31a7777c4db7e2e75bc1cd64bacd3cb.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 6,
+          "duration": "5 hours"
+        },
+        {
+          "id": 872639,
+          "title": "Istanbul: Exclusive Istanbul Night Tour with Private VIP Car",
+          "text": "Discover Istanbul's nightlife in style with a private VIP car tour. See iconic landmarks under evening lights, enjoy luxury comfort, and capture unforgettable moments in the city's heart.",
+          "url": "https://www.getyourguide.com/istanbul-l56/istanbul-exclusive-istanbul-night-tour-with-private-vip-car-t872639/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/4eeb02e6a05c991bbfef9cb3962d97a1b035a1b07ffe8e99de7b3b56eb7db153.jpg/146.jpg",
+          "stars": 4.1,
+          "reviews": 13,
+          "duration": "4 - 8 hours"
+        },
+        {
+          "id": 1078917,
+          "title": "Istanbul: Pub Crawl in Taksim",
+          "text": "Experience Istanbul’s nightlife like a local. VIP entry, free shots, fun games, and a super social mix of travelers and locals. Just show up, party hard, and make unforgettable memories.",
+          "url": "https://www.getyourguide.com/istanbul-l56/istanbul-pub-crawl-and-pub-quiz-night-in-taksim-t1078917/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/13bda305a43b1b01cf4dff394f7a0f79abb141f49dcca4d4b2d85aff26248d13.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 2,
+          "duration": "6 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Istanbul%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Istanbul Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:25.742Z"
     },
     {
       "type": "heading",
@@ -312,8 +557,57 @@
       "text": "To get a sense of what Playa's nightlife has to offer for solo travellers, check out some of these activities from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Peru&deeplink_id=fc5b0b6a-4d92-5120-925e-ff80ed699388&page_id=3715dc77-0487-5b94-bde9-f292abea0731&recommended_activities=59626%2C68687%2C92538%2C141240%2C184232%2C63774%2C60149%2C86657%2C440176%2C225711%2C848419%2C137750)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"734839\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Playa del Carmen Nightlife\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t457350\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"4\" data-gyg-cmp=\"Party Cities\" data-gyg-excluded-tour-ids=\"734839\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Playa del Carmen Nightlife\">",
+      "count": 4,
+      "tours": [
+        {
+          "id": 940491,
+          "title": "Playa del Carmen: Social Pub Crawl, meet fellow travelers",
+          "text": "Join a fun, social pub crawl in Playa del Carmen with free entry, unlimited pre-party drinks, and shots. Fri & Sat: Ladies Night with extra drinks for women",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-social-pubcrawl-meet-fellow-travelers-t940491/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/3ff146bd257d9c6745c3b5e0b78a39b10ce9be5fb79ca8d1513142992dbe79c6.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 19,
+          "duration": "4.5 hours"
+        },
+        {
+          "id": 404868,
+          "title": "Playa del Carmen: Coco Bongo Nightclub Experience",
+          "text": "Experience one of the most famous nightclubs in Latin America, Coco Bongo. Choose from a variety of entry ticket options for a personalized visit.",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-coco-bongo-nightclub-experience-t404868/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/6131e687975da.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 241,
+          "duration": ""
+        },
+        {
+          "id": 1420248,
+          "title": "Playa del Carmen: Essential Culture & Highlights Tour",
+          "text": "Discover Playa del Carmen on a guided walking tour. Visit the iconic Portal Maya, learn about cacao's cultural significance, and explore the Frida Kahlo Riviera Maya Museum.",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-essential-culture-highlights-tour-t1420248/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/379ab321ffc2466d3292fe98e0077ee3d6555f0d15c0f7feb1e02b73a3e9a42e.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 3,
+          "duration": "2 hours"
+        },
+        {
+          "id": 978371,
+          "title": "From Playa del Carmen: Tickets to Xplor Fuego Night Park",
+          "text": "Experience a unique adventure at Xplor Fuego in the dark. Enjoy zip-lining, driving amphibious vehicles, and exploring the jungle and underground caves. Optional transportation and a buffet dinner.",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/from-playa-del-carmen-xplor-fuego-night-park-entry-tickets-t978371/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/97d82d0f0cc230c4c4bfd95ddeb66cc3598182e516d5dbefffc1a162094b9709.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "6 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Playa%20del%20Carmen%20Nightlife&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Party%20Cities",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Party Cities\",\"q\":\"Playa del Carmen Nightlife\"}",
+      "fetchedAt": "2026-12-19T20:04:25.988Z"
     },
     {
       "type": "heading",

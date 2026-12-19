@@ -79,8 +79,43 @@
       "text": "Below are some options for day trips to The Cliffs of Moher that start in Dublin."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"91047,38154,388869\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"91047,38154,388869\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 91047,
+          "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+          "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 28694,
+          "duration": "13 hours"
+        },
+        {
+          "id": 38154,
+          "title": "Dublin: Cliffs of Moher, Atlantic Edge & Galway City",
+          "text": "With round-trip transportation from Dublin, visit the Cliffs of Moher (2-hour stop), Galway City (2-hour stop and walking tour included), and travel along the thrilling Burren Coast of County Clare.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-atlantic-edge-galway-city-t38154/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b73debb5fa61.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 6555,
+          "duration": "13 hours"
+        },
+        {
+          "id": 388869,
+          "title": "Dublin: Cliffs of Moher, Burren & Galway with Entry",
+          "text": "Experience the Wild Atlantic Way! Visit the UNESCO Cliffs of Moher (entry included), explore the Burren’s lunar landscape, and enjoy free time in vibrant Galway City on this amazing day trip.",
+          "url": "https://www.getyourguide.com/galway-l804/dublin-cliffs-of-moher-burren-and-galway-day-trip-t388869/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/e3fae6df0de0a7e9e35266b8f6a29ba6b82bb6f81ad635feeaa5fb019066083f.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 5277,
+          "duration": "12 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Dublin_Day_Trips\",\"tour_ids\":\"91047,38154,388869\"}",
+      "fetchedAt": "2026-12-19T20:04:15.588Z"
     },
     {
       "type": "heading",
@@ -107,8 +142,47 @@
       "text": "Below are some options for a day trip to Howth from Dublin."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"dublin%3A%20howth\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"dublin%3A%20howth\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 419281,
+          "title": "From Dublin: Half-Day Guided Coastal Tour to Howth Village",
+          "text": "Take a break away from the busy Dublin streets with this scenic half-day bus tour to Howth Summit and fishing village. Enjoy breathtaking views with a guided walk on the cliffs of Howth.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-half-day-guided-coastal-tour-to-howth-village-t419281/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/628617cf284ed.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 3086,
+          "duration": "4 hours"
+        },
+        {
+          "id": 398843,
+          "title": "Howth Cliff Walk Day Trip from Dublin with Local Guide",
+          "text": "Discover the famous Howth Cliff Walk on a half-day tour from Dublin. Enjoy breathtaking sea views, local insights, and free time in the fishing village.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-howth-cliffs-guided-tour-t398843/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/3cff8890b30b26398282957729b5d5e5f8e37b3a379ef8c89e7691224565ed09.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 86,
+          "duration": "6 hours"
+        },
+        {
+          "id": 464945,
+          "title": "Dublin: Howth Cliffs, Lighthouses & Ireland's Eye Boat Tour",
+          "text": "Explore Howth’s dramatic cliffs and Dublin Bay on a scenic coastal boat tour. Admire Ireland’s Eye, Balscadden Bay and historic lighthouses. Look out for seals and seabirds along the rugged coastline.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-howth-cliffs-and-lighthouse-cruise-t464945/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/34de18abc62963d19e0fb03ef89755f9a6528020265eb42ca1b1e8a50559fd03.png/146.jpg",
+          "stars": 4.3,
+          "reviews": 565,
+          "duration": "55 minutes"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=dublin%253A%2520howth&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Dublin_Day_Trips\",\"q\":\"dublin%3A%20howth\"}",
+      "fetchedAt": "2026-12-19T20:04:15.843Z"
     },
     {
       "type": "heading",
@@ -148,8 +222,43 @@
       "text": "Below are some options for day trips to The Cliffs of Moher that start in Dublin."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"67953,80979,38160\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Dublin_Day_Trips\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"67953,80979,38160\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 67953,
+          "title": "Dublin: Giant's Causeway, Dark Hedges, Dunluce & Belfast Tour",
+          "text": "Discover Northern Ireland's dramatic coastal route on a day trip to the Giant's Causeway from Dublin. Visit the Dark Hedges, Dunluce Castle, and spend some time in Belfast.",
+          "url": "https://www.getyourguide.com/dublin-l31/giant-s-causeway-full-day-tour-from-dublin-t67953/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/b87b198d9578151e.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 10272,
+          "duration": "12 hours"
+        },
+        {
+          "id": 38160,
+          "title": "Dublin: Belfast (Titanic or Taxi), Dunluce & Causeway Trip",
+          "text": "Experience the amazing highlights of Northern Ireland as you visit Giant’s Causeway and Dunluce Castle. Stop in Belfast and enjoy a politics-focused black taxi tour or visit the Titanic Experience.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-belfast-tour-titanic-or-taxi-dunluce-causeway-t38160/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/54bfe205c0e9c.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1105,
+          "duration": "14 hours"
+        },
+        {
+          "id": 80979,
+          "title": "Dublin: Giant's Causeway, Dark Hedges & Titanic Guided Tour",
+          "text": "Travel from Dublin on this guided day tour and explore Northern Ireland's most photogenic locations. Visit the Giant's Causeway, Dark Hedges, castle ruins, the Titanic Belfast exhibition, and more.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-giant-s-causeway-dark-hedges-titanic-guided-tour-t80979/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Dublin_Day_Trips",
+          "photo": "https://cdn.getyourguide.com/img/tour/630f61b307523.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1944,
+          "duration": "12 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Dublin_Day_Trips\",\"tour_ids\":\"67953,80979,38160\"}",
+      "fetchedAt": "2026-12-19T20:04:16.041Z"
     },
     {
       "type": "heading",

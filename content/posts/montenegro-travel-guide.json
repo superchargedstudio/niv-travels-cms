@@ -127,8 +127,77 @@
       "text": "I've always found booking tours and experiences a great way to explore a city and meet likeminded travellers on solo trips. Check out some of your options with [GetYourGuide](https://www.getyourguide.com/kotor-l32202/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montengro) in Kotor below."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32202\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Montenergo\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/kotor-l32202/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32202\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Montenergo\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 1092604,
+          "title": "Kotor: Boat Tour with Blue Cave, Perast & Submarine Tunnels",
+          "text": "Enjoy a 2h 45min speedboat tour filled with thrills, swimming in crystal-clear waters, and unforgettable moments—experience Kotor Bay like never before!",
+          "url": "https://www.getyourguide.com/kotor-l32202/kotor-boat-tour-with-blue-cave-visit-and-boka-bay-t1092604/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/d91cfc1cb76f0f1bb4415900d8059bd9b4f09cac4ccd23a5eb75f43a8240d808.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 1136,
+          "duration": "3 hours"
+        },
+        {
+          "id": 515446,
+          "title": "From Kotor: 3-Hour Blue Cave Swim and War Tunnels Tour",
+          "text": "Visit the stunning Blue Cave and capture photos to last a lifetime! Explore submarine tunnels, see Mamula Island, snorkel in crystal-clear waters, and admire Our Lady of the Rocks.",
+          "url": "https://www.getyourguide.com/kotor-l32202/kotor-blue-cave-submarine-tunnels-lady-of-the-rocks-tour-t515446/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/cf9fb92cfabf75678c7ab3284a30ebe0c21d11b261c0c042c316e9169ddc9cbf.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 2695,
+          "duration": "3 - 7 hours"
+        },
+        {
+          "id": 436777,
+          "title": "✪ Kotor: Blue Cave, Submarine Base, and Lady of the Rocks Tour",
+          "text": "Cruise on a comfortable speedboat through the Bay of Kotor to the Blue Cave, Our Lady of the Rocks, and a Hidden Submarine Base, a journey through Montenegro’s natural and historic beauty.",
+          "url": "https://www.getyourguide.com/kotor-l32202/kotor-blue-cave-submarine-base-and-lady-of-the-rocks-tour-t436777/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/ea7e38d041283fd0b48bbba4b7c2262bb98445b511cccf5102653d576a511eb1.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 5203,
+          "duration": "3 hours"
+        },
+        {
+          "id": 383087,
+          "title": "From Dubrovnik: Montenegro Day Trip with Boat Cruise",
+          "text": "Discover the unspoiled nature and beauty of the Montenegrin coast and boat combination tour. This tour is a unique way to explore the stunning scenery of Kotor Bay from both the land and sea.",
+          "url": "https://www.getyourguide.com/kotor-l32202/from-dubrovnik-montenegro-day-trip-with-boat-cruise-t383087/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/61b0c4887e1ad.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 2062,
+          "duration": "11 hours"
+        },
+        {
+          "id": 1011954,
+          "title": "✪ Kotor: Relaxing 3-Hour Tour to Lady of the Rocks & Perast",
+          "text": "Experience a boat tour from Kotor to Our Lady of the Rocks and Perast, taking in the historic islet's charm and the medieval town's Baroque architecture under the golden Adriatic glow.",
+          "url": "https://www.getyourguide.com/kotor-l32202/kotor-relaxing-3h-tour-to-lady-of-the-rocks-perast-t1011954/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/fa7b3369014d645b05ace242347fd1495e95eff244abe47735a1371fc74d6cb7.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 351,
+          "duration": "3 hours"
+        },
+        {
+          "id": 17929,
+          "title": "From Dubrovnik: Montenegro Day Trip",
+          "text": "The Montenegro coast offers incomparable natural beauty and a great variety of historical places. Discover a whole new culture and landscape, just a quick trip from Dubrovnik.",
+          "url": "https://www.getyourguide.com/dubrovnik-l513/montenegro-day-trip-from-dubrovnik-t17929/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/5e25995d0330e.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 5964,
+          "duration": "11 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/kotor-l32202/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Montenergo\",\"location_id\":\"32202\"}",
+      "fetchedAt": "2026-12-19T20:04:22.880Z"
     },
     {
       "type": "heading",
@@ -181,8 +250,77 @@
       "text": "I've always found booking tours and experiences a great way to explore a city and meet likeminded travellers on solo trips. Check out some of your options with [GetYourGuide](https://www.getyourguide.com/budva-l32215/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montengro) in Budva below."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32215\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Montenergo\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/budva-l32215/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32215\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Montenergo\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 1042383,
+          "title": "Bar: Montenegro Highlights Tour for Cruise Passengers",
+          "text": "Make the most of your time in Montenegro on this carefully timed shore excursion. Discover medieval towns, breathtaking viewpoints, and stunning natural landscapes - all with back on time guaranteed.",
+          "url": "https://www.getyourguide.com/bar-montenegro-l145988/bar-montenegro-shore-excursion-with-skadar-lake-cruise-t1042383/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/1951bf87c621fde9051908d23471714aaf252091c25b29c9a0e0e565f3165889.jpg/146.jpg",
+          "stars": 4,
+          "reviews": 115,
+          "duration": "6 hours"
+        },
+        {
+          "id": 17929,
+          "title": "From Dubrovnik: Montenegro Day Trip",
+          "text": "The Montenegro coast offers incomparable natural beauty and a great variety of historical places. Discover a whole new culture and landscape, just a quick trip from Dubrovnik.",
+          "url": "https://www.getyourguide.com/dubrovnik-l513/montenegro-day-trip-from-dubrovnik-t17929/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/5e25995d0330e.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 5964,
+          "duration": "11 hours"
+        },
+        {
+          "id": 215937,
+          "title": "Montenegro: Durmitor, Tara & Ostrog Monastery Day Trip",
+          "text": "Visit the wonderful countryside and landscape of Durmitor Mountain. Admire the deepest canyon in Europe, Tara Canyon and explore around the Black Lake before visiting the Ostrog Monastery.",
+          "url": "https://www.getyourguide.com/kotor-l32202/kotor-full-day-north-montenegro-tour-t215937/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/31a96721aab9e97e.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2713,
+          "duration": "13 hours"
+        },
+        {
+          "id": 768276,
+          "title": "Deluxe excursion from Budva: Blue Cave tour",
+          "text": "Experience since 1981\nExcursion with speed boat\nVisit the Blue Cave directly",
+          "url": "https://www.getyourguide.com/tivat-l104982/deluxe-excursion-from-budva-blue-cave-tour-t768276/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/afe014060e9eb3a7499e83556da3462829069d6fbc57763bcae12729f95176cb.jpg/146.jpg",
+          "stars": 4.4,
+          "reviews": 320,
+          "duration": "3 hours"
+        },
+        {
+          "id": 798988,
+          "title": "From Tirana/Durres: Montenegro - UNESCO Kotor and St Stefan",
+          "text": "Explore the beauty of Montenegro on full day tour from Tirana, Durres, Shkoder, Golem & Lalez. Discover the charming towns of Kotor & Sveti Stefan & nestled along the breathtaking Adriatic coastline.",
+          "url": "https://www.getyourguide.com/tirana-l2468/from-tiranadurres-montenegro-unesco-kotor-and-st-stefan-t798988/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/ab5166451b3ed0e54e37e543ba874363f9bdfa34dd6f740335e58029e377062e.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 577,
+          "duration": "14 - 16 hours"
+        },
+        {
+          "id": 1173242,
+          "title": "Durrës/Tirana/Shkoder: Montenegro Coast, Budva & St. Stefan",
+          "text": "Discover Montenegro's spectacular Adriatic coast on a day tour from Albania. Visit Budva Old Town, Dancing Lady & St. Ivan Church, enjoy lunch or swimming at Mogren Beach, and photograph Sveti Stefan.",
+          "url": "https://www.getyourguide.com/tirana-l2468/from-tirana-durres-or-shkoder-montenegro-coast-day-trip-t1173242/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+          "photo": "https://cdn.getyourguide.com/img/tour/3edc08d1c20933f918aaf5dbcc140b58117984ea7bc0cc680d8aecc6e2ec9a17.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1018,
+          "duration": "13 - 15 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/bar-montenegro-l145988/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Montenergo",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Montenergo\",\"location_id\":\"32215\"}",
+      "fetchedAt": "2026-12-19T20:04:23.104Z"
     },
     {
       "type": "heading",

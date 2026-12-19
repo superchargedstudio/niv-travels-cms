@@ -214,8 +214,23 @@
       "text": "I took a day trip to Ha Long Bay through [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher) and it was an uber chill experience. Here’s the tour in case you’re interested:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"316517\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/hanoi-l205/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"316517\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 316517,
+          "title": "Hanoi: Roundtrip Halong Bay Islands, Caves, Kayaking & Lunch",
+          "text": "Enjoy a Ha Long Bay day cruise with Hanoi transfers. Visit Sung Sot Cave, Titop Island, explore rock formations, and choose kayaking or a bamboo boat ride.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-round-trip-halong-bay-with-transfers-t316517/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/6317fd3b1d104.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 435,
+          "duration": "6 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"316517\"}",
+      "fetchedAt": "2026-12-19T20:04:18.888Z"
     },
     {
       "type": "paragraph",
@@ -270,8 +285,23 @@
       "text": "I took a one-day trip through [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&&cmp=Hanoi_Blog) and enjoyed every bit of it. I highly recommend this tour below if you’re considering a day trip from Hanoi:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"394680\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/hanoi-l205/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"394680\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 394680,
+          "title": "Ninh Binh: Hoa Lu, Trang An and Mua Caves Hiking Day Trip",
+          "text": "Discover the natural splendor and historical significance of Ninh Binh with a visit to Hoa Lu, Trang An, and Hang Mua Cave. Try delicious Vietnamese food. Learn about history in a simple, fun way.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-hoa-lu-trang-an-boat-ride-hang-mua-hiking-day-trip-t394680/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/5fe0267a55248.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 166,
+          "duration": "10 - 11 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"394680\"}",
+      "fetchedAt": "2026-12-19T20:04:19.163Z"
     },
     {
       "type": "heading",
@@ -295,8 +325,47 @@
       "text": "Here are some tours from [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi_Blog) you should consider:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Hanoi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"ha%20giang%20loop\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Hanoi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"ha%20giang%20loop\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 878335,
+          "title": "Ha Giang Loop: 2-, 3-, or 4-Day Easy Rider Tour",
+          "text": "Explore the Ha Giang Loop by Easy Rider through mountain passes, villages and scenic viewpoints, with 2-, 3-, or 4-day options from Hanoi.",
+          "url": "https://www.getyourguide.com/hanoi-l205/from-hanoi-4-day-ha-giang-loop-tour-with-easy-rider-t878335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/f282abe5d8c0cc98e2a90cfc0c07cd44d797cac803fdf94d359cd97d61b6ed2c.png/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "2 - 4 days"
+        },
+        {
+          "id": 453231,
+          "title": "Hanoi: 2- or 3-Day Ha Giang Loop Motorbike Tour with Easy Rider",
+          "text": "Explore the breathtaking landscapes of Ha Giang Loop tour with an easy rider. Discover local culture, visit scenic villages, and experience the thrill of the famous Ha Giang Loop.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-2-or-3-day-ha-giang-loop-motorbike-tour-with-easy-ri-t453231/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/e8679c508d11f60e.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 850,
+          "duration": "2 - 3 days"
+        },
+        {
+          "id": 1353880,
+          "title": "From Hanoi: 3-Day Ha Giang Loop by Easy Rider or Self-Drive",
+          "text": "Discover the legendary Ha Giang Loop on a 3-day adventure. Travel by sleeper bus, ride with an experienced easy rider, visit Heaven Gate, Dong Van, Ma Pi Leng Pass, Du Gia Village, waterfalls.",
+          "url": "https://www.getyourguide.com/dong-van-l174939/ha-giang-loop-3-days-dong-van-ma-pi-leng-du-gia-t1353880/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2984799d5465a685472c32e8901a4de5e1e17ed718becd54934c459e99d6654.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "3 days"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=ha%2520giang%2520loop&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Hanoi\",\"q\":\"ha%20giang%20loop\"}",
+      "fetchedAt": "2026-12-19T20:04:19.476Z"
     },
     {
       "type": "heading",

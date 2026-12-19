@@ -120,8 +120,33 @@
       "text": "Here's a link to a tour you can book of Mritala National Park from Batumi via [GetYourGuide](https://www.getyourguide.com/batumi-l32542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi) 👇"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"574286,627492\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/batumi-l32542/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"574286,627492\">",
+      "count": 2,
+      "tours": [
+        {
+          "id": 574286,
+          "title": "Batumi: Mtirala Park With Optional ATV, Buggy & Horse Riding",
+          "text": "Choose from exciting activities, including riding an ATV, quad bike, buggy, or horse along a jungle route, and experience Batumi’s longest zipline. Please see the price list in the Includes section.",
+          "url": "https://www.getyourguide.com/batumi-l32542/batumi-mtirala-atv-buggy-maverick-horse-riding-trip-t574286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/33e38751b9aed9ba56cae461f52ddf637bc4d37ed22b584f82fc201341774f44.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 520,
+          "duration": "4 hours"
+        },
+        {
+          "id": 627492,
+          "title": "Batumi to Mtirala National Park - Half-day hiking group tour",
+          "text": "Escape Batumi's heat, delve into Mtirala National Park's serene beauty. Join our half-day hiking tour from Batumi into Mtirala's enchanting rainforest.",
+          "url": "https://www.getyourguide.com/batumi-l32542/batumi-to-mtirala-national-park-half-day-hiking-group-tour-t627492/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/d9ac52d1cf4e1a02645f16b53824fa480bd87c04eebddede4f34cc3a03b19d33.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 129,
+          "duration": "4 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Batumi\",\"tour_ids\":\"574286,627492\"}",
+      "fetchedAt": "2026-12-19T20:04:12.003Z"
     },
     {
       "type": "heading",
@@ -183,8 +208,77 @@
       "text": "If you’re planning on visiting Batumi, here some activities you can book through [GetYourGuide](https://www.getyourguide.com/batumi-l32542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi) to enjoy what the area has to offer."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32542\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"6\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32542\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"6\" data-gyg-cmp=\"Batumi\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 676154,
+          "title": "Batumi to Tbilisi Train Ticket",
+          "text": "The train from Batumi to Tbilisi is a smooth, scenic and comfortable journey through the Georgian countryside.",
+          "url": "https://www.getyourguide.com/batumi-l32542/batumi-to-tbilisi-train-ticket-t676154/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/37285d14ef501fdc6cab8047efd936bb0a6380dfaa987041517428001c13f6cf.jpg/146.jpg",
+          "stars": 4.3,
+          "reviews": 36,
+          "duration": "5.5 hours"
+        },
+        {
+          "id": 1379414,
+          "title": "From the Wild Caucasus Mountains to the Black Sea and Batumi",
+          "text": "This is a guided tour from Kutaisi. During the tour, we will discover the wild nature of the Caucasus Mountains and local traditions. Then we will relax by the Black Sea and tour Batumi.",
+          "url": "https://www.getyourguide.com/khulo-l252011/kutaisi-from-the-wild-caucasus-mountains-to-the-black-sea-t1379414/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/bfa0e845291e5e26c18c218e4f54b88428c8197b40cdac6603b315f1347150c9.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "4 days"
+        },
+        {
+          "id": 598864,
+          "title": "Tbilisi to Batumi Train Ticket",
+          "text": "The train from Tbilisi to Batumi is a smooth, scenic and comfortable ride to the Black Sea coast.",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-to-batumi-train-ticket-t598864/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/37285d14ef501fdc6cab8047efd936bb0a6380dfaa987041517428001c13f6cf.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 72,
+          "duration": "5.5 hours"
+        },
+        {
+          "id": 554147,
+          "title": "Batumi: Goderdzi Ski Resort Snow Tour & Adventure",
+          "text": "Experience snow at Goderdzi Resort! Enjoy skiing, snowmobile and a scenic cable car ride. Travel by 4×4 vehicle through stunning snowy mountains. Perfect for families, friends, and winter adventurers.",
+          "url": "https://www.getyourguide.com/batumi-l32542/batumi-full-day-off-road-adventure-in-forest-waterfalls-t554147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/53c6d72dcad2841a8fe2cf1894921f25566ff3eabb568b21809aedcee9a14977.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 7,
+          "duration": "10 hours"
+        },
+        {
+          "id": 821295,
+          "title": "Private Transfer: Kutaisi Airport to Batumi City",
+          "text": "Relax in comfort with a private transfer from Kutaisi Airport to Batumi city. Enjoy the scenic ride in our sleek sedan.",
+          "url": "https://www.getyourguide.com/kutaisi-l90033/private-transfer-kutaisi-airport-to-batumi-city-t821295/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/4dcb6381a88e645155b50b4197f92952ff779def39753368cfc1a21673360630.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 1313380,
+          "title": "Svaneti Trekking Tour, 6 Days from Mestia to Ushguli",
+          "text": "Embark on a 6-day trekking tour from Batumi and Kutaisi to Svaneti. Hike through the stunning landscapes of the Greater Caucasus and visit ancient towers",
+          "url": "https://www.getyourguide.com/mestia-l142514/svaneti-trekking-tour-6-day-from-mestia-to-ushguli-t1313380/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/9e78be202e6cabf9599dee84a9cdd36b56c9f1ceb3333730dfc8dde60dce7bbc.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "6 days"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/batumi-l32542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Batumi\",\"location_id\":\"32542\"}",
+      "fetchedAt": "2026-12-19T20:04:12.413Z"
     },
     {
       "type": "heading",

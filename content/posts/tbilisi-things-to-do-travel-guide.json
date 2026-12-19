@@ -229,8 +229,37 @@
       "text": "A short cab drive from Tbilisi, Mtskheta, Georgia's ancient capital, awaits with a rich array of attractions. Highlights include the hilltop Jvari Monastery and the Svetitskhoveli Cathedral, believed to house the burial site of Jesus Christ's cape. If you have half a day, you can go explore the historical and cultural wonders of this ancient city that’s just a quick ride away from the bustling energy of Tbilisi."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='2' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4' data-gyg-q='Tbilisi Mtskheta'></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='2' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4' data-gyg-q='Tbilisi Mtskheta'>",
+      "count": 2,
+      "tours": [
+        {
+          "id": 1395485,
+          "title": "From Kutaisi: Tbilisi, Mtskheta & Chronicles of Georgia",
+          "text": "Travel through 8,000 years of Georgian history on a guided trip from Kutaisi. Explore Mtskheta, the Chronicles of Georgia, Old Tbilisi and the Georgian National Museum. Optional Tbilisi drop-off.",
+          "url": "https://www.getyourguide.com/kutaisi-l90033/from-kutaisi-tbilisi-mtskheta-national-museum-t1395485/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/5d036a4575f3a633fc5e5771e5c7b86a073a357493f47f8fe9fa1826f2b6ee5b.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "12 hours"
+        },
+        {
+          "id": 1516775,
+          "title": "From Tbilisi: Mtskheta, Jvari & Chronicle of Georgia Tour",
+          "text": "Discover Georgia's history on a guided tour from Tbilisi. Visit the Chronicle of Georgia, explore the underground printing house where Stalin operated, and see the Jvari Monastery and Mtskheta.",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/from-tbilisi-mtskheta-jvari-chronicle-of-georgia-tour-t1516775/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/a62fcbb1b996a57a3e8533fbf4b038928f1a48b16c38f66d12c1c1ea948ea521.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "6 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Tbilisi%20Mtskheta&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Tbilisi\",\"q\":\"Tbilisi Mtskheta\"}",
+      "fetchedAt": "2026-12-19T20:04:32.031Z"
     },
     {
       "type": "heading",
@@ -276,8 +305,37 @@
       "text": "Kazbegi is Georgia's dramatic mountain region, high up in the Caucasus, and it makes for a breathtaking escape from the city. It's a long day from Tbilisi, so if you have more time on your hands, feel free to spend a night or two here to enjoy the region. And if it's Georgia's ancient winemaking you're after, Kakheti is the country's true wine region, also an easy day trip from Tbilisi."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='2' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4' data-gyg-q='Kazbegi From Tbilisi'></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='2' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4' data-gyg-q='Kazbegi From Tbilisi'>",
+      "count": 2,
+      "tours": [
+        {
+          "id": 1464509,
+          "title": "From Tbilisi: 3-Day Kazbegi Trip with Return Transfer",
+          "text": "Discover the Caucasus Mountains on a 3-day trip from Tbilisi to Kazbegi. Enjoy a guided sightseeing tour on the first day, a free day to explore Kazbegi, and a return transfer to Tbilisi.",
+          "url": "https://www.getyourguide.com/dusheti-l206040/from-tbilisi-3-day-kazbegi-trip-with-return-transfer-t1464509/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/626c0180a66fb8168fff5a3a960002c7d1d74ad35965e4c1f8d7135dfac9bc45.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 14,
+          "duration": "3 days"
+        },
+        {
+          "id": 1511973,
+          "title": "From Tbilisi: Kazbegi & Gudauri Friendly Tour",
+          "text": "Discover the highlights of Kazbegi and Gudauri on a day trip from Tbilisi. Visit the Ananuri Fortress, see the Black and White Aragvi Rivers, and explore the town of Kazbegi.",
+          "url": "https://www.getyourguide.com/stepantsminda-l2762/from-tbilisi-kazbegi-and-gudauri-guided-day-trip-t1511973/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/fd40a58ede1e1bb520de9e88380d07b2113258f6b76b69acd87b0c631c4fb793.jpeg/146.jpg",
+          "stars": 3,
+          "reviews": 1,
+          "duration": "1 day"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Kazbegi%20From%20Tbilisi&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Tbilisi\",\"q\":\"Kazbegi From Tbilisi\"}",
+      "fetchedAt": "2026-12-19T20:04:32.294Z"
     },
     {
       "type": "heading",
@@ -341,8 +399,77 @@
       "text": "Explore some of these tours and experiences in Tbilisi from our partners at [Get Your Guide](https://www.getyourguide.com/tbilisi-l1379/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-location-id='1379' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='7' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4'><span>Powered by <a target='_blank' rel='sponsored' href='https://www.getyourguide.com/tbilisi-l1379/'>GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href='https://widget.getyourguide.com/default/activities.frame' data-gyg-location-id='1379' data-gyg-locale-code='en-US' data-gyg-widget='activities' data-gyg-number-of-items='7' data-gyg-cmp='Tbilisi' data-gyg-partner-id='S2DTQS4'>",
+      "count": 6,
+      "tours": [
+        {
+          "id": 573712,
+          "title": "From Tbilisi to Kazbegi, Ananuri, Gudauri & Gergeti",
+          "text": "Embark on a full-day tour from Tbilisi to the Caucasus Mountains. Explore Ananuri Fortress, visit Gergeti Church, enjoy stunning views from Gudauri, and experience traditional Georgian honey tasting",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/from-tbilisi-to-kazbegi-ananuri-gudauri-gergeti-t573712/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/118201313bc23c24ae26248e5cd5e0205aff46a3e1a0da02407bab5bde72e2ff.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 7674,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 734955,
+          "title": "Transfer from Tbilisi to Yerevan",
+          "text": "Group transfer from Tbilisi to Yerevan",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/transfer-from-tbilisi-to-yerevan-t734955/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/1b357b3d1259397d86cf3d258d64bc488a0bed8cc6878f4052fe5cf578afe1bc.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 282,
+          "duration": "6 hours"
+        },
+        {
+          "id": 708074,
+          "title": "Transfer from Yerevan to Tbilisi",
+          "text": "Group transfer from Yerevan to Tbilisi",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/transfer-from-yerevan-to-tbilisi-t708074/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/1b357b3d1259397d86cf3d258d64bc488a0bed8cc6878f4052fe5cf578afe1bc.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 260,
+          "duration": "6 hours"
+        },
+        {
+          "id": 465021,
+          "title": "Tbilisi: Khinkali & Khachapuri Cooking Class with Wine",
+          "text": "Make Khinkali. Bake Khachapuri. Sip Georgian Wine. Fall in love with Georgia! Looking for things to do in Tbilisi or fun indoor activities? Join a Georgian cooking class at St.Bunny.",
+          "url": "https://www.getyourguide.com/georgia-l169103/sooking-slass-khinkali-khachapuri-in-tbilisi-t465021/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/c92674e9217ad67e.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1725,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 1431482,
+          "title": "From Tbilisi: Kazbegi & Gudauri Tour with Flexible Return",
+          "text": "Visit Zhinvali, Ananuri Fortress, Gudauri, and Gergeti. Travel with your luggage, stay in Gudauri or Kazbegi (Stepantsminda), and return to Tbilisi on your chosen date from Gudauri or Kazbegi!",
+          "url": "https://www.getyourguide.com/stepantsminda-l2762/from-tbilisi-kazbegi-gudauri-tour-with-flexible-return-t1431482/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/7e9f6833f4716149e1fa5bd6dc658160ea889bde40fc195e10886e14bd2dcd35.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 522,
+          "duration": "8 hours"
+        },
+        {
+          "id": 465573,
+          "title": "Mtskheta, Jvari, Bazaar, Chronicles of Georgia & Wine Cellar",
+          "text": "A 5-hour soulful journey through UNESCO sites, calm views, bazaar tastes, and quiet emotions. Not a history lesson, but inner peace, connection, and unforgettable sacred moments.",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-mtskheta-jvari-bazaar-chronicles-of-georgia-wine-t465573/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+          "photo": "https://cdn.getyourguide.com/img/tour/c8fed9d81fddd3899956fb0bc2cf8fd8e468b22df5e9fb2b61640ded7332f80e.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 2266,
+          "duration": "5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/tbilisi-l1379/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Tbilisi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Tbilisi\",\"location_id\":\"1379\"}",
+      "fetchedAt": "2026-12-19T20:04:32.586Z"
     },
     {
       "type": "heading",

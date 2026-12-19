@@ -23,6 +23,7 @@ const { execFile } = require('child_process');
 const { localizeImages } = require('./lib/localize');
 const { fillVideos } = require('./lib/videos');
 const { fillFlights } = require('./lib/flights');
+const { fillTours } = require('./lib/gyg');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
@@ -138,6 +139,8 @@ async function savedBody(req) {
   if (v) console.log(`Saved cover/title for ${v} video(s)`);
   const fl = await fillFlights(r.value);
   if (fl) console.log(`Found the Skyscanner code for ${fl} flights block(s)`);
+  const tr = await fillTours(r.value);
+  if (tr) console.log(`Fetched GetYourGuide tours for ${tr} tours block(s)`);
   return r.value;
 }
 

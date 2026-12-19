@@ -11,6 +11,7 @@ const out = (cmd, args) => execFileSync(cmd, args, { cwd: ROOT, encoding: 'utf8'
 
 try {
   run('node', ['scripts/thumbs.js']);
+  run('node', ['scripts/tours.js']);
   console.log('1/3 Checking SEO rules...');
   run('node', ['scripts/seo-check.js']);
   console.log('2/3 Building the site...');

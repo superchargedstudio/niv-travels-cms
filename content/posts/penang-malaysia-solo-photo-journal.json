@@ -358,8 +358,77 @@
       "text": "Quick heads-up: if you book through my links, I may earn a small referral commission – at no extra cost to you. But rest assured, every penny goes straight back into this blog and my next solo adventure. Thanks!"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32562\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Penang\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/penang-l32562/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32562\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Penang\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 672622,
+          "title": "Penang Plates Food Tour with 15+ Tastings",
+          "text": "Take a deep dive into Penang's rich food culture and history. Meet the people behind the food, salivate over 15+ tastings, and discover what makes up this island's vibrant food scene.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/penang-plates-food-tour-with-15-tastings-t672622/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/c6f0a9a5b514bf938ba64fc18440238e2a264a707238ed0c8e95dd18fbcf3818.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 1192,
+          "duration": "4 hours"
+        },
+        {
+          "id": 665527,
+          "title": "George Town, Penang: Malay Countryside Cycling",
+          "text": "Explore hidden gems, countryside, and charming villages in an authentic, off-the-beaten-path part of Malaysia. This journey offers an immersive experience in the heart of the Malay countryside.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/malay-countryside-cycling-t665527/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/1719f642c8c78da326a1bd42b11702ccceb473856b7a04cd194b38583afe116f.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 455,
+          "duration": "4.5 hours"
+        },
+        {
+          "id": 1506725,
+          "title": "4-Hour Private Trip with Penang Hill Funicular Ticket",
+          "text": "Discover Penang on a private 4-hour experience with hotel pickup and an air-conditioned vehicle. Ride the funicular to Penang Hill, visit Kek Lok Si Temple, George Town and the Clan Jetties.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/5-hour-private-trip-with-penang-hill-funicular-ticket-t1506725/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/9936d7d68dc15728d58753ef46e21ba9dc139c9ecedad37365976fb45941a6c9.png/146.jpg",
+          "stars": 4.1,
+          "reviews": 40,
+          "duration": "4 hours"
+        },
+        {
+          "id": 572282,
+          "title": "Penang: Penang Island Full-Day Private Tour",
+          "text": "Start your personalized adventure on Penang Island. Customize your itinerary, from departure time to visited attractions. Enjoy the expertise of multilingual drivers.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/penang-penang-island-full-day-private-tour-t572282/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/0617ee77abc5811cbf796ae7705cd82c343897eed2f834c7a46d10bb9dd63267.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 171,
+          "duration": "8 hours"
+        },
+        {
+          "id": 811046,
+          "title": "Penang: Hilltop Views, Kek Lok Si & Local Laksa Tasting",
+          "text": "See the best of Penang on Discova’s newest small-group tour led by an expert guide! Choose half- or full-day: see Penang Hill, Kek Lok Si, famous assam laksa, and the timeless heritage of George Town.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/penang-kek-lok-si-temple-and-penang-hill-guided-tour-t811046/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/25b1f51fd6d7329becde7cadb06737579d0a6fde4ad3a5d1001308f3c29dae61.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 363,
+          "duration": "5 - 8 hours"
+        },
+        {
+          "id": 1454097,
+          "title": "From Penang: Orang Utan Island Tour with Boat Ride",
+          "text": "Discover the wonders of nature on a tour of Orang Utan Island from Penang. Learn about the island's conservation programs, enjoy a scenic boat ride, and explore with a guide.",
+          "url": "https://www.getyourguide.com/george-town-malaysia-l35680/from-penang-orang-utan-island-tour-with-boat-ride-t1454097/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+          "photo": "https://cdn.getyourguide.com/img/tour/560b45c84d539c50b26f5558332e2f45c612e6533393f9e741b8020a8c35f1b8.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 31,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/george-town-malaysia-l35680/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Penang",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Penang\",\"location_id\":\"32562\"}",
+      "fetchedAt": "2026-12-19T20:04:26.205Z"
     }
   ],
   "legacy": {

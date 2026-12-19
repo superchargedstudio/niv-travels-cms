@@ -165,8 +165,77 @@
       "text": "If you're interested in exploring more activities in Essaouira, check out some of these experiences offered by [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira):"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Essaouira\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"essaouira\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/essaouira-l877/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Essaouira\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"essaouira\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 687850,
+          "title": "Essaouira: Surf Lessons",
+          "text": "You want to discover surfing and stand up on the board for the first time\nOr you want to improve your surfing technique\nJoin us for a friendly moment\n2-hour group surf lesson\n1 instructor for 4 people",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-surf-lessons-t687850/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2af416bdff30ff2c7f48667d935d72925b944e6a6a7f585e49377139920669c.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 697,
+          "duration": "2 hours"
+        },
+        {
+          "id": 1455551,
+          "title": "Essaouira: Guided Quad Biking Tour on the Beach and Dunes",
+          "text": "Discover Essaouira on a guided quad biking excursion between the beach and the dunes. Enjoy round-trip transportation from Bab Sbaa, a tea break, fresh water and souvenir photos – all included.",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-guided-quad-biking-tour-on-the-beach-and-dunes-t1455551/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/4ceb862e4cb1416eecf148882499c165d643ce57c108539043b080a87caa8eac.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 74,
+          "duration": "2 hours"
+        },
+        {
+          "id": 548965,
+          "title": "From Marrakech: Private Transfer to Essaouira",
+          "text": "Enjoy stress-free travel from Marrakech to Essaouira with this private transfer service. Relax in air-conditioned comfort, enjoy hotel and riad pickup, and stop for breaks whenever you need.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-private-transfer-to-essaouira-t548965/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/2d30a2f82388ed33.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 303,
+          "duration": "2.5 - 3 hours"
+        },
+        {
+          "id": 1203214,
+          "title": "Marrakech: Private Horse Ride Through the Palm Grove desert",
+          "text": "Discover Marrakech’s Palmeraie on a private 1-hour horse ride. Enjoy the palm-lined scenery, a traditional Moroccan tea break, and convenient round-trip hotel transportation.",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-horseback-ride-with-scenic-tea-break-t1203214/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/254444c4e3e10dadaa4c0ce70ad2e2e2662bceb6cb94087f3f211881f2e9980b.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 78,
+          "duration": "3 hours"
+        },
+        {
+          "id": 642091,
+          "title": "From Marrakesh: Essaouira Coastal Day Tour with Lunch",
+          "text": "Escape to Essaouira on a day trip from Marrakech. Discover its charming medina, historic port, and breezy beaches.\nA perfect blend of culture, sea, and relaxation.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-essaouira-coastal-day-tour-with-lunch-t642091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/f39974048dfd9df123442a2f38f0c3c072c6b0c1d8f8ceff1044f86c01fbe375.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 15403,
+          "duration": "11.5 hours"
+        },
+        {
+          "id": 743473,
+          "title": "From Essaouira: Shared Transfer to Marrakech",
+          "text": "Travel comfortably from Essaouira to Marrakech with a shared transfer service. Enjoy a smooth, air-conditioned ride, offering a reliable and affordable way to your destination.",
+          "url": "https://www.getyourguide.com/essaouira-l877/from-essaouira-shared-transfer-to-marrakech-t743473/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/bb5950faf0cb09caa4f11767d8cc5dc7aca1264dcfbe46904333ba64ed27bfe0.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 683,
+          "duration": "3 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=essaouira&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Essaouira\",\"q\":\"essaouira\"}",
+      "fetchedAt": "2026-12-19T20:04:18.160Z"
     },
     {
       "type": "heading",
@@ -346,8 +415,23 @@
       "text": "Though I'd recommend 2 nights in Essaouira, don't sweat it if you're low on time. Take a day trip from Marrakesh to Essaouira. It's a gem you can't afford to miss, even if it's just for a day. So, clear your schedule and get ready for an awesome adventure!"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"488141\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Essaouira\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/marrakech-l208/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"488141\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Essaouira\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 488141,
+          "title": "From Marrakech: Private Day Trip to Essaouira",
+          "text": "Enjoy a private day trip from Marrakech to Essaouira. Explore the UNESCO-listed medina, fishing port, Atlantic beach, and vibrant souks with comfortable round-trip transportation.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-small-group-day-trip-to-essaouira-t488141/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/e91d74d4203f37640237cf5c158368ba2088e574e5cf6e70de069b77e89d16bf.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 215,
+          "duration": "11 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Essaouira\",\"tour_ids\":\"488141\"}",
+      "fetchedAt": "2026-12-19T20:04:18.357Z"
     },
     {
       "type": "heading",

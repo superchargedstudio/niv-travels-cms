@@ -26,54 +26,82 @@
   .stage { padding: clamp(20px, 4vw, 56px) var(--gutter); min-height: 70vh; }
   .stage__inner { max-width: 1400px; margin: 0 auto; }
 
-  .gyg__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  /* header: handwritten kicker and "All tours"; on a phone the ← → buttons sit under the row, on the right */
+  .gyg { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 14px; row-gap: 16px; }
   .gyg__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
-  /* desktop: every tour on screen, wrapping into rows (no sideways scroll) */
-  .gyg__row { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: clamp(16px, 1.8vw, 26px); }
-  .gyg[data-n="2"] .gyg__row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
-  .gyg__card { scroll-snap-align: start; display: flex; flex-direction: column; background: #fbf8f2; color: var(--ink); text-decoration: none; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
-  .gyg__card:hover { transform: translateY(-4px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
-  .gyg__ph { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
-  .gyg__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+  .gyg__row { grid-column: 1 / -1; }
+  .gyg__more { grid-column: 3; display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); white-space: nowrap; text-decoration: none; }
+  .gyg__nav { grid-column: 2; display: none; gap: 8px; }
+  /* the site's ↗ mark, on "All tours" and Book */
+  .gyg__more::after, .gyg__go::after { content: ""; display: inline-block; width: .6em; height: .6em; margin-left: .2em; translate: 0 -.06em; background: currentColor; flex: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .3s var(--ease); }
+  .gyg__more:hover::after, .gyg__card:hover .gyg__go::after{ transform: translate(3px, -3px); }
+
+  /* ---- full cards (desktop 1–3, phone 1–2): stacked, photo left, everything shown ---- */
+  .gyg { max-width: 900px; }
+  .gyg__row { display: grid; gap: clamp(16px, 1.8vw, 24px); }
+  .gyg__card { display: flex; background: #fbf8f2; color: var(--ink); text-decoration: none; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
+  .gyg__card:hover { transform: translateY(-3px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
+  .gyg__ph { position: relative; display: block; flex: 0 0 38%; min-height: 220px; overflow: hidden; background: var(--paper-2); }
+  .gyg__ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
   .gyg__card:hover .gyg__ph img { transform: scale(1.04); }
-  .gyg__tag { position: absolute; left: 10px; top: 10px; padding: 5px 8px 4px; background: var(--ink); color: var(--paper); font: 600 10px/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; }
-  .gyg__body { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; }
+  .gyg__body { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: clamp(16px, 2vw, 24px); }
   .gyg__rate { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
   .gyg__rate svg { width: 14px; height: 14px; fill: var(--clay); translate: 0 -1px; }
   .gyg__rate b { font-weight: 600; color: var(--ink); }
+  .gyg__meta { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .gyg__n { color: var(--muted); }
+  .gyg__dur { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
+  .gyg__dur svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; flex: none; }
   .gyg__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
-  .gyg__t { font-family: var(--f-display); font-size: clamp(22px, 1.9vw, 27px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; transition: color .3s; }
+  .gyg__t { font-family: var(--f-display); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; transition: color .3s; }
   .gyg__card:hover .gyg__t { color: var(--clay); }
-  .gyg__x { font: 14.5px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .gyg__card--wide .gyg__x { font-size: 15.5px; -webkit-line-clamp: 6; }
-  .gyg__facts { display: flex; flex-wrap: wrap; gap: 4px 0; font: 600 10.5px/1.3 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .gyg__facts > span:not(:last-child)::after { content: "·"; margin: 0 7px; }
-  .gyg__ok { margin-top: -3px; font: 600 10.5px/1.3 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: #2d6a4f; }
-  .gyg__ok::before { content: "✓ "; }
-  .gyg__foot { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
-  .gyg__price { display: flex; flex-direction: column; gap: 3px; color: var(--muted); font-family: var(--f-sans); }
-  .gyg__price small { font-size: 12px; line-height: 1; }
-  .gyg__price b { font-family: var(--f-display); font-weight: 400; font-size: 30px; line-height: .9; color: var(--clay); }
-  .gyg__go, .gyg__more { display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 19px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); white-space: nowrap; text-decoration: none; transition: color .25s; }
-  .gyg__more { font-size: 20px; color: var(--clay); }
-  .gyg__go::after, .gyg__more::after { content: ""; width: .6em; height: .6em; margin-left: .12em; translate: 0 -.08em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .3s var(--ease); }
-  .gyg__card:hover .gyg__go { color: var(--clay); }
-  .gyg__card:hover .gyg__go::after, .gyg__more:hover::after { transform: translate(3px, -3px); }
-  /* one tour: a wide card, photo left */
-  .gyg--one { max-width: 860px; }
-  .gyg--one .gyg__row { display: block; overflow: visible; padding: 0; margin: 0; }
-  .gyg__card--wide { flex-direction: row; rotate: -.4deg; border-left: 4px solid var(--clay); }
-  .gyg__card--wide .gyg__ph { flex: 0 0 42%; aspect-ratio: auto; min-height: 260px; }
-  .gyg__card--wide .gyg__body { padding: 20px 22px; }
-  .gyg__card--wide .gyg__t { font-size: clamp(26px, 2.4vw, 32px); }
-  @media (max-width: 640px) {
-    /* phone: a sideways row that snaps card by card, scrollbar hidden; the next card peeks in */
-    .gyg__row, .gyg[data-n] .gyg__row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(80%, 300px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 30px; margin: 0 calc(-1 * var(--gutter)) -16px; scrollbar-width: none; }
-    .gyg__row::-webkit-scrollbar { display: none; }
-    .gyg__card { scroll-snap-align: start; }
-    .gyg__card--wide { flex-direction: column; rotate: none; }
-    .gyg__card--wide .gyg__ph { flex: none; aspect-ratio: 16 / 9; min-height: 0; }
+  .gyg__x { font: 15px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  /* Book: the site's clay button (as on the Flights card) */
+  .gyg__foot { margin-top: auto; align-self: stretch; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 6px; }
+  .gyg__go { display: inline-flex; align-items: center; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; color: var(--paper); background: var(--clay); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+  .gyg__card:hover .gyg__go { background: transparent; color: var(--clay); }
+
+  /* ---- compact cards: photo, then the title in clay with the arrow right after it ---- */
+  @media (min-width: 641px) {
+    .gyg--grid { max-width: 1100px; }
+    .gyg--grid .gyg__row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .gyg--grid .gyg__card { grid-column: span 2; flex-direction: column; border-left: 0; }
+    .gyg--grid .gyg__card--half { grid-column: span 3; }
+    .gyg--grid .gyg__ph { flex: none; min-height: 0; aspect-ratio: 4 / 3; }
+    .gyg--grid .gyg__card--half .gyg__ph { aspect-ratio: 2 / 1; } /* as tall as a third-wide 4:3 photo */
+    .gyg--grid .gyg__body { padding: 14px 16px 18px; }
+    .gyg--grid .gyg__x { display: none; }
+    .gyg--grid .gyg__t { font-size: clamp(22px, 1.9vw, 26px); }
+    .gyg--grid .gyg__go, .gyg--grid .gyg__card:hover .gyg__go { padding: 0 0 2px; font-size: 20px; background: none; border: 0; color: var(--clay); } /* rows of 3: a Book ↗ link, not a button */
   }
+  @media (max-width: 640px) {
+    .gyg { grid-template-columns: minmax(0, 1fr) auto; }
+    .gyg__more { grid-column: 2; grid-row: 1; font-size: 19px; }
+    .gyg__nav { grid-column: 1 / -1; grid-row: 3; justify-self: end; }
+    /* full cards on a phone: photo on top */
+    .gyg__card { flex-direction: column; border-left: 0; }
+    .gyg__ph { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
+    /* 3 or more: a sideways row that snaps card by card, scrollbar hidden, the next card peeking in, ← → in the header */
+    .gyg--scroll .gyg__nav { display: flex; }
+    .gyg--scroll .gyg__row { grid-auto-flow: column; grid-auto-columns: min(74%, 280px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 26px; margin: 0 calc(-1 * var(--gutter)) -10px; scrollbar-width: none; }
+    .gyg--scroll .gyg__row::-webkit-scrollbar { display: none; }
+    .gyg--scroll .gyg__card { scroll-snap-align: start; }
+    .gyg--scroll .gyg__ph { aspect-ratio: 4 / 3; }
+    .gyg--scroll .gyg__body { padding: 12px 14px 16px; }
+    .gyg--scroll .gyg__x { display: none; }
+    .gyg--scroll .gyg__t { font-size: 22px; }
+    .gyg--scroll .gyg__go { padding: 10px 16px 8px; font-size: 18px; }
+  }
+  /* the ← → buttons: round, clay outline; dimmed at either end */
+  .gyg__arrow { width: 38px; height: 38px; display: grid; place-items: center; padding: 0; background: none; border: 1.5px solid var(--clay); border-radius: 50%; color: var(--clay); cursor: pointer; transition: opacity .2s, background .2s, color .2s; }
+  .gyg__arrow::before { content: ""; width: 14px; height: 14px; background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .gyg__arrow[data-dir="-1"]::before { rotate: 180deg; }
+  .gyg__arrow:hover:not(:disabled) { background: var(--clay); color: var(--paper); }
+  .gyg__arrow:disabled { opacity: .3; cursor: default; }
 </style>
 </head>
 <body>
@@ -82,7 +110,6 @@
   <form id="f">
     <textarea id="in" placeholder="Paste a GetYourGuide link (city, tour, several tours, search), widget code, or type a search" spellcheck="false"></textarea>
     <label>Tours <input id="n" type="number" min="1" max="12" value="4"></label>
-    <label>Currency <select id="cur"><option value="">Auto</option><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option><option>AUD</option><option>CAD</option><option>JPY</option><option>THB</option><option>VND</option><option>GEL</option><option>PEN</option></select></label>
     <button>Show</button>
   </form>
   <p id="msg">Try: <code>https://www.getyourguide.com/lima-l39/</code> · a tour link (…-t313598/) · two tour links · <code>Lima food</code> · a pasted widget</p>
@@ -91,39 +118,29 @@
 <script>
   const f = document.getElementById('f'), input = document.getElementById('in'), n = document.getElementById('n'), out = document.getElementById('out'), msg = document.getElementById('msg');
   const say = (t, err) => { msg.textContent = t; msg.className = err ? 'err' : ''; };
-  const cur = document.getElementById('cur');
-
-  // The visitor's currency from their time zone (no permission prompt, no outside service, works on a static site).
-  // Unknown zone → USD. The server switches to USD too when GetYourGuide has no prices in that currency.
-  const TZ = {
-    'Asia/Kolkata': 'INR', 'Asia/Calcutta': 'INR', 'Asia/Tokyo': 'JPY', 'Asia/Singapore': 'SGD', 'Asia/Bangkok': 'THB',
-    'Asia/Ho_Chi_Minh': 'VND', 'Asia/Saigon': 'VND', 'Asia/Jakarta': 'IDR', 'Asia/Makassar': 'IDR', 'Asia/Kuala_Lumpur': 'MYR',
-    'Asia/Manila': 'PHP', 'Asia/Hong_Kong': 'HKD', 'Asia/Shanghai': 'CNY', 'Asia/Seoul': 'KRW', 'Asia/Dubai': 'AED',
-    'Asia/Tbilisi': 'GEL', 'Asia/Almaty': 'KZT', 'Asia/Tashkent': 'UZS', 'Asia/Jerusalem': 'ILS', 'Asia/Taipei': 'TWD',
-    'Europe/London': 'GBP', 'Europe/Dublin': 'EUR', 'Europe/Zurich': 'CHF', 'Europe/Oslo': 'NOK', 'Europe/Stockholm': 'SEK',
-    'Europe/Copenhagen': 'DKK', 'Europe/Warsaw': 'PLN', 'Europe/Prague': 'CZK', 'Europe/Budapest': 'HUF', 'Europe/Bucharest': 'RON',
-    'Europe/Istanbul': 'TRY', 'Europe/Belgrade': 'RSD', 'Europe/Tirane': 'ALL', 'Europe/Sofia': 'BGN', 'Europe/Kiev': 'UAH', 'Europe/Kyiv': 'UAH',
-    'America/Toronto': 'CAD', 'America/Vancouver': 'CAD', 'America/Edmonton': 'CAD', 'America/Winnipeg': 'CAD', 'America/Halifax': 'CAD',
-    'America/Mexico_City': 'MXN', 'America/Cancun': 'MXN', 'America/Sao_Paulo': 'BRL', 'America/Lima': 'PEN', 'America/Bogota': 'COP',
-    'America/Santiago': 'CLP', 'America/Argentina/Buenos_Aires': 'ARS', 'America/Buenos_Aires': 'ARS',
-    'Pacific/Auckland': 'NZD', 'Africa/Casablanca': 'MAD', 'Africa/Johannesburg': 'ZAR', 'Africa/Cairo': 'EGP',
-  };
-  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-  const geoCurrency = TZ[zone] || (/^Australia\//.test(zone) ? 'AUD' : /^Europe\//.test(zone) ? 'EUR' : 'USD');
-  cur.options[0].textContent = `Auto (${geoCurrency}, from ${zone || 'unknown zone'})`;
+  // ← → on the phone's sideways row: one card per press; each button dims at its end. (On the site this goes in site.js.)
+  function wire(root) {
+    root.querySelectorAll('.gyg--scroll').forEach(g => {
+      const row = g.querySelector('.gyg__row'), btns = [...g.querySelectorAll('.gyg__arrow')];
+      const step = () => { const c = row.querySelector('.gyg__card'); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap || 0) : row.clientWidth; };
+      const sync = () => { const max = row.scrollWidth - row.clientWidth - 2; btns[0].disabled = row.scrollLeft <= 2; btns[1].disabled = row.scrollLeft >= max; };
+      btns.forEach(b => { b.hidden = false; b.addEventListener('click', () => row.scrollBy({ left: +b.dataset.dir * step(), behavior: 'smooth' })); });
+      row.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
+    });
+  }
 
   async function show() {
     if (!input.value.trim()) return;
     say('Fetching from GetYourGuide…');
-    const r = await fetch(`/api/gyg-lab?${new URLSearchParams({ input: input.value, n: n.value, currency: cur.value || geoCurrency })}`).then(r => r.json()).catch(e => ({ error: e.message }));
+    const r = await fetch(`/api/gyg-lab?${new URLSearchParams({ input: input.value, n: n.value, currency: 'USD' })}`).then(r => r.json()).catch(e => ({ error: e.message }));
     if (r.error) { out.innerHTML = ''; say(`${r.kind ? r.kind + ': ' : ''}${r.error}`, true); return; }
-    say(`${r.kind} · ${r.count} tour${r.count === 1 ? '' : 's'} · prices in ${r.currency}${r.note ? ` (${r.note})` : ''} · query ${new URLSearchParams(r.query)}`);
+    say(`${r.kind} · ${r.count} tour${r.count === 1 ? '' : 's'} · query ${new URLSearchParams(r.query)}`);
     out.innerHTML = r.html; // prototype only: the real site renders this on the server
+    wire(out);
     history.replaceState(null, '', `?${new URLSearchParams({ q: input.value, n: n.value })}`);
   }
 
   f.addEventListener('submit', e => { e.preventDefault(); show(); });
-  cur.addEventListener('change', show);
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); show(); } });
   const p = new URLSearchParams(location.search);
   if (p.get('q')) { input.value = p.get('q'); n.value = p.get('n') || 4; show(); }

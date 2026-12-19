@@ -425,8 +425,67 @@
       "text": "If you’re feeling called to experience Siargao’s island energy for yourself, here are a few ways to start. From island hopping to surf lessons, explore some of these activities below, offered by my partners at GetYourGuide."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"149944\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"5\" data-gyg-cmp=\"Siargao\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/siargao-island-l149944/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"149944\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"5\" data-gyg-cmp=\"Siargao\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 5,
+      "tours": [
+        {
+          "id": 1554760,
+          "title": "Siargao Tri-Island Tour with Lunch, Drone Shots, & Transfers",
+          "text": "Discover Naked Island, Guyam Island, and Daku Island on a guided tour from Siargao. Enjoy a boodle fight lunch, capture drone shots, and relax on the beach or swim in crystal-clear waters.",
+          "url": "https://www.getyourguide.com/general-luna-surigao-del-norte-l224590/siargao-tri-island-tour-with-lunch-drone-shots-transfers-t1554760/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+          "photo": "https://cdn.getyourguide.com/img/tour/a0d8bf2dda4d0c0cf989088624aa57825fb56464b59d7676d145e6250c948423.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 7,
+          "duration": "8 hours"
+        },
+        {
+          "id": 788796,
+          "title": "The Best Siargao Tri-Island Tour with Drone & Mermaid Tail",
+          "text": "Embark on an unforgettable adventure with a Siargao island-hopping tour. Explore the stunning islands of Naked, Daku, and Guyam and savor a boodle fight lunch.",
+          "url": "https://www.getyourguide.com/general-luna-surigao-del-norte-l224590/siargao-tri-island-with-drone-mermaid-tail-t788796/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+          "photo": "https://cdn.getyourguide.com/img/tour/a11309e22b80aaca129c3bb512f57bd9bd2bca9aba47a0c5bc2dd653f29bb78d.jpg/146.jpg",
+          "stars": 4.1,
+          "reviews": 139,
+          "duration": "8 hours"
+        },
+        {
+          "id": 793098,
+          "title": "Siargao: Tri-Island Hopping: Naked Island, Daku, Guyam w/Lunch",
+          "text": "Discover Siargao Island's distinctive allure on an island-hopping day tour—a blissful escape where the chaos of daily life is replaced by a serene lifestyle that helps you leave stress behind.",
+          "url": "https://www.getyourguide.com/surigao-del-norte-l202038/siargaotri-island-hopping-naked-island-daku-guyam-wlunch-t793098/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+          "photo": "https://cdn.getyourguide.com/img/tour/8e367313373f9295d212082654724de5992ad1a285ec507304eba18827f2d607.jpeg/146.jpg",
+          "stars": 3.8,
+          "reviews": 54,
+          "duration": "8 hours"
+        },
+        {
+          "id": 790255,
+          "title": "Siargao Land Tour Adventure with Drone Footage",
+          "text": "Unveil Siargao's secrets: from the hidden charm of Secret Beach to the crystal-clear Sugba Lagoon. Discover, relax, and savor a delicious lunch. Your island adventure starts here!",
+          "url": "https://www.getyourguide.com/general-luna-surigao-del-norte-l224590/siargao-land-tour-adventure-t790255/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+          "photo": "https://cdn.getyourguide.com/img/tour/c0fad239f686d714b9e9555ea04f5401bf585680212e6254f010033e800e8b7a.jpg/146.jpg",
+          "stars": 4.2,
+          "reviews": 15,
+          "duration": "8 hours"
+        },
+        {
+          "id": 615041,
+          "title": "3-Island Hopping + Land Tour (Private Tour G)",
+          "text": "Enjoy island hopping across 3 islands and a land tour—a once-in-a-lifetime experience on Siargao Island.",
+          "url": "https://www.getyourguide.com/general-luna-surigao-del-norte-l224590/siargao-tour-g-private-tour-t615041/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+          "photo": "https://cdn.getyourguide.com/img/tour/0a0d9e53ee31f056bbdf893524c24506cb2000a061153f27b04e43afc43002e6.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 14,
+          "duration": "10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/general-luna-surigao-del-norte-l224590/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Siargao",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"5\",\"cmp\":\"Siargao\",\"location_id\":\"149944\"}",
+      "fetchedAt": "2026-12-19T20:04:29.246Z"
     },
     {
       "type": "heading",

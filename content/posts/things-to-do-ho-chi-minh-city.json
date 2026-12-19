@@ -101,8 +101,23 @@
       "text": "I took a half-day tour with Vietnam Adventure Tours and it was a powerful and enriching experience! Our tour guide was a commander in the war and he told us some spine-chilling stories of battle and survival. It’s that level of depth and personalization that made this tour outstanding. If you'd like to take the same tour, here it is:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"60689\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"HCMC_Blog\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/cu-chi-tunnels-l3671/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"60689\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"HCMC_Blog\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 60689,
+          "title": "Cu Chi Tunnels Guided Tour with AM/PM Departure",
+          "text": "Discover Cu Chi Tunnels on this tour from Ho Chi Minh City. Venture underground to explore the tunnel system, learn how local fighters lived, and try your hand at the shooting range.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 25828,
+          "duration": "7 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"HCMC_Blog\",\"tour_ids\":\"60689\"}",
+      "fetchedAt": "2026-12-19T20:04:35.287Z"
     },
     {
       "type": "heading",
@@ -179,8 +194,47 @@
       "text": "The Mekong River Delta is also a popular tourist destination, with visitors coming to explore its floating markets, traditional villages, and beautiful scenery. The delta is also home to several national parks and nature reserves, which are home to a diverse range of plant and animal species, including the rare and endangered Indochinese tiger."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"HCMC_Blog\" data-gyg-excluded-tour-ids=\"60689\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"mekong delta\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/mekong-delta-l1230/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"HCMC_Blog\" data-gyg-excluded-tour-ids=\"60689\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"mekong delta\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 522865,
+          "title": "Ho Chi Minh City: Mekong River Delta Day Trip with Boat Trip",
+          "text": "Discover southern Vietnam with a friendly guide on a full-day Mekong River Delta tour. Visit Vinh Trang Pagoda, Tan Phong Island, and more as you immerse yourself in local life.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/hcmc-mekong-river-delta-tan-phong-island-and-more-t522865/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/1bc133cae689d3c1.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 23,
+          "duration": "10 hours"
+        },
+        {
+          "id": 554941,
+          "title": "HCM: Full-Day Tour of the Mekong Delta",
+          "text": "Explore the beauty of the Mekong Delta in a comfortable air-conditioned car, then board a motorboat for a ride among the islands on the Tien River. Visit Vinh Trang Pagoda and enjoy a local lunch",
+          "url": "https://www.getyourguide.com/my-tho-l1227/hcm-full-day-tour-of-the-mekong-delta-t554941/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/f7b0518a26ddf341.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 9,
+          "duration": "1 day"
+        },
+        {
+          "id": 26968,
+          "title": "Ho Chi Minh City: Mekong Delta Full-Day Speedboat Tour",
+          "text": "Enjoy a fast scenic speedboat trip through the Mekong Delta. Departing from HCMC’s central pier, you will explore areas of the Mekong Delta that few get to experience. Key cultural stops include a Cao Dai temple, workshops and Pagoda.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/mekong-delta-vip-speedboat-tour-from-ho-chi-minh-city-t26968/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/5aef86b595043.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 400,
+          "duration": "8 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=mekong%20delta&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"HCMC_Blog\",\"q\":\"mekong delta\"}",
+      "fetchedAt": "2026-12-19T20:04:35.590Z"
     },
     {
       "type": "heading",
@@ -306,8 +360,77 @@
       "text": "Ho Chi Minh City is brimming with tourist attractions and must-see historical landmarks. Explore additional tours and experiences in Ho Chi Minh City from our partners at [GetYourGuide](https://www.getyourguide.com/ho-chi-minh-city-l272/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"272\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"HCMC_Blog\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/ho-chi-minh-city-l272/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"272\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"HCMC_Blog\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 60689,
+          "title": "Cu Chi Tunnels Guided Tour with AM/PM Departure",
+          "text": "Discover Cu Chi Tunnels on this tour from Ho Chi Minh City. Venture underground to explore the tunnel system, learn how local fighters lived, and try your hand at the shooting range.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 25828,
+          "duration": "7 hours"
+        },
+        {
+          "id": 121656,
+          "title": "Cu Chi Tunnels & Mekong Delta with Coconut Village Tour",
+          "text": "Discover Cu Chi Tunnels & Mekong Delta on this tour from Ho Chi Minh City. Crawl through historic tunnels, enjoy a sampan boat ride, savor a local lunch and experience the region’s rich culture.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-full-day-cu-chi-tunnels-mekong-delta-t121656/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/a53be1d39de681d5.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 15396,
+          "duration": "10 - 11 hours"
+        },
+        {
+          "id": 125645,
+          "title": "Cu Chi Tunnels Guided Tour with Optional Shooting Range",
+          "text": "Explore the historic Cu Chi Tunnels from Ho Chi Minh City, discovering an underground network, wartime life, and powerful stories from the Vietnam War era.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/hcmc-cu-chi-tunnels-tour-to-ben-duoc-non-touristy-tunnel-t125645/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/e5647fc3a079092feb25b675a72ee4a956c8a0ba85cb8b0e27683c650d3d82b6.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 908,
+          "duration": "7 - 7.5 hours"
+        },
+        {
+          "id": 841254,
+          "title": "Vietnam Airports Fast Track: Skip The Queue On Arrival",
+          "text": "Enjoy a stress-free arrival in Vietnam with our Fast-track airport service. Skip long immigration lines at Ha Noi, Ho Chi Minh, Cam Ranh or Da Nang airports.",
+          "url": "https://www.getyourguide.com/hanoi-l205/fast-track-service-skip-the-line-at-vietnam-major-airports-t841254/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/20e6c1858012faa35e8bee83ad5b5bf4f0b05e56851db8fdd5094aeb87fe0ca4.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 1859,
+          "duration": "15 minutes"
+        },
+        {
+          "id": 388435,
+          "title": "Saigon: Premium Scooter Street Food Tour (Michelin Optional)",
+          "text": "Discover the award-winning #1 rated food tour globally for 10 consecutive years! Explore Ho Chi Minh City by scooter with a local rider, with Michelin options available.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/saigon-food-tasting-sightseeing-by-motorbike-safe-fun-t388435/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/aabb8670bde2a651dd04e2561eb71f15b2e20d2f82de95bc0fff6556bb13599b.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 6400,
+          "duration": "3 - 4 hours"
+        },
+        {
+          "id": 199345,
+          "title": "HCM: Mekong Delta, My Tho & Ben Tre Coconut Village",
+          "text": "Experience the Mekong Delta on a day trip from Ho Chi Minh City. Enjoy a scenic drive, ride a tuk tuk through villages, explore canals by sampan, and savor local lunch in this vibrant region.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/mekong-delta-small-group-tour-my-tho-ben-tre-t199345/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/5e09f89f526b2.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 6065,
+          "duration": "9 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/ho-chi-minh-city-l272/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"HCMC_Blog\",\"location_id\":\"272\"}",
+      "fetchedAt": "2026-12-19T20:04:35.941Z"
     },
     {
       "type": "heading",

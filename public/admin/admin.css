@@ -528,3 +528,20 @@ select.add { width: 100%; }
 .cv-fly__sugg code { grid-row: 1 / 3; grid-column: 2; align-self: center; font: 600 11px/1 ui-monospace, monospace; color: var(--clay, #e5562e); }
 .cv-fly__sugg small { font-size: 11.5px; color: rgba(14,22,21,.55); }
 .cv-fly__help { margin: 0; font-size: 12px; color: rgba(14,22,21,.55); }
+/* Tours block (GetYourGuide): the tours last fetched, then the source box */
+.cv-gyg { display: grid; gap: 8px; padding: 14px 16px; background: #fbf8f2; }
+.cv-gyg__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cv-gyg__k { font: 400 24px/1 "Shadows Into Light", cursive; color: var(--clay, #e5562e); }
+.cv-gyg__from { font: 600 10.5px/1 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: rgba(14,22,21,.45); }
+.cv-gyg__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.cv-gyg__tour { display: flex; gap: 10px; align-items: center; padding: 6px; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(11,42,46,.1); }
+.cv-gyg__tour img, .cv-gyg__ph { flex: none; width: 64px; height: 48px; object-fit: cover; background: #e9e1d4; }
+.cv-gyg__tour span { display: grid; gap: 3px; min-width: 0; }
+.cv-gyg__tour b { font: 400 16px/1.05 "League Gothic", sans-serif; text-transform: uppercase; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cv-gyg__tour small { font-size: 11.5px; color: rgba(14,22,21,.55); }
+.cv-gyg__wait { grid-column: 1 / -1; margin: 0; font-size: 13px; color: rgba(14,22,21,.55); }
+.cv-gyg .cv-url, .cv-gyg .cv-alt { margin-top: 0; width: 100%; }
+.cv-gyg__src { font: 12px/1.4 ui-monospace, monospace; resize: vertical; }
+.cv-gyg__row { display: flex; gap: 10px; align-items: center; }
+.cv-gyg__row label { display: flex; gap: 6px; align-items: center; font-size: 13px; white-space: nowrap; }
+.cv-gyg__row input[type=number] { width: 56px; padding: 6px; }

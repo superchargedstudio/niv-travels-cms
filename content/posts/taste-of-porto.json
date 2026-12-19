@@ -202,8 +202,47 @@
       "text": "If you have time for a day trip, consider taking a tour of the Douro Valley to see how these wines are made. There are a handful of wine tours available every single day through GetYourGuide."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Taste Of Porto\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"From%20Porto%20Douro%20valley\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Taste Of Porto\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"From%20Porto%20Douro%20valley\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 73660,
+          "title": "From Porto: Douro Valley w/ Boat Tour, Wine Tasting & Lunch",
+          "text": "Take in the landscapes of the Douro Valley on this full-day trip from Porto. Taste port wine and olive oil, enjoy a traditional lunch, and relax with a cruise along the Douro River.",
+          "url": "https://www.getyourguide.com/porto-l151/from-porto-douro-valley-w-boat-tour-wine-tasting-lunch-t73660/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Taste%20Of%20Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/f2dbaec4f9a85b65.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 24206,
+          "duration": "7 - 10 hours"
+        },
+        {
+          "id": 1446759,
+          "title": "From Porto: Douro Valley Grape Harvest, Wine & Lunch Tour",
+          "text": "Travel from Porto to the Douro Valley and take part in a traditional grape harvest. Pick grapes, visit a winery, enjoy a regional lunch, and taste local wine.",
+          "url": "https://www.getyourguide.com/porto-l151/from-porto-douro-valley-grape-harvest-wine-lunch-tour-t1446759/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Taste%20Of%20Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/c09ddb0e409397ab70ec93a894d4e6e88d2ad9d878c1b04d633808e31c71e760.png/146.jpg",
+          "stars": 1,
+          "reviews": 1,
+          "duration": "6 hours"
+        },
+        {
+          "id": 35582,
+          "title": "From Porto: Douro Valley Tour with Tastings, Boat & Lunch",
+          "text": "Experience an intimate group tour of the Douro Valley from Porto. Visit family wineries, taste premium wines, savor a delightful lunch with local wine pairings, and enjoy a scenic river cruise.",
+          "url": "https://www.getyourguide.com/pinhao-l89870/from-porto-douro-valley-tour-with-tastings-boat-lunch-t35582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Taste%20Of%20Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/443fdf5c335fe33201d9db4295ba0cefbed672c6180407f447d90f2e3ed1f389.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 289,
+          "duration": "9 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=From%2520Porto%2520Douro%2520valley&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Taste%20Of%20Porto",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Taste Of Porto\",\"q\":\"From%20Porto%20Douro%20valley\"}",
+      "fetchedAt": "2026-12-19T20:04:31.399Z"
     },
     {
       "type": "heading",

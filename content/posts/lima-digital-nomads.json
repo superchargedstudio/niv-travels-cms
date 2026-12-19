@@ -145,8 +145,77 @@
       "text": "Check out some of these activities you could sign up for in Lima with our partners at [GetYourGuide](https://www.getyourguide.com/lima-l39/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"39\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lima_Digital_Nomad\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/lima-l39/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"39\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Lima_Digital_Nomad\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 313598,
+          "title": "Lima: Paracas & Huacachina Premium Day Trip and Sunset Toast",
+          "text": "Explore Paracas and Huacachina by luxury bus on a day trip from Lima with hotel pickup. Enjoy a Ballestas Islands tour, visit a pisco vineyard, ride dune buggies, sandboard, and enjoy a desert sunset.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 3075,
+          "duration": "1 day"
+        },
+        {
+          "id": 796007,
+          "title": "Lima: Paracas and Huacachina Day Tour with Vineyard & Sunset",
+          "text": "Enjoy a day trip from Lima: explore Paracas and the Ballestas Islands, visit a vineyard for a pisco tasting, and experience the thrill of dune buggies and sandboarding on Huacachina’s stunning dunes.",
+          "url": "https://www.getyourguide.com/paracas-l32470/from-lima-paracas-and-huacachina-oasis-full-day-guided-tour-t796007/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/267c17337c701f5b734900be46a4ac3c0613ffd184d1cd73c66b92d39a07ff9c.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 3543,
+          "duration": "18 hours"
+        },
+        {
+          "id": 283287,
+          "title": "From Lima: Palomino Islands, Sea Lions Swim & Yacht Tour",
+          "text": "Journey to the Palomino Islands aboard a comfortable yacht and observe penguins and seabirds on the protected coastline. Jump into the water and swim next to sea lions.",
+          "url": "https://www.getyourguide.com/lima-l39/from-lima-palomino-islands-sea-lions-swim-yacht-tour-t283287/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/d1a63d0d2ff5ebba382ab058ca69272eebbddf46fb9cb3c5196bc5f39bf8d5b6.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1951,
+          "duration": "3.5 - 6.5 hours"
+        },
+        {
+          "id": 1464596,
+          "title": "Machu Picchu: Official Ticket – Choose Circuit 1, 2 or 3",
+          "text": "Official Machu Picchu entrance ticket with the option to choose Circuit 1, 2 or 3, subject to official availability.",
+          "url": "https://www.getyourguide.com/cusco-l359/shore-excursion-machu-picchu-3d2n-with-train-transfers-t1464596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/264d713a6b425fdd9dd4f4760355d6aba4d194b665119f0ca91d8423ce2e22de.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 16,
+          "duration": "2.5 - 7 hours"
+        },
+        {
+          "id": 433353,
+          "title": "Lima: #1 Rated Cooking Class with Best Dishes & Pisco Sour",
+          "text": "Step into a vibrant Lima kitchen and improve your culinary skills with a hands-on cooking class. Uncover the unique history behind Peruvian cuisine and indulge with a delicious lunch that you create.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-1-rated-cooking-class-with-best-dishes-pisco-sour-t433353/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/512a7f315adf484a6b2618a619b047ab35e04d3ca14d292036a8e44ccd5886e8.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 917,
+          "duration": "2.5 hours"
+        },
+        {
+          "id": 164478,
+          "title": "Lima: Ultimate Peruvian Food Tour",
+          "text": "Taste a variety of up to 14 Peruvian flavors in one of the most colorful districts of Lima. Take part in interactive workshops and learn how to prepare ceviche, lomo saltado and pisco sour.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/636fd80e6ac5e.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 974,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/lima-l39/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Digital_Nomad",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Lima_Digital_Nomad\",\"location_id\":\"39\"}",
+      "fetchedAt": "2026-12-19T20:04:19.733Z"
     },
     {
       "type": "heading",

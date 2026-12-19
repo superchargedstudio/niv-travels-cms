@@ -131,8 +131,47 @@
       "text": "If you prefer a slower and relaxed activity, you have the option to ride a camel through the desert palms here. This will give you a taste of the desert experience along with the thrill and excitement that comes with it."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"98001\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/palmeraie-marrakech-l98001/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"98001\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 743273,
+          "title": "Marrakech: Balloon Activity, Berber Breakfast & Certificate",
+          "text": "Marvel at spectacular views of the Atlas Mountains on a hot air balloon flight near Marrakech. Enjoy a Berber breakfast and receive a commemorative flight certificate - a morning you'll never forget.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-certificate-t743273/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/f4c57fcc36a35d89538182fbef53bc68e3f16a20c4c0307d436268f6a0e702a0.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 18118,
+          "duration": "5 hours"
+        },
+        {
+          "id": 458610,
+          "title": "Marrakech: Quad Bike Tour to Palm Oasis and Jbilat Desert",
+          "text": "Embark on an adventure in the desert as you ride among Berber villages and groves of palm trees on a quad bike tour from Marrakech with hotel transfers. Take a tea break with bread and honey.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-quad-bike-activity-palm-oasis-and-jbilat-desert-t458610/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/6295f0e9e79ece7a.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 14239,
+          "duration": "3 hours"
+        },
+        {
+          "id": 495092,
+          "title": "Marrakech: Quad activity in the Palmeraie with a Tea Break",
+          "text": "On this unique adventure from Marrakech, you’ll have the chance to explore the Moroccan back country on a quad bike.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-quad-activity-in-the-palmeraie-with-tea-break-t495092/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/e3972c8a2f4358d138476dd279a9a2bd3e6310a308fd8395d3cdb7f8837b25eb.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 3980,
+          "duration": "3 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/marrakesh-l208/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Marrakesh\",\"location_id\":\"98001\"}",
+      "fetchedAt": "2026-12-19T20:04:20.538Z"
     },
     {
       "type": "heading",
@@ -238,8 +277,37 @@
       "text": "Ideally, I’d recommend spending two nights in Essaouira, but if you are tight on time, you can make a day trip from Marrakesh."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Essaouira Day Trip Marrakesh\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t491974\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Essaouira Day Trip Marrakesh\">",
+      "count": 2,
+      "tours": [
+        {
+          "id": 1562760,
+          "title": "From Marrakesh: Essaouira Day Trip with Hotel Pickup",
+          "text": "Discover the coastal city of Essaouira on a day trip from Marrakesh. Explore the UNESCO-listed medina, watch traditional boats at the port, and enjoy free time for lunch or a beach walk.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-essaouira-day-trip-with-hotel-pickup-t1562760/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/61f2cfe68eb2e4a8a7aba97c896f73b7d5777082d45f060177afdbbb570a88d1.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "11 hours"
+        },
+        {
+          "id": 250302,
+          "title": "From Marrakesh: Essaouira Surfing Day Trip",
+          "text": "Catch a wave on a day trip from Marrakesh to Essaouira as you test your surfing skills. Learn everything you need to know about surfing, board control, and picking the right wave with waves all year round and safe enough waters for all levels.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-essaouira-surfing-day-trip-t250302/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/5ce54bdfeeb3e.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 5,
+          "duration": "10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Essaouira%20Day%20Trip%20Marrakesh&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Marrakesh\",\"q\":\"Essaouira Day Trip Marrakesh\"}",
+      "fetchedAt": "2026-12-19T20:04:20.818Z"
     },
     {
       "type": "image",
@@ -260,8 +328,37 @@
       "text": "Ouzoud Waterfall is a breathtaking natural wonder, cascading over 100 metres into the river below. Surrounded by lush greenery and the occasional sight of wild monkeys, it's a perfect spot for nature lovers and a great day trip from Marrakesh."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Ouzoud Marrakesh\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t492727\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Ouzoud Marrakesh\">",
+      "count": 2,
+      "tours": [
+        {
+          "id": 535667,
+          "title": "Marrakech: Ouzoud Waterfalls, Guide, Boat & Optional Lunch",
+          "text": "Discover Ouzoud Waterfalls on a day trip from Marrakech with a local guide, stunning views, and options including a boat ride and lunch.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakechouzoud-waterfalls-day-trip-with-boat-tour-t535667/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/a548e6ab1cb7f8e1fd128834cfa78c897260ef9abcbfda41cf1d2bba22883569.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 7093,
+          "duration": "11 - 12 hours"
+        },
+        {
+          "id": 1523818,
+          "title": "From Marrakech: Ouzoud Waterfalls Guided Hike, Boat & Lunch",
+          "text": "Escape Marrakech for the breathtaking Ouzoud Waterfalls! Wander dramatic gorge trails, soak up spectacular views, and choose adventures with a guided hike, boat ride, Moroccan lunch, or cooking class.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-ouzoud-waterfalls-guided-hike-boat-lunch-t1523818/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/eaffdcae10035e2283940eda3f286205711eb48fe68bb11dcad056d2c619207f.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 6,
+          "duration": "12.5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Ouzoud%20Marrakesh&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Marrakesh\",\"q\":\"Ouzoud Marrakesh\"}",
+      "fetchedAt": "2026-12-19T20:04:21.115Z"
     },
     {
       "type": "heading",
@@ -273,8 +370,37 @@
       "text": "Ait Benhaddou is a striking UNESCO World Heritage site featuring an ancient kasbah with earthen buildings. This fortified village in the desert has been a filming location for many famous movies and TV shows. A visit to Ait Benhaddou gives you a glimpse into Morocco's history and architectural heritage."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Ait Benhaddou Marrakesh\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t59397\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"2\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Ait Benhaddou Marrakesh\">",
+      "count": 2,
+      "tours": [
+        {
+          "id": 144507,
+          "title": "From Marrakech: Ait Benhaddou and Atlas Mountains Day Trip",
+          "text": "Experience the epic landscapes of the Atlas Mountains on a day tour from Marrakech. Drive over the high Tizi n'Tichka mountain pass and visit the ancient kasbahs of Ait Benhaddou.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-full-day-ait-benhaddou-atlas-mountains-t144507/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/5a849c6a6657e.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 487,
+          "duration": "1 day"
+        },
+        {
+          "id": 825028,
+          "title": "From Marrakech: Ait Ben Haddou & Ouarzazate Full-Day Trip",
+          "text": "Discover Morocco’s cinematic landscapes on a day trip from Marrakech to Ouarzazate and the UNESCO-listed Ait Ben Haddou, crossing the stunning High Atlas Mountains.",
+          "url": "https://www.getyourguide.com/ifran-l148976/from-marrakech-ait-ben-haddou-ouarzazate-full-day-trip-t825028/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/d64bfac435d6d650da42a054ed0a6bc090170c47b6708a1c9fcfedfc30c868ed.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 155,
+          "duration": "1 day"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Ait%20Benhaddou%20Marrakesh&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Marrakesh\",\"q\":\"Ait Benhaddou Marrakesh\"}",
+      "fetchedAt": "2026-12-19T20:04:21.423Z"
     },
     {
       "type": "heading",
@@ -290,8 +416,77 @@
       "text": "Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging in Marrakesh."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"208\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/marrakech-l208/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"208\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Marrakesh\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 593175,
+          "title": "Marrakesh: Majorelle Garden Entry Tickets",
+          "text": "Explore the captivating beauty of Marrakesh's Majorelle Garden, a masterpiece by Jacques Majorelle. Immerse yourself in lush botanical wonders and serene ambiance.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/majorelle-gardens-with-optional-ysl-and-berber-museum-ticket-t593175/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/2bdd5704b794f49d325c0dc75b310f9e0b6d3c75f15687051bb1ab3bb01087cb.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 14736,
+          "duration": "1 hour"
+        },
+        {
+          "id": 743273,
+          "title": "Marrakech: Balloon Activity, Berber Breakfast & Certificate",
+          "text": "Marvel at spectacular views of the Atlas Mountains on a hot air balloon flight near Marrakech. Enjoy a Berber breakfast and receive a commemorative flight certificate - a morning you'll never forget.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-certificate-t743273/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/f4c57fcc36a35d89538182fbef53bc68e3f16a20c4c0307d436268f6a0e702a0.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 18118,
+          "duration": "5 hours"
+        },
+        {
+          "id": 278302,
+          "title": "Marrakech: 2-Day Mount Toubkal Summit Trek 4167m with Meals",
+          "text": "Climb Mount Toubkal (4167m) on a thrilling 2-day trek from Marrakech. Reach the highest peak in North Africa with a professional guide, stunning High Atlas views, and an unforgettable summit adventure",
+          "url": "https://www.getyourguide.com/atlas-mountains-l7918/mt-toubkal-ascent-express-trek-2-days-1-nights-t278302/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/22e8274ac64403185f20755f88f0c4a55f72314d6db71a6fad78e4a3a956ffc0.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1819,
+          "duration": "2 days"
+        },
+        {
+          "id": 665852,
+          "title": "Marrakech: Majorelle Garden, YSL, and Berber Museum Entry",
+          "text": "Discover stunning desert gardens and uncover local art, history with this combo ticket. Encounter Marrakesh's stunning Majorelle, and visit the Yves Saint Laurent Museum and the Museum of Berber Arts.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/majorelle-garden-yves-saint-laurent-berber-museum-entry-t665852/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/dfa9ba8af04bcb3fefc0f1aef50a79c3c33f54397d73463c227e9e20fcff8b0b.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 9651,
+          "duration": "2 hours"
+        },
+        {
+          "id": 601980,
+          "title": "Marrakech: Balloon Flight, Kasbah Rooftop & Berber Breakfast",
+          "text": "Discover Marrakech’s only balloon tour with its own Kasbah. Watch the balloons from the rooftop, then fly for sweeping desert and Atlas views, followed by Berber breakfast and a flight certificate.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-hot-air-balloon-flight-with-berber-breakfast-t601980/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/7bb33b92a95cd4c95d57616f18fd4938fd259098e5163fc011b5889368230336.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 11508,
+          "duration": "4 - 4.5 hours"
+        },
+        {
+          "id": 482521,
+          "title": "From Marrakech: 3-Day Merzouga and Sahara Desert Tour",
+          "text": "Experience the Moroccan Sahara Desert on a 3-day trip from Marrakech to Merzouga. Explore nomadic life, visit iconic kasbahs, ride camels at sunset and sunrise, and camp in the majestic desert.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-to-merzouga-3-day-desert-adventure-t482521/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+          "photo": "https://cdn.getyourguide.com/img/tour/64b5dfd83583d.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 25364,
+          "duration": "3 days"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/marrakesh-l208/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Marrakesh",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Marrakesh\",\"location_id\":\"208\"}",
+      "fetchedAt": "2026-12-19T20:04:21.789Z"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-07-07T18:04:36.671Z",
   "publishedAt": "2026-07-07T18:04:36.671Z",
-  "updatedAt": "2026-12-15T16:19:43.376Z",
+  "updatedAt": "2026-12-19T20:32:26.369Z",
   "title": "Honest Review: Is EPIC Museum in Dublin Worth It?",
   "intro": "EPIC Irish Emigration Museum in Dublin is unlike any museum you've ever visited. Here's my honest review, what to expect, and how to book.",
   "header": "EPIC Museum Dublin Review: The Most Immersive Museum In Europe (And It's Not Even Close)",
@@ -98,7 +98,7 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "The Digital Experience At EPIC Museum (And Why It Blew Me Away)"
+      "text": "Why Digital Experience At EPIC Museum Blew Me Away"
     },
     {
       "type": "paragraph",
@@ -175,8 +175,23 @@
       "text": "This museum will move you. It's rare that a place manages to be emotional and deeply educational while delivering a design experience that most tourism establishments would kill for. Book your tickets here:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"280242\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/dublin-l31/dublin-epic-museum-entrance-ticket-t75378/?ranking_uuid=c44af417-ce6e-4ad5-97e0-1916ba838c05&q=epic+museum&adults=1",
+      "count": 1,
+      "tours": [
+        {
+          "id": 75378,
+          "title": "EPIC The Irish Emigration Museum: Entry Ticket",
+          "text": "Embark on a journey through 20 interactive galleries, uncover the many achievements of the Irish diaspora and experience Ireland's global influence through immersive displays, music and storytelling.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-epic-museum-entrance-ticket-t75378/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=epic-museum",
+          "photo": "https://cdn.getyourguide.com/img/tour/8230f1dba99cdc27aef6f4aa6a7dcee94b586e1ce6e3f5aaf833b88caeef020d.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1184,
+          "duration": ""
+        }
+      ],
+      "fetchedAt": "2026-12-19T20:30:08.737Z",
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"epic-museum\",\"tour_ids\":\"75378\"}"
     },
     {
       "type": "heading",
@@ -208,8 +223,23 @@
       "text": "You can book it here:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"41863\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"41863\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 41863,
+          "title": "Dublin: Jeanie Johnston Tall Ship Irish Famine History Tour",
+          "text": "Discover Ireland's dark history and follow in the footsteps of those who fled the famine on this guided tour of the Jeanie Johnston tall ship in Dublin's North Dock.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-jeanie-johnston-tall-ship-irish-famine-history-tour-t41863/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/6440144c8e091.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 637,
+          "duration": "50 minutes"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"41863\"}",
+      "fetchedAt": "2026-12-19T20:04:16.433Z"
     },
     {
       "type": "heading",
@@ -230,8 +260,23 @@
       "text": "The Dublin Pass covers over 40 attractions including the Guinness Storehouse and saves you up to 50%."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"50032\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"50032\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 50032,
+          "title": "Dublin: The Dublin Pass with Tickets to 40+ Attractions",
+          "text": "Save up to 50%* on unlimited entry to 40+ Dublin attractions with the Dublin Pass by Go City. Visit the Guinness Storehouse, hop on a bus tour, visit EPIC The Irish Emigration Museum, and more.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-pass-save-up-to-50-includes-guinness-storehouse-t50032/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/11ecdc9651469e7e.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 1934,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"50032\"}",
+      "fetchedAt": "2026-12-19T20:04:16.627Z"
     },
     {
       "type": "heading",
@@ -243,8 +288,23 @@
       "text": "If you're only doing 3 key spots, the Dublin Essentials Pass is the leaner option."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"1279794\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"1279794\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 1279794,
+          "title": "Dublin Essentials Pass: Visit 3 Top Attractions",
+          "text": "One easy pass to access three Dublin highlights. Choose from Guinness Storehouse, a hop-on hop-off bus tour, EPIC The Irish Emigration Museum and more - and save big vs. buying tickets individually.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-essentials-pass-visit-3-top-attractions-t1279794/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/353d0afbcd38dfa8511fe9cc43836bb7254db02a57707736449fc1fda0eb30f8.png/146.jpg",
+          "stars": 4.1,
+          "reviews": 9,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"1279794\"}",
+      "fetchedAt": "2026-12-19T20:04:16.822Z"
     },
     {
       "type": "paragraph",
@@ -260,8 +320,77 @@
       "text": "Check out more tours and experiences in Dublin here through GetYourGuide:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"31\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"EPIC\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/dublin-l31/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"31\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"EPIC\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 45105,
+          "title": "Dublin: Guinness Storehouse Experience",
+          "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
+          "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 27685,
+          "duration": ""
+        },
+        {
+          "id": 91047,
+          "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+          "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 28694,
+          "duration": "13 hours"
+        },
+        {
+          "id": 427062,
+          "title": "Dublin: Cliffs of Moher, Galway & Burren day tour",
+          "text": "Discover the Cliffs of Moher, the colorful city of Galway and the Burren National Park – a perfect blend of nature, history, and Irish culture in one unforgettable trip!",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 2899,
+          "duration": "13 hours"
+        },
+        {
+          "id": 1057582,
+          "title": "DUB Dublin International Airport Lounge Access",
+          "text": "Enjoy access to a variety of airport lounges in Dublin International Airport. Relax in comfort and style before your flight with a range of amenities.",
+          "url": "https://www.getyourguide.com/dublin-l31/dub-dublin-international-airport-the-liffey-lounge-access-t1057582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/5f2ba6da733566419b345e675ff49139e49f84cb030becbe44413fe878b4c7fb.jpeg/146.jpg",
+          "stars": 4.2,
+          "reviews": 31,
+          "duration": "3 hours"
+        },
+        {
+          "id": 96594,
+          "title": "Dublin: Jameson Whiskey Distillery Tour with Tastings",
+          "text": "Learn the secrets of making Irish whiskey on a fully guided tour of the historic Jameson Distillery in Dublin. Then, enjoy a comparative whiskey tasting!",
+          "url": "https://www.getyourguide.com/dublin-l31/guided-tour-and-tastings-at-the-jameson-whisky-distillery-t96594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/5de8ee1e4ed09.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8103,
+          "duration": "45 minutes"
+        },
+        {
+          "id": 1254147,
+          "title": "Experience Glasnevin Cemetery Guided Irish History Tour",
+          "text": "Learn of the stories of the figures involved in Irish history's key events.\nFrom humanitarians and revolutionaries, to poets and singers.\nExplore the 1.6 million stories of those buried here.",
+          "url": "https://www.getyourguide.com/dublin-l31/experience-glasnevin-cemetery-guided-tours-t1254147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/42807bfe51a94c90215638133bfb36213447a322e4d568c7a195dc4d9586de41.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 189,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/dublin-l31/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"EPIC\",\"location_id\":\"31\"}",
+      "fetchedAt": "2026-12-19T20:04:17.072Z"
     },
     {
       "type": "signoff"

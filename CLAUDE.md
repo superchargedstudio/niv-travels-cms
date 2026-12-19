@@ -108,6 +108,18 @@ continue otherwise). Warnings are content to tidy in the editor.
   Skyscanner's month of prices with a sample trip selected (first Friday or Saturday of the month), or for a country its page
   listing every city's cheapest fare that month, as a return trip (the trip menu hides). Month options are names only, put in
   order by site.js (This month, Next month, then names), so built pages never go stale. Skyscanner widget code pasted on an empty line becomes a Flights block.
+- Tours (`gyg` block: `src`, `count`, optional `heading`; `gygCard()` in `lib/render.js`, styles in `post.css`, the phone's ← → in `site.js`)
+  shows GetYourGuide tours in our own style: photo, title, description (full cards only), rating with its count, duration, and a Book
+  button; no prices (they would go stale). `src` is what the editor pasted: a GetYourGuide link (city, tour or several tours, search),
+  widget code, or words to search. The tours are fetched on Save (`lib/gyg.js`, from the page GetYourGuide's own widget loads; it has no
+  CORS, so browsers can't read it) and stored in the block (`tours`, `more`, `key`, `fetchedAt`), so pages are complete HTML and visitors
+  never call GetYourGuide. `npm run tours` (run by publish before the build) refreshes blocks older than a week, writing the post files
+  without touching their dates; a failed fetch keeps the old tours. Layout by count: 1–3 on a desktop (1–2 on a phone) are full cards,
+  stacked; 4+ on a desktop are compact cards in rows of 3 with the leftover row on top (4: 2/2, 5: 2/3, 7: 2/2/3) and a "Book ↗" link in place of the button; 3+ on a phone scroll
+  sideways with ← → under the row. Under 761px wide the phone layout applies. Links carry partner ID S2DTQS4 and the widget's `cmp`
+  (else the post's slug). Tour photos load from GetYourGuide's CDN (`/146.jpg`, 709 × 532). All 116 GetYourGuide widget embeds were
+  converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block. The old `linkhighlight` tour
+  cards stay as they are.
 - Editor shortcuts: ⌘⌥2…⌘⌥6 make a line H2…H6, ⌘⌥0 body text (`e.code`, since Option changes `e.key` on a Mac).
 - Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
   blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.

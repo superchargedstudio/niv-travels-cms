@@ -82,8 +82,47 @@
       "text": "Check out some of the tours you could book to visit Big Lake Almaty via the [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty) widget below."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Almaty\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Big%20Almaty%20Lake\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Almaty\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Big%20Almaty%20Lake\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 950118,
+          "title": "Winter Shymbulak, Kok Tobe and Big Almaty Lake Without Hiking",
+          "text": "Discover four iconic destinations in one day: Big Almaty Lake, Shymbulak Mountain Resort, Kok Tobe, and the natural hot springs of Alma-Arasan.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-and-legendary-almaty-apple-orchard-t950118/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/2a3792aaa0459e85bc11fca6061dc9610e20d3a534bf5503329c9a2cf5b14750.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 528,
+          "duration": "12 hours"
+        },
+        {
+          "id": 703808,
+          "title": "Big Almaty Lake & Alma-Arasan Hot Springs by Car - No Hiking",
+          "text": "Choose a comfortable scenic drive to Big Almaty Lake and Alma-Arasan Thermal Springs. For a more active adventure, you can choose a mountain hike to Big Almaty Lake without visiting Alma-Arasan Gorge.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-choose-adventure-on-foot-or-by-car-t703808/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/28dd72e4ef109d61634434c7b0692f56a12f9a4644a23dd045db12c710c9a668.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 275,
+          "duration": "5 - 8 hours"
+        },
+        {
+          "id": 549228,
+          "title": "Big Almaty Lake tour without Hiking, Almarasan Hot Springs",
+          "text": "Choose a car ride to the lake without hiking, from your hotel or a pickup point.\nOr choose hike option if you love hiking.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-tour-by-car-or-hike-private-or-small-group-t549228/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/26077952356c64ec.jpeg/146.jpg",
+          "stars": 4.2,
+          "reviews": 341,
+          "duration": "5 - 7 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Big%2520Almaty%2520Lake&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Almaty\",\"q\":\"Big%20Almaty%20Lake\"}",
+      "fetchedAt": "2026-12-19T20:04:10.461Z"
     },
     {
       "type": "heading",
@@ -289,8 +328,47 @@
       "text": "Check out some of the Charon Canyon tours you could book via [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty) below 👇"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Almaty\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Charyn%20Canyon\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Almaty\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Charyn%20Canyon\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 925610,
+          "title": "From Almaty: Charyn Canyon Full-Day Trip with Boxed Lunch",
+          "text": "Discover the unique beauty of Charyn Canyon on a day trip from Almaty. Explore the \"Valley of Castles,\" learn about the canyon's history and geology from your guide, and enjoy a delicious lunch.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/from-almaty-charyn-canyon-full-day-trip-with-boxed-lunch-t925610/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/6b797305789d600fe3152d2a42e0060798f3552025cace86dd17e50585ca884b.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 84,
+          "duration": "10 hours"
+        },
+        {
+          "id": 565634,
+          "title": "Almaty: Charyn Canyon, Kolsay, and Kaindy Lakes Day Trip",
+          "text": "Discover the natural treasures of Almaty on this guided day trip. Marvel at the peaceful Kaindy and Kolsai lakes before exploring the towering cliffs and red rocks of Black and Charyn Canyons.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/almaty-charyn-canyon-kolsay-and-kaindy-lakes-day-trip-t565634/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/4e085a0e775a54b6e298d315d3a2210098a024fd1d984018b39f761cb86a5eed.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2575,
+          "duration": "17 hours"
+        },
+        {
+          "id": 1331094,
+          "title": "Almaty: Charyn, Black Canyon & Kolsai Lake Day Adventure",
+          "text": "Discover Kazakhstan’s top natural wonders in one day: hike through Charyn Canyon, enjoy panoramic views of Black Canyon, and relax by the crystal-clear waters of beautiful Kolsai Lake from Almaty.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/almaty-charyn-black-canyon-kolsai-lake-day-adventure-t1331094/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/0cb70e72340b5f2dedd630a5e7a837d970b5b0e8ba065a9de3a565de39a37148.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 9,
+          "duration": "13 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Charyn%2520Canyon&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Almaty\",\"q\":\"Charyn%20Canyon\"}",
+      "fetchedAt": "2026-12-19T20:04:10.773Z"
     },
     {
       "type": "heading",

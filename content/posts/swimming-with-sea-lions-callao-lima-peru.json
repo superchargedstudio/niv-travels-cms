@@ -105,8 +105,23 @@
       "text": "I booked my experience through GetYourGuide and this was the exact tour I took. You can use the widget below to book it directly."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"193079\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Swimming With Sealions\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/callao-district-l127378/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"193079\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Swimming With Sealions\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 193079,
+          "title": "Callao: Palomino Islands Boat Tour and Sea Lion Swim",
+          "text": "This 2.5-hour tour allows you to swim alongside wild sea lions in their natural environment. Departing from Lima, you'll travel by boat to the Palomino Islands, home to penguins, birds, and sea lions.",
+          "url": "https://www.getyourguide.com/callao-district-l127378/callao-swimming-with-sea-lions-palomino-islands-boat-tour-t193079/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Swimming%20With%20Sealions",
+          "photo": "https://cdn.getyourguide.com/img/tour/628e9442b2d78.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 163,
+          "duration": "2.5 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Swimming With Sealions\",\"tour_ids\":\"193079\"}",
+      "fetchedAt": "2026-12-19T20:04:31.113Z"
     },
     {
       "type": "heading",

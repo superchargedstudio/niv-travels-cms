@@ -894,6 +894,30 @@
             h('p', { class: 'cv-fly__help' }, 'Visitors see their own airport, this destination, One week and Next month already picked, and can change any of them. Peek at prices opens that month\'s prices on Skyscanner (a country: every city\'s cheapest fare), credited to our partner account.'));
           break;
         }
+        case 'gyg': {
+          // GetYourGuide tours, fetched on Save (lib/gyg.js) and stored in the block; the site draws them (gygCard in lib/render.js).
+          // Here: the source box, how many, an optional heading, and the tours last fetched.
+          const list = h('div', { class: 'cv-gyg__list' });
+          const drawList = () => {
+            const t = b.tours || [];
+            fill(list, t.length ? t.map(x => h('a', { class: 'cv-gyg__tour', href: x.url, target: '_blank', rel: 'noopener' },
+                x.photo ? h('img', { src: x.photo, alt: '', loading: 'lazy' }) : h('span', { class: 'cv-gyg__ph' }),
+                h('span', {}, h('b', {}, x.title), h('small', {}, [x.stars ? `★ ${Number(x.stars).toFixed(1)} (${Number(x.reviews || 0).toLocaleString('en-US')})` : 'New', x.duration].filter(Boolean).join(' · ')))))
+              : [h('p', { class: 'cv-gyg__wait' }, b.src ? 'The tours are fetched from GetYourGuide when you save.' : 'Paste a GetYourGuide link, widget code or a search below.')]);
+            if (t.length && !b.key) list.append(h('p', { class: 'cv-gyg__wait' }, 'Changed: the tours are fetched again when you save.'));
+          };
+          const stale = () => { delete b.key; drawList(); changed(); };
+          drawList();
+          body = h('div', { class: 'cv-gyg' },
+            h('div', { class: 'cv-gyg__head' }, h('span', { class: 'cv-gyg__k' }, b.heading || 'Tours worth booking'), h('span', { class: 'cv-gyg__from' }, 'GetYourGuide')),
+            list,
+            h('textarea', { class: 'cv-url cv-gyg__src', rows: 2, spellcheck: 'false', placeholder: 'GetYourGuide link (city page, tour links, search), widget code, or words to search', oninput: e => { const v = e.target.value.trim(); if (v) b.src = v; else delete b.src; stale(); } }, b.src || ''),
+            h('div', { class: 'cv-gyg__row' },
+              h('label', {}, 'Tours ', h('input', { type: 'number', min: 1, max: 12, value: b.count || 4, oninput: e => { const v = Math.min(Math.max(+e.target.value || 0, 0), 12); if (v) b.count = v; else delete b.count; stale(); } })),
+              h('input', { type: 'text', class: 'cv-alt', value: b.heading || '', placeholder: 'Handwritten heading (optional): Tours worth booking', oninput: e => { const v = e.target.value.trim(); if (v) b.heading = v; else delete b.heading; changed(); } })),
+            h('p', { class: 'cv-fly__help' }, 'Visitors see these tours in our own style, with rating, duration and a Book button (no prices). 4 or more show in rows of 3 on a desktop; 3 or more scroll sideways on a phone. Links carry our partner ID. Tours older than a week are fetched again when you publish.'));
+          break;
+        }
         case 'embed': {
           // Shown in a sandbox here so widgets (GetYourGuide etc.) can be checked without touching the editor.
           const pv = h('iframe', { class: 'cv-embed__pv', sandbox: 'allow-scripts allow-popups', title: 'Embed preview' });
@@ -1198,6 +1222,8 @@
           // A YouTube, Instagram or Vimeo link pasted on an empty line becomes a Video block.
           // Skyscanner widget code pasted on an empty line becomes a Flights block (its code is found on Save).
           const flyTo = /data-skyscanner-widget/.test(txt) && (txt.match(/data-destination-name\s*=\s*["']([^"']+)["']/) || [])[1];
+          // GetYourGuide widget code pasted on an empty line becomes a Tours block (its tours are fetched on Save).
+          if (/<div[^>]*data-gyg-widget/i.test(txt) && at && isEmptyP(at)) { remember(); const div = txt.match(/<div[^>]*data-gyg-[^>]*>/i)[0], n = +(txt.match(/data-gyg-number-of-items\s*=\s*["'](\d+)/) || [])[1] || 4; const el = island({ type: 'gyg', src: div, count: /data-gyg-widget\s*=\s*["']availability/.test(txt) ? 1 : Math.min(n === 7 ? 6 : n, 12) }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           if (flyTo && at && isEmptyP(at)) { remember(); const el = island({ type: 'flights', to: flyTo }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           if (isVideoLink(txt) && at && isEmptyP(at)) { remember(); const el = island({ type: 'video', url: txt }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           const parts = e.clipboardData.getData('text/plain').split(/\n\s*\n|\r\n\s*\r\n/).map(clean).filter(Boolean);
@@ -1333,7 +1359,7 @@
             const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
           } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd),
-        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video, or Skyscanner widget code to add a Flights card. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
+        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video, or Skyscanner widget code to add a Flights card, or GetYourGuide widget code to add Tours. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();
     }
@@ -1568,6 +1594,13 @@
         const { [K.bodyKey]: _body, ...rest } = saved;
         Object.keys(post).forEach(k => { if (k !== K.bodyKey && !(k in rest)) delete post[k]; });
         Object.assign(post, rest);
+        // Tours fetched on Save (lib/gyg.js) come back in the saved body: copy them into the blocks on screen.
+        (saved[K.bodyKey] || []).forEach((sb, i) => {
+          const b = (post[K.bodyKey] || [])[i];
+          if (sb?.type !== 'gyg' || b?.type !== 'gyg') return;
+          ['tours', 'more', 'key', 'fetchedAt'].forEach(k => { if (k in sb) b[k] = sb[k]; else delete b[k]; });
+          for (const [el, ib] of islands) if (ib === b) drawIsland(el, b);
+        });
         errors = null; showErrors();
         if (saved[K.slugKey] !== orig) { orig = saved[K.slugKey]; ctx.self = orig; slugAuto = false; skipHash = true; location.hash = `${K.back}/${orig}`; }
         setDirty(false);

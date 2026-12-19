@@ -148,8 +148,47 @@
       "text": "To make your experience easier with all the haggling, you can book a full Cam Thanh day through [Get Your Guide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"HoiAn\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"coconut%20boat%20hoi%20an\"></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"HoiAn\" data-gyg-excluded-tour-ids=\"\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"coconut%20boat%20hoi%20an\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 583607,
+          "title": "Hoi an Coconut Boat&Ancient Town Tour-Option Marble Mountain",
+          "text": "Glide gracefully through the enchanting Coconut Forest on a traditional bamboo boat. Witness the Old Town of Hoi An come alive under the starry night sky, a UNESCO-listed marvel.",
+          "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-coconut-boat-hoi-an-acient-town-optional-t583607/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
+          "photo": "https://cdn.getyourguide.com/img/tour/59ab01d5bbe075d6a3a908ab4e92802411327fea30708544ee7eb0aac5fc7cb0.jpeg/146.jpg",
+          "stars": 4,
+          "reviews": 6,
+          "duration": "1 - 4 hours"
+        },
+        {
+          "id": 224391,
+          "title": "Hoi An: Basket Boat Riding at Bay Mau Coconut Village",
+          "text": "Hoi An coconut basket boat is a fun experience and a must do activity in Hoi An City. Bay Mau Coconut Forest is a relic of the film revolutionary base during the war between US army and local",
+          "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-basket-boat-riding-at-bay-mau-coconut-village-t224391/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
+          "photo": "https://cdn.getyourguide.com/img/tour/63933b352f60a.jpeg/146.jpg",
+          "stars": 3.9,
+          "reviews": 14,
+          "duration": "45 minutes - 3 hours"
+        },
+        {
+          "id": 1588890,
+          "title": "Hoi An: Coconut Boat Ride in Bay Mau Coconut Forest",
+          "text": "Embark on a boat ride through the Bay Mau Coconut Forest in Hoi An. Learn about the forest's history, watch a basket boat performance, and enjoy the natural surroundings.",
+          "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-coconut-boat-ride-in-bay-mau-coconut-forest-t1588890/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
+          "photo": "https://cdn.getyourguide.com/img/tour/dd09d5c1274664a11cad24b6887aa7fafbf1c8e391e1a132ae757545d6f40363.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 4,
+          "duration": "45 minutes"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=coconut%2520boat%2520hoi%2520an&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"HoiAn\",\"q\":\"coconut%20boat%20hoi%20an\"}",
+      "fetchedAt": "2026-12-19T20:04:18.675Z"
     },
     {
       "type": "heading",

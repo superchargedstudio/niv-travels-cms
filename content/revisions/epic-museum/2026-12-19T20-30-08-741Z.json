@@ -1,0 +1,417 @@
+{
+  "name": "Epic Museum",
+  "slug": "epic-museum",
+  "status": "published",
+  "createdAt": "2026-07-07T18:04:36.671Z",
+  "publishedAt": "2026-07-07T18:04:36.671Z",
+  "updatedAt": "2026-12-19T20:30:08.741Z",
+  "title": "Honest Review: Is EPIC Museum in Dublin Worth It?",
+  "intro": "EPIC Irish Emigration Museum in Dublin is unlike any museum you've ever visited. Here's my honest review, what to expect, and how to book.",
+  "header": "EPIC Museum Dublin Review: The Most Immersive Museum In Europe (And It's Not Even Close)",
+  "hero": {
+    "src": "/uploads/webflow/6a4d4a6421284aa34aed22bd-epic-museum-dublin-francis-bacon-irish-artists-gallery.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "ireland"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Welcome to EPIC Museum in Dublin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Forget everything you think you know about museums."
+    },
+    {
+      "type": "paragraph",
+      "text": "No dusty artifacts behind glass. No long walls of text you half-read before giving up. No echoing hallways where time slows to a crawl. EPIC Irish Emigration Museum in Dublin is something else entirely. It's a storytelling experience, a celebration, a memorial, and one of the most genuinely impressive digital productions I've ever walked through. And I say that as a designer."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4b0e711fcd863078548a-epic-museum-dublin-blue-lit-emigrant-ships-gallery.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The EPIC team invited me to experience the museum first-hand, and it was one of the highlights of my time in Dublin."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Watch Before You Go"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's a video I filmed about my experience at EPIC Emigration Museum in Dublin, Ireland. Check this out before you go to get a first-hand feel of what to expect."
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/shorts/-_3G_480RgQ",
+      "cover": "/uploads/video/youtube--_3G_480RgQ.jpg",
+      "title": "Why Dublin’s EPIC Museum Wins Europe's Top Travel Awards 🇮🇪"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "What Is EPIC Museum?"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPIC stands for Every Person Is Connected. The full name is EPIC The Irish Emigration Museum, and it sits in the beautifully restored vaults of Dublin's CHQ Building on the Custom House Quay."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4b04dbb0afeeb3620aab-epic-museum-dublin-james-joyce-literature-gallery.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "It tells the story of the approximately 80 million people around the world who carry Irish blood. Where they came from. Why they left. And how the Irish diaspora quietly shaped the world in ways still felt today."
+    },
+    {
+      "type": "paragraph",
+      "text": "It was voted ***Europe's Leading Tourist Attraction*** at the World Travel Awards. After walking through it, I completely understand why."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "The Story EPIC Museum Tells"
+    },
+    {
+      "type": "paragraph",
+      "text": "To understand EPIC Museum, you first need to understand the reason behind the mass Irish emigration. During the Great Famine of the 1840s and the centuries of British rule before it, around 10 million Irish people were forced to leave their homes. They didn't leave because they wanted to. They left to survive."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4ae90035177d5b8cbaf2-epic-museum-dublin-famous-irish-people-wall-mural.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "EPIC Museum does not shy away from this. It confronts the pain, the injustice, the grief of a people stripped of their homeland. But then it does something powerful. It pivots."
+    },
+    {
+      "type": "paragraph",
+      "text": "Because those 10 million people went on to build things, change things, and shape the world across the United States, Canada, Australia, Argentina, and beyond. The Irish story isn't just one of suffering. It's one of extraordinary resilience, and EPIC celebrates that without ever losing sight of what it cost."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "The Digital Experience At EPIC Museum (And Why It Blew Me Away)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here's the thing. I've visited plenty of museums around the world. And I'm a designer by trade, so I notice when something is well made. EPIC Museum is on another level."
+    },
+    {
+      "type": "paragraph",
+      "text": "The entire experience is digital. This isn't a traditional dry exhibition format. You move through 20 immersive galleries, each dedicated to a different chapter of the Irish story: language, music, sport, faith, politics, and more. Each gallery uses a different combination of sound, sight, scent, and touch to pull you into the narrative."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4adec1b776a251a09e4e-epic-museum-dublin-immersive-ocean-migration-corridor.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are moments where the floor trembles beneath you. Moments where the walls seem to breathe. Moments where a voice in the dark tells you something that stops you completely."
+    },
+    {
+      "type": "paragraph",
+      "text": "The production quality rivals anything I've seen in a major global city. The attention to detail is extraordinary. And it never feels like a theme park, because the substance is always there underneath it. EPIC acknowledges the heartbreak. And then it celebrates the journey. That balance is incredibly difficult to get right, and they nail it."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Practical Info About EPIC Museum"
+    },
+    {
+      "type": "paragraph",
+      "text": "Where: CHQ Building, Custom House Quay, Dublin 1. About a 10-minute walk from O'Connell Street."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Hours:** Open daily from 10am to 5pm (last entry 4pm)."
+    },
+    {
+      "type": "paragraph",
+      "text": "**How long:** Allow 90 to 120 minutes minimum."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4acac04d93e8337e7dde-epic-museum-dublin-tin-pan-alley-irish-music-exhibit.jpg"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Tips For Visiting EPIC Museum"
+    },
+    {
+      "type": "tours",
+      "links": true,
+      "numbered": true,
+      "items": [
+        {
+          "text": "Buy tickets in advance to skip the queue, especially in summer",
+          "title": "Advance Tickets"
+        },
+        {
+          "text": "The Jeanie Johnston, a legendary emoigration ship, is right outside, so budget time for both",
+          "title": "The Jeanie Johnston"
+        },
+        {
+          "title": "Cafe & Gifts",
+          "text": "There's a lovely café and gift shop if you want to linger after"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Book Your EPIC Museum Tickets"
+    },
+    {
+      "type": "paragraph",
+      "text": "This museum will move you. It's rare that a place manages to be emotional and deeply educational while delivering a design experience that most tourism establishments would kill for. Book your tickets here:"
+    },
+    {
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/dublin-l31/dublin-epic-museum-entrance-ticket-t75378/?ranking_uuid=c44af417-ce6e-4ad5-97e0-1916ba838c05&q=epic+museum&adults=1",
+      "count": 1,
+      "tours": [
+        {
+          "id": 75378,
+          "title": "EPIC The Irish Emigration Museum: Entry Ticket",
+          "text": "Embark on a journey through 20 interactive galleries, uncover the many achievements of the Irish diaspora and experience Ireland's global influence through immersive displays, music and storytelling.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-epic-museum-entrance-ticket-t75378/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=epic-museum",
+          "photo": "https://cdn.getyourguide.com/img/tour/8230f1dba99cdc27aef6f4aa6a7dcee94b586e1ce6e3f5aaf833b88caeef020d.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1184,
+          "duration": ""
+        }
+      ],
+      "fetchedAt": "2026-12-19T20:30:08.737Z",
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"epic-museum\",\"tour_ids\":\"75378\"}"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Step Outside: What Is The Jeanie Johnston?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before or after your visit, right outside the museum, along the quay in the Jeanie Johnston."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4a8432f608641e45bd26-jeanie-johnston-famine-ship-dublin-quay-wide.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Jeanie Johnston, a full-scale replica of an Irish famine ship. This vessel sailed 2,500 miles across the Atlantic, carrying Irish emigrants to safety in Canada. In the mid-1800s, these crossings were frequently fatal. The original Jeanie Johnston completed 16 voyages without losing a single passenger."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/6a4d4a92f777aa06e9ed9383-jeanie-johnston-famine-ship-hull-close-up.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Standing next to it, looking up at the masts, you feel the full weight of what those crossings meant. It's a perfect companion to everything inside the museum."
+    },
+    {
+      "type": "paragraph",
+      "text": "You can book it here:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"41863\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 41863,
+          "title": "Dublin: Jeanie Johnston Tall Ship Irish Famine History Tour",
+          "text": "Discover Ireland's dark history and follow in the footsteps of those who fled the famine on this guided tour of the Jeanie Johnston tall ship in Dublin's North Dock.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-jeanie-johnston-tall-ship-irish-famine-history-tour-t41863/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/6440144c8e091.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 637,
+          "duration": "50 minutes"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"41863\"}",
+      "fetchedAt": "2026-12-19T20:04:16.433Z"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Package Deals With The Dublin Pass"
+    },
+    {
+      "type": "paragraph",
+      "text": "Planning a few days in Dublin? A city pass will save you a serious amount of money if you're hitting multiple attractions."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "The Dublin Pass"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Dublin Pass covers over 40 attractions including the Guinness Storehouse and saves you up to 50%."
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"50032\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 50032,
+          "title": "Dublin: The Dublin Pass with Tickets to 40+ Attractions",
+          "text": "Save up to 50%* on unlimited entry to 40+ Dublin attractions with the Dublin Pass by Go City. Visit the Guinness Storehouse, hop on a bus tour, visit EPIC The Irish Emigration Museum, and more.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-pass-save-up-to-50-includes-guinness-storehouse-t50032/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/11ecdc9651469e7e.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 1934,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"50032\"}",
+      "fetchedAt": "2026-12-19T20:04:16.627Z"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "The Dublin Essentials Pass"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're only doing 3 key spots, the Dublin Essentials Pass is the leaner option."
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"1279794\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"EUR\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"EPIC\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 1279794,
+          "title": "Dublin Essentials Pass: Visit 3 Top Attractions",
+          "text": "One easy pass to access three Dublin highlights. Choose from Guinness Storehouse, a hop-on hop-off bus tour, EPIC The Irish Emigration Museum and more - and save big vs. buying tickets individually.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-essentials-pass-visit-3-top-attractions-t1279794/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/353d0afbcd38dfa8511fe9cc43836bb7254db02a57707736449fc1fda0eb30f8.png/146.jpg",
+          "stars": 4.1,
+          "reviews": 9,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"1279794\"}",
+      "fetchedAt": "2026-12-19T20:04:16.822Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "Either way, EPIC Museum is worth including in whatever Dublin itinerary you build."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "More Experiences & Tours In Dublin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check out more tours and experiences in Dublin here through GetYourGuide:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"31\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"EPIC\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 45105,
+          "title": "Dublin: Guinness Storehouse Experience",
+          "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
+          "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 27685,
+          "duration": ""
+        },
+        {
+          "id": 91047,
+          "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+          "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 28694,
+          "duration": "13 hours"
+        },
+        {
+          "id": 427062,
+          "title": "Dublin: Cliffs of Moher, Galway & Burren day tour",
+          "text": "Discover the Cliffs of Moher, the colorful city of Galway and the Burren National Park – a perfect blend of nature, history, and Irish culture in one unforgettable trip!",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 2899,
+          "duration": "13 hours"
+        },
+        {
+          "id": 1057582,
+          "title": "DUB Dublin International Airport Lounge Access",
+          "text": "Enjoy access to a variety of airport lounges in Dublin International Airport. Relax in comfort and style before your flight with a range of amenities.",
+          "url": "https://www.getyourguide.com/dublin-l31/dub-dublin-international-airport-the-liffey-lounge-access-t1057582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/5f2ba6da733566419b345e675ff49139e49f84cb030becbe44413fe878b4c7fb.jpeg/146.jpg",
+          "stars": 4.2,
+          "reviews": 31,
+          "duration": "3 hours"
+        },
+        {
+          "id": 96594,
+          "title": "Dublin: Jameson Whiskey Distillery Tour with Tastings",
+          "text": "Learn the secrets of making Irish whiskey on a fully guided tour of the historic Jameson Distillery in Dublin. Then, enjoy a comparative whiskey tasting!",
+          "url": "https://www.getyourguide.com/dublin-l31/guided-tour-and-tastings-at-the-jameson-whisky-distillery-t96594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/5de8ee1e4ed09.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8103,
+          "duration": "45 minutes"
+        },
+        {
+          "id": 1254147,
+          "title": "Experience Glasnevin Cemetery Guided Irish History Tour",
+          "text": "Learn of the stories of the figures involved in Irish history's key events.\nFrom humanitarians and revolutionaries, to poets and singers.\nExplore the 1.6 million stories of those buried here.",
+          "url": "https://www.getyourguide.com/dublin-l31/experience-glasnevin-cemetery-guided-tours-t1254147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/42807bfe51a94c90215638133bfb36213447a322e4d568c7a195dc4d9586de41.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 189,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/dublin-l31/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"EPIC\",\"location_id\":\"31\"}",
+      "fetchedAt": "2026-12-19T20:04:17.072Z"
+    },
+    {
+      "type": "signoff"
+    }
+  ],
+  "legacy": {
+    "webflowId": "6a4d3fb4af5a1341b3a409a3",
+    "webflowDates": {
+      "createdOn": "2026-07-07T18:04:36.671Z",
+      "lastPublished": "2026-08-05T03:43:33.276Z",
+      "lastUpdated": "2026-07-07T19:52:23.047Z"
+    },
+    "oldUrls": []
+  },
+  "related": [
+    "explore-dublin",
+    "dublin-day-trips"
+  ],
+  "cities": [
+    "dublin"
+  ],
+  "disclosure": "Affiliate & Sponsor Disclosure: This was a sponsored visit by EPIC Museum and if you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running. Cheers!",
+  "signoff": "Enjoy Dublin!"
+}

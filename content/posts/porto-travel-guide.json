@@ -263,8 +263,77 @@
       "text": "Explore additional tours and experiences in Porto from our partners at [GetYourGuide](https://www.getyourguide.com/porto-l151/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto). Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging in Porto."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"151\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Porto\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/porto-l151/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"151\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Porto\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 73660,
+          "title": "From Porto: Douro Valley w/ Boat Tour, Wine Tasting & Lunch",
+          "text": "Take in the landscapes of the Douro Valley on this full-day trip from Porto. Taste port wine and olive oil, enjoy a traditional lunch, and relax with a cruise along the Douro River.",
+          "url": "https://www.getyourguide.com/porto-l151/from-porto-douro-valley-w-boat-tour-wine-tasting-lunch-t73660/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/f2dbaec4f9a85b65.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 24206,
+          "duration": "7 - 10 hours"
+        },
+        {
+          "id": 394820,
+          "title": "Porto: Six Bridges Cruise",
+          "text": "Enjoy one of the most traditional experiences in Porto: an amazing cruise on a typical rabelo boat that will take you to the 6 bridges of the city.",
+          "url": "https://www.getyourguide.com/vila-nova-de-gaia-l91806/douro-cruises-sightseeing-t394820/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/60a39bad0626a.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 17862,
+          "duration": ""
+        },
+        {
+          "id": 175041,
+          "title": "Porto: Cálem Cellar Tour, Interactive Museum & Wine Tasting",
+          "text": "Tradition meets innovation at Cálem Cellars in Porto. Join a host on an immersive journey, part museum, part working winery, revealing the art behind winemaking, ageing and distinctive flavor.",
+          "url": "https://www.getyourguide.com/vila-nova-de-gaia-l91806/calem-cellars-ticket-guided-tour-and-tastings-t175041/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b9232e8622f3.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 5533,
+          "duration": "1 hour"
+        },
+        {
+          "id": 99348,
+          "title": "FC Porto: Museum & Tour",
+          "text": "Explore the home of FC Porto at the FC Porto Museum and Dragão Stadium. Follow in the footsteps of famous footballing legends and see titles collected in the UEFA Champions League.",
+          "url": "https://www.getyourguide.com/porto-l151/fc-porto-museum-tour-t99348/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/2d77b120d8c49b7c5eddb6dc0def58acd4f926dcb8c9a635fe28dee1542457d8.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 4787,
+          "duration": "1.5 - 2 hours"
+        },
+        {
+          "id": 402384,
+          "title": "Porto: Six Bridges Cruise & Sunset & Port Wine Cellar Option",
+          "text": "Experience Porto from the water on a daytime or sunset Douro River cruise with views of the city’s iconic six bridges. Upgrade with an optional visit and tasting at the Burmester Port wine cellar.",
+          "url": "https://www.getyourguide.com/porto-l151/porto-bridges-cruise-with-option-wine-cellar-tour-or-sunset-t402384/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/802502ddcc65dad953891dd7afdb4407bcbdc65e4a2aa5f0faf657543b0df258.jpeg/146.jpg",
+          "stars": 4,
+          "reviews": 6447,
+          "duration": "50 minutes"
+        },
+        {
+          "id": 393467,
+          "title": "Graham’s Port Lodge: Tour & Premium Wine Tasting - Main Room",
+          "text": "Learn about the history of the 1890 Graham's Port Lodge and the production process of our exceptional Ports. After the visit, a curated tasting of Port wines will take place in our main room.",
+          "url": "https://www.getyourguide.com/porto-l151/porto-graham-s-port-lodge-with-wine-tasting-t393467/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/e8aa286776ed4588ea94532d88dc670ade078bde3d56762b4c272e7ccd52a2e7.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 2336,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/porto-l151/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Porto\",\"location_id\":\"151\"}",
+      "fetchedAt": "2026-12-19T20:04:27.831Z"
     },
     {
       "type": "heading",

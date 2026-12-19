@@ -271,3 +271,16 @@
     });
   });
 })();
+
+// Tours cards (gygCard() in lib/render.js): on a phone, 3 or more tours sit in a sideways row. The ← → buttons are in the HTML,
+// hidden; this shows them, moves one card per press and dims each at its end. Without it the row still scrolls by swiping.
+(function () {
+  document.querySelectorAll('.gyg--scroll').forEach(g => {
+    const row = g.querySelector('.gyg__row'), btns = [...g.querySelectorAll('.gyg__arrow')];
+    if (!row || btns.length !== 2) return;
+    const step = () => { const c = row.querySelector('.gyg__card'); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap || 0) : row.clientWidth; };
+    const sync = () => { const max = row.scrollWidth - row.clientWidth - 2; btns[0].disabled = row.scrollLeft <= 2; btns[1].disabled = row.scrollLeft >= max; };
+    btns.forEach(b => { b.hidden = false; b.addEventListener('click', () => row.scrollBy({ left: +b.dataset.dir * step(), behavior: 'smooth' })); });
+    row.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
+  });
+})();

@@ -295,8 +295,77 @@
       "text": "Explore additional tours and experiences in Belfast from our partners at [GetYourGuide](https://www.getyourguide.com/belfast-l442/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast). Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging in Belfast."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"442\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Belfast\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/belfast-l442/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"442\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Belfast\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 61578,
+          "title": "Belfast: The Titanic Experience with SS Nomadic Visit",
+          "text": "Learn the story of the legendary ocean liner and her fateful journey across the Atlantic at the Belfast Titanic Experience, the world’s largest exhibit dedicated to the Titanic. Journey through 10 galleries at the site of the ship’s construction.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/6464abb38cf50.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8968,
+          "duration": ""
+        },
+        {
+          "id": 264477,
+          "title": "Belfast: Political Taxi Tour",
+          "text": "Enjoy a guided tour with a Belfast taxi driver showcasing the history of Belfast and the Troubles. Visit murals and hear accounts from both sides of the conflict in the Falls and Shankill.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/120f27891e2a8a40.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 6345,
+          "duration": "1 hour"
+        },
+        {
+          "id": 43263,
+          "title": "From Belfast: Giant's Causeway Full-Day Guided Trip",
+          "text": "Embark on a day trip to Northern Ireland's most iconic sites from Belfast. Visit the Giant's Causeway, Carnlough Harbour, the Dark Hedges, Bushmills, Carrickfergus Castle, and Dunluce Castle.",
+          "url": "https://www.getyourguide.com/belfast-l442/giant-s-causeway-day-tour-by-luxury-coach-t43263/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/36e96c585aea1bce22993310b7400e88c2cb74816d41aaa160ccf9603be374d8.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 8053,
+          "duration": "9.5 hours"
+        },
+        {
+          "id": 407412,
+          "title": "Belfast: Murals Taxi Tour",
+          "text": "Explore the Falls and Shankill Roads on this taxi tour of Belfast. See iconic murals and learn about the city's political history from your experienced local guide.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-private-murals-taxi-tour-t407412/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/61937918837d3.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 2690,
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 679993,
+          "title": "Belfast: Hop-On Hop-Off Belfast Open-Top Bus Tour",
+          "text": "Discover the highlights of the city of Belfast with a 48-hour ticket for a hop-on hop-off open-top bus sightseeing tour.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfasthop-on-hop-off-belfast-open-top-tour-t679993/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/02b4901434b2b23eca166ec94ffdc20098ff969942e961fc3f83ef92403ddec7.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 2339,
+          "duration": ""
+        },
+        {
+          "id": 1056833,
+          "title": "BFS Belfast INTL Airport: The Causeway Lounge Access",
+          "text": "Enjoy the access to the lounge in Belfast International Airport. Relax in comfort and style before your flight with a range of amenities.",
+          "url": "https://www.getyourguide.com/belfast-l442/bfs-belfast-intl-airport-the-causeway-lounge-access-t1056833/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/77075d7310870af271ac04956abff5f0275683576e7f2cd39dbb8359bde3aab2.png/146.jpg",
+          "stars": 2.2,
+          "reviews": 23,
+          "duration": "2 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/belfast-l442/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belfast\",\"location_id\":\"442\"}",
+      "fetchedAt": "2026-12-19T20:04:12.635Z"
     },
     {
       "type": "heading",

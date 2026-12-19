@@ -54,8 +54,23 @@
       "text": "I had a great time on this trip, and to save you some time, here’s the exact tour I took:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"449366\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Nusa Penida\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bali-l347/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"449366\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Nusa Penida\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 449366,
+          "title": "Bali/Nusa Penida: East & West Highlights Full-Day Tour",
+          "text": "Explore East and West Nusa Penida in one full-day tour. Visit Kelingking Beach, Diamond Beach, Atuh Beach, and optional Molateng Treehouse, with flexible options from Bali or Nusa Penida.",
+          "url": "https://www.getyourguide.com/bali-l347/bali-nusa-penida-east-west-highlights-full-day-tour-t449366/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/b61ed7bd267ae30dfcd6d06ef47d2f75f5ed923fd6fe442ceb394b6b9f4b3bc1.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8835,
+          "duration": "8 - 10 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Nusa Penida\",\"tour_ids\":\"449366\"}",
+      "fetchedAt": "2026-12-19T20:04:23.356Z"
     },
     {
       "type": "paragraph",
@@ -257,8 +272,23 @@
       "text": "Here’s the experience I booked:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"449366\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Nusa Penida\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bali-l347/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"449366\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Nusa Penida\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 449366,
+          "title": "Bali/Nusa Penida: East & West Highlights Full-Day Tour",
+          "text": "Explore East and West Nusa Penida in one full-day tour. Visit Kelingking Beach, Diamond Beach, Atuh Beach, and optional Molateng Treehouse, with flexible options from Bali or Nusa Penida.",
+          "url": "https://www.getyourguide.com/bali-l347/bali-nusa-penida-east-west-highlights-full-day-tour-t449366/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/b61ed7bd267ae30dfcd6d06ef47d2f75f5ed923fd6fe442ceb394b6b9f4b3bc1.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8835,
+          "duration": "8 - 10 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Nusa Penida\",\"tour_ids\":\"449366\"}",
+      "fetchedAt": "2026-12-19T20:04:23.545Z"
     },
     {
       "type": "heading",
@@ -270,8 +300,77 @@
       "text": "In addition to my recommended tour, check out some other tours that are available in Nusa Penida:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"89276\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Nusa Penida\" data-gyg-excluded-tour-ids=\"449366\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/nusa-penida-l89276/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"89276\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Nusa Penida\" data-gyg-excluded-tour-ids=\"449366\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 1121187,
+          "title": "Bali: Premium Yacht Nusa Penida Manta Snorkeling & Land Tour",
+          "text": "Cruise to Nusa Penida in comfort and style on a premium yacht. Snorkel with manta rays, visit iconic Kelingking Beach viewpoint, and enjoy beachfront beach club lunch, its pool, and Mount Agung views.",
+          "url": "https://www.getyourguide.com/nusa-penida-l89276/from-bali-nusa-penida-manta-rays-snorkel-private-boat-tour-t1121187/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/da67ee3da2920deb27b55c8a9288d7f5d9a30b2b6c6e01a64ee38c8df1daad0a.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 2244,
+          "duration": "9 - 10 hours"
+        },
+        {
+          "id": 808413,
+          "title": "From Lembongan: Snorkeling at 3 Spots, Mangrove and Land Tour",
+          "text": "Enjoy a relaxed island experience from Nusa Lembongan, combining snorkeling at three beautiful spots, a peaceful mangrove tour, and a scenic land exploration of the island’s highlights.",
+          "url": "https://www.getyourguide.com/nusa-lembongan-l32679/from-lembongan-snorkeling-3-spots-mangrove-and-land-tour-t808413/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/b57574018c57803b3e3bf777193290713476224d0baa67b8d2dceab7df6da6e6.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 407,
+          "duration": "3 - 8 hours"
+        },
+        {
+          "id": 675572,
+          "title": "Labuan Bajo: 2D1N Komodo & Pink Beach Shared Boat Tour",
+          "text": "Discover Labuan Bajo, Komodo Island, Pink Beach, and nearby islands on a 2D1N shared boat tour. Enjoy included meals and an overnight stay in a shared cabin on board.",
+          "url": "https://www.getyourguide.com/labuan-bajo-l106237/labuan-bajo-komodo-and-pink-beach-2-day-shared-boat-tour-t675572/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/79b30547b21b0ed42481ad9aca1e98501eee71972a15a50b723fa0f4f39d7f29.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 535,
+          "duration": "2 days"
+        },
+        {
+          "id": 816548,
+          "title": "Bali/Nusa Penida: Manta Point Snorkeling & West Coast Tour",
+          "text": "Snorkel at Manta Point and explore Nusa Penida with multiple tour options. Choose between snorkeling-only trips or combined snorkeling and West Coast sightseeing, with or without transfer.",
+          "url": "https://www.getyourguide.com/nusa-penida-l89276/nusa-penida-island-manta-point-snorkeling-west-coast-tour-t816548/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/0865c7f9d5a6742cc6847f92bf36ed55e6f3b237b6dedaf87c574c5f2432af8f.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 1771,
+          "duration": "3 - 9 hours"
+        },
+        {
+          "id": 904464,
+          "title": "Nusa Penida Snorkeling 3 Spots with GoPro & West Land Tour",
+          "text": "Embark on a guided tour of Nusa Penida and discover the island's most iconic spots. Snorkel in the crystal-clear waters surrounding the island and see the marine life.",
+          "url": "https://www.getyourguide.com/batoemadeg-l189824/nusa-penida-snorkeling-3-spots-with-gopro-west-land-tour-t904464/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/588eab43bcf32a95adf9ab0c1b55f650d4c5e20190bdf494d6008ebf90607ad1.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 5936,
+          "duration": "2 - 9 hours"
+        },
+        {
+          "id": 123935,
+          "title": "Bali: Full-Day Nusa Penida Highlights Tour with Transfer",
+          "text": "Explore the best of Nusa Penida in one day from Bali or Nusa Penida island itself. Visit iconic beaches, dramatic cliffs, and scenic viewpoints with convenient transfers.",
+          "url": "https://www.getyourguide.com/bali-l347/best-of-nusa-penida-angel-s-billabong-beach-crystal-bay-t123935/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/59d6fa417d868.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 2327,
+          "duration": "8 - 10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/nusa-penida-l89276/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Nusa Penida\",\"location_id\":\"89276\",\"excluded_tour_ids\":\"449366\"}",
+      "fetchedAt": "2026-12-19T20:04:23.985Z"
     },
     {
       "type": "heading",
@@ -299,8 +398,47 @@
       "text": "There are plenty of diving tours available for beginners and experienced divers. Here are some diving tours in Nusa Penida:"
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Nusa Penida\" data-gyg-excluded-tour-ids=\"449366\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Nusa Penida Diving\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/-t608425\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Nusa Penida\" data-gyg-excluded-tour-ids=\"449366\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"Nusa Penida Diving\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 1018669,
+          "title": "Nusa Penida: Daily Dive Trips",
+          "text": "Dive into the crystal-clear waters of Nusa Penida with a PADI 5* IDC dive center.",
+          "url": "https://www.getyourguide.com/nusa-penida-l89276/nusa-penida-daily-dive-trips-t1018669/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/a9a7d168f9b64430cecb3f362230392858bb46879c42825b4c9a97fd4e9dbc8f.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "4.5 hours"
+        },
+        {
+          "id": 1325442,
+          "title": "Nusa Penida: Fun Dive Safari 2 Days 1 Night (4 Dives)",
+          "text": "Explore the world famous dive sites of Nusa Penida on a 2 day fun dive safari including manta rays, coral reefs and drift dives with accommodation at Jukung Dive Resort Penida. Includes 4 dives.",
+          "url": "https://www.getyourguide.com/kampung-toyapakeh-l186247/nusa-penida-fun-dive-safari-2-days-1-night-4-dives-t1325442/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/7496bf168f251405b02935674471dd1df5b45584b227b3a7c47cf86ceb7d41d8.jpg/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "2 days"
+        },
+        {
+          "id": 1435520,
+          "title": "Nusa Penida: Private Diving Charter with Hotel Transfer",
+          "text": "Discover Nusa Penida's underwater world on a private diving charter. Enjoy a flexible departure time, a personalized experience, and a convenient hotel transfer.",
+          "url": "https://www.getyourguide.com/nusa-penida-l89276/nusa-penida-private-diving-charter-with-hotel-transfer-t1435520/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+          "photo": "https://cdn.getyourguide.com/img/tour/9bca720144b5bed2901f193285267031ddb34f95cd32e03fa951dd1b263bc318.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "7 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Nusa%20Penida%20Diving&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Nusa%20Penida",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Nusa Penida\",\"q\":\"Nusa Penida Diving\"}",
+      "fetchedAt": "2026-12-19T20:04:24.258Z"
     },
     {
       "type": "heading",

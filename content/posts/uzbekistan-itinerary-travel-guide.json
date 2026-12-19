@@ -110,8 +110,47 @@
       "text": "To get a sense of what Tashkent has to offer, check out these activities from our partners at [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1418\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/tashkent-l1418/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1418\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 748804,
+          "title": "Best of Tashkent: Premium Amirsoy, Chimgan and Charvak Lake",
+          "text": "Discover Amirsoy, one of the world’s top 25 premier mountain destinations, and enjoy a guided Chimgan Mountains adventure. Glide up the slopes by chairlift and cruise turquoise Charvak Lake by boat.",
+          "url": "https://www.getyourguide.com/tashkent-l1418/tashkent-day-tour-premium-amirsoy-chimgan-and-charvak-lake-t748804/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/f9a559db107f4b69cff5e64b451df30270143f8fd16caaca307cef5ccae93e99.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 1477,
+          "duration": "8.5 - 9 hours"
+        },
+        {
+          "id": 565240,
+          "title": "From Tashkent: Sightseeing Day Trip to Khujand, Tajikistan",
+          "text": "Discover one of the oldest cities in Central Asia on this full-day trip from Tashkent to Khujand. Explore the largest and most populated city in northern Tajikistan on a guided tour.",
+          "url": "https://www.getyourguide.com/tashkent-l1418/from-tashkent-sightseeing-day-trip-to-khujand-tajikistan-t565240/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/53f13892c1dbb1936ed7612d2ed506e44271d7631635768fd49fe048848ba11e.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 240,
+          "duration": "8 hours"
+        },
+        {
+          "id": 601762,
+          "title": "Shymkent Day Tour from Tashkent",
+          "text": "Nowadays, Shymkent is the second most populous city in Kazakhstan, and is also the administrative center of the South Kazakhstan region.",
+          "url": "https://www.getyourguide.com/tashkent-l1418/shymkent-day-tour-from-tashkent-t601762/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/47b9a720f114403d3f0c756a81fe0a25ef719d39ab3b82b43da3c0dfdd6e563f.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 132,
+          "duration": "8 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/tashkent-l1418/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Uzbekistan\",\"location_id\":\"1418\"}",
+      "fetchedAt": "2026-12-19T20:04:36.989Z"
     },
     {
       "type": "heading",
@@ -252,8 +291,47 @@
       "text": "To get a sense of what Samarkand has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan&deeplink_id=68c66413-f2fe-5570-88ce-01d7b861f54b&page_id=23b5246d-d684-5a10-8488-1bd8a999592e)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32506\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/samarkand-l32506/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32506\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 854629,
+          "title": "Seven Lakes Day Trip from Samarkand with Lunch & Tickets",
+          "text": "Cross into Tajikistan for a day at the Seven Lakes of Haft-Kul. See all seven lakes, share warm village bread, and enjoy a lakeside plov lunch in the Fann Mountains.",
+          "url": "https://www.getyourguide.com/samarkand-l32506/tajikistan-seven-lakes-day-tripfrom-samarkand-t854629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/ddf6ce9878031d370785512b912b2f17ae645796476c68279c98f41dadec639f.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 1356,
+          "duration": "11 - 12.5 hours"
+        },
+        {
+          "id": 1161335,
+          "title": "Tajikistan’s Seven Lakes – All-Inclusive Mountain Adventure",
+          "text": "Haft Kul, Panjakent city– All-Inclusive Seven Lakes Mountain Adventure\nExplore all seven breathtaking lakes of Tajikistan’s Fann Mountains, with transport, guide, and all essential services included.",
+          "url": "https://www.getyourguide.com/panjakent-tajikistan-l190008/samarkand-seven-lakes-day-trip-with-lunch-in-tajikistan-t1161335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/dce731a219c063078051f1b3c51f8f80ebf259f083385bcb3fc361d20ff851ff.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 362,
+          "duration": "12 hours - 1 day"
+        },
+        {
+          "id": 859232,
+          "title": "Samarkand: Historical Monuments Guided Walking Tour",
+          "text": "Embark on a guided walking tour of Samarkand's historical monuments. Visit the iconic Gur-e-Amir Mausoleum, Registan Square, the Bibi-Khanym Mosque, and the Shah-i-Zinda necropolis.",
+          "url": "https://www.getyourguide.com/samarkand-l32506/samarkand-historical-monuments-guided-walking-tour-t859232/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/74472ea26534254c192e98c9afe465d169a9617beafec38fa76263a9137a76ff.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 1304,
+          "duration": "4 - 4.5 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/samarkand-l32506/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Uzbekistan\",\"location_id\":\"32506\"}",
+      "fetchedAt": "2026-12-19T20:04:37.200Z"
     },
     {
       "type": "heading",
@@ -431,8 +509,47 @@
       "text": "To get a sense of what Bukhara has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan&deeplink_id=68c66413-f2fe-5570-88ce-01d7b861f54b&page_id=23b5246d-d684-5a10-8488-1bd8a999592e)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"143829\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/bukhara-l143829/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"143829\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 865557,
+          "title": "Bukhara: Ancient City Guided Walking Tour in a Small Group.",
+          "text": "Join a small-group tour with a professional guide to discover Bukhara’s hidden gems and UNESCO World Heritage Sites. Admire the city's architecture as you learn about local history, life, and culture.",
+          "url": "https://www.getyourguide.com/bukhara-l143829/bukhara-walking-tour-with-a-small-group-t865557/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/b2b642e4e2d0d0eff27691d29f5e795f383c8bc6f2ad0ee1937dcb160d773fac.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 714,
+          "duration": "3.5 - 4 hours"
+        },
+        {
+          "id": 1590504,
+          "title": "Bukhara–Khiva: Shared Transfer via 3 Fortresses & Lunch",
+          "text": "Share the 7–8 hour drive between Bukhara and Khiva with a small group and pay only for your seat. Stop at 3 ancient fortresses of Khorezm and have lunch by Aqcha Lake.",
+          "url": "https://www.getyourguide.com/kyzyl-kala-uzbekistan-l218750/bukhara-khiva-shared-transfer-via-3-fortresses-lunch-t1590504/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/694b3f0532262c9786969a5535af0f080a8f5649fb16f5cd2bb96be453cb1024.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "9 hours"
+        },
+        {
+          "id": 1414256,
+          "title": "Bukhara-Khiva Transfer via Desert Fortresses & Lake",
+          "text": "Travel from Bukhara to Khiva on a private transfer with a driver. Explore the ancient desert fortresses of Khorezm, including Ayaz Kala, Toprak Kala, and Kyzyl Kala, Akcha Lake along the way.",
+          "url": "https://www.getyourguide.com/khiva-l179618/from-bukhara-khiva-transfer-with-desert-fortresses-lake-t1414256/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/83c2d6c765c36e162d64e6591a8477620ccd9afa2e1d24a16c8239925c13b772.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 29,
+          "duration": "10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/bukhara-l143829/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Uzbekistan\",\"location_id\":\"143829\"}",
+      "fetchedAt": "2026-12-19T20:04:37.419Z"
     },
     {
       "type": "heading",
@@ -587,8 +704,47 @@
       "text": "To get a sense of what Khiva has to offer, check out some of these activities you could dive into from our partners at [GetYourGuide](http://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan&deeplink_id=68c66413-f2fe-5570-88ce-01d7b861f54b&page_id=23b5246d-d684-5a10-8488-1bd8a999592e)."
     },
     {
-      "type": "embed",
-      "html": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"179618\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\"><span>Powered by <a target=\"_blank\" rel=\"sponsored\" href=\"https://www.getyourguide.com/khiva-l179618/\">GetYourGuide</a></span></div>"
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"179618\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 1580222,
+          "title": "Scenic High-Speed Train Transfer Between Bukhara and Khiva",
+          "text": "Travel between Bukhara and Khiva on a high-speed train. Enjoy panoramic views of the Kyzylkum Desert and book an optional guided tour of Khiva upon arrival.",
+          "url": "https://www.getyourguide.com/khiva-l179618/scenic-high-speed-train-transfer-between-bukhara-and-khiva-t1580222/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/0dbf7c6372a8a98ae218c761716bf047359b805408eb2772a5b0fedb74f85577.png/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "3 hours"
+        },
+        {
+          "id": 1590504,
+          "title": "Bukhara–Khiva: Shared Transfer via 3 Fortresses & Lunch",
+          "text": "Share the 7–8 hour drive between Bukhara and Khiva with a small group and pay only for your seat. Stop at 3 ancient fortresses of Khorezm and have lunch by Aqcha Lake.",
+          "url": "https://www.getyourguide.com/kyzyl-kala-uzbekistan-l218750/bukhara-khiva-shared-transfer-via-3-fortresses-lunch-t1590504/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/694b3f0532262c9786969a5535af0f080a8f5649fb16f5cd2bb96be453cb1024.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "9 hours"
+        },
+        {
+          "id": 1414256,
+          "title": "Bukhara-Khiva Transfer via Desert Fortresses & Lake",
+          "text": "Travel from Bukhara to Khiva on a private transfer with a driver. Explore the ancient desert fortresses of Khorezm, including Ayaz Kala, Toprak Kala, and Kyzyl Kala, Akcha Lake along the way.",
+          "url": "https://www.getyourguide.com/khiva-l179618/from-bukhara-khiva-transfer-with-desert-fortresses-lake-t1414256/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "photo": "https://cdn.getyourguide.com/img/tour/83c2d6c765c36e162d64e6591a8477620ccd9afa2e1d24a16c8239925c13b772.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 29,
+          "duration": "10 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/khiva-l179618/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Uzbekistan\",\"location_id\":\"179618\"}",
+      "fetchedAt": "2026-12-19T20:04:37.712Z"
     },
     {
       "type": "heading",
