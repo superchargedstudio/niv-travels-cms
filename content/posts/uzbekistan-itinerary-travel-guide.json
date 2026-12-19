@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-15T11:08:32.922Z",
+  "updatedAt": "2026-12-19T20:50:56.197Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -292,14 +292,14 @@
     },
     {
       "type": "gyg",
-      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"32506\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Uzbekistan\" data-gyg-partner-id=\"S2DTQS4\">",
+      "src": "Samarkand",
       "count": 3,
       "tours": [
         {
           "id": 854629,
           "title": "Seven Lakes Day Trip from Samarkand with Lunch & Tickets",
           "text": "Cross into Tajikistan for a day at the Seven Lakes of Haft-Kul. See all seven lakes, share warm village bread, and enjoy a lakeside plov lunch in the Fann Mountains.",
-          "url": "https://www.getyourguide.com/samarkand-l32506/tajikistan-seven-lakes-day-tripfrom-samarkand-t854629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "url": "https://www.getyourguide.com/samarkand-l32506/tajikistan-seven-lakes-day-tripfrom-samarkand-t854629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=uzbekistan-itinerary-travel-guide",
           "photo": "https://cdn.getyourguide.com/img/tour/ddf6ce9878031d370785512b912b2f17ae645796476c68279c98f41dadec639f.jpeg/146.jpg",
           "stars": 4.9,
           "reviews": 1356,
@@ -309,7 +309,7 @@
           "id": 1161335,
           "title": "Tajikistan’s Seven Lakes – All-Inclusive Mountain Adventure",
           "text": "Haft Kul, Panjakent city– All-Inclusive Seven Lakes Mountain Adventure\nExplore all seven breathtaking lakes of Tajikistan’s Fann Mountains, with transport, guide, and all essential services included.",
-          "url": "https://www.getyourguide.com/panjakent-tajikistan-l190008/samarkand-seven-lakes-day-trip-with-lunch-in-tajikistan-t1161335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "url": "https://www.getyourguide.com/panjakent-tajikistan-l190008/samarkand-seven-lakes-day-trip-with-lunch-in-tajikistan-t1161335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=uzbekistan-itinerary-travel-guide",
           "photo": "https://cdn.getyourguide.com/img/tour/dce731a219c063078051f1b3c51f8f80ebf259f083385bcb3fc361d20ff851ff.jpeg/146.jpg",
           "stars": 4.9,
           "reviews": 362,
@@ -319,7 +319,7 @@
           "id": 859232,
           "title": "Samarkand: Historical Monuments Guided Walking Tour",
           "text": "Embark on a guided walking tour of Samarkand's historical monuments. Visit the iconic Gur-e-Amir Mausoleum, Registan Square, the Bibi-Khanym Mosque, and the Shah-i-Zinda necropolis.",
-          "url": "https://www.getyourguide.com/samarkand-l32506/samarkand-historical-monuments-guided-walking-tour-t859232/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+          "url": "https://www.getyourguide.com/samarkand-l32506/samarkand-historical-monuments-guided-walking-tour-t859232/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=uzbekistan-itinerary-travel-guide",
           "photo": "https://cdn.getyourguide.com/img/tour/74472ea26534254c192e98c9afe465d169a9617beafec38fa76263a9137a76ff.png/146.jpg",
           "stars": 4.9,
           "reviews": 1304,
@@ -327,11 +327,11 @@
         }
       ],
       "more": {
-        "href": "https://www.getyourguide.com/samarkand-l32506/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Uzbekistan",
+        "href": "https://www.getyourguide.com/s/?q=Samarkand&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=uzbekistan-itinerary-travel-guide",
         "label": "All tours"
       },
-      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Uzbekistan\",\"location_id\":\"32506\"}",
-      "fetchedAt": "2026-12-19T20:04:37.200Z"
+      "fetchedAt": "2026-12-19T20:50:56.189Z",
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"uzbekistan-itinerary-travel-guide\",\"q\":\"Samarkand\"}"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-12-01T22:38:19.083Z",
   "publishedAt": "2024-12-01T22:38:19.083Z",
-  "updatedAt": "2026-12-17T22:06:27.253Z",
+  "updatedAt": "2026-12-19T23:10:50.077Z",
   "title": "A Digital Nomad's Guide To Tbilisi, Georgia",
   "intro": "Thinking about visiting Tbilisi as a digital nomad? Explore this guide to learn about the top attractions, where to stay, workspaces, cost of living, and more!",
   "header": "A Digital Nomad's Guide To Tbilisi, Georgia: Lifestyle, Cost Of Living, Things To Do, Workspaces, And More!",
@@ -285,15 +285,19 @@
     },
     {
       "type": "paragraph",
-      "text": "You'll never have a dull day in Tbilisi as a digital nomad, with its diverse cuisine offering endless delight! The city's culinary scene ensures you’ll always have something to savour across all its local markets to gourmet restaurants."
+      "text": "You'll never have a dull day in Tbilisi as a digital nomad, with its diverse cuisine offering endless delight! The city's culinary scene ensures you’ll always have something to savour from local markets to gourmet restaurants."
     },
     {
       "type": "paragraph",
       "text": "Though Georgian food can be healthy, its core delicacies like khinkalis and khachapuris can come in the way of a healthy diet. A lot of nomads care about eating clean and staying fit while they travel, so it’s important to find ways to maintain a healthy diet while enjoying all of Georgia’s delicious dishes. You can check out my tips on how to [eat clean and stay fit on the fly as a nomad](https://www.niv.travel/posts/health-and-wellness-for-digital-nomads) for ideas on keeping healthy habits during your travels."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/georgia-food\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(&quot;/uploads/webflow/65b5a782fe1ff665b83e4c2c-cover-compressify-io.jpg&quot;);\" href=\"/posts/georgia-food\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia</h4>\n\n</div>\n\n<a href=\"/posts/georgia-food\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Georgian Food</a></div>\n\n</div>"
+      "type": "highlight",
+      "button": "Explore Georgian Food",
+      "url": "/posts/georgia-food",
+      "text": "Go on a culinary adventure with this guide to 11 must-try Georgian dishes! From Khinkali to Khachapuri, explore the flavours of Georgia.",
+      "subtitle": "Recommended Blog Post",
+      "title": "11 Mouthwatering Georgian Dishes"
     },
     {
       "type": "heading",
@@ -315,7 +319,7 @@
     },
     {
       "type": "paragraph",
-      "text": "If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to [a wonderful wine tasting in a wine shop](https://www.airbnb.ca/experiences/1515956). We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enojoyed with a small group of 2 other travellers."
+      "text": "If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to [a wonderful wine tasting in a wine shop](https://www.airbnb.ca/experiences/1515956). We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enjoyed with a small group of 2 other travellers."
     },
     {
       "type": "heading",
@@ -441,6 +445,9 @@
     {
       "type": "paragraph",
       "text": "Tbilisi invites digital nomads to immerse themselves in its beauty, culture, and hospitality. If you like old world cities with a artsy and hip charm, you're bound to thrive in Tbilisi as a digital nomad. I hope you get the chance to explore this wonderful city at least once in your life. Bon voyage!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

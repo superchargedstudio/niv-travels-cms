@@ -472,7 +472,7 @@
 .gyg__x { font: 15px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 /* Book: the site's clay button (as on the Flights card) */
 .gyg__foot { margin-top: auto; align-self: stretch; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 6px; }
-.gyg__go { display: inline-flex; align-items: center; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; color: var(--paper); background: var(--clay); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+.gyg__go { margin-left: auto; display: inline-flex; align-items: center; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; color: var(--paper); background: var(--clay); border: 2px solid var(--clay); transition: background .25s, color .25s; }
 .gyg__card:hover .gyg__go { background: transparent; color: var(--clay); }
 
 /* ---- compact cards (4+ on a desktop): photo on top, no description, rows of 3 with the leftover row first ---- */
