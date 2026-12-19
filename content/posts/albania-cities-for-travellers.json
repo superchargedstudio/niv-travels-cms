@@ -372,8 +372,9 @@
       "text": "If you’re still in the planning phase for your Albania trip, feel free to use our [Skyscanner](https://skyscanner.pxf.io/niv) widget below to explore flight options and prices. Who knows, you might just stumble upon a fantastic deal to make this digital nomad escape a reality."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"FlightSearchWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-button-colour=\"#000\"\n  data-hide-powered-by=\"true\"\n  data-flight-type=\"return\"\n  data-destination-name=\"Tirana\"\n  data-origin-geo-lookup=\"true\"\n  data-responsive=\"true\"\n  data-flights-children-ages=\"false\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-max-children-number=\"0\"\n></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Tirana",
+      "code": "TIA"
     },
     {
       "type": "heading",
@@ -385,8 +386,9 @@
       "text": "The other main entry point would be to fly into Corfu in Greece and take the 30 min ferry across to Saranda or Ksamil. This is definitely the better option if you want to spend most of your time in the Albanian Riviera."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"FlightSearchWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-button-colour=\"#000\"\n  data-hide-powered-by=\"true\"\n  data-flight-type=\"return\"\n  data-destination-name=\"Corfu\"\n  data-origin-geo-lookup=\"true\"\n  data-responsive=\"true\"\n  data-flights-children-ages=\"false\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-max-children-number=\"0\"\n></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Corfu",
+      "code": "CFU"
     },
     {
       "type": "heading",

@@ -339,8 +339,9 @@
       "text": "If you’re still in the planning phase for your Medellin trip, feel free to use our [Skyscanner](https://skyscanner.pxf.io/niv) widget below to explore flight options and prices. Who knows, you might just stumble upon a fantastic deal to be livin' the dream in Medellin."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"MultiVerticalWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"USD\" data-media-partner-id=\"4650230\" data-hide-powered-by=\"true\" data-destination-name=\"Medellin\" data-flights-max-children-number=\"0\" data-button-colour=\"#000\" data-origin-geo-lookup=\"true\" data-flights-max-adults-number=\"0\" data-flights-cabin-classes=\"false\" data-verticals=\"flights\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Medellin",
+      "code": "MDEA"
     },
     {
       "type": "heading",

@@ -403,8 +403,9 @@
       "text": "The closest airport to Hoi An is Da Nang Airport, which serves as the main gateway for travellers visiting this beautiful city. Once you land at Da Nang Airport, you'll find several convenient transportation options to get to Hoi An."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"FlightSearchWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"VND\" data-media-partner-id=\"4650230\" data-button-colour=\"#000\" data-hide-powered-by=\"true\" data-flight-type=\"return\" data-destination-name=\"Da Nang\" data-origin-geo-lookup=\"true\" data-responsive=\"true\" data-flights-children-ages=\"false\" data-flights-max-adults-number=\"0\" data-flights-max-children-number=\"0\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Da Nang",
+      "code": "DAD"
     },
     {
       "type": "heading",

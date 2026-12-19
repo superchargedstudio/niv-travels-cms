@@ -511,3 +511,20 @@ select.add { width: 100%; }
 /* New country / city popup: a shorter photo box so Add and Cancel stay in view */
 .newitem .ph { aspect-ratio: 3 / 1.4 !important; min-height: 0; }
 .modal__box { max-height: calc(100vh - 40px); }
+
+/* Flights block: a short boarding pass, the destination box with Skyscanner's suggestions, and the heading */
+.cv-fly { position: relative; display: grid; gap: 8px; padding: 14px 16px; background: #fbf8f2; border-left: 4px solid var(--clay, #e5562e); }
+.cv-fly .cv-alt, .cv-fly .cv-url { margin-top: 0; width: 100%; }
+.cv-fly__pass { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px dashed rgba(14,22,21,.2); }
+.cv-fly__from { flex: 1; font-size: 13px; color: rgba(14,22,21,.5); }
+.cv-fly__plane { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--clay, #e5562e); color: #f2ece2; font-size: 14px; }
+.cv-fly__to { font: 400 28px/1 "League Gothic", sans-serif; text-transform: uppercase; letter-spacing: .01em; }
+.cv-fly__code { font: 600 12px/1 ui-monospace, monospace; letter-spacing: .12em; color: var(--clay, #e5562e); }
+.cv-fly__code.is-wait { font: 500 11px/1 system-ui, sans-serif; letter-spacing: 0; color: rgba(14,22,21,.5); }
+.cv-fly__find { position: relative; }
+.cv-fly__sugg { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1px solid #0e1615; box-shadow: 0 12px 24px -12px rgba(0,0,0,.35); max-height: 280px; overflow: auto; }
+.cv-fly__sugg li { display: grid; grid-template-columns: 1fr auto; gap: 1px 10px; padding: 7px 10px; cursor: pointer; font-size: 14px; }
+.cv-fly__sugg li:hover { background: #f2ece2; }
+.cv-fly__sugg code { grid-row: 1 / 3; grid-column: 2; align-self: center; font: 600 11px/1 ui-monospace, monospace; color: var(--clay, #e5562e); }
+.cv-fly__sugg small { font-size: 11.5px; color: rgba(14,22,21,.55); }
+.cv-fly__help { margin: 0; font-size: 12px; color: rgba(14,22,21,.55); }

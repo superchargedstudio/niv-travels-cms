@@ -857,6 +857,43 @@
               h('input', { type: 'text', class: 'cv-alt', value: b.title || '', placeholder: 'Video title (filled from YouTube, read out by screen readers)', oninput: e => { const v = e.target.value.trim(); if (v) b.title = v; else delete b.title; changed(); } })));
           break;
         }
+        case 'flights': {
+          // Same card as the site (flightsCard in lib/render.js), in short. The destination box asks Skyscanner's place search
+          // (cities, airports and countries); picking one sets the code. A name typed without picking gets its code on Save
+          // (lib/flights.js), for cities and airports.
+          const status = h('span', { class: 'cv-fly__code' }), to = h('b', { class: 'cv-fly__to' }), list = h('ul', { class: 'cv-fly__sugg', hidden: true });
+          const heading = h('input', { type: 'text', class: 'cv-alt', value: b.heading || '', oninput: e => { const v = e.target.value.trim(); if (v) b.heading = v; else delete b.heading; changed(); } });
+          const draw = () => {
+            to.textContent = b.to || 'Destination';
+            status.textContent = b.code ? b.code : b.to ? 'code found on Save' : '';
+            status.classList.toggle('is-wait', !b.code);
+            heading.placeholder = 'Handwritten heading (optional): How much does it cost to fly here?';
+          };
+          let items = [], timer = 0, ctl = null;
+          const pickPlace = p => { b.to = p.name; b.code = p.id; dest.value = p.name; list.hidden = true; draw(); changed(); };
+          const dest = h('input', { type: 'text', class: 'cv-url', value: b.to || '', placeholder: 'Destination: a city, airport or country, e.g. Tirana', autocomplete: 'off', spellcheck: 'false',
+            oninput: e => {
+              const v = e.target.value.trim(); if (v) b.to = v; else delete b.to; delete b.code; draw(); changed();
+              clearTimeout(timer); if (ctl) ctl.abort(); if (v.length < 2) { list.hidden = true; return; }
+              timer = setTimeout(async () => {
+                ctl = new AbortController();
+                try {
+                  const r = await fetch(`https://www.skyscanner.net/g/autosuggest-search/api/v1/search-flight/UK/en-GB/${encodeURIComponent(v)}`, { signal: ctl.signal });
+                  items = r.ok ? (await r.json()).slice(0, 8).map(p => ({ id: p.PlaceId, name: p.PlaceName, sub: !p.CityId ? 'Country' : p.CityId === p.PlaceId ? `${p.CountryName} · all airports` : p.CityName && p.CityName !== p.PlaceName ? `${p.CityName}, ${p.CountryName}` : p.CountryName })) : [];
+                } catch (err) { if (err.name === 'AbortError') return; items = []; }
+                list.replaceChildren(...items.map(p => h('li', { onmousedown: ev => { ev.preventDefault(); pickPlace(p); } }, p.name, h('code', {}, p.id), h('small', {}, p.sub))));
+                list.hidden = !items.length;
+              }, 200);
+            },
+            onkeydown: e => { if (e.key === 'Enter' && items.length && !list.hidden) { e.preventDefault(); pickPlace(items[0]); } else if (e.key === 'Escape') list.hidden = true; },
+            onblur: () => setTimeout(() => { list.hidden = true; }, 150) });
+          draw();
+          body = h('div', { class: 'cv-fly' },
+            h('div', { class: 'cv-fly__pass' }, h('span', { class: 'cv-fly__from' }, 'From: the visitor\'s city'), h('span', { class: 'cv-fly__plane' }, '✈'), to, status),
+            h('div', { class: 'cv-fly__find' }, dest, list), heading,
+            h('p', { class: 'cv-fly__help' }, 'Visitors see their own airport, this destination, One week and Next month already picked, and can change any of them. Peek at prices opens that month\'s prices on Skyscanner (a country: every city\'s cheapest fare), credited to our partner account.'));
+          break;
+        }
         case 'embed': {
           // Shown in a sandbox here so widgets (GetYourGuide etc.) can be checked without touching the editor.
           const pv = h('iframe', { class: 'cv-embed__pv', sandbox: 'allow-scripts allow-popups', title: 'Embed preview' });
@@ -1159,6 +1196,9 @@
         else {
           const txt = e.clipboardData.getData('text/plain').trim(), at = topBlock(getSelection().anchorNode);
           // A YouTube, Instagram or Vimeo link pasted on an empty line becomes a Video block.
+          // Skyscanner widget code pasted on an empty line becomes a Flights block (its code is found on Save).
+          const flyTo = /data-skyscanner-widget/.test(txt) && (txt.match(/data-destination-name\s*=\s*["']([^"']+)["']/) || [])[1];
+          if (flyTo && at && isEmptyP(at)) { remember(); const el = island({ type: 'flights', to: flyTo }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           if (isVideoLink(txt) && at && isEmptyP(at)) { remember(); const el = island({ type: 'video', url: txt }); at.replaceWith(el); ensureSpots(); sync(); flash(el); return; }
           const parts = e.clipboardData.getData('text/plain').split(/\n\s*\n|\r\n\s*\r\n/).map(clean).filter(Boolean);
           if (parts.length > 1) document.execCommand('insertHTML', false, parts.map(p => `<p>${esc(p)}</p>`).join(''));
@@ -1293,7 +1333,7 @@
             const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
           } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd),
-        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
+        h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video, or Skyscanner widget code to add a Flights card. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();
     }

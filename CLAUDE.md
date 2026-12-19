@@ -31,9 +31,9 @@ continue otherwise). Warnings are content to tidy in the editor.
 - New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
 - The one exception is search: `public/site.js` reads `/search.json` (built from published posts by
   `searchIndex()` in `lib/render.js`) to show results. `/search` is noindex and stays out of the sitemap.
-- A second exception, for when the flights card (prototype: `/admin/flights-lab.html`) ships: its From box asks Skyscanner's
-  place search from the browser as the visitor types. Suggestions only: the card is complete in the HTML without them, and a
-  short built-in city list stands in if Skyscanner doesn't answer.
+- The second exception is the Flights card's From and To boxes: `public/site.js` asks Skyscanner's place search from the browser as
+  the visitor types. Suggestions only: the card is complete in the HTML without them, and a short built-in city list
+  stands in if Skyscanner doesn't answer.
 
 ### 2. One canonical domain and Webflow's exact URLs
 - The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
@@ -97,6 +97,17 @@ continue otherwise). Warnings are content to tidy in the editor.
   (Instagram has no player: it opens the reel). Shorts and reels are tall (9:16); two tall ones in a row sit side by side.
   Covers are saved to `content/uploads/video/` and YouTube titles filled on every save (`lib/videos.js`); never hot-link them.
   Don't paste YouTube or Instagram iframes into HTML embeds: paste the link on an empty line and it becomes a Video block.
+- Flights (`flights` block: `to`, `code`, optional `heading`; `flightsCard()` in `lib/render.js`, styles in `post.css`, behaviour in
+  `site.js`) is a "how much would it cost?" card for Skyscanner, drawn as a boarding pass (dark header band, big airport codes with the city
+  under each, a flight path, a barcode, and a tear line with real half-circle cuts made by CSS masks; on phones the stub sits under a
+  horizontal tear line whose rows have fixed heights so the cuts land on it), for readers not ready to book: no dates, just From and To (both editable,
+  with Skyscanner's suggestions), a trip length (One week preset) in a month (Next month preset), and Peek at prices. It replaced Skyscanner's widgets (all converted). `code` is Skyscanner's place id:
+  an airport (TIA), a city (LOND) or a country (ES). The editor sets it when a place is picked from its suggestions; a name saved
+  without one gets it on Save (`lib/flights.js`, cities and airports only). A block with no code doesn't show. The visitor's airport
+  and local Skyscanner site come from their time zone. The button opens, through our partner link (skyscanner.pxf.io/c/4650230/…),
+  Skyscanner's month of prices with a sample trip selected (first Friday or Saturday of the month), or for a country its page
+  listing every city's cheapest fare that month, as a return trip (the trip menu hides). Month options are names only, put in
+  order by site.js (This month, Next month, then names), so built pages never go stale. Skyscanner widget code pasted on an empty line becomes a Flights block.
 - Editor shortcuts: ⌘⌥2…⌘⌥6 make a line H2…H6, ⌘⌥0 body text (`e.code`, since Option changes `e.key` on a Mac).
 - Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
   blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.

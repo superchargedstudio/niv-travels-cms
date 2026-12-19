@@ -331,8 +331,9 @@
       "text": "Porto has it’s own international airport with great connectivity within Europe. Check out some of the flights you can bag today 👇"
     },
     {
-      "type": "embed",
-      "html": "<div data-skyscanner-widget=\"FlightSearchWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-flights-max-children-number=\"0\" data-flights-max-adults-number=\"0\" data-button-colour=\"#000\" data-origin-geo-lookup=\"true\" data-destination-name=\"Porto\" data-hide-powered-by=\"true\" class=\"linkhighlight linkhighlight-light\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Porto",
+      "code": "OPO"
     },
     {
       "type": "heading",

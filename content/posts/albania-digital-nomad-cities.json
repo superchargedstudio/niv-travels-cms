@@ -412,8 +412,9 @@
       "text": "If you’re still in the planning phase for your Albania trip, feel free to use our [Skyscanner](https://skyscanner.pxf.io/niv) widget below to explore flight options and prices. Who knows, you might just stumble upon a fantastic deal to make this digital nomad escape a reality."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"FlightSearchWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-button-colour=\"#000\" data-hide-powered-by=\"true\" data-flight-type=\"return\" data-destination-name=\"Tirana\" data-origin-geo-lookup=\"true\" data-responsive=\"true\" data-flights-children-ages=\"false\" data-flights-max-adults-number=\"0\" data-flights-max-children-number=\"0\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Tirana",
+      "code": "TIA"
     },
     {
       "type": "heading",
@@ -425,8 +426,9 @@
       "text": "The other main entry point would be to fly into Corfu in Greece and take the 30 min ferry across to Saranda or Ksamil. This is definitely the better option if you want to spend most of your time in the Albanian Riviera."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"FlightSearchWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-button-colour=\"#000\" data-hide-powered-by=\"true\" data-flight-type=\"return\" data-destination-name=\"Corfu\" data-origin-geo-lookup=\"true\" data-responsive=\"true\" data-flights-children-ages=\"false\" data-flights-max-adults-number=\"0\" data-flights-max-children-number=\"0\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Corfu",
+      "code": "CFU"
     },
     {
       "type": "heading",

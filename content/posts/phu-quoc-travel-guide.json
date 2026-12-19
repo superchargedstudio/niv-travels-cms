@@ -698,8 +698,9 @@
       "text": "If you haven't booked your trip yet, use the [Skyscanner](https://skyscanner.pxf.io/niv) widget below to get an idea of flight prices for the dates you've got in mind. If you spot a great deal, you could lock in your tickets to Phu Quoc today."
     },
     {
-      "type": "embed",
-      "html": "<div\n\tclass=\"linkhighlight linkhighlight-light\"\n  data-skyscanner-widget=\"MultiVerticalWidget\"\n  data-locale=\"en-GB\"\n  data-market=\"CA\"\n  data-currency=\"EUR\"\n  data-media-partner-id=\"4650230\"\n  data-hide-powered-by=\"true\"\n  data-destination-name=\"Phu Quoc\"\n  data-flights-max-children-number=\"0\"\n  data-button-colour=\"#000\"\n  data-origin-geo-lookup=\"true\"\n  data-flights-max-adults-number=\"0\"\n  data-flights-cabin-classes=\"false\"\n  data-verticals=\"flights\"\n></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Phu Quoc",
+      "code": "PQC"
     },
     {
       "type": "heading",

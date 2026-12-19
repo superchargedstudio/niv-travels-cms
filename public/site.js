@@ -132,3 +132,142 @@
   nav.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', () => set(false)));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 })();
+
+// Flights cards (flightsCard() in lib/render.js): "how much would it cost?" for Skyscanner. The card is complete in the HTML;
+// this guesses the visitor's home airport and local Skyscanner site from their time zone, suggests places in the From and To
+// boxes as they type (Skyscanner's own place search, or a short built-in list if Skyscanner doesn't answer: suggestions only,
+// never page content), puts the months in order (This month, Next month, then by name) and opens Skyscanner through our
+// partner link: the month of prices with a sample return trip selected, or for a country its page of every city's fare.
+(function () {
+  const cards = document.querySelectorAll('.flight');
+  if (!cards.length) return;
+  // time zone → [home airport, city, Skyscanner market, currency]. Unknown zone: no airport (they type one), market US, USD.
+  const TZ = {
+    'Asia/Kolkata': ['DEL', 'New Delhi', 'IN', 'INR'], 'Asia/Calcutta': ['DEL', 'New Delhi', 'IN', 'INR'], 'Asia/Tokyo': ['HND', 'Tokyo', 'JP', 'JPY'],
+    'Asia/Singapore': ['SIN', 'Singapore', 'SG', 'SGD'], 'Asia/Bangkok': ['BKK', 'Bangkok', 'TH', 'THB'], 'Asia/Ho_Chi_Minh': ['SGN', 'Ho Chi Minh City', 'VN', 'VND'],
+    'Asia/Saigon': ['SGN', 'Ho Chi Minh City', 'VN', 'VND'], 'Asia/Jakarta': ['CGK', 'Jakarta', 'ID', 'IDR'], 'Asia/Makassar': ['DPS', 'Bali', 'ID', 'IDR'],
+    'Asia/Kuala_Lumpur': ['KUL', 'Kuala Lumpur', 'MY', 'MYR'], 'Asia/Manila': ['MNL', 'Manila', 'PH', 'PHP'], 'Asia/Hong_Kong': ['HKG', 'Hong Kong', 'HK', 'HKD'],
+    'Asia/Shanghai': ['PVG', 'Shanghai', 'CN', 'CNY'], 'Asia/Seoul': ['ICN', 'Seoul', 'KR', 'KRW'], 'Asia/Dubai': ['DXB', 'Dubai', 'AE', 'AED'],
+    'Asia/Tbilisi': ['TBS', 'Tbilisi', 'GE', 'USD'], 'Asia/Almaty': ['ALA', 'Almaty', 'KZ', 'KZT'], 'Asia/Tashkent': ['TAS', 'Tashkent', 'UZ', 'USD'],
+    'Asia/Taipei': ['TPE', 'Taipei', 'TW', 'TWD'], 'Asia/Jerusalem': ['TLV', 'Tel Aviv', 'IL', 'ILS'],
+    'Europe/London': ['LHR', 'London', 'UK', 'GBP'], 'Europe/Dublin': ['DUB', 'Dublin', 'IE', 'EUR'], 'Europe/Paris': ['CDG', 'Paris', 'FR', 'EUR'],
+    'Europe/Berlin': ['BER', 'Berlin', 'DE', 'EUR'], 'Europe/Amsterdam': ['AMS', 'Amsterdam', 'NL', 'EUR'], 'Europe/Madrid': ['MAD', 'Madrid', 'ES', 'EUR'],
+    'Europe/Lisbon': ['LIS', 'Lisbon', 'PT', 'EUR'], 'Europe/Rome': ['FCO', 'Rome', 'IT', 'EUR'], 'Europe/Brussels': ['BRU', 'Brussels', 'BE', 'EUR'],
+    'Europe/Vienna': ['VIE', 'Vienna', 'AT', 'EUR'], 'Europe/Zurich': ['ZRH', 'Zurich', 'CH', 'CHF'], 'Europe/Oslo': ['OSL', 'Oslo', 'NO', 'NOK'],
+    'Europe/Stockholm': ['ARN', 'Stockholm', 'SE', 'SEK'], 'Europe/Copenhagen': ['CPH', 'Copenhagen', 'DK', 'DKK'], 'Europe/Warsaw': ['WAW', 'Warsaw', 'PL', 'PLN'],
+    'Europe/Prague': ['PRG', 'Prague', 'CZ', 'CZK'], 'Europe/Budapest': ['BUD', 'Budapest', 'HU', 'HUF'], 'Europe/Athens': ['ATH', 'Athens', 'GR', 'EUR'],
+    'Europe/Istanbul': ['IST', 'Istanbul', 'TR', 'TRY'], 'Europe/Belgrade': ['BEG', 'Belgrade', 'RS', 'EUR'], 'Europe/Tirane': ['TIA', 'Tirana', 'AL', 'EUR'],
+    'America/New_York': ['JFK', 'New York', 'US', 'USD'], 'America/Chicago': ['ORD', 'Chicago', 'US', 'USD'], 'America/Denver': ['DEN', 'Denver', 'US', 'USD'],
+    'America/Los_Angeles': ['LAX', 'Los Angeles', 'US', 'USD'], 'America/Phoenix': ['PHX', 'Phoenix', 'US', 'USD'], 'America/Toronto': ['YYZ', 'Toronto', 'CA', 'CAD'],
+    'America/Vancouver': ['YVR', 'Vancouver', 'CA', 'CAD'], 'America/Edmonton': ['YEG', 'Edmonton', 'CA', 'CAD'], 'America/Halifax': ['YHZ', 'Halifax', 'CA', 'CAD'],
+    'America/Mexico_City': ['MEX', 'Mexico City', 'MX', 'MXN'], 'America/Cancun': ['CUN', 'Cancún', 'MX', 'MXN'], 'America/Sao_Paulo': ['GRU', 'São Paulo', 'BR', 'BRL'],
+    'America/Lima': ['LIM', 'Lima', 'PE', 'USD'], 'America/Bogota': ['BOG', 'Bogotá', 'CO', 'COP'], 'America/Santiago': ['SCL', 'Santiago', 'CL', 'CLP'],
+    'America/Argentina/Buenos_Aires': ['EZE', 'Buenos Aires', 'AR', 'USD'], 'Australia/Sydney': ['SYD', 'Sydney', 'AU', 'AUD'], 'Australia/Melbourne': ['MEL', 'Melbourne', 'AU', 'AUD'],
+    'Australia/Brisbane': ['BNE', 'Brisbane', 'AU', 'AUD'], 'Australia/Perth': ['PER', 'Perth', 'AU', 'AUD'], 'Pacific/Auckland': ['AKL', 'Auckland', 'NZ', 'NZD'],
+    'Africa/Casablanca': ['CMN', 'Casablanca', 'MA', 'MAD'], 'Africa/Johannesburg': ['JNB', 'Johannesburg', 'ZA', 'ZAR'], 'Africa/Cairo': ['CAI', 'Cairo', 'EG', 'EGP'],
+    'Africa/Nairobi': ['NBO', 'Nairobi', 'KE', 'KES']
+  };
+  let zone = ''; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  const home = TZ[zone] || null, market = home ? home[2] : 'US';
+  const AIRPORTS = Object.values(TZ).map(a => [a[0], a[1]]).concat([
+    ['BOM', 'Mumbai'], ['BLR', 'Bengaluru'], ['MAA', 'Chennai'], ['HYD', 'Hyderabad'], ['CCU', 'Kolkata'], ['GOI', 'Goa'], ['MAN', 'Manchester'],
+    ['EDI', 'Edinburgh'], ['BHX', 'Birmingham'], ['BFS', 'Belfast'], ['MXP', 'Milan'], ['BCN', 'Barcelona'], ['OPO', 'Porto'], ['FRA', 'Frankfurt'],
+    ['MUC', 'Munich'], ['IAD', 'Washington'], ['SFO', 'San Francisco'], ['MIA', 'Miami'], ['BOS', 'Boston'], ['SEA', 'Seattle'], ['YUL', 'Montreal'],
+    ['DOH', 'Doha'], ['HAN', 'Hanoi'], ['DPS', 'Bali (Denpasar)'], ['HKT', 'Phuket'], ['CNX', 'Chiang Mai'], ['MDE', 'Medellín'], ['RAK', 'Marrakesh']
+  ]).filter((a, i, all) => all.findIndex(b => b[0] === a[0]) === i);
+  const fallback = q => { const s = q.toLowerCase(); return AIRPORTS.filter(a => a[1].toLowerCase().includes(s) || a[0].toLowerCase() === s).slice(0, 8).map(a => ({ id: a[0], name: a[1], sub: '' })); };
+  // Skyscanner's place search. From leaves out countries (no CityId): a flight leaves from a city or an airport.
+  async function suggest(q, signal, countries) {
+    try {
+      const r = await fetch(`https://www.skyscanner.net/g/autosuggest-search/api/v1/search-flight/${market}/en-GB/${encodeURIComponent(q)}`, { signal });
+      if (!r.ok) throw new Error(r.status);
+      return (await r.json()).filter(p => countries || p.CityId).slice(0, 8).map(p => ({ id: p.PlaceId, name: p.PlaceName,
+        sub: !p.CityId ? 'Country · every city' : p.CityId === p.PlaceId ? `${p.CountryName} · all airports` : p.CityName && p.CityName !== p.PlaceName ? `${p.CityName}, ${p.CountryName}` : p.CountryName,
+        city: !!p.CityId && p.CityId !== p.PlaceId && !!p.CityName && p.CityName !== p.PlaceName }));
+    } catch (e) { if (e.name === 'AbortError') throw e; return fallback(q); }
+  }
+  // the visitor's own Skyscanner site, so prices show in their currency (anywhere else: skyscanner.net)
+  const SITES = { UK: 'net', US: 'com', IN: 'co.in', AU: 'com.au', CA: 'ca', IE: 'ie', DE: 'de', FR: 'fr', ES: 'es', IT: 'it', NL: 'nl', PT: 'pt',
+    SG: 'com.sg', MY: 'com.my', TH: 'co.th', JP: 'jp', KR: 'co.kr', HK: 'com.hk', NZ: 'co.nz', AE: 'ae', MX: 'com.mx', BR: 'com.br', ZA: 'co.za' };
+  const site = `https://www.skyscanner.${SITES[market] || 'net'}`;
+  const two = n => String(n).padStart(2, '0'), yymm = d => `${two(d.getFullYear() % 100)}${two(d.getMonth() + 1)}`;
+  // trip length → [the weekday it starts on (5 Fri, 6 Sat), nights away]
+  const TRIPS = { weekend: [5, 2], week: [6, 7], '2weeks': [6, 14], month: [6, 28], oneway: [6, 0] };
+  const escH = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+  // A place box with suggestions (From or To). onPick gets { id, name } or null while the visitor is typing.
+  function placeBox(end, countries, start, onPick) {
+    const input = end.querySelector('.flight__place'), code = end.querySelector('.flight__code'), list = end.querySelector('.flight__sugg');
+    // the city box is as wide as the name, so its arrow follows it: CSS field-sizing where supported, else set here (mono type: 1ch + .14em a letter)
+    const fit = CSS.supports('field-sizing', 'content') ? () => {} : () => { const n = Math.max(input.value.length, input.placeholder.length, 3); input.style.width = `calc(${n}ch + ${n * .14}em + 24px)`; };
+    fit(); input.addEventListener('input', fit);
+    let picked = null, items = [], active = -1, ctl = null, timer = 0;
+    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; };
+    const pick = p => { picked = p; if (p) input.value = p.name; fit(); code.textContent = p ? p.id : '···'; input.setCustomValidity(p ? '' : 'Pick a place from the list'); close(); onPick(p); };
+    const mark = i => { active = i; [...list.children].forEach((li, j) => li.setAttribute('aria-selected', String(j === i))); if (i >= 0) { input.setAttribute('aria-activedescendant', `${list.id}-${i}`); list.children[i].scrollIntoView({ block: 'nearest' }); } };
+    const draw = q => {
+      list.innerHTML = items.length ? items.map((p, i) => `<li id="${list.id}-${i}" role="option" aria-selected="false"${p.city ? ' class="is-sub"' : ''}>${escH(p.name)}<code>${escH(p.id)}</code><small>${escH(p.sub || '')}</small></li>`).join('') : `<li class="flight__none">Nothing called “${escH(q)}”</li>`;
+      list.hidden = false; input.setAttribute('aria-expanded', 'true'); mark(items.length ? 0 : -1);
+    };
+    input.required = true;
+    pick(start);
+    input.addEventListener('input', () => {
+      picked = null; code.textContent = '···'; input.setCustomValidity('Pick a place from the list'); onPick(null);
+      clearTimeout(timer); if (ctl) ctl.abort();
+      const q = input.value.trim(); if (q.length < 2) { close(); return; }
+      timer = setTimeout(async () => { ctl = new AbortController(); try { items = await suggest(q, ctl.signal, countries); if (input.value.trim() === q) draw(q); } catch (e) {} }, 180);
+    });
+    input.addEventListener('keydown', e => {
+      if (list.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); mark(Math.min(items.length - 1, active + 1)); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); mark(Math.max(0, active - 1)); }
+      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); pick(items[active]); }
+      else if (e.key === 'Escape') close();
+    });
+    list.addEventListener('mousedown', e => { const li = e.target.closest('li[role=option]'); if (li) { e.preventDefault(); pick(items[[...list.children].indexOf(li)]); } });
+    input.addEventListener('blur', () => { setTimeout(close, 100); const v = input.value.trim().toLowerCase(); if (!picked && v) { const exact = items.find(p => p.name.toLowerCase() === v); if (exact) pick(exact); } });
+    input.addEventListener('focus', () => input.select());
+    return () => picked;
+  }
+
+  cards.forEach(card => {
+    const form = card.querySelector('form');
+    const getFrom = placeBox(card.querySelector('.flight__end--from'), false, home ? { id: home[0], name: home[1] } : null, () => {});
+    // the destination can be changed too; a country hides the trip menu (Skyscanner's country page covers the whole month)
+    const getTo = placeBox(card.querySelector('.flight__end--to'), true, { id: card.dataset.dest, name: card.dataset.destName },
+      p => { if (p) card.toggleAttribute('data-country', p.id.length === 2); });
+
+    // months: This month, Next month (selected), then the next ten by name (next year's get their year)
+    const month = form.elements.month, now = new Date();
+    month.replaceChildren(...Array.from({ length: 12 }, (_, k) => {
+      const d = new Date(now.getFullYear(), now.getMonth() + k, 1);
+      const o = new Option(k === 0 ? 'This month' : k === 1 ? 'Next month' : NAMES[d.getMonth()] + (d.getFullYear() !== now.getFullYear() ? ` ${d.getFullYear()}` : ''), `${d.getFullYear()}-${d.getMonth()}`);
+      return o;
+    }));
+    month.selectedIndex = 1;
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const a = getFrom(), b = getTo();
+      if (!a) { form.elements.from.reportValidity(); return; }
+      if (!b) { form.elements.to.reportValidity(); return; }
+      const dest = b.id.toLowerCase(), [y, m] = month.value.split('-').map(Number);
+      const country = dest.length === 2, trip = country ? 'return' : form.elements.trip.value, oneway = trip === 'oneway';
+      const q = new URLSearchParams({ adultsv2: '1', cabinclass: 'economy', rtn: oneway ? '0' : '1' });
+      if (country) {
+        // a country: Skyscanner's page for it that month, every city with its cheapest fare
+        q.set('oym', yymm(new Date(y, m, 1))); q.set('iym', yymm(new Date(y, m, 1)));
+      } else {
+        // the month of prices, with a sample trip selected: the first Friday (weekend) or Saturday that's at least two days away
+        const [day, nights] = TRIPS[trip] || TRIPS.week;
+        const go = new Date(Math.max(new Date(y, m, 1), new Date(now.getFullYear(), now.getMonth(), now.getDate() + 2)));
+        while (go.getDay() !== day) go.setDate(go.getDate() + 1);
+        q.set('oym', yymm(go)); q.set('selectedoday', two(go.getDate()));
+        if (!oneway) { const back = new Date(go); back.setDate(go.getDate() + nights); q.set('iym', yymm(back)); q.set('selectediday', two(back.getDate())); }
+      }
+      const url = `https://skyscanner.pxf.io/c/4650230/1103262/13416?u=${encodeURIComponent(`${site}/transport/flights/${a.id.toLowerCase()}/${dest}/?${q}`)}`;
+      window.open(url, '_blank', 'noopener');
+    });
+  });
+})();

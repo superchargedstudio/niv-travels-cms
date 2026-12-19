@@ -22,6 +22,7 @@ try {
 const { execFile } = require('child_process');
 const { localizeImages } = require('./lib/localize');
 const { fillVideos } = require('./lib/videos');
+const { fillFlights } = require('./lib/flights');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
@@ -135,6 +136,8 @@ async function savedBody(req) {
   r.failed.forEach(f => console.warn(`Could not download ${f}`));
   const v = await fillVideos(r.value);
   if (v) console.log(`Saved cover/title for ${v} video(s)`);
+  const fl = await fillFlights(r.value);
+  if (fl) console.log(`Found the Skyscanner code for ${fl} flights block(s)`);
   return r.value;
 }
 
@@ -284,7 +287,13 @@ const server = http.createServer(async (req, res) => {
     if (parts[1] === 'api') {
       if (!authorized(req)) return askLogin(res);
       if (parts[2] === 'gyg-lab') return json(res, 200, await require('./lib/gyg-lab').handle(url)); // PROTOTYPE, local only
-      if (parts[2] === 'flights-lab') return json(res, 200, await require('./lib/flights-lab').handle(url)); // PROTOTYPE, local only
+      // LAB (local only): the real Flights card (flightsCard in lib/render.js) for /admin/flights-lab.html
+      if (parts[2] === 'flights-lab') {
+        const to = (url.searchParams.get('to') || '').trim().slice(0, 80), code = (url.searchParams.get('code') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4);
+        if (!to) return json(res, 200, { error: 'Type a destination.' });
+        let c = code; if (!c) { try { c = (await require('./lib/flights').resolve(to)).code; } catch (e) { return json(res, 200, { error: e.message }); } }
+        return json(res, 200, { to, code: c, html: require('./lib/render').flightsCard({ to, code: c, heading: url.searchParams.get('heading') || '' }, 0) });
+      }
       if (parts[2] === 'stays-lab') return json(res, 200, await require('./lib/stays-lab').handle(url)); // PROTOTYPE, local only
       return await api(req, res, parts);
     }

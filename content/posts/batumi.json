@@ -226,8 +226,9 @@
       "text": "Check out some of your flights options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-light\" data-skyscanner-widget=\"MultiVerticalWidget\" data-locale=\"en-GB\" data-market=\"CA\" data-currency=\"EUR\" data-media-partner-id=\"4650230\" data-hide-powered-by=\"true\" data-destination-name=\"Batumi\" data-flights-max-children-number=\"0\" data-button-colour=\"#000\" data-origin-geo-lookup=\"true\" data-flights-max-adults-number=\"0\" data-flights-cabin-classes=\"false\" data-verticals=\"flights\"></div>\n<script src=\"https://widgets.skyscanner.net/widget-server/js/loader.js\" async></script>"
+      "type": "flights",
+      "to": "Batumi",
+      "code": "BUS"
     },
     {
       "type": "heading",

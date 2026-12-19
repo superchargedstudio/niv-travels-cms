@@ -315,3 +315,123 @@
   .tour--num .for { grid-column: auto; }
   .tour__n { font-size: 48px; }
 }
+
+/* ---------- Flights block (flightsCard() in lib/render.js, run by site.js): a Skyscanner "how much would it cost?" card drawn as a
+   boarding pass. Desktop: a dark header band, big airport codes with the city under each, a flight path between them, a barcode,
+   and a tear line with two real half-circle cuts, then a stub (trip, month, Peek at prices). Phone: one column, the stub under a
+   horizontal tear line with its cuts at the card's edges. The ticket's shape is drawn by two layers behind the content: ::before
+   is the outline, ::after the paper and the dark band; both are masked to cut the notches, so the page shows through. ---------- */
+.flight__k { margin: 0 0 14px; font-family: var(--f-serif); font-size: clamp(26px, 2.6vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
+.flight__l { display: block; margin-bottom: 6px; font: 600 10.5px/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* the city boxes: plain text boxes (type to change the place) */
+.flight__place { display: block; min-width: 0; border: 0; border-radius: 0; outline: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.flight__place::placeholder { color: rgba(229,86,46,.45); }
+.flight__code { display: block; }
+.flight__path { display: flex; align-items: center; color: var(--clay); }
+.flight__path::before, .flight__path::after { content: ""; flex: 1; border-top: 1.5px dashed currentColor; opacity: .55; }
+.flight__path svg { width: 18px; height: 18px; fill: currentColor; rotate: 90deg; }
+/* From and To suggestions (Skyscanner's place search, or the built-in list) */
+.flight__sugg { position: absolute; z-index: 5; left: 0; top: calc(100% + 6px); width: max(100%, 300px); max-height: 320px; overflow-y: auto; margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1.5px solid var(--ink); box-shadow: 0 18px 30px -18px rgba(11,42,46,.5); text-align: left; }
+.flight__sugg li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; margin: 0; padding: 9px 12px; cursor: pointer; font: 500 15px/1.2 var(--f-sans); }
+.flight__sugg li small { grid-column: 1; font-size: 12px; font-weight: 400; color: var(--muted); }
+.flight__sugg li code { grid-row: 1 / 3; grid-column: 2; align-self: center; background: none; padding: 0; font: 600 12px/1 "Geist Mono", ui-monospace, monospace; letter-spacing: .1em; color: var(--clay); }
+.flight__sugg li.is-sub { padding-left: 26px; }
+.flight__sugg li[aria-selected="true"] { background: var(--paper); }
+.flight__sugg .flight__none { display: block; cursor: default; color: var(--muted); font-weight: 400; }
+/* trip and month menus, in the display type; a country has no trip menu (its page is for the whole month) */
+.flight__sel { display: block; margin: 0; min-width: 0; }
+.flight[data-country] .flight__sel--trip, .flight[data-country] .flight__in { display: none; }
+.flight__sel select { appearance: none; -webkit-appearance: none; display: block; max-width: 100%; margin: 0; padding: 0 30px 2px 0; font-family: var(--f-display); font-weight: 400; font-size: clamp(30px, 4vw, 46px); line-height: 1; text-transform: uppercase; letter-spacing: .03em; color: var(--ink); background: no-repeat right 4px center / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e5562e' stroke-width='3.4' stroke-linecap='square'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E"); border: 0; border-bottom: 2px solid var(--clay); border-radius: 0; cursor: pointer; outline: none; }
+.flight__sel select:focus-visible { border-bottom-color: var(--ink); }
+/* the open list: normal text, not the display type. Browsers that can style it (appearance: base-select) get a panel like the
+   From/To suggestions; the rest get the option font below where they honour it. */
+.flight__sel option { font: 400 16px/1.3 var(--f-sans); text-transform: none; letter-spacing: 0; color: var(--ink); }
+@supports (appearance: base-select) {
+  .flight__sel select, .flight__sel select::picker(select) { appearance: base-select; }
+  .flight__sel select::picker-icon { display: none; }
+  .flight__sel select::picker(select) { margin-top: 6px; padding: 4px 0; min-width: 200px; background: #fff; border: 1.5px solid var(--ink); box-shadow: 0 18px 30px -18px rgba(11,42,46,.5); }
+  .flight__sel option { padding: 9px 14px; cursor: pointer; }
+  .flight__sel option::checkmark { display: none; }
+  .flight__sel option:checked { color: var(--clay); font-weight: 600; background: none; }
+  .flight__sel option:hover, .flight__sel option:focus-visible { background: var(--paper); outline: none; }
+}
+.flight__go { margin-left: auto; display: inline-flex; align-items: center; gap: .3em; padding: 13px 24px 11px; font-family: var(--f-display); font-size: 22px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); border-radius: 0; cursor: pointer; transition: background .25s, color .25s; }
+.flight__go::after { content: ""; width: .6em; height: .6em; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='square'%3E%3Cpath d='M6 18 18 6M8.5 6H18v9.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.flight__go:hover { background: transparent; color: var(--clay); }
+.flight { margin: 2.2em 0; --pass-code: clamp(64px, 9vw, 92px); --pass-line: #d6cfc3; --pass-head: 66px; --pass-stub: 247px; --pass-notch: 13px; }
+.flight .flight__card {
+  position: relative; isolation: isolate; display: grid; gap: 0; padding: 0; rotate: none;
+  grid-template-columns: 34px minmax(0, 1fr) 120px minmax(0, 1fr) 34px 2px 30px 186px 30px;
+  grid-template-rows: var(--pass-head) 30px auto auto auto 30px;
+  background: none; border: 0; box-shadow: none; filter: drop-shadow(0 4px 8px rgba(11,42,46,.08));
+}
+.flight .flight__card::before, .flight .flight__card::after { content: ""; position: absolute; z-index: -1; }
+.flight .flight__card::before { inset: -1.5px; border-radius: 17.5px; background: var(--pass-line);
+  -webkit-mask: radial-gradient(circle calc(var(--pass-notch) - 1.5px) at calc(100% - var(--pass-stub) - 1.5px) 1.5px, #0000 97%, #000), radial-gradient(circle calc(var(--pass-notch) - 1.5px) at calc(100% - var(--pass-stub) - 1.5px) calc(100% - 1.5px), #0000 97%, #000);
+  -webkit-mask-composite: source-in; mask-composite: intersect; }
+.flight .flight__card::after { inset: 0; border-radius: 16px; background: linear-gradient(var(--ink) 0 var(--pass-head), #fbf8f2 var(--pass-head));
+  -webkit-mask: radial-gradient(circle var(--pass-notch) at calc(100% - var(--pass-stub)) 0, #0000 97%, #000), radial-gradient(circle var(--pass-notch) at calc(100% - var(--pass-stub)) 100%, #0000 97%, #000);
+  -webkit-mask-composite: source-in; mask-composite: intersect; }
+.flight .flight__route, .flight .flight__opts { display: contents; }
+/* header band (its colour is in ::after, so the cut goes through it) */
+.flight .pass__head { grid-column: 1 / -1; grid-row: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 30px 0 34px; }
+.pass__title { display: flex; align-items: center; gap: 14px; font: 400 30px/1 var(--f-display); letter-spacing: .04em; text-transform: uppercase; color: var(--paper, #f2ece2); }
+.pass__title svg { width: 24px; height: 24px; fill: var(--clay); }
+.pass__brand { width: 186px; text-align: right; font: 500 15px/1 "Geist Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; color: var(--paper, #f2ece2); white-space: nowrap; }
+/* the two ends: label, big code, then the city in clay (a text box: type to change it). To is right-aligned. */
+.flight .flight__end { position: relative; z-index: 1; grid-row: 3 / 5; align-self: start; display: flex; flex-direction: column; }
+.flight .flight__end--from { grid-column: 2; align-items: flex-start; }
+.flight .flight__end--to { grid-column: 4; align-items: flex-end; text-align: right; }
+.flight .flight__end .flight__l { margin: 0 0 10px; font-size: 12px; }
+.flight .flight__meta { order: 1; margin: 0; }
+.flight .flight__end--from .flight__code { padding-right: 16px; }
+.flight .flight__end--to .flight__code { padding-left: 16px; }
+.flight .flight__code { background: #fbf8f2; font: 400 var(--pass-code)/.92 var(--f-display); letter-spacing: .01em; color: var(--ink); }
+/* the city box is as wide as the name, so the arrow follows it: field-sizing where supported, else the lab script sets the width */
+.flight .flight__place { order: 2; field-sizing: content; width: auto; max-width: 100%; margin-top: 12px; padding: 0 24px 2px 0; font: 600 13px/1.4 "Geist Mono", ui-monospace, monospace; text-transform: uppercase; letter-spacing: .14em; color: var(--clay); background: no-repeat right 3px center / 11px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e5562e' stroke-width='3.4' stroke-linecap='square'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E"); border-bottom: 1.5px dashed transparent; cursor: pointer; }
+.flight .flight__end--to .flight__place { text-align: right; }
+.flight .flight__place:hover, .flight .flight__place:focus { border-bottom-color: var(--clay); }
+.flight .flight__end--to .flight__sugg { left: auto; right: 0; }
+/* the flight path runs the whole width behind the route; the codes sit on top with paper behind them and a little room either side */
+.flight .flight__path { grid-column: 2 / 5; grid-row: 3 / 5; align-self: start; height: 22px; margin: calc(11px + var(--pass-code) * .46) 0 0; gap: 10px; }
+.flight .flight__path svg { width: 22px; height: 22px; }
+/* barcode under the route, as wide as it */
+.pass__bar { grid-column: 2 / 5; grid-row: 5; align-self: end; height: 52px; margin-top: 22px;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 3px, transparent 3px 5px, var(--ink) 5px 6px, transparent 6px 8px, var(--ink) 8px 10px, transparent 10px 12px, var(--ink) 12px 13px, transparent 13px 16px, var(--ink) 16px 19px, transparent 19px 20px, var(--ink) 20px 21px, transparent 21px 24px); }
+/* the tear line, from cut to cut */
+.pass__tear { grid-column: 6; grid-row: 1 / -1; margin: calc(var(--pass-notch) + 4px) 0; background: repeating-linear-gradient(var(--pass-line) 0 3px, transparent 3px 7px) no-repeat center / 2px 100%; }
+/* the stub: trip, month, button */
+.flight .flight__sel select { width: 100%; font-size: clamp(24px, 2.6vw, 28px); }
+.flight .flight__in { display: none; }
+.flight .flight__sel--trip { grid-column: 8; grid-row: 3; margin-bottom: 18px; }
+.flight .flight__sel--month { grid-column: 8; grid-row: 4; }
+.flight .flight__go { grid-column: 8; grid-row: 5; align-self: end; margin: 20px 0 0; justify-content: center; padding: 15px 10px 13px; }
+@media (max-width: 560px) {
+  /* the stub's rows have fixed heights, so the tear line sits a known distance from the bottom and the cuts can go there:
+     bottom 22 + button 68 + month 58 + trip 58 (0 for a country) + half the tear row 20 */
+  .flight .flight__card { --pass-head: 54px; --pass-trip: 58px; --pass-cut: calc(168px + var(--pass-trip));
+    grid-template-columns: 22px minmax(0, 1fr) 0 minmax(0, 1fr) 22px;
+    grid-template-rows: var(--pass-head) 22px auto auto 40px var(--pass-trip) 58px 68px 22px; }
+  .flight[data-country] .flight__card { --pass-trip: 0px; }
+  .flight .flight__card::before {
+    -webkit-mask: radial-gradient(circle calc(var(--pass-notch) - 1.5px) at 1.5px calc(100% - var(--pass-cut) - 1.5px), #0000 97%, #000), radial-gradient(circle calc(var(--pass-notch) - 1.5px) at calc(100% - 1.5px) calc(100% - var(--pass-cut) - 1.5px), #0000 97%, #000);
+    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .flight .flight__card::after {
+    -webkit-mask: radial-gradient(circle var(--pass-notch) at 0 calc(100% - var(--pass-cut)), #0000 97%, #000), radial-gradient(circle var(--pass-notch) at 100% calc(100% - var(--pass-cut)), #0000 97%, #000);
+    -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .flight .pass__head { padding: 0 22px; }
+  .pass__title { font-size: 24px; gap: 10px; } .pass__title svg { width: 20px; height: 20px; }
+  .pass__brand { display: none; }
+  .flight .flight__end { grid-row: 3; }
+  .flight .flight__end--from { grid-column: 2; }
+  .flight .flight__end--to { grid-column: 4; }
+  .flight { --pass-code: 58px; }
+  .flight .flight__place { font-size: 12px; letter-spacing: .1em; padding-right: 18px; background-size: 9px; }
+  .flight .flight__path { display: flex; grid-column: 2 / 5; grid-row: 3; margin: calc(11px + var(--pass-code) * .46) 0 0; gap: 8px; }
+  .flight .flight__path svg { width: 18px; height: 18px; }
+  .pass__bar { grid-column: 2 / 5; grid-row: 4; height: 40px; margin-top: 20px; }
+  .pass__tear { grid-column: 1 / -1; grid-row: 5; margin: 0 calc(var(--pass-notch) + 4px); background: repeating-linear-gradient(90deg, var(--pass-line) 0 3px, transparent 3px 7px) no-repeat 0 50% / 100% 2px; }
+  .flight .flight__sel--trip { grid-column: 2 / 5; grid-row: 6; align-self: start; margin: 0; }
+  .flight .flight__sel--month { grid-column: 2 / 5; grid-row: 7; align-self: start; }
+  .flight .flight__go { grid-column: 2 / 5; grid-row: 8; align-self: end; width: 100%; margin: 0; }
+}
