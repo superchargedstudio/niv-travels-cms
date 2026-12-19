@@ -21,40 +21,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Why Thailand Is A Great Destination For Digital Nomads"
-        },
-        {
-          "text": "Cities To Consider As A Digital Nomad In ThailandBangkokChiang MaiPhuketPattayaKoh PhanganKoh SamuiKoh Tao"
-        },
-        {
-          "text": "Thailand’s Digital Nomad Visa"
-        },
-        {
-          "text": "Getting A SIM In Thailand"
-        },
-        {
-          "text": "Booking Your Flight To Thailand"
-        },
-        {
-          "text": "Safety In Thailand For Digital Nomads"
-        },
-        {
-          "text": "And That’s A Wrap!"
-        },
-        {
-          "text": "FAQs For Digital Nomads In Thailand"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Why Thailand Is A Great Destination For Digital Nomads"
     },
     {
@@ -465,58 +431,33 @@
       "text": "FAQs For Digital Nomads In Thailand"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Where to go as a digital nomad in Thailand?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Thailand has something for everyone! Bangkok is perfect for city lovers, Chiang Mai for a cultural escape, Phuket for beach energy, and Koh Phangan if you want island vibes with a mix of peace and party."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How much does it cost to live in Thailand as a digital nomad?"
-    },
-    {
-      "type": "paragraph",
-      "text": "The cost of living is incredibly affordable compared to Western cities. You can comfortably live on $1,000–$2,000 per month, depending on your lifestyle and location. If your budget is higher, you could live a very luxurious life in Thailand."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Do foreigners pay tax in Thailand?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, but only if you earn income sourced in Thailand or spend more than 180 days in a calendar year and are deemed a tax resident."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How long can I stay in Thailand without paying taxes?"
-    },
-    {
-      "type": "paragraph",
-      "text": "You can stay up to 180 days per year for 5 years on a Digital Nomad Visa without becoming a tax resident, provided your income is sourced outside Thailand."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Where is the best place for digital nomads in Thailand?"
-    },
-    {
-      "type": "paragraph",
-      "text": "It depends on your vibe! For a buzzing city life, Bangkok tops the list. Chiang Mai is ideal for a quieter, cultured experience, and Phuket is great if you want an energetic beach city."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Which island in Thailand is best for remote work?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Koh Tao is a hidden gem for remote work if you're seeking peaceful island life and wellness vibes, while Koh Phangan offers a mix of tranquillity and vibrant energy outside the Full Moon Party week (where the island becomes a huge party). It's worth noting that though there are a lot of digital nomads comfortably working on the islands, the cities are better equipped to support the remote work life."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Where to go as a digital nomad in Thailand?",
+          "a": "Thailand has something for everyone! Bangkok is perfect for city lovers, Chiang Mai for a cultural escape, Phuket for beach energy, and Koh Phangan if you want island vibes with a mix of peace and party."
+        },
+        {
+          "q": "How much does it cost to live in Thailand as a digital nomad?",
+          "a": "The cost of living is incredibly affordable compared to Western cities. You can comfortably live on $1,000–$2,000 per month, depending on your lifestyle and location. If your budget is higher, you could live a very luxurious life in Thailand."
+        },
+        {
+          "q": "Do foreigners pay tax in Thailand?",
+          "a": "Yes, but only if you earn income sourced in Thailand or spend more than 180 days in a calendar year and are deemed a tax resident."
+        },
+        {
+          "q": "How long can I stay in Thailand without paying taxes?",
+          "a": "You can stay up to 180 days per year for 5 years on a Digital Nomad Visa without becoming a tax resident, provided your income is sourced outside Thailand."
+        },
+        {
+          "q": "Where is the best place for digital nomads in Thailand?",
+          "a": "It depends on your vibe! For a buzzing city life, Bangkok tops the list. Chiang Mai is ideal for a quieter, cultured experience, and Phuket is great if you want an energetic beach city."
+        },
+        {
+          "q": "Which island in Thailand is best for remote work?",
+          "a": "Koh Tao is a hidden gem for remote work if you're seeking peaceful island life and wellness vibes, while Koh Phangan offers a mix of tranquillity and vibrant energy outside the Full Moon Party week (where the island becomes a huge party). It's worth noting that though there are a lot of digital nomads comfortably working on the islands, the cities are better equipped to support the remote work life."
+        }
+      ]
     }
   ],
   "related": [

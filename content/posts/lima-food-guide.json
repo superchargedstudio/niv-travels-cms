@@ -458,58 +458,33 @@
       "text": "Frequently Asked Questions About Peruvian Cuisine And Food In Lima"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is street food in Lima safe to eat?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Mostly, yes. Stick to stalls with high turnover, food cooked to order in front of you, and long queues of locals. Avoid raw salads and uncooked meats from carts. Ceviche is best eaten at proper restaurants where you can trust the fish provenance."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Lima vegetarian-friendly?"
-    },
-    {
-      "type": "paragraph",
-      "text": "More than you'd think. Peruvian cuisine has a strong vegetarian base thanks to its potato and quinoa heritage. Papa a la huancaína, causa (ask for veggie fillings), tacu tacu, arroz chaufa (vegetarian versions), and plenty of quinoa dishes. Vegan is trickier but doable, especially in Miraflores and Barranco."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How much does food cost in Lima?"
-    },
-    {
-      "type": "paragraph",
-      "text": "A menú del día lunch (starter, main, drink) at a local spot: 15 to 25 soles ($4 to $7). A mid-range dinner: 60 to 120 soles ($16 to $32). A tasting menu at [Central](https://centralrestaurante.com.pe) or [Maido](https://maido.pe): 900 to 1,300 soles ($240 to $350) before wine pairing."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Do I need a reservation at Central or Maido?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, and book far in advance. [Central](https://centralrestaurante.com.pe) releases reservations three months out and they vanish within hours. [Maido](https://maido.pe) is slightly easier but still expect two to three months of lead time. Both take online bookings only."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What's the best neighbourhood to stay in for food?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Miraflores if you want convenience and safety, with plenty of restaurants and cafés within walking distance. Barranco if you want atmosphere, street art, and to feel like a local. San Isidro if you're on a business trip and want fine dining nearby. I usually stay in Barranco."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What should I avoid?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Chain restaurants (skip them, Lima's independents are better), raw seafood from street stalls, and tap water. Stick to bottled and you'll be fine."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is street food in Lima safe to eat?",
+          "a": "Mostly, yes. Stick to stalls with high turnover, food cooked to order in front of you, and long queues of locals. Avoid raw salads and uncooked meats from carts. Ceviche is best eaten at proper restaurants where you can trust the fish provenance."
+        },
+        {
+          "q": "Is Lima vegetarian-friendly?",
+          "a": "More than you'd think. Peruvian cuisine has a strong vegetarian base thanks to its potato and quinoa heritage. Papa a la huancaína, causa (ask for veggie fillings), tacu tacu, arroz chaufa (vegetarian versions), and plenty of quinoa dishes. Vegan is trickier but doable, especially in Miraflores and Barranco."
+        },
+        {
+          "q": "How much does food cost in Lima?",
+          "a": "A menú del día lunch (starter, main, drink) at a local spot: 15 to 25 soles ($4 to $7). A mid-range dinner: 60 to 120 soles ($16 to $32). A tasting menu at [Central](https://centralrestaurante.com.pe) or [Maido](https://maido.pe): 900 to 1,300 soles ($240 to $350) before wine pairing."
+        },
+        {
+          "q": "Do I need a reservation at Central or Maido?",
+          "a": "Yes, and book far in advance. [Central](https://centralrestaurante.com.pe) releases reservations three months out and they vanish within hours. [Maido](https://maido.pe) is slightly easier but still expect two to three months of lead time. Both take online bookings only."
+        },
+        {
+          "q": "What's the best neighbourhood to stay in for food?",
+          "a": "Miraflores if you want convenience and safety, with plenty of restaurants and cafés within walking distance. Barranco if you want atmosphere, street art, and to feel like a local. San Isidro if you're on a business trip and want fine dining nearby. I usually stay in Barranco."
+        },
+        {
+          "q": "What should I avoid?",
+          "a": "Chain restaurants (skip them, Lima's independents are better), raw seafood from street stalls, and tap water. Stick to bottled and you'll be fine."
+        }
+      ]
     },
     {
       "type": "heading",

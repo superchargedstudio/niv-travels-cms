@@ -284,6 +284,8 @@ const server = http.createServer(async (req, res) => {
     if (parts[1] === 'api') {
       if (!authorized(req)) return askLogin(res);
       if (parts[2] === 'gyg-lab') return json(res, 200, await require('./lib/gyg-lab').handle(url)); // PROTOTYPE, local only
+      if (parts[2] === 'flights-lab') return json(res, 200, await require('./lib/flights-lab').handle(url)); // PROTOTYPE, local only
+      if (parts[2] === 'stays-lab') return json(res, 200, await require('./lib/stays-lab').handle(url)); // PROTOTYPE, local only
       return await api(req, res, parts);
     }
 

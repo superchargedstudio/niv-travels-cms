@@ -22,49 +22,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Marrakesh For Solo Travellers"
-        },
-        {
-          "text": "Things To Do In Marrakesh"
-        },
-        {
-          "text": "Day Trips From Marrakesh"
-        },
-        {
-          "text": "Nightlife & Partying In Marrakesh"
-        },
-        {
-          "text": "Moroccan Cuisine In Marrakesh"
-        },
-        {
-          "text": "Where To Stay In Marrakesh"
-        },
-        {
-          "text": "Marrakesh For Digital Nomads"
-        },
-        {
-          "text": "Getting Around In Marrakesh"
-        },
-        {
-          "text": "Getting A SIM Card In Marrakesh"
-        },
-        {
-          "text": "Safety & Scams In Marrakesh"
-        },
-        {
-          "text": "And That’s A Wrap!"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Marrakesh For Solo Travellers"
     },
     {
@@ -607,67 +564,37 @@
       "text": "Frequently Asked Questions About Marrakesh"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Marrakesh good for tourists?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! Marrakesh is Morocco's top tourist destination. Marrakesh gets tons of tourists every year to explore the city and enjoy Moroccan culture. I'd absolutely recommend it as a tourist spot."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Can you drink alcohol in Marrakesh?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, you can drink alcohol in Marrakesh, but it’s typically available in more tourist-centric areas, such as hotels, restaurants, and bars in Gueliz and Hivernage. I had a great time exploring the nightlife in these areas, with spots like Theatro and Epicurien with fun atmospheres with drinks flowing at these hubs."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is it safe to go out at night in Marrakesh?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Generally, Marrakesh is safe to go out at night, especially in well-populated areas like Gueliz and Hivernage. However, it's always wise to stay alert and be cautious. Stick to well-lit streets, avoid walking alone late at night, and use ridesharing apps like Careem and Roby for transportation. During my stay, I found these precautions helped me feel secure while staying out late."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is it expensive in Marrakesh?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Marrakesh is relatively affordable compared to many European destinations and most cities in the US. You can find a range of accommodation options to suit various budgets, from traditional Riads to modern hotels. Food, especially local cuisine, is reasonably priced, and shopping in markets can be budget-friendly if you're good at haggling. During my stay, I found that my expenses were manageable, making Marrakesh a great destination for budget-conscious travellers."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Marrakesh good for digital nomads?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, Marrakesh is a popular choice for digital nomads. The city has a great mix of traditional and modern elements, with plenty of coworking spaces and cafes to get work done. Plus, there's so much to see and explore when you're not working! I spent about 2 weeks working remotely from here and could see myself spending more time in hindsight if I had to take things slower."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What is the most tourist-friendly city in Morocco?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Marrakesh is probably the most tourist-friendly city in Morocco. Its vibrant markets, historical sites, and modern amenities make it a favourite for travellers. Chefchaouen is also a must-see for its stunning blue streets and artistic energy in my opinion."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What is the best city in Morocco for digital nomads?"
-    },
-    {
-      "type": "paragraph",
-      "text": "While each city offers its own unique vibe, I personally found Marrakesh, Essaouira, and Tangier to be the best for digital nomads. Marrakesh is a lively city with coworking spaces and bustling markets, while Tangier provides a relaxed coastal atmosphere, and Essaouira had some beautiful small city hippie energy."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is Marrakesh good for tourists?",
+          "a": "Absolutely! Marrakesh is Morocco's top tourist destination. Marrakesh gets tons of tourists every year to explore the city and enjoy Moroccan culture. I'd absolutely recommend it as a tourist spot."
+        },
+        {
+          "q": "Can you drink alcohol in Marrakesh?",
+          "a": "Yes, you can drink alcohol in Marrakesh, but it’s typically available in more tourist-centric areas, such as hotels, restaurants, and bars in Gueliz and Hivernage. I had a great time exploring the nightlife in these areas, with spots like Theatro and Epicurien with fun atmospheres with drinks flowing at these hubs."
+        },
+        {
+          "q": "Is it safe to go out at night in Marrakesh?",
+          "a": "Generally, Marrakesh is safe to go out at night, especially in well-populated areas like Gueliz and Hivernage. However, it's always wise to stay alert and be cautious. Stick to well-lit streets, avoid walking alone late at night, and use ridesharing apps like Careem and Roby for transportation. During my stay, I found these precautions helped me feel secure while staying out late."
+        },
+        {
+          "q": "Is it expensive in Marrakesh?",
+          "a": "Marrakesh is relatively affordable compared to many European destinations and most cities in the US. You can find a range of accommodation options to suit various budgets, from traditional Riads to modern hotels. Food, especially local cuisine, is reasonably priced, and shopping in markets can be budget-friendly if you're good at haggling. During my stay, I found that my expenses were manageable, making Marrakesh a great destination for budget-conscious travellers."
+        },
+        {
+          "q": "Is Marrakesh good for digital nomads?",
+          "a": "Yes, Marrakesh is a popular choice for digital nomads. The city has a great mix of traditional and modern elements, with plenty of coworking spaces and cafes to get work done. Plus, there's so much to see and explore when you're not working! I spent about 2 weeks working remotely from here and could see myself spending more time in hindsight if I had to take things slower."
+        },
+        {
+          "q": "What is the most tourist-friendly city in Morocco?",
+          "a": "Marrakesh is probably the most tourist-friendly city in Morocco. Its vibrant markets, historical sites, and modern amenities make it a favourite for travellers. Chefchaouen is also a must-see for its stunning blue streets and artistic energy in my opinion."
+        },
+        {
+          "q": "What is the best city in Morocco for digital nomads?",
+          "a": "While each city offers its own unique vibe, I personally found Marrakesh, Essaouira, and Tangier to be the best for digital nomads. Marrakesh is a lively city with coworking spaces and bustling markets, while Tangier provides a relaxed coastal atmosphere, and Essaouira had some beautiful small city hippie energy."
+        }
+      ]
     }
   ],
   "related": [

@@ -441,76 +441,41 @@
       "text": "Frequently Asked Questions"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Can a UX designer be a digital nomad?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! UX designer is a common profession for digital nomads. UX designers primarily build mobile apps, websites, and other software which require minimal physical tools making it easier for them to work remotely compared to other professions. With just a laptop and a phone, a UX designer can have a successful life and career as a digital nomad."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Can a graphic designer be a digital nomad?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Graphic designers as well as positioned to live an enriching digital nomad life. Since a graphic designer’s primarily tool is their laptop and software, there isn’t much binding them to a physical office. Graphic design is one of the more common career paths as a digital nomad."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Do designers work remotely?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Most designers can position themselves to work remotely if the products or services they’re working on only require the design work done through the screen. Designers can spread their creative wings and work remotely from anywhere with an internet connection. The world becomes your office, and the freedom to choose your workspace adds an extra layer of inspiration to your designs."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What is a digital nomad entrepreneur?"
-    },
-    {
-      "type": "paragraph",
-      "text": "A digital nomad entrepreneur is an individual who runs a location-independent remote business and travels the world while doing so. It's a blend of creativity, business acumen, and a passion for exploration."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What is an example of a nomadic entrepreneur?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Nomadic entrepreneurs operate businesses without being tied to a specific location, often running tech startups, travel agencies, design studios, or e-commerce ventures. They embrace the freedom to work from global hubs like Chiang Mai, Medellin, and Bali."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is being digital nomad worth it?"
-    },
-    {
-      "type": "paragraph",
-      "text": "If you’re one whose passion is to explore the world while maintaining a career, being a digital nomad is 100% worth it! The nomadic lifestyle is a treasure trove of inspiration, cultural encounters, and personal growth. The experiences gained are worth more than gold, and the flexibility it provides amplifies the worth of every moment. It's not just a lifestyle; it's a journey that enriches both personal and professional facets of life."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How do digital nomads make money?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Digital nomads make money through various avenues—freelancing, remote work, entrepreneurship, and even through creating and selling digital products. Digital nomads don’t necessarily have to be entrepreneurs, they could be part-time or full-time salaried workers who work for a remote company. The key is to leverage your skills, embrace the gig economy, and explore opportunities that align with your expertise. It's not just about making money; it's about creating a sustainable and fulfilling nomadic lifestyle."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How much does a digital nomad make?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Digital nomads could be making anywhere between minimum wages to running multi million dollar businesses. The beauty of the nomadic life is its flexibility, and income can vary. It's not just about the dollars; it's about the experiences gained and the creative wealth accumulated. The earning potential depends on your skills, projects, and dedication. It's not just a job; it's a lifestyle, and the value extends far beyond the paycheque."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Can a UX designer be a digital nomad?",
+          "a": "Absolutely! UX designer is a common profession for digital nomads. UX designers primarily build mobile apps, websites, and other software which require minimal physical tools making it easier for them to work remotely compared to other professions. With just a laptop and a phone, a UX designer can have a successful life and career as a digital nomad."
+        },
+        {
+          "q": "Can a graphic designer be a digital nomad?",
+          "a": "Graphic designers as well as positioned to live an enriching digital nomad life. Since a graphic designer’s primarily tool is their laptop and software, there isn’t much binding them to a physical office. Graphic design is one of the more common career paths as a digital nomad."
+        },
+        {
+          "q": "Do designers work remotely?",
+          "a": "Most designers can position themselves to work remotely if the products or services they’re working on only require the design work done through the screen. Designers can spread their creative wings and work remotely from anywhere with an internet connection. The world becomes your office, and the freedom to choose your workspace adds an extra layer of inspiration to your designs."
+        },
+        {
+          "q": "What is a digital nomad entrepreneur?",
+          "a": "A digital nomad entrepreneur is an individual who runs a location-independent remote business and travels the world while doing so. It's a blend of creativity, business acumen, and a passion for exploration."
+        },
+        {
+          "q": "What is an example of a nomadic entrepreneur?",
+          "a": "Nomadic entrepreneurs operate businesses without being tied to a specific location, often running tech startups, travel agencies, design studios, or e-commerce ventures. They embrace the freedom to work from global hubs like Chiang Mai, Medellin, and Bali."
+        },
+        {
+          "q": "Is being digital nomad worth it?",
+          "a": "If you’re one whose passion is to explore the world while maintaining a career, being a digital nomad is 100% worth it! The nomadic lifestyle is a treasure trove of inspiration, cultural encounters, and personal growth. The experiences gained are worth more than gold, and the flexibility it provides amplifies the worth of every moment. It's not just a lifestyle; it's a journey that enriches both personal and professional facets of life."
+        },
+        {
+          "q": "How do digital nomads make money?",
+          "a": "Digital nomads make money through various avenues—freelancing, remote work, entrepreneurship, and even through creating and selling digital products. Digital nomads don’t necessarily have to be entrepreneurs, they could be part-time or full-time salaried workers who work for a remote company. The key is to leverage your skills, embrace the gig economy, and explore opportunities that align with your expertise. It's not just about making money; it's about creating a sustainable and fulfilling nomadic lifestyle."
+        },
+        {
+          "q": "How much does a digital nomad make?",
+          "a": "Digital nomads could be making anywhere between minimum wages to running multi million dollar businesses. The beauty of the nomadic life is its flexibility, and income can vary. It's not just about the dollars; it's about the experiences gained and the creative wealth accumulated. The earning potential depends on your skills, projects, and dedication. It's not just a job; it's a lifestyle, and the value extends far beyond the paycheque."
+        }
+      ]
     }
   ],
   "related": [

@@ -31,6 +31,9 @@ continue otherwise). Warnings are content to tidy in the editor.
 - New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
 - The one exception is search: `public/site.js` reads `/search.json` (built from published posts by
   `searchIndex()` in `lib/render.js`) to show results. `/search` is noindex and stays out of the sitemap.
+- A second exception, for when the flights card (prototype: `/admin/flights-lab.html`) ships: its From box asks Skyscanner's
+  place search from the browser as the visitor types. Suggestions only: the card is complete in the HTML without them, and a
+  short built-in city list stands in if Skyscanner doesn't answer.
 
 ### 2. One canonical domain and Webflow's exact URLs
 - The canonical origin is `https://www.niv.travel` (`SITE_URL` in `lib/seo.js`, overridable by the `SITE_URL`
@@ -66,7 +69,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 - Posts have Countries and Cities (the `cities` collection; a city can belong to several countries, e.g. Belfast).
   The location tag on cards, posts, the homepage, search and link-in-bio always comes from `locationLabel()` in
   `lib/render.js`: the post's Location tag field (stored as `city`) if filled, else 1 city → the city, else 1 country →
-  the country, else Worldwide. The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
+  the country, else Worldwide (several places, or none set). The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
 - A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
 - Country page title: `Explore {Country}: Travel Guides, Facts, & Tips {build year}` ("the" before United Kingdom etc.).
   Meta description: `{Subheading}. {n} travel posts featuring {Country}, including {top 3 cities}.`, dropping cities until it fits 158 characters.

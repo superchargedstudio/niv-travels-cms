@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-02-18T00:03:37.004Z",
   "publishedAt": "2026-02-18T00:03:37.004Z",
-  "updatedAt": "2026-12-13T01:59:54.681Z",
+  "updatedAt": "2026-12-18T01:28:34.925Z",
   "title": "Travelling in Albania: Exploring 7 Cities & Their Vibes",
   "intro": "Find the best city in Albania for your vacation across Saranda's coastal charm, Tirana's urban vibrancy, and more hidden gems.",
   "header": "Travelling in Albania: Exploring 7 Cities & Their Unique Vibes",
@@ -430,7 +430,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Albania offers an amazing combination of culture, nature, and play. It is an ideal summer destination because of its vibrant culture, rich history, and laid-back lifestyle. This blog post should give you the lowdown on various Albanian cities and how they match up with their vibes. Cheers to your next adventure!"
+      "text": "Albania offers an amazing combination of culture, nature, and play. It is an ideal summer destination because of its vibrant culture, rich history, and laid-back lifestyle. This blog post should give you the lowdown on various Albanian cities and how they match up with their vibes."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some amazing seafood in the Albanian Riviera when I visit next. Cheers!",
@@ -451,5 +454,6 @@
     "durres",
     "shkoder",
     "gjirokaster"
-  ]
+  ],
+  "signoff": "Cheers to your next adventure!"
 }

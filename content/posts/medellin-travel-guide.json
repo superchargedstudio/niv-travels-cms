@@ -22,43 +22,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Medellin For Solo Travellers"
-        },
-        {
-          "text": "Things To Do In Medellin"
-        },
-        {
-          "text": "Food & Restaurants In Medellin"
-        },
-        {
-          "text": "Partying & Nightlife in Medellin"
-        },
-        {
-          "text": "Where To Stay In Medellin"
-        },
-        {
-          "text": "Getting To Medellin By Flight"
-        },
-        {
-          "text": "Safety & Insurance In Medellin"
-        },
-        {
-          "text": "Medellin For Digital Nomads"
-        },
-        {
-          "text": "Frequently Asked Questions About Medellin"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Medellin For Solo Travellers"
     },
     {
@@ -441,67 +404,37 @@
       "text": "Frequently Asked Questions About Medellin"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Medellin good for solo travel?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! I've traveled to Medellin solo and had amazing experiences. The city is vibrant, welcoming, and offers plenty of opportunities to meet new people."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Can I walk around Medellin at night?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, generally it's safe to walk around popular areas like Poblado and Provenza at night. Just use common sense, stay aware of your surroundings, and stick to well-lit areas. Avoid the city centre and other neighbourhoods after sunset."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Medellin a party town?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yeah, Medellin is notorious for its wild party cultures you can experience in the form of street parties, luxurious rooftop bars, and feral reggaeton clubs. Medellin is internationally known as one of the best party cities in the world."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Medellin better than Bogota?"
-    },
-    {
-      "type": "paragraph",
-      "text": "It's subjective, but personally, I found Medellin more charming with its perfect weather, lively atmosphere, and stunning landscapes. Bogota has its own appeal too, but Medellin’s vibe was more up my alley."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Medellín good for digital nomads?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! I've worked remotely from Medellin and found it to be a digital nomad paradise. Great weather, affordable living, and plenty of coworking spaces make it ideal for remote work."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Colombia safe for digital nomads?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Overall, yes. I've felt safe during my travels there, but like any country, it's essential to stay vigilant, especially in crowded areas or late at night. Using common sense and following local advice goes a long way."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What are the cons of Medellin?"
-    },
-    {
-      "type": "paragraph",
-      "text": "While Medellin is fantastic, some cons include occasional heavy rain, especially during the rainy season, and the potential for petty theft in crowded tourist areas. People might not like the hot and humid weather at times but that's subjective. However, with proper precautions, these issues can be easily managed."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is Medellin good for solo travel?",
+          "a": "Absolutely! I've traveled to Medellin solo and had amazing experiences. The city is vibrant, welcoming, and offers plenty of opportunities to meet new people."
+        },
+        {
+          "q": "Can I walk around Medellin at night?",
+          "a": "Yes, generally it's safe to walk around popular areas like Poblado and Provenza at night. Just use common sense, stay aware of your surroundings, and stick to well-lit areas. Avoid the city centre and other neighbourhoods after sunset."
+        },
+        {
+          "q": "Is Medellin a party town?",
+          "a": "Yeah, Medellin is notorious for its wild party cultures you can experience in the form of street parties, luxurious rooftop bars, and feral reggaeton clubs. Medellin is internationally known as one of the best party cities in the world."
+        },
+        {
+          "q": "Is Medellin better than Bogota?",
+          "a": "It's subjective, but personally, I found Medellin more charming with its perfect weather, lively atmosphere, and stunning landscapes. Bogota has its own appeal too, but Medellin’s vibe was more up my alley."
+        },
+        {
+          "q": "Is Medellín good for digital nomads?",
+          "a": "Absolutely! I've worked remotely from Medellin and found it to be a digital nomad paradise. Great weather, affordable living, and plenty of coworking spaces make it ideal for remote work."
+        },
+        {
+          "q": "Is Colombia safe for digital nomads?",
+          "a": "Overall, yes. I've felt safe during my travels there, but like any country, it's essential to stay vigilant, especially in crowded areas or late at night. Using common sense and following local advice goes a long way."
+        },
+        {
+          "q": "What are the cons of Medellin?",
+          "a": "While Medellin is fantastic, some cons include occasional heavy rain, especially during the rainy season, and the potential for petty theft in crowded tourist areas. People might not like the hot and humid weather at times but that's subjective. However, with proper precautions, these issues can be easily managed."
+        }
+      ]
     }
   ],
   "legacy": {

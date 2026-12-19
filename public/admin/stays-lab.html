@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- PROTOTYPE (local only, never published: build.js skips public/admin/). See lib/stays-lab.js. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hostels and hotels: prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Shadows+Into+Light&family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/styles.css">
+<style>
+  /* ---------- the input: plain on purpose ---------- */
+  .lab { font: 14px/1.4 system-ui, sans-serif; padding: 16px; border-bottom: 1px solid #ccc; background: #fff; color: #111; }
+  .lab nav { margin-bottom: 10px; display: flex; gap: 14px; }
+  .lab nav a { color: #0645ad; }
+  .lab nav b { font-weight: 600; }
+  .lab form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .lab textarea { flex: 1 1 420px; min-height: 62px; height: 62px; padding: 8px; font: 13px/1.4 ui-monospace, monospace; resize: vertical; }
+  .lab select { padding: 5px; }
+  .lab p { margin: 8px 0 0; color: #555; }
+  .lab .err { color: #b00020; }
+  .lab code { background: #f2f2f2; padding: 1px 4px; }
+  .lab ul { margin: 6px 0 0; padding-left: 18px; color: #8a5a00; }
+
+  /* ---------- the prototype: scales with the window ---------- */
+  .stage { padding: clamp(20px, 4vw, 56px) var(--gutter); min-height: 70vh; }
+  .stage__inner { max-width: 1400px; margin: 0 auto; }
+
+  .st__head { margin-bottom: 14px; }
+  .st__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); display: inline-block; rotate: -1.2deg; }
+  /* desktop: every place on screen, wrapping into rows */
+  .st__row { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: clamp(16px, 1.8vw, 26px); }
+  .st[data-n="2"] .st__row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 940px; }
+  .st__card { display: flex; flex-direction: column; background: #fbf8f2; color: var(--ink); text-decoration: none; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); font-family: var(--f-sans); }
+  .st__card:hover { transform: translateY(-4px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
+  .st__ph { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
+  .st__ph img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+  .st__card:hover .st__ph img { transform: scale(1.04); }
+  .st__tag { position: absolute; left: 10px; top: 10px; padding: 5px 8px 4px; background: var(--ink); color: var(--paper); font: 600 10px/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; }
+  .st__body { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; }
+  /* rating: a clay score box, the word, the review count */
+  .st__rate { display: flex; align-items: center; gap: 9px; }
+  .st__score { display: grid; place-items: center; min-width: 38px; height: 34px; padding: 3px 6px 0; background: var(--clay); color: var(--paper); font: 400 21px/1 var(--f-display); letter-spacing: .02em; }
+  .st__rate > span { display: flex; flex-direction: column; gap: 3px; font-size: 13px; line-height: 1; }
+  .st__rate > span b { font-weight: 600; }
+  .st__rate small { font-size: 12px; color: var(--muted); }
+  .st__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
+  .st__t { font-family: var(--f-display); font-size: clamp(22px, 1.9vw, 27px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; transition: color .3s; }
+  .st__card:hover .st__t { color: var(--clay); }
+  .st__where { margin-top: -4px; font: 600 10.5px/1.3 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .st__x { font-size: 14.5px; line-height: 1.5; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .st__foot { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+  .st__price { display: flex; flex-direction: column; gap: 3px; color: var(--muted); }
+  .st__price small { font-size: 12px; line-height: 1; }
+  .st__price b { font-family: var(--f-display); font-weight: 400; font-size: 30px; line-height: .9; color: var(--clay); }
+  .st__price--none { font-size: 13px; line-height: 1.2; max-width: 9em; }
+  .st__go { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-family: var(--f-display); font-size: 19px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; transition: color .25s; }
+  .st__go small { font: 400 11px/1 var(--f-sans); letter-spacing: 0; text-transform: none; color: var(--muted); }
+  .st__card:hover .st__go { color: var(--clay); }
+  /* one place: a wide card, photo left */
+  .st--one { max-width: 860px; }
+  .st--one .st__row { display: block; }
+  .st__card--wide { flex-direction: row; rotate: -.4deg; border-left: 4px solid var(--clay); }
+  .st__card--wide .st__ph { flex: 0 0 42%; aspect-ratio: auto; min-height: 270px; }
+  .st__card--wide .st__body { padding: 20px 22px; }
+  .st__card--wide .st__t { font-size: clamp(26px, 2.4vw, 32px); }
+  .st__card--wide .st__x { font-size: 15.5px; -webkit-line-clamp: 6; }
+  @media (max-width: 640px) {
+    /* phone: a sideways row that snaps card by card, scrollbar hidden; the next card peeks in */
+    .st__row, .st[data-n] .st__row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(80%, 300px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); padding: 4px var(--gutter) 30px; margin: 0 calc(-1 * var(--gutter)) -16px; scrollbar-width: none; }
+    .st__row::-webkit-scrollbar { display: none; }
+    .st__card { scroll-snap-align: start; }
+    .st--one .st__row { display: block; overflow: visible; padding: 0; margin: 0; }
+    .st__card--wide { flex-direction: column; rotate: none; }
+    .st__card--wide .st__ph { flex: none; aspect-ratio: 16 / 9; min-height: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="lab">
+  <nav><a href="/admin/gyg-lab.html">Tours</a><a href="/admin/flights-lab.html">Flights</a><b>Stays</b></nav>
+  <form id="f">
+    <textarea id="in" placeholder="Paste one or more Hostelworld, Agoda or Booking.com links (one per line)" spellcheck="false"></textarea>
+    <label>Currency <select id="cur"><option value="">Auto</option><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option><option>AUD</option><option>CAD</option><option>THB</option><option>VND</option></select></label>
+    <button>Show</button>
+  </form>
+  <p id="msg">Hostelworld hostel links (yours via Partnerize, or plain) · Agoda links (agoda.tpk.lv or agoda.com) · Booking.com is explained if you try it</p>
+  <ul id="notes" hidden></ul>
+</div>
+<div class="stage"><div class="stage__inner" id="out"></div></div>
+<script>
+  const f = document.getElementById('f'), input = document.getElementById('in'), out = document.getElementById('out'), msg = document.getElementById('msg'), notes = document.getElementById('notes'), cur = document.getElementById('cur');
+  const say = (t, err) => { msg.textContent = t; msg.className = err ? 'err' : ''; };
+
+  // The visitor's currency from their time zone; unknown → USD (same table as the Tours prototype).
+  const TZ = { 'Asia/Kolkata': 'INR', 'Asia/Calcutta': 'INR', 'Asia/Tokyo': 'JPY', 'Asia/Singapore': 'SGD', 'Asia/Bangkok': 'THB', 'Asia/Ho_Chi_Minh': 'VND', 'Asia/Saigon': 'VND',
+    'Asia/Jakarta': 'IDR', 'Asia/Makassar': 'IDR', 'Asia/Kuala_Lumpur': 'MYR', 'Asia/Manila': 'PHP', 'Asia/Hong_Kong': 'HKD', 'Asia/Seoul': 'KRW', 'Asia/Dubai': 'AED',
+    'Europe/London': 'GBP', 'Europe/Zurich': 'CHF', 'Europe/Oslo': 'NOK', 'Europe/Stockholm': 'SEK', 'Europe/Copenhagen': 'DKK', 'Europe/Warsaw': 'PLN', 'Europe/Prague': 'CZK',
+    'Europe/Budapest': 'HUF', 'Europe/Istanbul': 'TRY', 'America/Toronto': 'CAD', 'America/Vancouver': 'CAD', 'America/Mexico_City': 'MXN', 'America/Sao_Paulo': 'BRL',
+    'America/Bogota': 'COP', 'America/Santiago': 'CLP', 'Pacific/Auckland': 'NZD', 'Africa/Johannesburg': 'ZAR' };
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  const geoCurrency = TZ[zone] || (/^Australia\//.test(zone) ? 'AUD' : /^Europe\//.test(zone) ? 'EUR' : 'USD');
+  cur.options[0].textContent = `Auto (${geoCurrency}, from ${zone || 'unknown zone'})`;
+
+  async function show() {
+    if (!input.value.trim()) return;
+    say('Fetching…'); notes.hidden = true;
+    const r = await fetch(`/api/stays-lab?${new URLSearchParams({ input: input.value, currency: cur.value || geoCurrency })}`).then(r => r.json()).catch(e => ({ error: e.message }));
+    if (r.error) { out.innerHTML = ''; say(r.error, true); return; }
+    out.innerHTML = r.html; // prototype only: the real site renders this on the server
+    say(`${r.count} place${r.count === 1 ? '' : 's'} · prices in ${r.currency} where the site gives one`);
+    notes.innerHTML = (r.notes || []).map(n => `<li>${n.replace(/</g, '&lt;')}</li>`).join(''); notes.hidden = !(r.notes || []).length;
+    history.replaceState(null, '', `?${new URLSearchParams({ q: input.value })}`);
+  }
+
+  f.addEventListener('submit', e => { e.preventDefault(); show(); });
+  cur.addEventListener('change', show);
+  input.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); show(); } });
+  const p = new URLSearchParams(location.search);
+  input.value = p.get('q') || [
+    'https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514',
+    'https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVagabonds%2FBelfast%2F36129',
+    'https://agoda.tpk.lv/xCnCnq3F',
+  ].join('\n');
+  show();
+</script>
+</body>
+</html>

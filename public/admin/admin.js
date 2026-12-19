@@ -153,7 +153,7 @@
     const countries = (p.countries || []).map(c => (COLS.countries || []).find(x => x.id === c)?.name).filter(Boolean);
     if (cities.length === 1) return cities[0];
     if (countries.length === 1) return countries[0];
-    return countries.length > 1 || cities.length > 1 ? 'Worldwide' : '';
+    return 'Worldwide'; // several places, or none at all
   };
   // Mirrors countryLabel() in lib/render.js: more than 3 countries show as Worldwide.
   const countryLine = p => { const n = (p.countries || []).map(c => (COLS.countries || []).find(x => x.id === c)?.name).filter(Boolean); return n.length > 3 ? ((COLS.countries || []).find(x => x.id === 'worldwide')?.name || 'Worldwide') : n.join(', '); };

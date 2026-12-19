@@ -21,46 +21,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Why Montenegro Is Great For Solo Travellers"
-        },
-        {
-          "text": "Choosing Your Base In Montenegro: Kotor And Budva"
-        },
-        {
-          "text": "Top Places To Visit As A Solo Traveller In Montenegro"
-        },
-        {
-          "text": "Making Friends As A Solo Traveller In Montenegro"
-        },
-        {
-          "text": "Flying To Montenegro"
-        },
-        {
-          "text": "Safety In Montenegro For Solo Travellers"
-        },
-        {
-          "text": "Getting A SIM In Montenegro"
-        },
-        {
-          "text": "Tourist Tax In Montenegro"
-        },
-        {
-          "text": "And That's A Wrap!"
-        },
-        {
-          "text": "FAQs for Solo Travellers in Montenegro"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Why Montenegro Is Great For Solo Travellers"
     },
     {
@@ -390,67 +350,37 @@
       "text": "Frequently Asked Questions About Solo Travel In Montenegro"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "How many days do I need for Montenegro?"
-    },
-    {
-      "type": "paragraph",
-      "text": "I’d say around 5-7 days is ideal. Montenegro is small, so you can cover major spots like Kotor, Budva, and Lake Skadar without rushing, and still have time to soak in the beaches and mountains."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Montenegro English friendly?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, especially in tourist areas! I found most people in places like Kotor and Budva spoke enough English for basic communication, and younger locals are often quite fluent."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Montenegro safe for solo female?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely. Montenegro is one of the safest countries in the world for solo female travellers Just like anywhere, using common sense goes a long way, but overall, Montenegro has a very welcoming and safe vibe."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Montenegro cheap or expensive?"
-    },
-    {
-      "type": "paragraph",
-      "text": "I found Montenegro to have similar prices compared to Western Europe. Popular areas like Budva and Kotor can be pricier in peak season."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Which is cheaper, Croatia or Montenegro?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Montenegro is hand-down cheaper than Croatia. Croatia’s coastlines are beautiful but are more expensive for tourism because of its popularity, especially in hubs like Dubrovnik. Montenegro offers a similar experience but one at a more affordable rate because of its hidden gem status."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Why is Montenegro so famous?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Montenegro is famous for being a fun coastal summer vacation spot with amazing nature and nightlife. It’s known for its stunning Adriatic coastline, dramatic mountains, and charming small town. The country has a lot of different landscapes, which makes it a good spot for both beach lovers and outdoor adventurers."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "What is the best time to visit Montenegro?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Shoulder season is perfect for Montenegro i.e. late spring in May-June and early autumn in September. You’ll miss the peak crowds, the weather’s still warm, and you get a more relaxed vibe in popular spots like Kotor and Budva."
+      "type": "faq",
+      "items": [
+        {
+          "q": "How many days do I need for Montenegro?",
+          "a": "I’d say around 5-7 days is ideal. Montenegro is small, so you can cover major spots like Kotor, Budva, and Lake Skadar without rushing, and still have time to soak in the beaches and mountains."
+        },
+        {
+          "q": "Is Montenegro English friendly?",
+          "a": "Yes, especially in tourist areas! I found most people in places like Kotor and Budva spoke enough English for basic communication, and younger locals are often quite fluent."
+        },
+        {
+          "q": "Is Montenegro safe for solo female?",
+          "a": "Absolutely. Montenegro is one of the safest countries in the world for solo female travellers Just like anywhere, using common sense goes a long way, but overall, Montenegro has a very welcoming and safe vibe."
+        },
+        {
+          "q": "Is Montenegro cheap or expensive?",
+          "a": "I found Montenegro to have similar prices compared to Western Europe. Popular areas like Budva and Kotor can be pricier in peak season."
+        },
+        {
+          "q": "Which is cheaper, Croatia or Montenegro?",
+          "a": "Montenegro is hand-down cheaper than Croatia. Croatia’s coastlines are beautiful but are more expensive for tourism because of its popularity, especially in hubs like Dubrovnik. Montenegro offers a similar experience but one at a more affordable rate because of its hidden gem status."
+        },
+        {
+          "q": "Why is Montenegro so famous?",
+          "a": "Montenegro is famous for being a fun coastal summer vacation spot with amazing nature and nightlife. It’s known for its stunning Adriatic coastline, dramatic mountains, and charming small town. The country has a lot of different landscapes, which makes it a good spot for both beach lovers and outdoor adventurers."
+        },
+        {
+          "q": "What is the best time to visit Montenegro?",
+          "a": "Shoulder season is perfect for Montenegro i.e. late spring in May-June and early autumn in September. You’ll miss the peak crowds, the weather’s still warm, and you get a more relaxed vibe in popular spots like Kotor and Budva."
+        }
+      ]
     }
   ],
   "related": [

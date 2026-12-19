@@ -21,46 +21,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Porto For Solo Travellers"
-        },
-        {
-          "text": "Things To Do In Porto"
-        },
-        {
-          "text": "Tours & Experiences To Book In Porto"
-        },
-        {
-          "text": "Nightlife In Porto"
-        },
-        {
-          "text": "Where To Stay In Porto"
-        },
-        {
-          "text": "Getting To Porto"
-        },
-        {
-          "text": "Safety In Porto"
-        },
-        {
-          "text": "Food In Porto"
-        },
-        {
-          "text": "And That’s A Wrap!"
-        },
-        {
-          "text": "FAQs About Porto"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Porto For Solo Travellers"
     },
     {
@@ -442,49 +402,29 @@
       "text": "Frequently Asked Questions About Porto"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Porto good for solo travel?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! Porto is a fantastic city for solo travel. It’s safe, welcoming, and full of charming spots to explore on your own. Plus, the locals are incredibly friendly, making it easy to meet people along the way."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Porto better than Lisbon?"
-    },
-    {
-      "type": "paragraph",
-      "text": "It really depends on what you’re after. Porto has a more laid-back, cosy vibe compared to Lisbon’s energetic feel. If you love a mix of history, culture, a slower pace, and a scenic riverside, Porto might just steal your heart. Read more about Lisbon here: [Things To Do In Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon)."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Porto a walkable city?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Yes, Porto is highly walkable. Its compact size and charming streets make it perfect for exploring on foot. Just be prepared for some steep hills – they’re part of Porto’s charm!"
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Porto a cheap place to visit?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Porto is relatively affordable, especially compared to other European cities. You can enjoy great food, local wines, and unique experiences without breaking the bank. However as tourism is rising in Portugal, the costs are going up day by day so keep that in mind."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "How many days in Porto is enough?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Three to four days is ideal to fully immerse yourself in Porto’s beauty and culture. This gives you enough time to explore the city, enjoy its culinary delights, and even take a day trip to nearby attractions."
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is Porto good for solo travel?",
+          "a": "Absolutely! Porto is a fantastic city for solo travel. It’s safe, welcoming, and full of charming spots to explore on your own. Plus, the locals are incredibly friendly, making it easy to meet people along the way."
+        },
+        {
+          "q": "Is Porto better than Lisbon?",
+          "a": "It really depends on what you’re after. Porto has a more laid-back, cosy vibe compared to Lisbon’s energetic feel. If you love a mix of history, culture, a slower pace, and a scenic riverside, Porto might just steal your heart. Read more about Lisbon here: [Things To Do In Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon)."
+        },
+        {
+          "q": "Is Porto a walkable city?",
+          "a": "Yes, Porto is highly walkable. Its compact size and charming streets make it perfect for exploring on foot. Just be prepared for some steep hills – they’re part of Porto’s charm!"
+        },
+        {
+          "q": "Is Porto a cheap place to visit?",
+          "a": "Porto is relatively affordable, especially compared to other European cities. You can enjoy great food, local wines, and unique experiences without breaking the bank. However as tourism is rising in Portugal, the costs are going up day by day so keep that in mind."
+        },
+        {
+          "q": "How many days in Porto is enough?",
+          "a": "Three to four days is ideal to fully immerse yourself in Porto’s beauty and culture. This gives you enough time to explore the city, enjoy its culinary delights, and even take a day trip to nearby attractions."
+        }
+      ]
     }
   ],
   "related": [

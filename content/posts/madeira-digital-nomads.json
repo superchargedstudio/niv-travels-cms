@@ -22,70 +22,6 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Page Contents"
-    },
-    {
-      "type": "list",
-      "items": [
-        {
-          "text": "Why Madeira Is Great For Digital Nomads"
-        },
-        {
-          "text": "Madeira’s Digital Nomad Community"
-        },
-        {
-          "text": "Cost Of Living For Digital Nomads In Madeira"
-        },
-        {
-          "text": "Portugal’s Digital Nomad Visa"
-        },
-        {
-          "text": "Things To Do In Madeira"
-        },
-        {
-          "text": "Tours & Experiences In Madeira"
-        },
-        {
-          "text": "Weather In Madeira"
-        },
-        {
-          "text": "Food, Cuisine, And Drinks In Madeira"
-        },
-        {
-          "text": "Meeting People In Madeira"
-        },
-        {
-          "text": "Where To Stay In Madeira For Digital Nomads"
-        },
-        {
-          "text": "Coliving Spaces For Digital Nomads In Madeira"
-        },
-        {
-          "text": "Getting Around Madeira"
-        },
-        {
-          "text": "Rent A Car In Madeira"
-        },
-        {
-          "text": "Other Ways Of Getting Around In Madeira"
-        },
-        {
-          "text": "Getting A SIM Card In Madeira"
-        },
-        {
-          "text": "Booking Your Flight To Madeira"
-        },
-        {
-          "text": "Safety In Madeira For Digital Nomads"
-        },
-        {
-          "text": "FAQs For Digital Nomads In Madeira"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": "h2",
       "text": "Why Madeira Is Great For Digital Nomads"
     },
     {
@@ -614,49 +550,29 @@
       "text": "Frequently Asked Questions About Madeira For Digital Nomads"
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Where to stay in Madeira as a digital nomad?"
-    },
-    {
-      "type": "paragraph",
-      "text": "I recommend staying in Funchal for its coworking spaces and social scene or Ponta do Sol if you want a quieter, nature-focused vibe. I split my time between Funchal and Câmara de Lobos, which gave me a nice balance of social and tranquil spaces."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Madeira a party island?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Madeira isn’t really a party island, especially compared to other destinations like Ibiza. The nightlife is low-key, with most of the action happening on weekends in Funchal or at events like Purple Fridays in Ponta do Sol."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is it cheap to live in Madeira?"
-    },
-    {
-      "type": "paragraph",
-      "text": "No, Madeira isn’t particularly cheap. The cost of living is similar to other Western European destinations, but the incredible lifestyle and natural beauty definitely make it worth the investment."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Which is better for digital nomads: Lisbon, Porto, or Madeira?"
-    },
-    {
-      "type": "paragraph",
-      "text": "All three are great, but if you’re after nature and slower vibes, Madeira is ideal. [Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon) and [Porto](https://www.niv.travel/posts/porto-travel-guide) are busier and more urban, with larger digital nomad scenes. Depends what you're looking for. Though, [Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon) is widely regarded as one of the best digital nomad cities in the world."
-    },
-    {
-      "type": "heading",
-      "level": "h3",
-      "text": "Is Madeira safe for solo female travellers?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Absolutely! Madeira is one of the safest places I’ve travelled to. I’ve never felt unsafe, even when wandering around solo. Just be mindful of the usual travel precautions and you’ll be fine!"
+      "type": "faq",
+      "items": [
+        {
+          "q": "Where to stay in Madeira as a digital nomad?",
+          "a": "I recommend staying in Funchal for its coworking spaces and social scene or Ponta do Sol if you want a quieter, nature-focused vibe. I split my time between Funchal and Câmara de Lobos, which gave me a nice balance of social and tranquil spaces."
+        },
+        {
+          "q": "Is Madeira a party island?",
+          "a": "Madeira isn’t really a party island, especially compared to other destinations like Ibiza. The nightlife is low-key, with most of the action happening on weekends in Funchal or at events like Purple Fridays in Ponta do Sol."
+        },
+        {
+          "q": "Is it cheap to live in Madeira?",
+          "a": "No, Madeira isn’t particularly cheap. The cost of living is similar to other Western European destinations, but the incredible lifestyle and natural beauty definitely make it worth the investment."
+        },
+        {
+          "q": "Which is better for digital nomads: Lisbon, Porto, or Madeira?",
+          "a": "All three are great, but if you’re after nature and slower vibes, Madeira is ideal. [Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon) and [Porto](https://www.niv.travel/posts/porto-travel-guide) are busier and more urban, with larger digital nomad scenes. Depends what you're looking for. Though, [Lisbon](https://www.niv.travel/posts/things-to-do-in-lisbon) is widely regarded as one of the best digital nomad cities in the world."
+        },
+        {
+          "q": "Is Madeira safe for solo female travellers?",
+          "a": "Absolutely! Madeira is one of the safest places I’ve travelled to. I’ve never felt unsafe, even when wandering around solo. Just be mindful of the usual travel precautions and you’ll be fine!"
+        }
+      ]
     }
   ],
   "related": [
