@@ -119,6 +119,28 @@
 .faq details[open] summary::after { transform: rotate(45deg); color: var(--clay); }
 .faq details p { margin: 0 0 20px; font-size: 17px; }
 
+/* ---------- FAQs: the post's own section after the article (faqSection() in lib/render.js) ----------
+   Sand band, a sticky "{Place}, answered" heading on the left, numbered questions on the right. Questions and answers
+   both start after the number column (--n), so their left edges line up. */
+.pfaq { --n: 56px; background: var(--paper-2); padding: clamp(72px, 9vw, 128px) var(--gutter); border-top: 1px solid var(--line); }
+.pfaq__in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.pfaq__head { position: sticky; top: 110px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.pfaq__hand { display: inline-block; font: 400 clamp(21px, 2vw, 26px)/1.05 var(--f-serif); color: var(--clay); rotate: -1.5deg; }
+.pfaq__head .display { margin: 0; font-size: clamp(48px, 6vw, 84px); line-height: 1; }
+.pfaq__head p { margin: 8px 0 0; max-width: 40ch; font: 16px/1.5 var(--f-sans); color: var(--muted); }
+.pfaq .faq { margin: 0; }
+.pfaq .faq summary { justify-content: flex-start; gap: 20px; padding: 24px 0 20px; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; }
+.pfaq .faq summary::after { margin-left: auto; flex: none; width: 34px; height: 34px; display: grid; place-items: center; border: 1.5px solid currentColor; border-radius: 50%; font-size: 20px; line-height: 1; padding-bottom: 2px; box-sizing: border-box; }
+.pfaq .faq details[open] summary::after { border-color: var(--clay); }
+.pfaq__n { flex: none; width: calc(var(--n) - 20px); font: inherit; letter-spacing: .02em; color: var(--clay); }
+.pfaq .faq details p { margin: -4px 0 26px var(--n); max-width: 58ch; font: 17px/1.65 var(--f-sans); color: #1d2624; }
+.pfaq .faq details[open] p { animation: pfaq-in .45s var(--ease) both; }
+.pfaq .faq a { color: var(--clay); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+@keyframes pfaq-in { from { opacity: 0; translate: 0 -6px; } }
+@media (prefers-reduced-motion: reduce) { .pfaq .faq details[open] p { animation: none; } }
+@media (max-width: 900px) { .pfaq__in { grid-template-columns: minmax(0, 1fr); } .pfaq__head { position: static; } }
+@media (max-width: 760px) { .pfaq { --n: 44px; } .pfaq .faq details p { margin-left: 0; } }
+
 .signoff { font-family: var(--f-serif); font-size: 34px; line-height: 1.15; color: var(--ink); rotate: -1deg; }
 
 /* author: same as the homepage quote */

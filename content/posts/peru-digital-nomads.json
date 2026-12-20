@@ -802,40 +802,6 @@
     {
       "type": "paragraph",
       "text": "While cities like Lima are ideal for remote work with their modern amenities and fast internet, others like Cusco and Arequipa provide a more adventurous and cultural atmosphere that’s perfect for balancing work with exploration. The overall digital nomad experience in Peru is rich, rewarding, and absolutely worth it for any remote worker seeking adventure and cultural immersion."
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Peru For Digital Nomads"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Peru good for digital nomads?",
-          "a": "Absolutely. Peru combines breathtaking landscapes, rich culture, and reasonable living costs, making it an awesome spot for digital nomads seeking both work-friendly cities and adventure. Lima, especially, offers great amenities, while Cusco and Arequipa bring a creative, cultural vibe."
-        },
-        {
-          "q": "What is the best city in Peru for digital nomads?",
-          "a": "From my experience, Lima is the best city in Peru for digital nomads. It offers a perfect balance of modern amenities, fast and reliable internet, plenty of co-working spaces, and a vibrant digital nomad community. Neighbourhoods like Miraflores and Barranco are especially popular for their work-friendly cafés and scenic ocean views. However, Cusco is a close second. While it may not have as many co-working spaces as Lima, it offers a unique mix of history, culture, and stunning landscapes that make it an inspiring place to live and work. Both cities provide affordable living, but Lima’s infrastructure gives it the edge for remote work."
-        },
-        {
-          "q": "Is there a digital nomad visa for Peru?",
-          "a": "Not yet, but Peru has announced plans for a digital nomad visa allowing remote workers to stay for up to a year. It’s not officially launched yet, but I’ll update my guide once it’s live!"
-        },
-        {
-          "q": "How long should I spend in Peru?",
-          "a": "I spent almost a month in Peru and had a wonderful time. Though it is a very comfortable amount of time to see the country, you can feel free to allocate more time to this trip if you're working remotely or would like to explore more. As digital nomads we felt 3 weeks is a minimum and could see ourselves spending a week longer in Lima and Cusco each in order to balance out exploration and productivity. We know nomads who have made Lima their base for a month and spent all their time there. That's an option to consider if you’d like to stay in one spot for a longer time."
-        },
-        {
-          "q": "Is Peru safe for digital nomads?",
-          "a": "Yes, Peru is generally safe for digital nomads. Peru has a safe infrastructure and is well-frequented by tourists and expats, so you’ll feel relatively secure. As with any destination, it’s important to stay aware of your surroundings and take basic precautions, such as avoiding isolated areas at night and keeping an eye on your belongings. I found the locals to be friendly, and as a digital nomad, I felt comfortable throughout my journey."
-        },
-        {
-          "q": "Is WiFi in Peru good?",
-          "a": "WiFi in Peru varies, but in major cities like Lima, Cusco, and Arequipa, it's generally reliable and fast enough for most remote work tasks, including video calls. However, in more remote areas like Puno, the connection can be spotty. It’s always a good idea to check reviews of your accommodations to confirm the WiFi quality before you book."
-        }
-      ]
     }
   ],
   "related": [
@@ -857,5 +823,31 @@
     "arequipa",
     "puno",
     "huacachina"
+  ],
+  "faqs": [
+    {
+      "q": "Is Peru good for digital nomads?",
+      "a": "Absolutely. Peru combines breathtaking landscapes, rich culture, and reasonable living costs, making it an awesome spot for digital nomads seeking both work-friendly cities and adventure. Lima, especially, offers great amenities, while Cusco and Arequipa bring a creative, cultural vibe."
+    },
+    {
+      "q": "What is the best city in Peru for digital nomads?",
+      "a": "From my experience, Lima is the best city in Peru for digital nomads. It offers a perfect balance of modern amenities, fast and reliable internet, plenty of co-working spaces, and a vibrant digital nomad community. Neighbourhoods like Miraflores and Barranco are especially popular for their work-friendly cafés and scenic ocean views. However, Cusco is a close second. While it may not have as many co-working spaces as Lima, it offers a unique mix of history, culture, and stunning landscapes that make it an inspiring place to live and work. Both cities provide affordable living, but Lima’s infrastructure gives it the edge for remote work."
+    },
+    {
+      "q": "Is there a digital nomad visa for Peru?",
+      "a": "Not yet, but Peru has announced plans for a digital nomad visa allowing remote workers to stay for up to a year. It’s not officially launched yet, but I’ll update my guide once it’s live!"
+    },
+    {
+      "q": "How long should I spend in Peru?",
+      "a": "I spent almost a month in Peru and had a wonderful time. Though it is a very comfortable amount of time to see the country, you can feel free to allocate more time to this trip if you're working remotely or would like to explore more. As digital nomads we felt 3 weeks is a minimum and could see ourselves spending a week longer in Lima and Cusco each in order to balance out exploration and productivity. We know nomads who have made Lima their base for a month and spent all their time there. That's an option to consider if you’d like to stay in one spot for a longer time."
+    },
+    {
+      "q": "Is Peru safe for digital nomads?",
+      "a": "Yes, Peru is generally safe for digital nomads. Peru has a safe infrastructure and is well-frequented by tourists and expats, so you’ll feel relatively secure. As with any destination, it’s important to stay aware of your surroundings and take basic precautions, such as avoiding isolated areas at night and keeping an eye on your belongings. I found the locals to be friendly, and as a digital nomad, I felt comfortable throughout my journey."
+    },
+    {
+      "q": "Is WiFi in Peru good?",
+      "a": "WiFi in Peru varies, but in major cities like Lima, Cusco, and Arequipa, it's generally reliable and fast enough for most remote work tasks, including video calls. However, in more remote areas like Puno, the connection can be spotty. It’s always a good idea to check reviews of your accommodations to confirm the WiFi quality before you book."
+    }
   ]
 }

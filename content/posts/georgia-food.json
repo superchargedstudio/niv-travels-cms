@@ -247,32 +247,6 @@
     {
       "type": "paragraph",
       "text": "As someone who cherishes the joy of exploring new flavours across borders, I encourage you to visit Georgia if you’re a foodie!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Georgian Food"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "What is the famous food of Georgia? What is authentic Georgian food?",
-          "a": "Khinkalis and Khachapuris stand as the undisputed stars of Georgian cuisine, celebrated globally for their authenticity and rich flavours. Other famous dishes in authentic Georgian cuisine include Chashushuli, Kharcho, and Ojakhuri. Georgia is also known for its wines which go along excellently with the rich culinary array offered."
-        },
-        {
-          "q": "Is Georgian food healthy?",
-          "a": "How healthy your meal is in Georgian cuisine largely depends on the dish you choose. Heavy options like Ojakhuri feature fried meats, while extremely doughy and creamy dishes like Khachapuri may not be considered particularly healthy. However, it's worth noting that many Georgian dishes are rich in healthy fats because of the nuts used in cuisine. Also, Georgian dishes tend to be low in sugar and relatively light, offering a diverse range of options to suit various preferences."
-        },
-        {
-          "q": "Is Georgian food heavy?",
-          "a": "Georgian food is quite heavy with the copious amounts of meats, cheeses, and creamy sauces used in their dishes. Though you will be able to find lighter dishes such as Nigvziani Badrijani in Georgian cuisine."
-        },
-        {
-          "q": "What are the vegetarian options in Georgian food?",
-          "a": "Georgian cuisine has plenty of options for vegetarians such as Khachapuris and Nigvziani Badrijani. Though the meat dishes are extremely popular, you will have vegetarian options available in most Georgian restaurants."
-        }
-      ]
     }
   ],
   "related": [
@@ -288,5 +262,23 @@
     },
     "oldUrls": []
   },
-  "signoff": "Georgia's culinary landscape is a call out to the country's rich history and hospitality, which leaves every traveler with flavourful memories! Are you ready for it?"
+  "signoff": "Georgia's culinary landscape is a call out to the country's rich history and hospitality, which leaves every traveler with flavourful memories! Are you ready for it?",
+  "faqs": [
+    {
+      "q": "What is the famous food of Georgia? What is authentic Georgian food?",
+      "a": "Khinkalis and Khachapuris stand as the undisputed stars of Georgian cuisine, celebrated globally for their authenticity and rich flavours. Other famous dishes in authentic Georgian cuisine include Chashushuli, Kharcho, and Ojakhuri. Georgia is also known for its wines which go along excellently with the rich culinary array offered."
+    },
+    {
+      "q": "Is Georgian food healthy?",
+      "a": "How healthy your meal is in Georgian cuisine largely depends on the dish you choose. Heavy options like Ojakhuri feature fried meats, while extremely doughy and creamy dishes like Khachapuri may not be considered particularly healthy. However, it's worth noting that many Georgian dishes are rich in healthy fats because of the nuts used in cuisine. Also, Georgian dishes tend to be low in sugar and relatively light, offering a diverse range of options to suit various preferences."
+    },
+    {
+      "q": "Is Georgian food heavy?",
+      "a": "Georgian food is quite heavy with the copious amounts of meats, cheeses, and creamy sauces used in their dishes. Though you will be able to find lighter dishes such as Nigvziani Badrijani in Georgian cuisine."
+    },
+    {
+      "q": "What are the vegetarian options in Georgian food?",
+      "a": "Georgian cuisine has plenty of options for vegetarians such as Khachapuris and Nigvziani Badrijani. Though the meat dishes are extremely popular, you will have vegetarian options available in most Georgian restaurants."
+    }
+  ]
 }

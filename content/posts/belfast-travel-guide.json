@@ -536,28 +536,6 @@
     {
       "type": "paragraph",
       "text": "Catch that flight and visit Belfast and get a sense of Irish history, culture, and frolic with a pint of Guinness or a strong Irish coffee. I guarantee you that the *craic* is good and that you’ll have a *grand* time you won’t forget!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions For Solo Travellers In Belfast"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Belfast good for solo travel?",
-          "a": "Belfast is a great city for solo travellers. The people here and very friendly and there's plenty to do. It's also on the quieter side and there's never really any rush to explore anything here which makes it a very comfortable trip. Belfast is extremely safe and walkable which is another perk for solo travellers."
-        },
-        {
-          "q": "How many days do you need in Belfast?",
-          "a": "I'd say 3 days is enough to see Belfast and it's main attractions. If you live in Western Europe, you could even make a simple weekend trip out of it and have a blast!"
-        },
-        {
-          "q": "Is Ireland easy to travel alone?",
-          "a": "Yes, Ireland is quite easy to travel alone. With its well-connected transport system, hospitable locals, and safe environment, solo travellers can comfortably navigate and enjoy the country."
-        }
-      ]
     }
   ],
   "related": [
@@ -575,5 +553,19 @@
   },
   "cities": [
     "belfast"
+  ],
+  "faqs": [
+    {
+      "q": "Is Belfast good for solo travel?",
+      "a": "Belfast is a great city for solo travellers. The people here and very friendly and there's plenty to do. It's also on the quieter side and there's never really any rush to explore anything here which makes it a very comfortable trip. Belfast is extremely safe and walkable which is another perk for solo travellers."
+    },
+    {
+      "q": "How many days do you need in Belfast?",
+      "a": "I'd say 3 days is enough to see Belfast and it's main attractions. If you live in Western Europe, you could even make a simple weekend trip out of it and have a blast!"
+    },
+    {
+      "q": "Is Ireland easy to travel alone?",
+      "a": "Yes, Ireland is quite easy to travel alone. With its well-connected transport system, hospitable locals, and safe environment, solo travellers can comfortably navigate and enjoy the country."
+    }
   ]
 }

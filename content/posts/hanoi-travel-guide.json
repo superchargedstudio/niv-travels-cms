@@ -601,32 +601,6 @@
     {
       "type": "paragraph",
       "text": "Hanoi’s a great city for solo travellers, digital nomads, backpackers, budget travellers, young couples, and nature lovers. You’re bound to have a good time here! With this travel guide in hand, you can confidently navigate the ins and outs of Hanoi, making the most of your visit and creating new memories in this captivating city."
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Hanoi"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Hanoi good for solo travel?",
-          "a": "Absolutely! Hanoi is a fantastic choice for solo travellers. With a vibrant atmosphere, friendly locals, and a wide range of activities, the city caters to diverse preferences. The Old Quarter, Hoan Kiem Lake, and unique spots like Train Street provide plenty of opportunities to immerse oneself in the city's charm. Whether exploring trendy cafes, joining group tours, or meeting fellow travellers, solo adventurers can make the most of Hanoi's rich cultural experience."
-        },
-        {
-          "q": "Is Hanoi good for digital nomads?",
-          "a": "I had a wonderful time as a digital nomad in Hanoi doing some of my best work in the beautiful accommodations and cafes Hanoi has to offer. For digital nomads, Hanoi offers a relaxed atmosphere with fast and reliable wifi, affordable living costs, and a growing startup scene. The city boasts numerous trendy cafes and coworking spaces, creating a conducive environment for remote work. Hanoi's social scene and the presence of fellow nomads further enhance the experience for those working while exploring the city."
-        },
-        {
-          "q": "What to avoid in Hanoi?",
-          "a": "While Hanoi is generally safe and welcoming, it's advisable to exercise caution in certain areas. Places like Beer Street, known for its touristy and noisy scene, might not appeal to everyone (though I loved the hustle & bustle!). When visiting popular spots like Train Street, be aware of guards, and follow any specific entry procedures to ensure a smooth experience."
-        },
-        {
-          "q": "Should I go to Ho Chi Minh City or Hanoi?",
-          "a": "Personally, I recommend visiting both cities to truly experience the cultural differences between the north and south of Vietnam. Though choosing between Ho Chi Minh City and Hanoi depends on personal preferences. Hanoi offers a more laid-back and cultural experience, with its historic Old Quarter and scenic locations. On the other hand, Ho Chi Minh City has a faster pace, a modern vibe, and a bustling urban atmosphere. Whether you prefer the charm of Hanoi or the dynamic energy of Ho Chi Minh City, it ultimately comes down to the type of atmosphere and experiences you seek in your Vietnam adventure."
-        }
-      ]
     }
   ],
   "related": [
@@ -644,5 +618,23 @@
   },
   "cities": [
     "hanoi"
+  ],
+  "faqs": [
+    {
+      "q": "Is Hanoi good for solo travel?",
+      "a": "Absolutely! Hanoi is a fantastic choice for solo travellers. With a vibrant atmosphere, friendly locals, and a wide range of activities, the city caters to diverse preferences. The Old Quarter, Hoan Kiem Lake, and unique spots like Train Street provide plenty of opportunities to immerse oneself in the city's charm. Whether exploring trendy cafes, joining group tours, or meeting fellow travellers, solo adventurers can make the most of Hanoi's rich cultural experience."
+    },
+    {
+      "q": "Is Hanoi good for digital nomads?",
+      "a": "I had a wonderful time as a digital nomad in Hanoi doing some of my best work in the beautiful accommodations and cafes Hanoi has to offer. For digital nomads, Hanoi offers a relaxed atmosphere with fast and reliable wifi, affordable living costs, and a growing startup scene. The city boasts numerous trendy cafes and coworking spaces, creating a conducive environment for remote work. Hanoi's social scene and the presence of fellow nomads further enhance the experience for those working while exploring the city."
+    },
+    {
+      "q": "What to avoid in Hanoi?",
+      "a": "While Hanoi is generally safe and welcoming, it's advisable to exercise caution in certain areas. Places like Beer Street, known for its touristy and noisy scene, might not appeal to everyone (though I loved the hustle & bustle!). When visiting popular spots like Train Street, be aware of guards, and follow any specific entry procedures to ensure a smooth experience."
+    },
+    {
+      "q": "Should I go to Ho Chi Minh City or Hanoi?",
+      "a": "Personally, I recommend visiting both cities to truly experience the cultural differences between the north and south of Vietnam. Though choosing between Ho Chi Minh City and Hanoi depends on personal preferences. Hanoi offers a more laid-back and cultural experience, with its historic Old Quarter and scenic locations. On the other hand, Ho Chi Minh City has a faster pace, a modern vibe, and a bustling urban atmosphere. Whether you prefer the charm of Hanoi or the dynamic energy of Ho Chi Minh City, it ultimately comes down to the type of atmosphere and experiences you seek in your Vietnam adventure."
+    }
   ]
 }

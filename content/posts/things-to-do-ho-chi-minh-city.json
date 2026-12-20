@@ -433,28 +433,6 @@
       "fetchedAt": "2026-12-19T20:04:35.941Z"
     },
     {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Ho Chi Minh City"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Ho Chi Minh worth visiting?",
-          "a": "100% Ho Chi Minh city is thriving South East Asian metropolis worth visiting! There are tons of things to do in the city that will keep travellers occupied and entertained. Most importantly, Ho Chi Minh City is the best place in Vietnam to learn about the history of the country."
-        },
-        {
-          "q": "Is 3 days enough in Ho Chi Minh City?",
-          "a": "3 days is enough to experience Ho Chi Minh City. However if you have 4 days, you'll be able to take an extra day trip to explore the surrounding areas of Ho Chi Minh City such a Cu Chi Tunnels or the Mekong Delta."
-        },
-        {
-          "q": "Is Vietnam friendly to foreigners?",
-          "a": "VIetnam is one of the most friendly countries for travellers I've ever visited. The locals are very hospitable and tourist resources are easily accessible. Vietnam consistently ranks very high when in come to friendliness towards travellers."
-        }
-      ]
-    },
-    {
       "type": "signoff"
     }
   ],
@@ -473,5 +451,19 @@
   },
   "cities": [
     "ho-chi-minh-city"
+  ],
+  "faqs": [
+    {
+      "q": "Is Ho Chi Minh worth visiting?",
+      "a": "100% Ho Chi Minh city is thriving South East Asian metropolis worth visiting! There are tons of things to do in the city that will keep travellers occupied and entertained. Most importantly, Ho Chi Minh City is the best place in Vietnam to learn about the history of the country."
+    },
+    {
+      "q": "Is 3 days enough in Ho Chi Minh City?",
+      "a": "3 days is enough to experience Ho Chi Minh City. However if you have 4 days, you'll be able to take an extra day trip to explore the surrounding areas of Ho Chi Minh City such a Cu Chi Tunnels or the Mekong Delta."
+    },
+    {
+      "q": "Is Vietnam friendly to foreigners?",
+      "a": "VIetnam is one of the most friendly countries for travellers I've ever visited. The locals are very hospitable and tourist resources are easily accessible. Vietnam consistently ranks very high when in come to friendliness towards travellers."
+    }
   ]
 }

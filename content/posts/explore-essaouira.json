@@ -444,48 +444,6 @@
     },
     {
       "type": "signoff"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Essaouira"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Essaouira Morocco worth visiting?",
-          "a": "Absolutely! Essaouira is a must-visit destination in Morocco. Its bohemian charm, vibrant culture, and stunning coastline make it a unique and memorable experience. It’s one of my favourite places i’ve ever been to."
-        },
-        {
-          "q": "Why is Essaouira famous?",
-          "a": "Essaouira is famous for its picturesque blue-hued harbour, vibrant medina filled with artisanal shops, and as a UNESCO World Heritage Site. It's also known for its laid-back atmosphere and artistic community."
-        },
-        {
-          "q": "How safe is Essaouira?",
-          "a": "Essaouira is generally very safe for travellers. With friendly locals and a relaxed vibe, you can explore the city day or night with peace of mind. As a solo traveller, I encountered no safety issues there."
-        },
-        {
-          "q": "Can you swim in the sea in Essaouira?",
-          "a": "Yes, you can swim in the sea in Essaouira. There are plenty of water activities going on by the coast such as surfing, kite surfing, horse riding, etc. Just like most coastal places, only go swimming in permitted areas where others are around."
-        },
-        {
-          "q": "How many days do you need in Essaouira?",
-          "a": "Ideally, 2 days is enough to explore Essaouira thoroughly. This allows time to soak in the sights, enjoy the beach, and experience the local culture without feeling rushed. Though if you’re short on time, you can take a day trip from Marrakech."
-        },
-        {
-          "q": "Is Essaouira more expensive than Marrakech?",
-          "a": "Essaouira is definitely more budget-friendly compared to Marrakech in almost all aspects. I found Essaouira to be more budget friendly as well as more charming in comparison to Marrakech."
-        },
-        {
-          "q": "Is Essaouira good for digital nomads?",
-          "a": "Essaouira is good for digital nomads, offering reliable internet, coworking spaces like NOQTA Space, and a laid-back atmosphere for work and relaxation. I could comfortably spend a week or two in Essaouira working remotely if I had to. Though if you’re looking to stay there for a longer period of time, you might run out of things to do since it’s a small city — but hey, if you like smaller towns, this might be your spot!"
-        },
-        {
-          "q": "Is Essaouira good for solo travellers?",
-          "a": "Essaouira is a great destination for solo travellers because of its small town old-school vibe and hippie culture. With its welcoming locals, safe streets, and plenty of activities to enjoy alone, you'll feel right at home exploring this charming coastal city on your own. Plus, since it's a cozy town with a central hangout spot, you'll probably bump into familiar faces and make new friends along the way."
-        }
-      ]
     }
   ],
   "related": [
@@ -504,5 +462,39 @@
   "cities": [
     "essaouira"
   ],
-  "signoff": "Pack your bags, embrace the laid-back vibe, and get ready to discover Essaouira's magic on your next getaway."
+  "signoff": "Pack your bags, embrace the laid-back vibe, and get ready to discover Essaouira's magic on your next getaway.",
+  "faqs": [
+    {
+      "q": "Is Essaouira Morocco worth visiting?",
+      "a": "Absolutely! Essaouira is a must-visit destination in Morocco. Its bohemian charm, vibrant culture, and stunning coastline make it a unique and memorable experience. It’s one of my favourite places i’ve ever been to."
+    },
+    {
+      "q": "Why is Essaouira famous?",
+      "a": "Essaouira is famous for its picturesque blue-hued harbour, vibrant medina filled with artisanal shops, and as a UNESCO World Heritage Site. It's also known for its laid-back atmosphere and artistic community."
+    },
+    {
+      "q": "How safe is Essaouira?",
+      "a": "Essaouira is generally very safe for travellers. With friendly locals and a relaxed vibe, you can explore the city day or night with peace of mind. As a solo traveller, I encountered no safety issues there."
+    },
+    {
+      "q": "Can you swim in the sea in Essaouira?",
+      "a": "Yes, you can swim in the sea in Essaouira. There are plenty of water activities going on by the coast such as surfing, kite surfing, horse riding, etc. Just like most coastal places, only go swimming in permitted areas where others are around."
+    },
+    {
+      "q": "How many days do you need in Essaouira?",
+      "a": "Ideally, 2 days is enough to explore Essaouira thoroughly. This allows time to soak in the sights, enjoy the beach, and experience the local culture without feeling rushed. Though if you’re short on time, you can take a day trip from Marrakech."
+    },
+    {
+      "q": "Is Essaouira more expensive than Marrakech?",
+      "a": "Essaouira is definitely more budget-friendly compared to Marrakech in almost all aspects. I found Essaouira to be more budget friendly as well as more charming in comparison to Marrakech."
+    },
+    {
+      "q": "Is Essaouira good for digital nomads?",
+      "a": "Essaouira is good for digital nomads, offering reliable internet, coworking spaces like NOQTA Space, and a laid-back atmosphere for work and relaxation. I could comfortably spend a week or two in Essaouira working remotely if I had to. Though if you’re looking to stay there for a longer period of time, you might run out of things to do since it’s a small city — but hey, if you like smaller towns, this might be your spot!"
+    },
+    {
+      "q": "Is Essaouira good for solo travellers?",
+      "a": "Essaouira is a great destination for solo travellers because of its small town old-school vibe and hippie culture. With its welcoming locals, safe streets, and plenty of activities to enjoy alone, you'll feel right at home exploring this charming coastal city on your own. Plus, since it's a cozy town with a central hangout spot, you'll probably bump into familiar faces and make new friends along the way."
+    }
+  ]
 }

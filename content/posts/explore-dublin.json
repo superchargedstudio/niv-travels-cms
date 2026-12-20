@@ -542,44 +542,6 @@
     {
       "type": "paragraph",
       "text": "To summarize this post: go to the Guinness Storehouse, party in Temple Bar, and check out some of the spots that the Dublin Pass has to offer. If you can, you must Squeeze in a day trip to the Cliffs of Moher or Giant’s Causeway. You’re bound to have a good time! Your wallet’s not going to be too happy but you'll surely have an experience worth remembering!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Travelling Solo In Dublin"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Dublin a good place to solo travel?",
-          "a": "Absolutely, Dublin is a fantastic destination for solo travellers. The city is brimming with friendly locals, historical sites, and vibrant culture, making it easy to explore on your own and feel welcomed. It's hands down of the best cities for solo travellers in my experience!"
-        },
-        {
-          "q": "Is Ireland easy to travel alone?",
-          "a": "Yes, Ireland is quite easy to travel alone. With its well-connected transport system, friendly folks, and safe environment, solo travellers can comfortably navigate and enjoy the country. Even for the locations that are far out, there are multiples tour companies organizing trips there everyday so you don't really need a car."
-        },
-        {
-          "q": "How many days is ideal in Dublin?",
-          "a": "I'd say 3-4 days would be good enough to get a fulfilling taste of the city and culture. This time frame is enough to visit the top attarctions that interest you most as well."
-        },
-        {
-          "q": "Is Dublin a walkable city?",
-          "a": "Dublin is indeed a very walkable city. Most of its main attractions, charming streets, and vibrant neighbourhoods are within easy walking distance, making it perfect for exploring on foot frm the city centre."
-        },
-        {
-          "q": "Is Dublin friendly to foreigners?",
-          "a": "Yes, Dublin is known for its friendly and welcoming locals. As a foreigner, you'll find people are generally helpful and eager to share their love for the city, making your travel experience much better."
-        },
-        {
-          "q": "Is Ireland an affordable vacation?",
-          "a": "In my experience, Dublin was one of the most expensive cities I've visited as a solo traveller. If you're looking for a budget destination, Dublin may not be for you. However, if you have the money to spend on a super fun-filled trip that you're guaranteed to love, it's worth making the trip to Dublin."
-        },
-        {
-          "q": "Is Dublin or Belfast better?",
-          "a": "Between Belfast and Dublin, both cities have their unique charm and are worth visiting. I had a wonderful time in both cities! Dublin has a more international and globalized feel whereas Belfast has a more traditional grandfather-like charm to it. If you're interested in learning more about Belfast, read my [Belfast Travel Guide](https://www.niv.travel/posts/belfast-travel-guide)."
-        }
-      ]
     }
   ],
   "related": [
@@ -597,5 +559,35 @@
   },
   "cities": [
     "dublin"
+  ],
+  "faqs": [
+    {
+      "q": "Is Dublin a good place to solo travel?",
+      "a": "Absolutely, Dublin is a fantastic destination for solo travellers. The city is brimming with friendly locals, historical sites, and vibrant culture, making it easy to explore on your own and feel welcomed. It's hands down of the best cities for solo travellers in my experience!"
+    },
+    {
+      "q": "Is Ireland easy to travel alone?",
+      "a": "Yes, Ireland is quite easy to travel alone. With its well-connected transport system, friendly folks, and safe environment, solo travellers can comfortably navigate and enjoy the country. Even for the locations that are far out, there are multiples tour companies organizing trips there everyday so you don't really need a car."
+    },
+    {
+      "q": "How many days is ideal in Dublin?",
+      "a": "I'd say 3-4 days would be good enough to get a fulfilling taste of the city and culture. This time frame is enough to visit the top attarctions that interest you most as well."
+    },
+    {
+      "q": "Is Dublin a walkable city?",
+      "a": "Dublin is indeed a very walkable city. Most of its main attractions, charming streets, and vibrant neighbourhoods are within easy walking distance, making it perfect for exploring on foot frm the city centre."
+    },
+    {
+      "q": "Is Dublin friendly to foreigners?",
+      "a": "Yes, Dublin is known for its friendly and welcoming locals. As a foreigner, you'll find people are generally helpful and eager to share their love for the city, making your travel experience much better."
+    },
+    {
+      "q": "Is Ireland an affordable vacation?",
+      "a": "In my experience, Dublin was one of the most expensive cities I've visited as a solo traveller. If you're looking for a budget destination, Dublin may not be for you. However, if you have the money to spend on a super fun-filled trip that you're guaranteed to love, it's worth making the trip to Dublin."
+    },
+    {
+      "q": "Is Dublin or Belfast better?",
+      "a": "Between Belfast and Dublin, both cities have their unique charm and are worth visiting. I had a wonderful time in both cities! Dublin has a more international and globalized feel whereas Belfast has a more traditional grandfather-like charm to it. If you're interested in learning more about Belfast, read my [Belfast Travel Guide](https://www.niv.travel/posts/belfast-travel-guide)."
+    }
   ]
 }

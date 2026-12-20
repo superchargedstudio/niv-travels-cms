@@ -715,40 +715,6 @@
       "text": "📱 [Get An Airalo eSIM For Belgrade Today →](https://airalo.pxf.io/EKo5mn)"
     },
     {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Belgrade"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Belgrade good for solo travellers?",
-          "a": "Absolutely! I spent two weeks solo in Belgrade and found it to be both safe and welcoming. The city's lively atmosphere and friendly locals make it easy to explore on your own, and there are plenty of spots where you can meet fellow travellers."
-        },
-        {
-          "q": "Is Belgrade tourist friendly?",
-          "a": "Yes, Belgrade is quite tourist-friendly. The locals are hospitable, and the city is well set up for visitors, with plenty of signs in English and a handful of tourist attractions to enjoy."
-        },
-        {
-          "q": "Can you speak English in Belgrade?",
-          "a": "Yes, English is widely spoken in Belgrade, especially in tourist areas, cafés, and restaurants. I had no trouble communicating during my stay, and most people were eager to help if I needed directions or recommendations."
-        },
-        {
-          "q": "Is Belgrade a walkable city?",
-          "a": "Belgrade is very walkable, particularly around the city centre and Stari Grad. I often strolled between major attractions like Kalemegdan Park, Skadarlija, and Kneza Mihaila Street without needing to rely on public transport. As needed, I took Ubers and public transport. Though if you're in Stari Grad, the area is extremely walkable."
-        },
-        {
-          "q": "Is it safe to walk around Belgrade at night?",
-          "a": "Yes, I found Belgrade to be safe at night, especially in the busy central areas. While it’s always wise to stay aware of your surroundings, I never felt uncomfortable walking around in the evenings, even as a solo traveller."
-        },
-        {
-          "q": "Is Belgrade cheap?",
-          "a": "Belgrade is more affordable compared to most European tourist hubs, making it perfect for solo travellers on a budget. From accommodation to food, you can enjoy a high quality of life without breaking the bank, which was one of the things I loved most about the city."
-        }
-      ]
-    },
-    {
       "type": "signoff"
     }
   ],
@@ -767,5 +733,31 @@
   },
   "cities": [
     "belgrade"
+  ],
+  "faqs": [
+    {
+      "q": "Is Belgrade good for solo travellers?",
+      "a": "Absolutely! I spent two weeks solo in Belgrade and found it to be both safe and welcoming. The city's lively atmosphere and friendly locals make it easy to explore on your own, and there are plenty of spots where you can meet fellow travellers."
+    },
+    {
+      "q": "Is Belgrade tourist friendly?",
+      "a": "Yes, Belgrade is quite tourist-friendly. The locals are hospitable, and the city is well set up for visitors, with plenty of signs in English and a handful of tourist attractions to enjoy."
+    },
+    {
+      "q": "Can you speak English in Belgrade?",
+      "a": "Yes, English is widely spoken in Belgrade, especially in tourist areas, cafés, and restaurants. I had no trouble communicating during my stay, and most people were eager to help if I needed directions or recommendations."
+    },
+    {
+      "q": "Is Belgrade a walkable city?",
+      "a": "Belgrade is very walkable, particularly around the city centre and Stari Grad. I often strolled between major attractions like Kalemegdan Park, Skadarlija, and Kneza Mihaila Street without needing to rely on public transport. As needed, I took Ubers and public transport. Though if you're in Stari Grad, the area is extremely walkable."
+    },
+    {
+      "q": "Is it safe to walk around Belgrade at night?",
+      "a": "Yes, I found Belgrade to be safe at night, especially in the busy central areas. While it’s always wise to stay aware of your surroundings, I never felt uncomfortable walking around in the evenings, even as a solo traveller."
+    },
+    {
+      "q": "Is Belgrade cheap?",
+      "a": "Belgrade is more affordable compared to most European tourist hubs, making it perfect for solo travellers on a budget. From accommodation to food, you can enjoy a high quality of life without breaking the bank, which was one of the things I loved most about the city."
+    }
   ]
 }

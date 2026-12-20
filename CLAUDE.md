@@ -137,6 +137,13 @@ continue otherwise). Warnings are content to tidy in the editor.
   Travelpayouts' partner links API, with the post's slug as `sub_id`. Links that already carry a partner ID (`cid=`/`aid=`) and short
   links are left alone. Needs TRAVELPAYOUTS_TOKEN, TRAVELPAYOUTS_TRS and TRAVELPAYOUTS_MARKER in `.env` (git-ignored; never commit
   the token). Without them, or if the API fails, links stay as typed and the save goes on.
+- FAQs (`faqs`: `q`, `a`; optional `faqHeading`; `faqSection()` in `lib/render.js`, styles in `post.css` under "FAQs") are the post's own
+  section after the article and author bio, before "Recommended for you": a sand band with a sticky heading on the left (handwritten
+  "Before you ask", then "{Location tag}, answered", or "Your questions, answered" for Worldwide, unless `faqHeading` is typed) and
+  numbered questions on the right (01, 02… the same size as the question; question and answer start at the same left edge; the first
+  is open). It sits outside the body, so it is never in the contents list. Its questions also go out as `FAQPage` JSON-LD (`faqLd()` in
+  `lib/seo.js`), from the same text. The editor shows it as a FAQs box under the body. The old `faq` body block still renders but is out
+  of the + menu; all 20 posts with FAQs were moved to the field (their "Frequently Asked Questions…" H2 removed, dates untouched).
 - Editor shortcuts: ⌘⌥2…⌘⌥6 make a line H2…H6, ⌘⌥0 body text (`e.code`, since Option changes `e.key` on a Mac).
 - Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
   blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.
@@ -194,7 +201,7 @@ continue otherwise). Warnings are content to tidy in the editor.
 ### 5. Structured data (JSON-LD)
 - Home: `WebSite` + `Person` (Niv Travels is a personal blog, so the publisher is the Person `#person`).
 - Every post: `BlogPosting` (headline, description, image, datePublished, dateModified, author, publisher,
-  canonical URL) + `BreadcrumbList` (Home › All posts › post). `/latest-posts`: `BreadcrumbList`.
+  canonical URL) + `BreadcrumbList` (Home › All posts › post). Posts with FAQs add `FAQPage`. `/latest-posts`: `BreadcrumbList`.
 - Build JSON-LD only with the helpers in `lib/seo.js`, from the same values as the meta tags, so they never disagree.
 
 ### 6. Headings and media

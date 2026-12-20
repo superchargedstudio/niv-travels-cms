@@ -159,7 +159,7 @@
   const countryLine = p => { const n = (p.countries || []).map(c => (COLS.countries || []).find(x => x.id === c)?.name).filter(Boolean); return n.length > 3 ? ((COLS.countries || []).find(x => x.id === 'worldwide')?.name || 'Worldwide') : n.join(', '); };
   // Mirrors textOf() / readingTime() in lib/render.js.
   const textOf = v => typeof v === 'string' ? v + ' ' : Array.isArray(v) ? v.map(textOf).join('') : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => !['src', 'url', 'href', 'link', 'html', 'type', 'level', 'label'].includes(k)).map(([, x]) => textOf(x)).join('') : '';
-  const readMins = p => Math.max(1, Math.round(textOf([p.intro, p.body, p.signoff]).split(/\s+/).filter(Boolean).length / 220));
+  const readMins = p => Math.max(1, Math.round(textOf([p.intro, p.body, p.signoff, p.faqs]).split(/\s+/).filter(Boolean).length / 220));
   const summaryOf = v => {
     if (!v || typeof v !== 'object') return '';
     const t = v.text || v.title || v.name || v.label || v.q || v.slug || v.path || '';
@@ -657,6 +657,27 @@
           richEdit('p', 'cv-disc', post, 'disclosure', 'Optional affiliate disclosure. Leave empty to hide it.'))];
     }
 
+    // ----- FAQs: the post's own section after the article (post.faqs; faqSection() in lib/render.js) -----
+    function faqBox() {
+      // Kept off the post until a question is added, so opening a post without FAQs never changes it.
+      const arr = post.faqs || [];
+      const keep = () => { if (arr.length) post.faqs = arr; else delete post.faqs; };
+      const autoHead = () => { const w = post.city || autoLocation(post); return w && w !== 'Worldwide' ? `${w}, answered` : 'Your questions, answered'; };
+      const head = plainEdit('h2', 'cv-pfaq__h', post, 'faqHeading', autoHead());
+      hooks.push(() => head.dataset.ph = autoHead());
+      const list = h('div', { class: 'cv-faq cv-pfaq__list' });
+      const draw = () => fill(list, ...rows(arr, (q, i) => h('div', { class: 'cv-q' },
+        h('span', { class: 'cv-pfaq__n' }, String(i + 1).padStart(2, '0')),
+        h('div', {}, plainEdit('div', 'cv-q__q', q, 'q', 'Question'), richEdit('p', '', q, 'a', 'Answer'))), '+ Add question', () => { keep(); draw(); changed(); }));
+      draw();
+      return h('section', { class: 'cv-pfaq' },
+        h('div', { class: 'cv-pfaq__head' },
+          h('span', { class: 'cv-end__lab' }, 'FAQs · their own section after the post (optional)'),
+          h('span', { class: 'cv-pfaq__hand' }, 'Before you ask'), head,
+          h('p', { class: 'cv-pfaq__note' }, 'The heading is automatic from the location tag. Type to replace it. FAQs stay out of the contents list.')),
+        list);
+    }
+
     // ----- country header: photo, name (the page's H1), alt text, stamp label, subheading -----
     function countryHeader() {
       const im = post.image || {};
@@ -1105,7 +1126,7 @@
       if (type === 'image') el.querySelector('.ph').pick();
       else ([...el.querySelectorAll('.ed-t, textarea, input[type=url]')].find(n => !(n.value ?? n.textContent)) || el.querySelector('.ed-t'))?.focus();
     }
-    const MENU = () => [['Heading', '', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t) && t !== 'imagePair' && t !== 'dish' && t !== 'signoff').map(([t, s]) => [s.label, ['video', 'embed'].includes(t) ? '' : s.hint || '', t])];
+    const MENU = () => [['Heading', '', 'heading'], ['Bulleted list', '', 'list'], ['Quote', '', 'quote'], ...Object.entries(BL).filter(([t]) => !TEXT_TYPES.includes(t) && t !== 'imagePair' && t !== 'dish' && t !== 'signoff' && t !== 'faq').map(([t, s]) => [s.label, ['video', 'embed'].includes(t) ? '' : s.hint || '', t])];
     // "/" typed on an empty line opens the block menu; letters after it filter the list. Esc closes it and leaves the text.
     // A line that is "/" plus a word (no spaces) shows the menu; after Esc it stays shut until the "/" is gone.
     let slash = null, slashOff = null;
@@ -1413,6 +1434,7 @@
             const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
           } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd),
+        isC ? null : faqBox(),
         h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video, or Skyscanner widget code to add a Flights card, or GetYourGuide widget code to add Tours. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
       tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
       numberDishes();

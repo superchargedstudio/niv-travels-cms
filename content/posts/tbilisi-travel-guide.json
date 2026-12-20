@@ -656,32 +656,6 @@
     {
       "type": "paragraph",
       "text": "From the old-world charm of Old Tbilisi to the eclectic vibes of Fabrika, Tbilisi invites you to immerse yourself in its beauty, culture, and hospitality. Visiting Tbilisi will be an unforgettable journey through Georgia's unique culture. Cheers to the wonders of Tbilisi, a city where art, history, and culture converge, creating travel memories to live on for years. Bon voyage!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Tbilisi"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Tbilisi good for digital nomads?",
-          "a": "Tbilisi is great for digital nomads! It’s affordable, modern, and has good access to facilities. On top of that, Tbilisi has a hip culture and an extremely creative vibe which fits in well with the needs of most digital nomads. Additionally, nomadic remote entrepreneurs can consider setting up their businesses in Georgia too because of the famously low 1% business tax rate in the country."
-        },
-        {
-          "q": "Is Georgia good for solo travellers?",
-          "a": "Georgia is a wonderful destination for solo travellers given its hospitable culture and plenty of activities for travellers. Whether you’re looking for an introverted escape in Georgian culture & nature or you’re looking to socialize with locals & tourists alike, Georgia will definitely give you what you need as a solo traveller."
-        },
-        {
-          "q": "Is Tbilisi safe to visit now?",
-          "a": "Tbilisi is very safe as a city for travellers. Georgia, as a country, is generally considered a safe destination for tourists. Though naturally, like any place, it has its considerations and you should always have your wits about you. You can have an effortless and safe visit to Tbilisi without any addtional extra effort."
-        },
-        {
-          "q": "Is it safe to go to Tbilisi at night?",
-          "a": "Tbilisi has a fun and energetic nightlife scene which is considered to be safe by locals and tourists alike. Like going out at night anywhere, just maintain precautions like you would anywhere else and you should have a hassle free experience. You can go ahead and enjoy the nightlife here as you please."
-        }
-      ]
     }
   ],
   "related": [
@@ -699,5 +673,23 @@
   },
   "cities": [
     "tbilisi"
+  ],
+  "faqs": [
+    {
+      "q": "Is Tbilisi good for digital nomads?",
+      "a": "Tbilisi is great for digital nomads! It’s affordable, modern, and has good access to facilities. On top of that, Tbilisi has a hip culture and an extremely creative vibe which fits in well with the needs of most digital nomads. Additionally, nomadic remote entrepreneurs can consider setting up their businesses in Georgia too because of the famously low 1% business tax rate in the country."
+    },
+    {
+      "q": "Is Georgia good for solo travellers?",
+      "a": "Georgia is a wonderful destination for solo travellers given its hospitable culture and plenty of activities for travellers. Whether you’re looking for an introverted escape in Georgian culture & nature or you’re looking to socialize with locals & tourists alike, Georgia will definitely give you what you need as a solo traveller."
+    },
+    {
+      "q": "Is Tbilisi safe to visit now?",
+      "a": "Tbilisi is very safe as a city for travellers. Georgia, as a country, is generally considered a safe destination for tourists. Though naturally, like any place, it has its considerations and you should always have your wits about you. You can have an effortless and safe visit to Tbilisi without any addtional extra effort."
+    },
+    {
+      "q": "Is it safe to go to Tbilisi at night?",
+      "a": "Tbilisi has a fun and energetic nightlife scene which is considered to be safe by locals and tourists alike. Like going out at night anywhere, just maintain precautions like you would anywhere else and you should have a hassle free experience. You can go ahead and enjoy the nightlife here as you please."
+    }
   ]
 }

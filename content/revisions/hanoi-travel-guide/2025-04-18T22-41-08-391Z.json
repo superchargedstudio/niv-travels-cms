@@ -1,0 +1,648 @@
+{
+  "name": "Hanoi Travel Guide",
+  "slug": "hanoi-travel-guide",
+  "status": "published",
+  "createdAt": "2023-05-24T08:17:56.840Z",
+  "publishedAt": "2023-05-24T08:17:56.840Z",
+  "updatedAt": "2025-04-18T22:41:08.391Z",
+  "title": "Hanoi Solo Travel Guide: Day Trips, Things To Do, Where To Stay",
+  "intro": "Discover the bustling charm, top attractions, and natural beauty of Hanoi, a city perfect for solo travellers, backpackers, and digital nomads.",
+  "header": "The Ultimate Hanoi Solo Travel Guide: Day Trips, Things To Do, Where To Stay",
+  "hero": {
+    "src": "/uploads/webflow/6470ab1929b92d48d45dc406-train-street-in-hanoi.jpg"
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "vietnam"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious Vietnamese Banh Mis or Egg Coffees. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Hanoi For Solo Travellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi is the biggest city in Northern Vietnam with over 8 million people residing in this metropolis. The city is a popular destination as part of a larger South East Asia trip for travellers of all kinds. Hanoi is particularly popular among solo travellers, digital nomads, young couples, and backpackers in their 20s and 30s."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi is a bustling city with tons to do, however, it’s less intense than its southern counterpart, Ho Chi Minh City. I’d say 4 days would be enough to cover the main attractions of Hanoi. In addition to everything the city of Hanoi has to offer, it’s an ideal base to explore the rest of northern Vietnam which is famous for its natural beauty. Hanoi is the perfect starting point for trips to the blue waters of Ha Long Bay, the green hills of Ninh Binh, and the mountainous drive of Ha Giang Loop."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here’s a travel guide which will help you navigate the ins and outs of Hanoi if this is your first time visiting, especially if you’re a solo traveller or a digital nomad."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Things To Do In Hanoi"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Explore The Old Quarter"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Old Quarter, known locally as Hoan Kiem, is the heart and soul of Hanoi. The Old Quarter of Hanoi is filled with trendy cafes and street restaurants around every corner. This neighbourhood is as lively and charming as it gets with its traditional Vietnamese architecture, ancient streets, and constant movement."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe8f4-6470ab35a93d52282ecae5a4-hanoi-old-quarter-at-night.jpg",
+      "caption": "Hanoi Old Quarter at Night"
+    },
+    {
+      "type": "paragraph",
+      "text": "Don't forget to have your camera ready, as this area presents numerous picturesque scenes, allowing you to capture the everyday life of the Hanoi locals. Rest assured, you’ll be spending the majority of your time here during your time in Hanoi."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Take A Stroll By Hoan Kiem Lake"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the midst of the Old Quarter is the beautiful Hoan Kiem Lake. It’s a chill place to take a walk at any point of the day or the night. In the morning, you can find plenty of people running, playing badminton, dancing, and participating in group workouts. As the sun sets, you’ll see plenty of people coming here to enjoy the atmosphere of street vendors, food carts, and local musicians."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Write A Special Note For The World At The Note Coffee"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Note Coffee is a world-famous cafe whose insides are adorned with thousands of sticky notes from visitors from all corners of the globe. With 4 floors to explore, you’ll find yourself lost in a sea of life lessons, inspirational quotes, and thought-provoking conversations."
+    },
+    {
+      "type": "paragraph",
+      "text": "But this isn’t just any coffee shop – it’s a place where people come to leave their mark on the world, share their hopes and dreams, and connect with others in meaningful ways."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe8fe-66199de3dc2d8d92e3c32f13-the-note-coffee.jpg",
+      "caption": "The Note Coffee in Hanoi, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you’re looking to write a message of love to a special someone, leave a note of encouragement for the world to see, or simply enjoy a delicious cup of coffee in a truly unique setting, The Note Coffee is the perfect place to start. So come on in, grab a pen, and start writing the life you always talked about. Who knows – your message could change someone’s life forever."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Shop At The Night Market"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi's night market is a lively and bustling event that takes place every evening in the midst of The Old Quarter. Like most markets in South East Asia, you can find everything under the sun for extremely affordable prices here in Hanoi. Exploring Hanoi's night market is not only an opportunity to hunt for unique finds but also a chance to immerse yourself in the vibrant local culture. Just don’t forget to haggle here when the sellers quote you a price!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Watch A Train Pass By At Train Street"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi’s Train Street is one of the most popular attractions in the city among tourists. Train Street is a tiny narrow railroad packed away in one of the backstreets of Hanoi surrounded by high narrow cafes, bars, and restaurants."
+    },
+    {
+      "type": "paragraph",
+      "text": "Timing is crucial when visiting this remarkable spot. If you’re there at the right time, you'll be treated to an extraordinary sight: a train passing by mere feet away from your balcony while enjoying some delicious Vietnamese cuisine and drinks. The train is supposed to pass only 2 to 3 times a day, so make sure you research the train schedule for the day before going."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe917-6470ab4fa61024d9b32d3978-lunch-at-train-street-in-hanoi.jpg",
+      "caption": "Bun Cha for Lunch at Train Street in Hanoi, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "It’s a little perplexing how Train Street works. I spoke to some travellers who said they had a hard time getting in because of the guards positioned at the entrance. To deal with the guards, simply go to the entrance barricade and wait for a restaurant host to approach you and invite you inside. It’s all smooth sailing from there — just order some good food and experience the railway magic."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Party On Hanoi’s Infamous Beer Street (Or Not)"
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "If you like a wild night..."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ta Hien Street, also known as Beer Street, is a thin 250-meter walking street in Hanoi with the wildest party scene in Hanoi. As the name suggests, Beer Street is a place where alcohol flows till the late hours of the night. It is the main place in Hanoi to party if you’re visiting! The nightlife here flows from the inside of clubs and pubs out to the streets, all blending into one beautiful messy night."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe8f8-6470ab69deace073b874e290-ta-hien-beer-street-in-hanoi.jpg",
+      "caption": "Ta Hien Beer Street in Hanoi, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Take note that Beer Street is really touristy and noisy, so it may not be your scene."
+    },
+    {
+      "type": "heading",
+      "level": "h4",
+      "text": "If a rowdy night is not for you… cocktails!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi boasts an amazing collection of upscale cocktail bars such as Polite & Co, Haflington, and Nê if you’re looking for something a lil fancy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Nê was particularly my favourite bar, thanks to its captivating Vietnamese cuisine-inspired cocktails. Nê skillfully crafted a selection of cocktails that drew inspiration from iconic Vietnamese dishes like Pho and Omai."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe920-6470ab7aa82b00b269f7054d-cocktails-in-hanoi.jpg",
+      "caption": "Cocktails in Hanoi: New Zealand Cocktail at Polite and Co. (left), Pho and Omai at Nê (right)"
+    },
+    {
+      "type": "paragraph",
+      "text": "For more bars, check out Lifestyle Asia’s blog post on top cocktail bars in Hanoi 👇"
+    },
+    {
+      "type": "paragraph",
+      "text": "🍸 [Visit These 7 Cocktail Bars In Hanoi For A Good Tippling Good Time →](https://www.lifestyleasia.com/bk/travel/visit-these-7-cocktail-bars-in-hanoi-for-a-tippling-good-time/)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Trips From Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi is a fun city, but the main draw of Hanoi is the wealth of trips you can take from Hanoi to explore the rest of the north. Don’t come to Hanoi solely to see the city — you must use Hanoi as your base to explore the stunning nature that’s all around the area."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Ha Long Bay: Explore The Blue Waters And Limestone Islands"
+    },
+    {
+      "type": "paragraph",
+      "text": "Undoubtedly, Ha Long Bay stands as one of the premier tourist attractions for most travellers embarking on a journey through Vietnam. Make sure this one is high up on your list. When you’re at Ha Long Bay, you’ll see a thousand mini-islands untouched by humans while cruising through rippling aquamarine waters."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe907-6470ab8aa93d52282ecb2e20-ha-long-bay.jpg",
+      "caption": "Ha Long Bay, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Look up and you’ll see timeless majestic limestone karsts. Look down and you’ll see calm ripples, perfectly tinted in shades of aquamarine."
+    },
+    {
+      "type": "quote",
+      "text": "“Ha Long Bay is a surreal landscape of limestone karsts erupting from the ocean like tidal waves made solid by magic and time.” - Visit Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whether you choose to cruise leisurely or engage in exciting activities like kayaking or swimming, the experience promises to be unforgettable."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe911-653b1f49e78207a80fdfff04-kayaking-in-ha-long-bay.jpg",
+      "caption": "Kayaking in Ha Long Bay, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "I took a day trip to Ha Long Bay through [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher) and it was an uber chill experience. Here’s the tour in case you’re interested:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"316517\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 316517,
+          "title": "Hanoi: Roundtrip Halong Bay Islands, Caves, Kayaking & Lunch",
+          "text": "Enjoy a Ha Long Bay day cruise with Hanoi transfers. Visit Sung Sot Cave, Titop Island, explore rock formations, and choose kayaking or a bamboo boat ride.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-round-trip-halong-bay-with-transfers-t316517/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/6317fd3b1d104.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 435,
+          "duration": "6 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"316517\"}",
+      "fetchedAt": "2026-12-19T20:04:18.888Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Fun Fact: Ha Long Bay literally translates to “Where The Dragon Descends To The Sea” which I thought made it the coolest possible name!*"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Ninh Binh: Cycle, Boat, And Hike In The Green Hills"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ninh Binh is a picturesque province in Vietnam that is colloquially known as *Ha Long Bay on Land*."
+    },
+    {
+      "type": "paragraph",
+      "text": "I went with a tour group to Ninh Binh and experienced its natural beauty through a trio of activities: cycling, boating, and hiking. As an adventure junkie, this was totally up my alley. To get our day started, we hopped on bicycles and rode through the green hilly landscape of Ninh Binh – taking all the greenery in while riding down the empty streets was such a treat!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe901-6470ab99eb26aa9e17e97571-lanscape-ninh-binh.jpg",
+      "caption": "The Green Hilly Landscape of Ninh Binh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Next, we headed to Trang An, a stunning eco-tourism haven known for its network of waterways and aquatic caves that cut through the hills. There, we took off on a 2-3 hour boat journey, rowing between the hills and through the enchanting caves."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe90b-6470aba7b9d9e13ff82bb9fd-trang-an-in-ninh-binh.jpg",
+      "caption": "Boating in Trang An, Ninh Binh"
+    },
+    {
+      "type": "paragraph",
+      "text": "To wrap up the day, we undertook a gruelling sweaty 20-minute climb to Hang Mua. Hang Mua is a vantage point on top of Mua Cave that takes approximately 500 steps to ascend. From this vantage point, you can catch a stunning panorama of Ninh Binh’s landscape."
+    },
+    {
+      "type": "paragraph",
+      "text": "To wrap up the day, we embarked on a 20-minute climb to reach the vantage point of Hang Mua. You’ll need to climb approximately 500 steep steps to get to this vantage point. Though it’s a gruelling and sweaty hike, the breathtaking panorama of Ninh Binh's landscape makes it all worthwhile."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe914-653b1fd82d5e3e4b6be07c46-atop-hang-mua-in-ninh-binh.jpg",
+      "caption": "Atop Hang Mua in Ninh Binh"
+    },
+    {
+      "type": "paragraph",
+      "text": "A day at Ninh Binh is an absolute battery drainer, but oh it’s so worth it 👌"
+    },
+    {
+      "type": "paragraph",
+      "text": "I took a one-day trip through [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&&cmp=Hanoi_Blog) and enjoyed every bit of it. I highly recommend this tour below if you’re considering a day trip from Hanoi:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/availability.frame\" data-gyg-tour-id=\"394680\" data-gyg-locale-code=\"en-US\" data-gyg-currency=\"USD\" data-gyg-widget=\"availability\" data-gyg-variant=\"horizontal\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-cmp=\"Hanoi\">",
+      "count": 1,
+      "tours": [
+        {
+          "id": 394680,
+          "title": "Ninh Binh: Hoa Lu, Trang An and Mua Caves Hiking Day Trip",
+          "text": "Discover the natural splendor and historical significance of Ninh Binh with a visit to Hoa Lu, Trang An, and Hang Mua Cave. Try delicious Vietnamese food. Learn about history in a simple, fun way.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-hoa-lu-trang-an-boat-ride-hang-mua-hiking-day-trip-t394680/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/5fe0267a55248.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 166,
+          "duration": "10 - 11 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"394680\"}",
+      "fetchedAt": "2026-12-19T20:04:19.163Z"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Ha Giang Loop: The Motorcycle Route"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Ha Giang Loop holds a coveted position on the travel bucket lists of many, drawing in travellers from around the world. The Ha Giang Loop is a 4-day motorcycle trip that starts in Hanoi and goes all the way up to the northern mountain. You can choose to do this trip alone or you can go as part of a tour. If you’re not an experienced motorcycle rider, there are many tours that provide you with a rider."
+    },
+    {
+      "type": "paragraph",
+      "text": "Throughout the trip, you will have the opportunity to make frequent stops at various scenic spots, immersing yourself in the awe-inspiring landscapes. Each night is spent in charming guest houses, allowing for meaningful interactions with locals from the different villages encountered along the way."
+    },
+    {
+      "type": "paragraph",
+      "text": "Regrettably, I was unable to experience the Ha Giang Loop during my trip. However, I’m confident I will come back to Vietnam to check this one off my bucket list."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some tours from [GetYourGuide](https://www.getyourguide.com/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi_Blog) you should consider:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Hanoi\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-q=\"ha%20giang%20loop\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 878335,
+          "title": "Ha Giang Loop: 2-, 3-, or 4-Day Easy Rider Tour",
+          "text": "Explore the Ha Giang Loop by Easy Rider through mountain passes, villages and scenic viewpoints, with 2-, 3-, or 4-day options from Hanoi.",
+          "url": "https://www.getyourguide.com/hanoi-l205/from-hanoi-4-day-ha-giang-loop-tour-with-easy-rider-t878335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/f282abe5d8c0cc98e2a90cfc0c07cd44d797cac803fdf94d359cd97d61b6ed2c.png/146.jpg",
+          "stars": 5,
+          "reviews": 1,
+          "duration": "2 - 4 days"
+        },
+        {
+          "id": 453231,
+          "title": "Hanoi: 2- or 3-Day Ha Giang Loop Motorbike Tour with Easy Rider",
+          "text": "Explore the breathtaking landscapes of Ha Giang Loop tour with an easy rider. Discover local culture, visit scenic villages, and experience the thrill of the famous Ha Giang Loop.",
+          "url": "https://www.getyourguide.com/hanoi-l205/hanoi-2-or-3-day-ha-giang-loop-motorbike-tour-with-easy-ri-t453231/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/e8679c508d11f60e.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 850,
+          "duration": "2 - 3 days"
+        },
+        {
+          "id": 1353880,
+          "title": "From Hanoi: 3-Day Ha Giang Loop by Easy Rider or Self-Drive",
+          "text": "Discover the legendary Ha Giang Loop on a 3-day adventure. Travel by sleeper bus, ride with an experienced easy rider, visit Heaven Gate, Dong Van, Ma Pi Leng Pass, Du Gia Village, waterfalls.",
+          "url": "https://www.getyourguide.com/dong-van-l174939/ha-giang-loop-3-days-dong-van-ma-pi-leng-du-gia-t1353880/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2984799d5465a685472c32e8901a4de5e1e17ed718becd54934c459e99d6654.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "3 days"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=ha%2520giang%2520loop&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Hanoi",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Hanoi\",\"q\":\"ha%20giang%20loop\"}",
+      "fetchedAt": "2026-12-19T20:04:19.476Z"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Hanoi For Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi offers a relaxed atmosphere for digital nomads, allowing you to take your time exploring the city. As a digital nomad, I spent 11 days in Hanoi, slowly taking in the culture while trying different trendy cafes to work from every day of my stay."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi’s wifi infrastructure is consistently fast and reliable. Moreover, the cost of living is very low in comparison to other major international digital nomad hubs. If you’re on the go, Hanoi has really affordable SIM card plans giving you multiple gigabytes of data per day."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi has a thriving community of digital nomads. You'll come across numerous fellow nomads scattered across cafes throughout the city. It's a common sight to see them working, creating a vibrant community of remote workers. To top it all off, Hanoi has no shortage of coworking spaces and it has a growing startup scene. For a list of coworking spaces in Hanoi, I suggest you check out XYZ Labs’ article 👇"
+    },
+    {
+      "type": "paragraph",
+      "text": "🔗 [Top 23 Coworking Spaces in Hanoi →](https://www.xyzlab.com/post/coworking-spaces-in-hanoi)"
+    },
+    {
+      "type": "paragraph",
+      "text": "In terms of amenities, Hanoi is well-equipped with convenience stores and pharmacies that operate 24 hours, making it easy to find necessary supplies and services throughout the city. All in all, Hanoi definitely gets the green light as a great city for digital nomads."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Cafe Culture In Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "It’s no secret that Vietnam is famous for its coffee — this, in turn, translates to a strong cafe culture prevalent throughout all big cities in Vietnam. Without a doubt, you’ll be to find a trendy cafe within a 2 min walk from wherever you are in Hanoi."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe91a-6470abb75f4bcd52c7c9f80d-egg-coffee-at-nosan-coffee-in-hanoi.jpg",
+      "caption": "Egg Coffee at Nosan Coffee in Hanoi, Vietnam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here is a list of awesome, trendy cafes I visited from throughout my stay in Hanoi. All these cafes had a respectful crowd and good wifi and I recommend them as hangout spots as well as remote working spots:"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [The Note Coffee](https://goo.gl/maps/JtsvPnW2oAvzDmjV9)"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [Salt Mate](https://goo.gl/maps/WRiVWreMMGZGtQP29)"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [All Day Coffee](https://goo.gl/maps/5q1kZFf2q5LDwFRC6)"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [Wiselands](https://goo.gl/maps/N8fkFhJ1kXgB1XUL7)"
+    },
+    {
+      "type": "paragraph",
+      "text": "☕️ [Nosan Coffee](https://goo.gl/maps/gT5nRbswcYNhCeyf8)"
+    },
+    {
+      "type": "paragraph",
+      "text": "While you’re at these cafes, remember to try all the delicious local Vietnamese coffees available. Vietnam has an amazingly creative coffee culture with must-try caffeinated beverages such as coconut cream coffee, salted cream coffee, and my favourite, their traditional egg coffee."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Meeting Others In Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "In Hanoi, you'll encounter travellers from all corners of the globe, creating a truly multicultural atmosphere. The locals in Hanoi are super friendly and welcoming, adding to the warmth of the city. The opportunities to meet new people here are boundless."
+    },
+    {
+      "type": "paragraph",
+      "text": "Signing up for group tours and pub crawls proved to be fantastic ways to connect with fellow adventurers and explore the city together. Additionally, travel apps such as Couchsurfing, along with other *social* apps such as Instagram were great ways to meet other travellers in the area."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66addb9b5c3859e0f86fe923-6470abd12ad053ba65d51756-meeting-friends-in-hang-mua-vietnam.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "I can’t stress how important the Couchsurfing app has been to meet other people while travelling. Although I must confess that I haven't used the Couchsurfing app for its original purpose of couch surfing, I religiously use it for its social features to meet other travel-obsessed globetrotters."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi has a thriving social scene, so if you make an effort, you’ll be able to make a handful of new friends."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re looking for tips to meet others while travelling solo, check my blog post: [How To Make Friends While Travelling Solo](https://www.niv.travel/posts/how-to-make-friends-while-travelling-solo)."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Where To Stay In Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "I can’t stress the importance of staying in or near the Old Quarter in Hanoi. All the main attractions of Hanoi are in the Old Quarter, and all trips and tours mostly only do pickups and drop-offs in the Old Quarter. You can feel free to stay a little outside the Old Quarter as well if you want a quieter neighbourhood. But always remember: location is key!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Applying For Vietnam’s e-Visa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Obtaining an e-visa for Vietnam is an essential step for citizens of most countries. The processing time for an e-visa typically takes up to 10 business days. It's important to note that entry into the country without a valid e-visa is not permitted, so it's crucial to complete this process well in advance of your travel dates."
+    },
+    {
+      "type": "paragraph",
+      "text": "When applying for an e-visa, it is necessary to specify your designated port of entry. You must enter Vietnam through the port that you indicate during the application process. You can apply for your e-visa here online 👇"
+    },
+    {
+      "type": "paragraph",
+      "text": "🇻🇳 [Vietnam Portal On Immigration →](https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home)"
+    },
+    {
+      "type": "paragraph",
+      "text": "*Note: As immigration rules can vary from country to country and may undergo changes over time, I suggest you double-check the visa requirements for Vietnam from an official source when you plan your trip.*"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting Around Hanoi With Grab"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you land in Hanoi, I strongly recommended downloading the [Grab](http://grab.com) app. Grab is your local rideshare alternative in Vietnam, and it’s arguably better than Uber. Rides here are not costly at all in comparison to global standards. Whether you need to travel short distances within the city or cover longer routes, Grab will be your go-to transportation solution."
+    },
+    {
+      "type": "paragraph",
+      "text": "In South East Asia, Grab tends to offer a GrabBike option in which a rider on a scooter comes to pick you and it’s such a thrilling local experience!"
+    },
+    {
+      "type": "paragraph",
+      "text": "🚕 [Grab: The Everyday Everything App →](http://grab.com/)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Get A SIM Card In Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you land at the Hanoi airport, I strongly suggest you purchase a SIM card right there and then. It’s highly convenient and affordable — you’ll be spending up to $15 to get multiple gigabytes of 4G data per day (yes, per day!). In all likelihood, purchasing a local SIM on your travels is better than activating your existing provider’s roaming plan. Popular mobile providers in Vietnam include Viettel, MobiFone, and Vinaphone. You can conveniently find kiosks at the arrival area of the airport offering SIM card packages."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Get An eSIM In Hanoi With Airalo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Alternatively, I highly recommend checking out [Airalo](https://airalo.pxf.io/R5vNmv) for an eSIM while travelling in Vietnam. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
+    },
+    {
+      "type": "paragraph",
+      "text": "📱 [Get An Airalo eSIM Today →](https://airalo.pxf.io/R5vNmv)"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Booking A Flight To Hanoi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Noi Bai International Airport in Hanoi is your main gateway to Vietnam, with numerous international connections."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're still in the planning stage, use our Skyscanner widget below to explore flight options and get an idea of prices. Who knows, you might just stumble upon a fantastic deal to get to Hanoi!"
+    },
+    {
+      "type": "flights",
+      "to": "Hanoi",
+      "code": "HAN"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Safety In Hanoi For Solo Travellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "I found Hanoi to be a very tourist-friendly and safe city. During my time in the city, I felt completely secure and had no concerns regarding my personal safety. The locals are exceptionally friendly and approachable, always ready to lend a helping hand whenever needed. If you stick to the main tourist areas, you are unlikely to encounter any issues. As I always recommend while travelling: just don’t do anything careless and you should be fine."
+    },
+    {
+      "type": "paragraph",
+      "text": "Overall, Hanoi offers a welcoming and secure environment for travellers, allowing you to explore the city with peace of mind."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Safety In Hanoi For Solo Women Travellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "I acknowledge that traveling solo as a man differs significantly from traveling solo as a woman. So if you’re a planning to travel solo to Hanoi as a woman, I recommended reading [Is Hanoi Safe? A Solo Female Perspective](https://www.apieceoftravel.com/is-hanoi-safe?source=nivtravels) by A Piece Of Travel to get a woman’s perspective on safety in Hanoi."
+    },
+    {
+      "type": "paragraph",
+      "text": "The author's insights echo my sentiment that Hanoi is generally safe, provided you remain vigilant about petty theft and have your wits about you like you would in other touristy cities."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Health Insurance For Backpackers, Solo Travellers, and Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Over the course of my 11 days in Hanoi, I was kayaking in Ha Long Bay and cycling in hilly Ninh Binh amongst other thrilling activities. While I'm always taking part in such adventurous experiences throughout my travels, these come with a certain degree of risk, particularly for solo travellers like myself."
+    },
+    {
+      "type": "paragraph",
+      "text": "To stay protected, I always make sure I’m covered by insurance. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to Backpackers and Digital Nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "And That’s A Wrap!"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanoi’s a great city for solo travellers, digital nomads, backpackers, budget travellers, young couples, and nature lovers. You’re bound to have a good time here! With this travel guide in hand, you can confidently navigate the ins and outs of Hanoi, making the most of your visit and creating new memories in this captivating city."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Frequently Asked Questions About Hanoi"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is Hanoi good for solo travel?",
+          "a": "Absolutely! Hanoi is a fantastic choice for solo travellers. With a vibrant atmosphere, friendly locals, and a wide range of activities, the city caters to diverse preferences. The Old Quarter, Hoan Kiem Lake, and unique spots like Train Street provide plenty of opportunities to immerse oneself in the city's charm. Whether exploring trendy cafes, joining group tours, or meeting fellow travellers, solo adventurers can make the most of Hanoi's rich cultural experience."
+        },
+        {
+          "q": "Is Hanoi good for digital nomads?",
+          "a": "I had a wonderful time as a digital nomad in Hanoi doing some of my best work in the beautiful accommodations and cafes Hanoi has to offer. For digital nomads, Hanoi offers a relaxed atmosphere with fast and reliable wifi, affordable living costs, and a growing startup scene. The city boasts numerous trendy cafes and coworking spaces, creating a conducive environment for remote work. Hanoi's social scene and the presence of fellow nomads further enhance the experience for those working while exploring the city."
+        },
+        {
+          "q": "What to avoid in Hanoi?",
+          "a": "While Hanoi is generally safe and welcoming, it's advisable to exercise caution in certain areas. Places like Beer Street, known for its touristy and noisy scene, might not appeal to everyone (though I loved the hustle & bustle!). When visiting popular spots like Train Street, be aware of guards, and follow any specific entry procedures to ensure a smooth experience."
+        },
+        {
+          "q": "Should I go to Ho Chi Minh City or Hanoi?",
+          "a": "Personally, I recommend visiting both cities to truly experience the cultural differences between the north and south of Vietnam. Though choosing between Ho Chi Minh City and Hanoi depends on personal preferences. Hanoi offers a more laid-back and cultural experience, with its historic Old Quarter and scenic locations. On the other hand, Ho Chi Minh City has a faster pace, a modern vibe, and a bustling urban atmosphere. Whether you prefer the charm of Hanoi or the dynamic energy of Ho Chi Minh City, it ultimately comes down to the type of atmosphere and experiences you seek in your Vietnam adventure."
+        }
+      ]
+    }
+  ],
+  "related": [
+    "explore-hoi-an",
+    "things-to-do-ho-chi-minh-city"
+  ],
+  "legacy": {
+    "webflowId": "64b60942f1d0dad9d00fb58a",
+    "webflowDates": {
+      "createdOn": "2023-05-24T08:17:56.840Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:08.391Z"
+    },
+    "oldUrls": []
+  },
+  "cities": [
+    "hanoi"
+  ]
+}
