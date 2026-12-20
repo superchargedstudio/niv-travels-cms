@@ -4,12 +4,13 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-20T21:11:23.773Z",
+  "updatedAt": "2026-12-20T21:17:37.147Z",
   "title": "Uzbekistan Travel Guide & 7–10 Day Itinerary (2027)",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide For Tashkent, Samarkand, Bukhara, And Khiva",
   "hero": {
-    "src": "/uploads/webflow/682e3112889cec6ec06c64cc-cover.jpg"
+    "src": "/uploads/webflow/682e3112889cec6ec06c64cc-cover.jpg",
+    "alt": "Registan, Samarkand, Uzbekistan"
   },
   "author": "niv",
   "category": "destinations",
@@ -37,7 +38,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e312efdcb3eb422a6300f-tashkent.jpg",
-      "caption": "Hazrati Imam Complex, Tashkent"
+      "caption": "Hazrati Imam Complex, Tashkent",
+      "alt": "Hazrati Imam Complex, Tashkent"
     },
     {
       "type": "paragraph",
@@ -59,7 +61,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e314b1ef894b9b18ae089-minor-mosque.jpg",
-      "caption": "Minor Mosque, Tashkent"
+      "caption": "Minor Mosque, Tashkent",
+      "alt": "Minor Mosque, Tashkent"
     },
     {
       "type": "paragraph",
@@ -171,7 +174,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e2e0d2789d21639d58ea6-shashliks.jpg",
-      "caption": "Shashliks"
+      "caption": "Shashliks",
+      "alt": "Shashliks on a grill"
     },
     {
       "type": "heading",
@@ -252,7 +256,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e317745cb3841d63dc861-reigstan.jpg",
-      "caption": "Registan, Samarkand"
+      "caption": "Registan, Samarkand",
+      "alt": "Registan, Samarkand"
     },
     {
       "type": "heading",
@@ -297,7 +302,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e319c0c5768ce18614248-shah-i-zinda.jpg",
-      "caption": "Shah I Zinda, Samarkand"
+      "caption": "Shah I Zinda, Samarkand",
+      "alt": "Shah I Zinda, Samarkand"
     },
     {
       "type": "heading",
@@ -363,7 +369,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e31b7be5a50e5307c940f-gur-e-amir.jpg",
-      "caption": "Gur E Amir, Samarkand"
+      "caption": "Gur E Amir, Samarkand",
+      "alt": "Gur E Amir, Samarkand"
     },
     {
       "type": "heading",
@@ -384,7 +391,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e2da6357b268eba8e7cb8-manti.jpg",
-      "caption": "Manti Dumplings"
+      "caption": "Manti Dumplings",
+      "alt": "Manti Dumplings"
     },
     {
       "type": "heading",
@@ -398,7 +406,7 @@
     {
       "type": "image",
       "src": "/uploads/webflow/6991042a8c56555d86d57eda-398612166.jpg",
-      "alt": "a bedroom with a large bed with two pillows on it at Continental Hotel Samarkand in Samarkand"
+      "alt": "Continental Hotel Samarkand in Samarkand"
     },
     {
       "type": "paragraph",
@@ -484,11 +492,12 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e31e77e52665c8cbcb8e3-bukhara.jpg",
-      "caption": "Ulugbek Madrasah, Bukhara"
+      "caption": "Ulugbek Madrasah, Bukhara",
+      "alt": "Ulugbek Madrasah, Bukhara"
     },
     {
       "type": "paragraph",
-      "text": "Bukhara is compact, charming, and sometimes feels too perfectly curated, but it’s still absolutely worth the visit. Bukhara’s main tourist attractions and hotels are close together and well within walking distance, making Bukhara the most convenient city from a tourist’s standpoin"
+      "text": "Bukhara is compact, charming, and sometimes feels too perfectly curated, but it’s still absolutely worth the visit. Bukhara’s main tourist attractions and hotels are close together and well within walking distance, making Bukhara the most convenient city from a tourist’s standpoint."
     },
     {
       "type": "heading",
@@ -629,7 +638,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e323ec78d56d0c4c20fe2-bukhara-at-night.jpg",
-      "caption": "Bukhara At Night"
+      "caption": "Bukhara At Night",
+      "alt": "Minor in Bukhara At Night"
     },
     {
       "type": "heading",
@@ -864,7 +874,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e2deec75962a8ea328463-plov-2.jpg",
-      "caption": "Plov, A Rice Pilaf Dish"
+      "caption": "Plov, A Rice Pilaf Dish",
+      "alt": "Plov, A Rice Pilaf Dish"
     },
     {
       "type": "paragraph",
@@ -898,7 +909,8 @@
     {
       "type": "image",
       "src": "/uploads/webflow/682e32bffa2382fb4129aefa-interiors.jpg",
-      "caption": "Uzbek Interiors"
+      "caption": "Uzbek Interiors",
+      "alt": "Uzbek Interiors"
     },
     {
       "type": "heading",
@@ -955,5 +967,39 @@
     "bukhara",
     "khiva"
   ],
-  "signoff": "I hope this guide helps you craft your own unforgettable journey across this underrated gem."
+  "signoff": "I hope this guide helps you craft your own unforgettable journey across this underrated gem.",
+  "faqs": [
+    {
+      "q": "When is the best time to visit Uzbekistan?",
+      "a": "**Spring (April to May) and autumn (September to October) are the best times to visit.** Temperatures are comfortable for walking around the Silk Road cities, and the skies are usually clear. Summers get extremely hot, often topping 40°C (104°F), while winters can drop below freezing with occasional snow."
+    },
+    {
+      "q": "How many days do you need in Uzbekistan?",
+      "a": "**Plan for 7 to 10 days in Uzbekistan.** Seven days is enough to comfortably cover the classic Silk Road trio (Tashkent, Samarkand, and Bukhara) using the high-speed Afrosiyob bullet train. If you have 10 days, you can easily add Khiva to your route without rushing through the other cities."
+    },
+    {
+      "q": "How many days should you spend in Samarkand?",
+      "a": "**Spend 3 nights in Samarkand.** It has the highest concentration of major attractions in Uzbekistan, including Registan Square, Shah-i-Zinda, and Gur-e-Amir, and it's worth taking your time here rather than rushing through. Three nights also leaves room to hire a local guide for a day and explore Siob Bazaar at a relaxed pace."
+    },
+    {
+      "a": "**2 full days is the sweet spot for Tashkent.** That gives you enough time to see the main sights like Hazrati Imam Complex, Chorsu Bazaar, and Minor Mosque while easing into the rhythm of the country. If you're on a tight 7-day itinerary and prioritize Silk Road architecture over city vibes, you can trim it to 1 day. Alternatively, stretch it to 3 nights if you want a buffer day for international flights.",
+      "q": "How many days should you spend in Tashkent?"
+    },
+    {
+      "q": "How many days should you spend in Bukhara?",
+      "a": "**2 nights is ideal for Bukhara.** The historic old town is compact and completely walkable, so you can cover the main complexes, trading domes, and madrasas without feeling rushed, and still enjoy the monuments lit up at night. If you're short on time, 1 full day will give you a feel for the city, while slower travellers easily enjoy 3 nights."
+    },
+    {
+      "q": "How many days should you spend in Khiva?",
+      "a": "**1 to 2 nights is plenty for Khiva.** Its walled inner city, Itchan Kala, is small and easy to explore on foot in a single full day, though staying a second night lets you soak it in at sunrise and sunset. Because Khiva is the farthest city to reach (a 6.5-hour train from Bukhara or a domestic flight from Tashkent to Urgench), it fits best into a 10-day itinerary, or a 7-day trip if you cut down your time in Tashkent."
+    },
+    {
+      "q": "Do I need a visa to visit Uzbekistan?",
+      "a": "**Many travelers can enter visa-free for up to 30 days.** Citizens of over 60 countries (including the US, UK, EU nations, and Australia) do not need a visa for short stays. Other nationalities, such as Indian passport holders, can easily apply for an e-visa online, which typically takes a few days to process. Always double-check the latest entry rules for your passport before booking."
+    },
+    {
+      "q": "Is Uzbekistan safe for tourists and solo travellers?",
+      "a": "**Yes, Uzbekistan is widely considered one of the safest countries in Central Asia.** Crime rates are very low, tourist areas are well-lit with a visible police presence, and locals are famously welcoming to visitors. Solo travellers, including solo women, generally report feeling very comfortable walking around the main cities."
+    }
+  ]
 }
