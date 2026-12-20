@@ -456,7 +456,7 @@ select.add { width: 100%; }
 .ct__bar { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
 .ct__search { flex: 1; }
 .ct__count { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
-.ct__head, .ct__row { display: grid; grid-template-columns: minmax(150px, 210px) minmax(0, 1fr) 72px 28px; gap: 12px; align-items: center; }
+.ct__head, .ct__row { display: grid; grid-template-columns: minmax(150px, 210px) minmax(0, 1fr) 72px 64px 28px; gap: 12px; align-items: center; }
 .ct__head { padding: 0 10px 6px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .ct { border: 1px solid var(--line); border-radius: 6px; background: #fff; }
 .ct__row { padding: 6px 8px 6px 10px; }
@@ -583,3 +583,9 @@ select.add { width: 100%; }
 .pl__two { grid-template-columns: 1fr 1fr; }
 .pl__two small { grid-column: 1 / -1; }
 .pl__tours { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.4; color: var(--ink); }
+
+/* Cities: the Plan your trip box under a row (cityPlan() in admin.js) */
+.ct__plan { font: 600 11.5px/1 var(--f-sans, inherit); padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.ct__plan.is-on { color: var(--ink); border-color: var(--ink); }
+.ct__plan.is-open { background: var(--ink); color: #fff; border-color: var(--ink); }
+.ct__planbox { grid-column: 1 / -1; margin: 6px 0 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }

@@ -133,24 +133,34 @@
       "count": 4,
       "tours": [
         {
-          "id": 412005,
-          "title": "Playa del Carmen: Round-Trip Ferry Ticket to/from Cozumel",
-          "text": "Make your visit to Cozumel more convenient with a flexible round-trip ferry ticket from Playa del Carmen. Enjoy numerous on-board amenities, including live music, TVs, a snack bar, and more.",
-          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-round-trip-ferry-ticket-tofrom-cozumel-t412005/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/64c421d615817.jpeg/146.jpg",
-          "stars": 4.4,
-          "reviews": 947,
-          "duration": "35 minutes"
+          "id": 97542,
+          "title": "Cancun: Chichen Itza, Cenote & Valladolid Tour with Lunch",
+          "text": "Unlock the mysteries of the Mayans with this full-day tour. Visit Chichén Itzá, take a refreshing dip in a cenote & discover the colonial town of Valladolid. Enjoy a tequila tasting included!",
+          "url": "https://www.getyourguide.com/cancun-l150/chichen-itza-plus-tour-with-cenote-and-lunch-t97542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/1f0d407eebd3e64b87fa30fcdb3c85ff440e758e8f9da3baebcee8c650935a63.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 9297,
+          "duration": "12 hours"
         },
         {
-          "id": 1467591,
-          "title": "Holbox: Quick Excursion to Paradise",
-          "text": "Head straight to Holbox and enjoy a day in this Caribbean paradise. We'll pick you up from Cancún and bring you back. Discover the island and enjoy an unforgettable, hassle-free experience.",
-          "url": "https://www.getyourguide.com/chiquila-l192301/holbox-quick-trip-to-paradise-t1467591/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/177a7d1eea2bf99cb749c0297e170b03e9bcb7ed755db55cce923c37016f5b95.jpeg/146.jpg",
-          "stars": 3.2,
-          "reviews": 10,
-          "duration": "11 hours"
+          "id": 958304,
+          "title": "Playa del Carmen: Chichen Itza, Valladolid, Cenote & Buffet",
+          "text": "Immerse yourself in history at Chichen Itza, cool off in a breathtaking cenote and explore Valladolid’s charm. A perfect mix of culture, adventure, and relaxation in one day from Playa del Carmen!",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-chichen-itza-valladolid-cenote-buffet-t958304/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/5127574fa1dcbaf0c0c4dd7a3be59d17d793a4f4bf11e88a24e3144f3d2b8ef2.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 1100,
+          "duration": "12 hours"
+        },
+        {
+          "id": 404868,
+          "title": "Playa del Carmen: Coco Bongo Nightclub Experience",
+          "text": "Experience one of the most famous nightclubs in Latin America, Coco Bongo. Choose from a variety of entry ticket options for a personalized visit.",
+          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-coco-bongo-nightclub-experience-t404868/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/6131e687975da.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 241,
+          "duration": ""
         },
         {
           "id": 1326226,
@@ -161,24 +171,14 @@
           "stars": 4.9,
           "reviews": 121,
           "duration": "10 hours"
-        },
-        {
-          "id": 503731,
-          "title": "From Riviera Maya: Tulum, Cenote, & Akumal Turtle Swim Trip",
-          "text": "Explore the striking natural wonders of Tulum and embark on an unforgettable trip through the mesmerizing landscapes of Akumal. Seize the chance to swim in a cenote and alongside sea turtles.",
-          "url": "https://www.getyourguide.com/riviera-maya-l1099/from-riviera-maya-tulum-cenote-akumal-turtle-swim-trip-t503731/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/d785767a1d4c3adee10c1d99deb56133bacdfa04ef4052480588c2fb8343388d.png/146.jpg",
-          "stars": 4.5,
-          "reviews": 402,
-          "duration": "8 - 10 hours"
         }
       ],
       "more": {
-        "href": "https://www.getyourguide.com/playa-del-carmen-l308/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+        "href": "https://www.getyourguide.com/cancun-l150/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"308\"}",
-      "fetchedAt": "2026-12-20T17:43:21.410Z"
+      "fetchedAt": "2026-12-20T18:46:56.620Z"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-02-18T00:03:37.004Z",
   "publishedAt": "2026-02-18T00:03:37.004Z",
-  "updatedAt": "2026-12-18T01:28:34.925Z",
+  "updatedAt": "2026-12-20T18:57:22.257Z",
   "title": "Travelling in Albania: Exploring 7 Cities & Their Vibes",
   "intro": "Find the best city in Albania for your vacation across Saranda's coastal charm, Tirana's urban vibrancy, and more hidden gems.",
   "header": "Travelling in Albania: Exploring 7 Cities & Their Unique Vibes",
@@ -50,12 +50,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Saranda"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The One Who Wants To Have A Good Time"
+      "text": "Saranda: For The One Who Wants To Have A Good Time"
     },
     {
       "type": "image",
@@ -72,7 +67,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Saranda"
     },
     {
@@ -135,12 +130,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Tirana"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The City Dweller"
+      "text": "Tirana: For The City Dweller"
     },
     {
       "type": "image",
@@ -157,7 +147,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Tirana"
     },
     {
@@ -220,12 +210,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ksamil"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Beach Lounger"
+      "text": "Ksamil: For The Beach Lounger"
     },
     {
       "type": "image",
@@ -250,7 +235,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Ksamil"
     },
     {
@@ -313,17 +298,12 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Himara"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Small Town Vacation Vibes"
+      "text": "Himara: For The Small Town Vacation Vibes"
     },
     {
       "type": "image",
       "src": "/uploads/webflow/66adde128210ff2165816526-64e398ac9f8f8b3e458ab754-himare-albania.jpg",
-      "caption": "Himarë, Albania | Photos by Sierra ([@belletropics](http://www.instagram.com/belletropics))"
+      "caption": "Himarë, Albania | Photos by Sierra (@belletropics)"
     },
     {
       "type": "paragraph",
@@ -343,7 +323,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Himara"
     },
     {
@@ -406,12 +386,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Durrës"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Silent Beacher"
+      "text": "Durrës: For The Silent Beacher"
     },
     {
       "type": "image",
@@ -428,7 +403,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Dürres"
     },
     {
@@ -491,12 +466,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Shkodër"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Mountain Hermit"
+      "text": "Shkodër: For The Mountain Hermit"
     },
     {
       "type": "image",
@@ -517,7 +487,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Shköder"
     },
     {
@@ -580,12 +550,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Gjirokaster"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Authentic Culture Experience"
+      "text": "Gjirokaster: For The Authentic Culture Experience"
     },
     {
       "type": "paragraph",
@@ -593,7 +558,7 @@
     },
     {
       "type": "heading",
-      "level": "h4",
+      "level": "h3",
       "text": "Things To Do & Experiences In Gjirokaster"
     },
     {

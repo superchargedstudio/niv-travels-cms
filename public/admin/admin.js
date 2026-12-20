@@ -174,7 +174,7 @@
 
     switch (def.type) {
       case 'boolean':
-        return h('div', { class: 'f f--check' }, h('input', { id, type: 'checkbox', checked: !!obj[key], onchange: e => set(e.target.checked) }), h('label', { for: id }, def.label), hint);
+        return h('div', { class: 'f f--check' }, h('input', { id, type: 'checkbox', checked: !!(obj[key] ?? def.default), onchange: e => set(e.target.checked) }), h('label', { for: id }, def.label), hint);
       case 'select':
         return h('div', { class: 'f' }, labelEl(def, id), h('select', { id, onchange: e => set(e.target.value) },
           def.default === undefined ? h('option', { value: '' }, '·') : null,
@@ -1863,6 +1863,27 @@
     const cname = id => COLS.countries.find(c => c.id === id)?.name || id;
     const uses = id => POSTS.filter(p => (p.cities || []).includes(id)).length;
     const box = h('div', { class: 'ct' }), count = h('span', { class: 'ct__count' });
+    // "Plan your trip" for posts tagged with a city: its Things to do (a GetYourGuide search, default the city name; fetched on
+    // Save, transfers left out) and Fly to (a Skyscanner code, found from the name on Save when left empty). planSections() in render.js.
+    const open = new Set();
+    const cityPlan = it => {
+      const t = it.plan?.tours, f = it.plan?.flights, list = t?.tours || [];
+      const input = (obj, k, ph, after) => h('input', { type: 'text', value: obj[k] || '', placeholder: ph, oninput: e => { const v = e.target.value.trim(); if (v) obj[k] = v; else delete obj[k]; if (after) after(obj); ctx.changed(); } });
+      const toggle = (key, label, make) => h('label', { class: 'pl__sw' }, h('input', { type: 'checkbox', checked: !!it.plan?.[key], onchange: e => {
+        it.plan ||= {}; if (e.target.checked) it.plan[key] = make(); else delete it.plan[key];
+        if (!Object.keys(it.plan).length) delete it.plan; ctx.changed(); draw(); } }), h('span', {}, label));
+      return h('div', { class: 'ct__planbox pl' },
+        toggle('tours', 'Things to do (GetYourGuide)', () => ({ type: 'gyg', src: it.name || '', count: 12 })),
+        t ? h('div', { class: 'pl__body' },
+          h('label', {}, h('span', {}, 'Search, link or tour links'), input(t, 'src', it.name || 'City name', o => { delete o.fetchedAt; })),
+          h('small', {}, t.fetchedAt && list.length ? `${list.length} tours, fetched ${new Date(t.fetchedAt).toLocaleDateString()}. Posts show 6, leaving out tours already in the post. Save to fetch again.` : 'Save to fetch the tours.'),
+          list.length ? h('ol', { class: 'pl__tours' }, list.slice(0, 6).map(x => h('li', {}, x.title))) : null) : null,
+        toggle('flights', 'Fly to (boarding pass)', () => ({ type: 'flights', to: it.name || '' })),
+        f ? h('div', { class: 'pl__body pl__two' },
+          h('label', {}, h('span', {}, 'To'), input(f, 'to', it.name || 'City', o => { delete o.code; draw(); })),
+          h('label', {}, h('span', {}, 'Skyscanner code'), input(f, 'code', 'Found on Save')),
+          h('small', {}, 'A city (LIM), metro area (TYOA) or airport. Change To and leave the code empty to look it up again on Save. No airport? Use the nearest one.')) : null);
+    };
     const draw = () => {
       uid = 0;
       const words = q.toLowerCase().trim();
@@ -1876,9 +1897,12 @@
             h('input', { class: 'ct__name', type: 'text', value: it.name || '', 'aria-label': 'City name', oninput: e => { it.name = e.target.value; ctx.changed(); } }),
             h('div', { class: 'ct__countries' }, refsField({ ...SCHEMA.collections.cities.fields.countries, label: '' }, it, 'countries', ctx)),
             h('span', { class: 'ct__uses' }, n ? `${n} ${n > 1 ? 'stories' : 'story'}` : '—'),
+            h('button', { class: `ct__plan${it.plan ? ' is-on' : ''}${open.has(it.id) ? ' is-open' : ''}`, type: 'button', title: 'Things to do and Fly to, on posts tagged with this city',
+              onclick: () => { open.has(it.id) ? open.delete(it.id) : open.add(it.id); draw(); } }, it.plan ? 'Plan ✓' : 'Plan'),
             h('button', { class: 'icon danger', type: 'button', disabled: n ? true : null,
               title: n ? `Used by ${n} post${n > 1 ? 's' : ''}: remove it from ${n > 1 ? 'them' : 'it'} first` : `Delete ${it.name}`,
-              onclick: () => { items = items.filter(x => x !== it); ctx.changed(); draw(); } }, '✕'));
+              onclick: () => { items = items.filter(x => x !== it); ctx.changed(); draw(); } }, '✕'),
+            open.has(it.id) ? cityPlan(it) : null);
         }) : h('div', { class: 'empty' }, `No city matches "${q}".`));
     };
     const save = async () => {
@@ -1900,7 +1924,7 @@
       h('div', { class: 'ct__bar' },
         h('input', { class: 'ct__search', type: 'search', placeholder: 'Search cities or countries', oninput: e => { q = e.target.value; draw(); } }),
         count, h('button', { class: 'btn', type: 'button', onclick: addNew }, '+ New city')),
-      h('div', { class: 'ct__head' }, h('span', {}, 'City'), h('span', {}, 'Countries'), h('span', {}, 'Used in'), h('span')),
+      h('div', { class: 'ct__head' }, h('span', {}, 'City'), h('span', {}, 'Countries'), h('span', {}, 'Used in'), h('span', {}, 'Trip'), h('span')),
       box));
     draw();
   }

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-08-05T22:56:37.346Z",
   "publishedAt": "2023-08-05T22:56:37.346Z",
-  "updatedAt": "2025-04-18T22:41:09.678Z",
+  "updatedAt": "2026-12-20T18:58:59.430Z",
   "title": "Albania For Digital Nomads: Exploring 7 Cities & Their Vibes",
   "intro": "Explore Albania's digital nomad scene and find the best city for you across Saranda's coastal charm, Tirana's urban vibrancy, and more hidden gems.",
   "header": "The Digital Nomad Lifestyle in Albania: Unraveling 7 Cities & Their Vibes",
@@ -51,12 +51,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Saranda"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The One Who Wants To Have A Good Time"
+      "text": "Saranda: For The One Who Wants To Have A Good Time"
     },
     {
       "type": "image",
@@ -140,12 +135,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Tirana"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The City Dweller"
+      "text": "Tirana: For The City Dweller"
     },
     {
       "type": "image",
@@ -229,12 +219,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ksamil"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Beach Lounger"
+      "text": "Ksamil: For The Beach Lounger"
     },
     {
       "type": "image",
@@ -322,12 +307,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Himara"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Small Town Vacation Vibes"
+      "text": "Himara: For The Small Town Vacation Vibes"
     },
     {
       "type": "image",
@@ -416,12 +396,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Durrës"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Silent Beacher"
+      "text": "Durrës: For The Silent Beacher"
     },
     {
       "type": "image",
@@ -501,12 +476,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Shkodër"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Mountain Hermit"
+      "text": "Shkodër: For The Mountain Hermit"
     },
     {
       "type": "image",
@@ -594,12 +564,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Gjirokaster"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "For The Authentic Culture Experience"
+      "text": "Gjirokaster: For The Authentic Culture Experience"
     },
     {
       "type": "paragraph",
@@ -816,6 +781,9 @@
     {
       "type": "paragraph",
       "text": "Albania offers digital nomads the perfect combination of culture, nature, and play. It is an ideal destination for digital nomads because of its vibrant culture, rich history, and laid-back lifestyle. This blog post should give you the lowdown on various Albanian cities and how they match up with different traveller and digital nomad vibes. Cheers to your next adventure!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

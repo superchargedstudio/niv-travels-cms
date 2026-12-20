@@ -586,14 +586,14 @@
 @media (prefers-reduced-motion: reduce) { .sw__row * { transition: none !important; } }
 
 /* ---------- Plan your trip: "Things to do" and "Book a flight" (planSections() in lib/render.js; country pages and posts) ----------
-   Full-width bands: on country pages after "All about {Country}", on posts after the FAQs. Things to do uses the post Tours block's own cards (post.css):
+   Full-width bands: on country pages after "Posts about {Country}", on posts after the FAQs. Things to do uses the post Tours block's own cards (post.css):
    6 in a row on wide screens, 3 + 3 on medium, the Tours sideways scroll on phones (3 tours: one row of 3). */
 /* Their handwritten lines are the "Next stop" kicker (.kick.kick--lg): clay on sand, paper on clay. */
 .dx-do .kick { color: var(--clay); }
 .dx-fly .kick { color: var(--paper); }
 .dx-do { background: var(--paper-2); padding: clamp(72px, 8vw, 120px) var(--gutter); border-top: 1px solid var(--line); }
 .dx-do__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 48px; margin-bottom: clamp(28px, 3vw, 44px); }
-.dx-do__head .display, .dx-fly__head .display { margin: 0; font-size: clamp(64px, 9vw, 150px); line-height: 1; } /* the size of "All about {Country}" (.s-head h2) */
+.dx-do__head .display, .dx-fly__head .display { margin: 0; font-size: clamp(64px, 9vw, 150px); line-height: 1; } /* the size of "Posts about {Country}" (.s-head h2) */
 .dx-do__all { margin-bottom: 10px; } /* the Tours block's All tours link (.gyg__more) */
 .dx-do .gyg { margin: 0; display: block; }
 .dx-do .gyg__row { margin: 0; }
