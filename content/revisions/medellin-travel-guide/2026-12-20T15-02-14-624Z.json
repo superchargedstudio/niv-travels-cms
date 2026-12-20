@@ -77,8 +77,12 @@
       "link": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Graffiti Tour Comuna 13 \"Magic Place\"</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Tour</i></h4>\n\n<p>This was one of the most memorable tours I've ever taken. With over 4000 reviews and a 4.9 star rating, this tour is guaranteed to give you the best insight into the history of Comuna 13 along with stories behind some of the most popular murals in the neighbourhood.</p>\n\n<a href=\"https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour\" target=\"_blank\" class=\"rich-text-button\">Book Your Trip Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Graffiti Tour Comuna 13 \"Magic Place\"",
+      "subtitle": "Recommended Tour",
+      "button": "Book Your Trip Today",
+      "url": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour",
+      "text": "This was one of the most memorable tours I've ever taken. With over 4000 reviews and a 4.9 star rating, this tour is guaranteed to give you the best insight into the history of Comuna 13 along with stories behind some of the most popular murals in the neighbourhood."
     },
     {
       "type": "heading",
@@ -154,8 +158,24 @@
       "src": "/uploads/webflow/66a556e226701df7d482c6d0-65f76c063750bb40549c21e7-piedra-del-penol.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Guatapé Tour, Lunch, Cruise, &amp; Piedra del Peñol</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Tour</i></h4>\n\n<p>THere’s the link to the tour I took in Medellin to visit Piedra El Peñol. In addition to visiting Piedra El Peñol, this tour gives you time to explore the city of Guatape and takes you on a boat ride through the blue waters. Highly recommended!</p>\n\n<a href=\"https://www.getyourguide.com/medellin-l1215/full-day-tour-to-guatape-t151262/?partner_id=S2DTQS4&amp;utm_medium=online_publisher&amp;cmp=Medellin\" target=\"_blank\" class=\"rich-text-button\">Book Your Trip To Guatapé</a>\n\n</div>"
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/medellin-l1215/full-day-tour-to-guatape-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+      "count": 1,
+      "heading": "Recommended Tour",
+      "tours": [
+        {
+          "id": 151262,
+          "title": "Guatapé & El Peñol: Day Trip with Boat Ride & Lunch",
+          "text": "Discover Guatapé and the Piedra del Peñol from Medellín on a full-day tour including transportation, breakfast, lunch, a boat ride, a certified guide, a visit to a llama farm, and travel insurance.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-tour-lunch-cruise-piedra-del-penol-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/206e7a6f70395d13aa59d54e0f24f0778f1e2c47d39e9acb0956a70a8221e9df.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 2669,
+          "duration": "11 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Medellin\",\"tour_ids\":\"151262\"}",
+      "fetchedAt": "2026-12-20T22:05:16.897Z"
     },
     {
       "type": "paragraph",
@@ -350,28 +370,34 @@
       "text": "The restaurant scene in Medellin is top notch ranging from high quality dining to hidden street food gems. Here's a list of mouthwatering restaurants that I really enjoyed during my stay:"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Alambique](https://www.instagram.com/alambiquemedellin/)"
+      "type": "link",
+      "text": "Alambique",
+      "url": "https://www.instagram.com/alambiquemedellin/"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [La Matriarca](https://www.instagram.com/restaurantelamatriarca)"
+      "type": "link",
+      "text": "La Matriarca",
+      "url": "https://www.instagram.com/restaurantelamatriarca"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Azulejos](https://www.instagram.com/azulejos.rest)"
+      "type": "link",
+      "text": "Azulejos",
+      "url": "https://www.instagram.com/azulejos.rest"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Ajiaco Y Mondongo](https://maps.app.goo.gl/oTcBwnnrrSGYfr9y6)"
+      "type": "link",
+      "text": "Ajiaco Y Mondongo",
+      "url": "https://maps.app.goo.gl/oTcBwnnrrSGYfr9y6"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Laietana](https://www.instagram.com/laietana__________/)"
+      "type": "link",
+      "text": "Laietana",
+      "url": "https://www.instagram.com/laietana__________/"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Al Alma Cafe](https://www.instagram.com/alalma.cafe)"
+      "type": "link",
+      "text": "Al Alma Cafe",
+      "url": "https://www.instagram.com/alalma.cafe"
     },
     {
       "type": "heading",
@@ -530,8 +556,11 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below."
     },
     {
       "type": "heading",
@@ -553,44 +582,6 @@
     {
       "type": "paragraph",
       "text": "Though it's worth noting that there are members of the local community in Medellin who have expressed their distaste for the presence of digital nomads and tourism. One of the key issues here is the rising cost of living in Medellin making it unaffordable for local Colombians whereas digital nomads with higher international salaries are living comfortably."
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Medellin"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Medellin good for solo travel?",
-          "a": "Absolutely! I've traveled to Medellin solo and had amazing experiences. The city is vibrant, welcoming, and offers plenty of opportunities to meet new people."
-        },
-        {
-          "q": "Can I walk around Medellin at night?",
-          "a": "Yes, generally it's safe to walk around popular areas like Poblado and Provenza at night. Just use common sense, stay aware of your surroundings, and stick to well-lit areas. Avoid the city centre and other neighbourhoods after sunset."
-        },
-        {
-          "q": "Is Medellin a party town?",
-          "a": "Yeah, Medellin is notorious for its wild party cultures you can experience in the form of street parties, luxurious rooftop bars, and feral reggaeton clubs. Medellin is internationally known as one of the best party cities in the world."
-        },
-        {
-          "q": "Is Medellin better than Bogota?",
-          "a": "It's subjective, but personally, I found Medellin more charming with its perfect weather, lively atmosphere, and stunning landscapes. Bogota has its own appeal too, but Medellin’s vibe was more up my alley."
-        },
-        {
-          "q": "Is Medellín good for digital nomads?",
-          "a": "Absolutely! I've worked remotely from Medellin and found it to be a digital nomad paradise. Great weather, affordable living, and plenty of coworking spaces make it ideal for remote work."
-        },
-        {
-          "q": "Is Colombia safe for digital nomads?",
-          "a": "Overall, yes. I've felt safe during my travels there, but like any country, it's essential to stay vigilant, especially in crowded areas or late at night. Using common sense and following local advice goes a long way."
-        },
-        {
-          "q": "What are the cons of Medellin?",
-          "a": "While Medellin is fantastic, some cons include occasional heavy rain, especially during the rainy season, and the potential for petty theft in crowded tourist areas. People might not like the hot and humid weather at times but that's subjective. However, with proper precautions, these issues can be easily managed."
-        }
-      ]
     }
   ],
   "legacy": {
@@ -604,5 +595,35 @@
   },
   "cities": [
     "medellin"
+  ],
+  "faqs": [
+    {
+      "q": "Is Medellin good for solo travel?",
+      "a": "Absolutely! I've traveled to Medellin solo and had amazing experiences. The city is vibrant, welcoming, and offers plenty of opportunities to meet new people."
+    },
+    {
+      "q": "Can I walk around Medellin at night?",
+      "a": "Yes, generally it's safe to walk around popular areas like Poblado and Provenza at night. Just use common sense, stay aware of your surroundings, and stick to well-lit areas. Avoid the city centre and other neighbourhoods after sunset."
+    },
+    {
+      "q": "Is Medellin a party town?",
+      "a": "Yeah, Medellin is notorious for its wild party cultures you can experience in the form of street parties, luxurious rooftop bars, and feral reggaeton clubs. Medellin is internationally known as one of the best party cities in the world."
+    },
+    {
+      "q": "Is Medellin better than Bogota?",
+      "a": "It's subjective, but personally, I found Medellin more charming with its perfect weather, lively atmosphere, and stunning landscapes. Bogota has its own appeal too, but Medellin’s vibe was more up my alley."
+    },
+    {
+      "q": "Is Medellín good for digital nomads?",
+      "a": "Absolutely! I've worked remotely from Medellin and found it to be a digital nomad paradise. Great weather, affordable living, and plenty of coworking spaces make it ideal for remote work."
+    },
+    {
+      "q": "Is Colombia safe for digital nomads?",
+      "a": "Overall, yes. I've felt safe during my travels there, but like any country, it's essential to stay vigilant, especially in crowded areas or late at night. Using common sense and following local advice goes a long way."
+    },
+    {
+      "q": "What are the cons of Medellin?",
+      "a": "While Medellin is fantastic, some cons include occasional heavy rain, especially during the rainy season, and the potential for petty theft in crowded tourist areas. People might not like the hot and humid weather at times but that's subjective. However, with proper precautions, these issues can be easily managed."
+    }
   ]
 }

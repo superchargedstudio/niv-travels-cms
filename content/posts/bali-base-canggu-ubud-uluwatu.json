@@ -534,9 +534,9 @@
       "text": "Before you book an Airbnb, directly contact the host and request a discount on the property using the template linked below."
     },
     {
-      "type": "link",
-      "text": "Read My Airbnb Discount Message Template",
-      "url": "https://www.niv.travel/posts/airbnb-discount-template"
+      "type": "recommended",
+      "post": "airbnb-discount-template",
+      "button": "Read My Airbnb Discount Message Template"
     },
     {
       "type": "heading",

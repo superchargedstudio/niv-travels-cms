@@ -60,17 +60,9 @@
       "text": "For remote business owners, Georgia stands out as an attractive base considering its favourable tax structure. The country's tax laws offer an enticing opportunity for many foreigners to qualify for a low 1% income tax, making it a potentially advantageous choice for international business setups."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6722b027df5e655319c8b373-660a2a95f8df59b0867b0ea3-better-designer-landscape-compressify-io.jpg",
-      "link": "https://www.niv.travel/posts/tbilisi-travel-guide"
-    },
-    {
-      "type": "highlight",
-      "title": "Tbilisi Travel Guide",
-      "subtitle": "Recommended Blog",
-      "button": "Explore Tbilisi",
-      "url": "https://www.niv.travel/posts/tbilisi-travel-guide",
-      "text": "If Tbilisi has caught your eye, I've got just the thing for you! Check out this awesome travel guide to dive deeper into what Tbilisi has in store for you."
+      "type": "recommended",
+      "post": "tbilisi-travel-guide",
+      "button": "Explore Tbilisi"
     },
     {
       "type": "heading",
@@ -95,17 +87,9 @@
       "text": "While Saranda is developing as a travel destination, it has a solid internet infrastructure and plenty of local cafes to work from making it a reliable choice for remote work. The magnetic appeal of this coastal haven is not just a personal favourite, it's a guarantee to resonate with a wide spectrum of tastes and preferences."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6722b027df5e655319c8b370-660a2b135156940ff5961b89-albania-compressify-io.jpg",
-      "link": "https://www.niv.travel/posts/albania-digital-nomad-cities"
-    },
-    {
-      "type": "highlight",
-      "title": "The Digital Nomad Lifestyle In Albania",
-      "subtitle": "Recommended Blog",
-      "button": "Explore Albania",
-      "url": "https://www.niv.travel/posts/albania-digital-nomad-cities",
-      "text": "Explore Albania's digital nomad scene across the coastal charm of Saranda, the urban vibrancy of Tirana, and more hidden gems."
+      "type": "recommended",
+      "post": "albania-digital-nomad-cities",
+      "button": "Explore Albania"
     },
     {
       "type": "heading",
@@ -130,17 +114,9 @@
       "text": "Like many Moroccan cities, Essaouira offers numerous cafes and restaurants with good wifi. So, you can set up shop pretty much anywhere and get stuff done while enjoying the local scene. As a nomad, I’d say I could comfortably spend anywhere between 1 to 2 weeks in Essaouira amidst it’s horseriding and surfing experiences to keep me busy."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6722b027df5e655319c8b37a-660a2b70f8df59b0867bf8f0-essa-landscape-compressify-io.jpg",
-      "link": "https://www.niv.travel/posts/explore-essaouira"
-    },
-    {
-      "type": "highlight",
-      "title": "Explore Essaouira, Morocco’s Coastal Paradise",
-      "subtitle": "Recommended Blog",
-      "button": "Explore Essaouira",
-      "url": "https://www.niv.travel/posts/explore-essaouira",
-      "text": "Discover Morocco's hidden gem, Essaouira with this guide featuring things to do, restaurants, horse riding, digital nomad tips, and more."
+      "type": "recommended",
+      "post": "explore-essaouira",
+      "button": "Explore Essaouira"
     },
     {
       "type": "heading",
@@ -161,17 +137,9 @@
       "text": "I’d say that Almaty is one of those hidden gems for tourists, digital nomads, and solo travellers worldwide. And I have a feeling this place will continue to stay a hidden gem for a while so make the most of it before it gets discovered."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/6722b027df5e655319c8b36a-660a2efd0b296d0efae448dc-almaty-travel-guide-compressify-io.jpg",
-      "link": "https://www.niv.travel/posts/almaty-kazakhstan-travel-guide"
-    },
-    {
-      "type": "highlight",
-      "title": "The Ultimate Travel Guide To Almaty",
-      "subtitle": "Recommended Blog",
-      "button": "Explore Almaty",
-      "url": "https://www.niv.travel/posts/almaty-kazakhstan-travel-guide",
-      "text": "Explore all Almaty, Kazakhstan has to offer in this travel guide that covers tourist attractions, things to do, day trips, and more!"
+      "type": "recommended",
+      "post": "almaty-kazakhstan-travel-guide",
+      "button": "Explore Almaty"
     },
     {
       "type": "heading",

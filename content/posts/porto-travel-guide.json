@@ -367,12 +367,24 @@
       "text": "What's even better is that Porto's nightlife will not break the bank. You can grab a beer for just €1, indulge in cocktails for around €5, and usually, getting into clubs costs less than €10."
     },
     {
-      "type": "highlight",
-      "title": "Porto Pub Crawl",
-      "subtitle": "Recommended Experience",
-      "button": "Sign Up Today",
-      "url": "https://www.getyourguide.com/porto-l151/pub-crawl-t71704/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
-      "text": "For a fun social experience, consider the Porto Pub Crawl, guiding you to the city's best watering holes with like-minded social travellers."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/porto-l151/pub-crawl-t71704/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+      "count": 1,
+      "heading": "Recommended Experience",
+      "tours": [
+        {
+          "id": 71704,
+          "title": "Porto Pub Crawl: 4 Bars and VIP Club Entry",
+          "text": "Discover Porto's vibrant nightlife scene with a local guide, and end your night at the biggest nightclub in town! One outdoor bar, 3 dancing bars and VIP entry to the club! 6 drinks (shot/beer)",
+          "url": "https://www.getyourguide.com/porto-l151/porto-pubcrawl-with-6-drinksvip-club-entry-t71704/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+          "photo": "https://cdn.getyourguide.com/img/tour/329bed75fee7e9ee05b4a4a8b25a889f6cf254a53a3c55f2ae23d35b2f69aa9a.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1614,
+          "duration": "4 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Porto\",\"tour_ids\":\"71704\"}",
+      "fetchedAt": "2026-12-20T22:05:17.206Z"
     },
     {
       "type": "heading",
@@ -611,12 +623,9 @@
       "src": "/uploads/webflow/66b0723cf4aaff0f53a5f905-66b070adece9c4ab18f58733-taste-of-porto-1.jpg"
     },
     {
-      "type": "highlight",
-      "title": "The Taste Of Porto: Local Food, Drinks, Wine, Restaurants, And Cafes",
-      "subtitle": "Recommended Blog",
-      "button": "Read More",
-      "url": "https://www.niv.travel/posts/taste-of-porto",
-      "text": "Embark on a delicious journey through Porto's vibrant food scene, from mouthwatering local dishes to port wines to renowned restaurants."
+      "type": "recommended",
+      "post": "taste-of-porto",
+      "button": "Read More"
     },
     {
       "type": "heading",

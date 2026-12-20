@@ -252,12 +252,9 @@
       "link": "https://www.niv.travel/posts/first-time-solo-travel-tips"
     },
     {
-      "type": "highlight",
-      "title": "How To Make Friends While Travelling Solo",
-      "subtitle": "Recommended Blog",
-      "button": "Read Post",
-      "url": "https://www.niv.travel/posts/how-to-make-friends-while-travelling-solo",
-      "text": "Wondering how to make friends? Check out this blog post for 10 tried and tested ways to meet others on your next solo trip."
+      "type": "recommended",
+      "post": "how-to-make-friends-while-travelling-solo",
+      "button": "Read Post"
     },
     {
       "type": "heading",

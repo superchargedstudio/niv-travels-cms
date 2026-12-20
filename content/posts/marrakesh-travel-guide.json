@@ -326,17 +326,9 @@
       "fetchedAt": "2026-12-19T20:04:20.818Z"
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a55633ccf8fbadb74f16a6-6629931fd341aac4a3f104c4-essa-landscape.jpg",
-      "link": "https://www.niv.travel/posts/explore-essaouira"
-    },
-    {
-      "type": "highlight",
-      "title": "The Essential Essaouira Travel Guide",
-      "subtitle": "Recommended Blog",
-      "button": "Explore Essaouira",
-      "url": "https://www.niv.travel/posts/explore-essaouira",
-      "text": "If you have more time, I'd highly suggest visiting Essaouira for 1-2 nights because it's THAT good! Here's a detailed travel guide for Essaouira featuring things to do, restaurants, horse riding, digital nomad tips, and more."
+      "type": "recommended",
+      "post": "explore-essaouira",
+      "button": "Explore Essaouira"
     },
     {
       "type": "heading",

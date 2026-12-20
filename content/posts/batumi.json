@@ -195,9 +195,8 @@
       "text": "Read more on Georgia’s mouthwatering food scene here 👇"
     },
     {
-      "type": "link",
-      "text": "Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia",
-      "url": "https://www.niv.travel/posts/georgia-food"
+      "type": "recommended",
+      "post": "georgia-food"
     },
     {
       "type": "heading",

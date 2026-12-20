@@ -720,9 +720,9 @@
       "text": "Adding to its appeal, is its accessible visa policy that allows passport holders from 94 countries to live there visa free."
     },
     {
-      "type": "link",
-      "text": "Read More: Tbilisi For Digital Nomads",
-      "url": "http://www.niv.travel/posts/tbilisi-georgia-digital-nomads"
+      "type": "recommended",
+      "post": "tbilisi-georgia-digital-nomads",
+      "button": "Read More: Tbilisi For Digital Nomads"
     },
     {
       "type": "heading",

@@ -139,11 +139,9 @@
       "caption": "Lisbon, Portugal"
     },
     {
-      "type": "highlight",
-      "title": "Featured Blog: Things To Do in Lisbon",
-      "button": "Explore Lisbon",
-      "url": "https://www.niv.travel/posts/things-to-do-in-lisbon",
-      "text": "Discover 27 memorable things to do in Lisbon – from culture & cuisine to architecture with this comprehensive guide for all travellers."
+      "type": "recommended",
+      "post": "things-to-do-in-lisbon",
+      "button": "Explore Lisbon"
     },
     {
       "type": "heading",

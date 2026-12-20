@@ -1,0 +1,656 @@
+{
+  "name": "Medellin Travel Guide",
+  "slug": "medellin-travel-guide",
+  "status": "published",
+  "createdAt": "2024-03-16T23:10:25.580Z",
+  "publishedAt": "2024-03-16T23:10:25.580Z",
+  "updatedAt": "2026-12-20T22:08:49.121Z",
+  "title": "Medellin Solo Travel: Things To Do, Safety, Nightlife, More!",
+  "intro": "Explore the charm of Colombia's gem, Medellin, a colourful city perfect for solo travellers, backpackers, and digital nomads in this guide!",
+  "header": "The Ultimate Medellin Solo Travel Guide: Things To Do, Safety, Where To Stay, Places To Eat, And More",
+  "hero": {
+    "src": "/uploads/webflow/6722b06b16a3e226c4a2e33b-65f774c138c4b8a09b6b50ef-medellin-cover.jpg",
+    "alt": "A large city with a mountain in the background."
+  },
+  "author": "niv",
+  "category": "destinations",
+  "countries": [
+    "colombia"
+  ],
+  "disclosure": "*Affiliate Disclosure: If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I’ll use that $ to keep this blog running and to treat myself to some delicious bandeja paisa on my next trip to Colombia. Cheers!*",
+  "body": [
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Medellin For Solo Travellers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin rightfully claims its place as Colombia's most popular city, offering a vibrant metropolitan experience. With its buzzing energy and magnetic culture, it surely is a dream destination for travellers. Famous for its wild nightlife, mouthwatering food scene, and welcoming atmosphere, Medellin is a must-do for anyone interested in exploring Latin America."
+    },
+    {
+      "type": "paragraph",
+      "text": "I've visited Colombia solo twice, and both trips have been unforgettable — the first to Bogota and most recently to Medellin. Both journeys were heartwarming and energetic for me! I have no doubt I'll end up there for a third time!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6c0-65f7688eade737a64ba1d78e-living-the-dream.jpg"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin has excellent year-round weather, making it the perfect location for outdoor activities -- though you should watch out for the rain as Colombia is the country which gets the max rain in the world. With lots of rain, comes a lot of greenery, which is an iconic visual theme that characterizes the city."
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin is also a thriving digital nomad hub and has earned a place on my list of [5 Thriving Digital Nomad Cities You Must Visit](https://www.niv.travel/posts/digital-nomad-cities). As a whole, Colombia is a very energetic, artsy, and expressive country. The local art, graffiti, and dance culture are sure to inspire you and fuel your creativity while you work from here. Additionally, Colombians are known for their friendliness, guaranteeing that you'll make many new friends as a solo traveler."
+    },
+    {
+      "type": "paragraph",
+      "text": "It's worth noting that the pronunciation of Medellin differs from how Anglophones might say it. The double \"ll\" is actually pronounced with a soft buzzing \"j\" sound, making it closer to *meh-deh-jeen.*"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Things To Do In Medellin"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Comuna 13 Graffiti Tour"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comuna 13 was once the most dangerous neighbourhood in Medellin, plagued by gang violence, cartels, and trafficking. However, through the power of art, Comuna 13 has transformed its identity and has emerged as one of Colombia's most renowned cultural hubs."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6bd-65f768b4f33ea969edfd3071-comuna-13-mural.jpg",
+      "caption": "Mural in Comuna 13, Medellin, Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comuna 13 is hands down the most inspiring and colourful areas of Colombia, filled with graffiti and murals at every turn. Today, Comuna 13 serves as the main attraction of Medellin with plenty of stories to be discovered with every step you take through its streets."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6c6-65f76ae6c99f25928941c4ee-comuna-tour.jpg",
+      "link": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour"
+    },
+    {
+      "type": "highlight",
+      "title": "Graffiti Tour Comuna 13 \"Magic Place\"",
+      "subtitle": "Recommended Tour",
+      "button": "Book Your Trip Today",
+      "url": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour",
+      "text": "This was one of the most memorable tours I've ever taken. With over 4000 reviews and a 4.9 star rating, this tour is guaranteed to give you the best insight into the history of Comuna 13 along with stories behind some of the most popular murals in the neighbourhood."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Medellin's Famous Cable Car"
+    },
+    {
+      "type": "paragraph",
+      "text": "Right in the vicinity of Comuna 13 lies Medellin's famous cable car that will take you to one of the city’s most scenic vantage points. This spot will show you the vastness of Medellin's urban landscape with a grand view of the whole city."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6af-65f768a0a05c1a62919738d8-medellin-city-view.jpg",
+      "caption": "Bird's Eye View of Medellin, Colombia"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Explore El Poblado"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Poblado is Medellin’s most hip and affluent neighbourhood. It’s known for being trendy and upscale and it’s also the centre of all social activity and having a good time. It’s filled with chic restaurants, cute cafes, nightlife, and plenty of attractions."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6cd-65f77021b8bd31222e58e999-el-poblado.jpg",
+      "caption": "El Poblado, Medellin, Colombia"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Botero Plaza"
+    },
+    {
+      "type": "paragraph",
+      "text": "Botero Plaza stands as an ode to the genius of Fernando Botero, one of Colombia's most celebrated sculptors and artists. Botero generously donated 23 of his bronze sculptures to the city of Medellin, each showcasing his distinctive larger-than-life style. These sculptures can be found in Botero Plaza, located at the centre of the city, allowing viewers to experience Botero's unique artistic vision."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6ba-65f76b26a05c1a62919985d0-botero-plaza.jpg",
+      "caption": "Botero Plaza in Medellin, Colombia"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Museo de Antioquia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Museo de Antioquia is a prominent museum that’s right besides Botero Plaza. The museum is known for its extensive collection of Colombian art, including pieces by Botero himself as well as various contemporary and historical pieces. If you’re a art & museum enthusiast, this is your spot in Medellin."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Day Trip To Piedra del Peñol, Guatape"
+    },
+    {
+      "type": "paragraph",
+      "text": "Piedra del Peñol in Guatape is a destination that promises one of the most breathtaking views you'll ever experience! Just 2-3 hours away from Medellin, this day trip is well worth the journey. This, by far, was my favourite experience in Medellin!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6e0-65f76bf2c99f25928942dfdb-guatape.jpg",
+      "caption": "Guatapé, Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Be prepared for a workout as you ascend the 700 stairs to reach the summit at 650 feet, leaving you feeling accomplished and perhaps a bit sweaty! However, the effort pays off as the panoramic view from the top is nothing short of spectacular, making every step of the climb worthwhile."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6d0-65f76c063750bb40549c21e7-piedra-del-penol.jpg"
+    },
+    {
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/medellin-l1215/full-day-tour-to-guatape-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+      "count": 1,
+      "heading": "Recommended Tour",
+      "tours": [
+        {
+          "id": 151262,
+          "title": "Guatapé & El Peñol: Day Trip with Boat Ride & Lunch",
+          "text": "Discover Guatapé and the Piedra del Peñol from Medellín on a full-day tour including transportation, breakfast, lunch, a boat ride, a certified guide, a visit to a llama farm, and travel insurance.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-tour-lunch-cruise-piedra-del-penol-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/206e7a6f70395d13aa59d54e0f24f0778f1e2c47d39e9acb0956a70a8221e9df.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 2669,
+          "duration": "11 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Medellin\",\"tour_ids\":\"151262\"}",
+      "fetchedAt": "2026-12-20T22:05:16.897Z"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're interested, here are some more tours of Guatape & Piedra del Peñol you can book via [GetYourGuide](https://www.getyourguide.com/guatape-l114702/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin):"
+    },
+    {
+      "type": "gyg",
+      "src": "Guatape",
+      "count": 5,
+      "tours": [
+        {
+          "id": 162638,
+          "title": "Medellin: Guatape Tour with Boat, Breakfast, Lunch & Llamas",
+          "text": "Join a tour from Medellin and explore Guatapé in style with premium transport, an expert guide, a boat tour, and local cuisine. Visit a llama farm and the Piedra del Peñol, and so much more.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 15938,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 868384,
+          "title": "Guatape: Tuk Tuk Tour",
+          "text": "Experience the historical center and the charming streets of Guatapé in a delightful way on this tuk-tuk tour through this beautiful Colombian town!",
+          "url": "https://www.getyourguide.com/guatape-l114702/guatape-tuk-tuk-tour-t868384/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/756ec41771607a7fd66095d2db31d161653f8fce26e4cb940729154913e8fdc2.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "20 minutes"
+        },
+        {
+          "id": 472151,
+          "title": "Guatape Small-Group Full-Day Tour: Boat, Breakfast & Lunch",
+          "text": "Discover Guatape on a small-group full-day tour from Medellin with comfortable, air-conditioned transportation, breakfast, lunch, a boat ride, El Peñol Rock, and time to explore the colorful town.",
+          "url": "https://www.getyourguide.com/medellin-l1215/guatape-sky-high-views-waterside-vibes-tickets-included-t472151/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/676cf15a2a3bad942b79e7f65fd86897657baedbf6155b70b8681dc9cde0ee4a.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 877,
+          "duration": "10 hours"
+        },
+        {
+          "id": 422152,
+          "title": "Medellin: Private Guatape Tour, El Peñol, Coffee Farm and Fruit Tasting",
+          "text": "Explore Guatape, El Peñol, and Marinilla on a private trip in Antioquia. Climb the 700 steps of El Peñol, taste local fruits, and tour a coffee farm to learn about Colombia's favorite drink.",
+          "url": "https://www.getyourguide.com/el-penol-l145060/medellin-guatape-el-penol-coffee-farm-private-tour-fruit-t422152/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/62c263c33519a.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 52,
+          "duration": "8 hours"
+        },
+        {
+          "id": 798435,
+          "title": "Guatape: Private Luxury Tour",
+          "text": "Enjoy a unique private tour outside of touristy roads to Guatape with a local guide. Visit the Piedra del Peñol, enjoy a delicious lunch, and explore the town of Guatape.",
+          "url": "https://www.getyourguide.com/guatape-l114702/guatape-private-luxury-tour-t798435/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/0ed01e1a3d49b784b42e646256132077e7239293152a0e92db1e33e37ccfdc27.jpeg/146.jpg",
+          "stars": 1,
+          "reviews": 2,
+          "duration": "7 hours"
+        }
+      ],
+      "fetchedAt": "2026-12-20T22:08:49.111Z",
+      "more": {
+        "href": "https://www.getyourguide.com/s/?q=Guatape&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"5\",\"cmp\":\"medellin-travel-guide\",\"q\":\"Guatape\"}"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Salsa Dancing"
+    },
+    {
+      "type": "paragraph",
+      "text": "No trip to Colombia is complete without learning how to dance salsa with the locals. This is a rule for each visitor. Don’t @ me."
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin attracts a lot of tourists and of course, every visitor must leave Colombia knowing the basics of salsa. There are plenty of bars, hotels, and hostels offering salsa lessons all through the hotspots in Medellin. Don't miss the chance to sign up for a lesson and showcase your newfound skills while partying the night away!"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Catch A Live Football Game"
+    },
+    {
+      "type": "paragraph",
+      "text": "Attending a football match in Medellín is an electric event, offering a wild look into the city's passion for the sport. In Medellín, there are two main football teams: Independiente Medellín and Atlético Nacional. While Atlético Nacional holds the title as the larger and more prestigious team, watching a football game in Medellín is an experience not to be missed, regardless of the team playing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Everyone I’ve spoken to has thoroughly enjoyed the Latin football experience!"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Other Tours & Experiences To Book In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Explore additional tours and experiences in Medellin from our partners at [Get Your Guide](https://www.getyourguide.com/medellin-l1215/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin). Some of these activities are perfect for solo travellers to meet like-minded globetrotters while doing something fun and engaging on your travels. Check these out to make the most of your stay in Medellin."
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-location-id=\"1215\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"7\" data-gyg-cmp=\"Medellin\" data-gyg-partner-id=\"S2DTQS4\">",
+      "count": 6,
+      "tours": [
+        {
+          "id": 420286,
+          "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
+          "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 11604,
+          "duration": "4 hours"
+        },
+        {
+          "id": 162638,
+          "title": "Medellin: Guatape Tour with Boat, Breakfast, Lunch & Llamas",
+          "text": "Join a tour from Medellin and explore Guatapé in style with premium transport, an expert guide, a boat tour, and local cuisine. Visit a llama farm and the Piedra del Peñol, and so much more.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 15931,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 443366,
+          "title": "Medellín: Comuna 13 Graffiti Tour w/Street Food & Cable Car",
+          "text": "Experience Medellín’s powerful transformation on a guided tour through Comuna 13. Meet inspiring locals, taste street food, and ride the cable car for unforgettable views.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellincomuna-13-graffitistreet-food-cable-carpanoramic-t443366/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/2dae0e445cd442eeffe7259e68f0dc9b459875825ad8bb0954f9a3541c2b94a9.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 7403,
+          "duration": "4 hours"
+        },
+        {
+          "id": 1441720,
+          "title": "Guatapé from Medellín: Piedra del Peñol, Boat Ride + Giant Head and Lunch",
+          "text": "Discover Guatapé from Medellín: visit the Piedra del Peñol, cruise the reservoir, take in unique landscapes, and see the impressive 3D Giant Head for an unforgettable experience.",
+          "url": "https://www.getyourguide.com/guatape-l114702/guatape-from-medellin-piedra-del-penol-boat-ride-giant-christ-and-lunch-t1441720/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/fc4317e75d3a89065f576445eca57c7d9a2588638c707c4e72028d5cda930077.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 538,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 1440869,
+          "title": "Guatapé from Medellín: Rock, Boat, Lunch + Breakfast",
+          "text": "Experience Guatapé in a day: Piedra del Peñol, colorful streets, boat ride, Colombian lunch, and breakfast. A complete experience from Medellín.",
+          "url": "https://www.getyourguide.com/guatape-l114702/guatape-all-inclusive-from-medellin-rock-boat-lunch-beer-t1440869/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/eeae6133e22a1954ad3d7a5cdb9c5c72025870c0007ba587ebf37be9de7d34c1.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 637,
+          "duration": "10.5 hours"
+        },
+        {
+          "id": 1063716,
+          "title": "Medellín: Pablo Escobar Tour with Museum & Beer",
+          "text": "Explore Medellín's dark past on a tour of Pablo Escobar's life. Visit his family's museum, see his grave, and learn about his final hours. Enjoy empanadas and hydration along the way.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-pablo-escobar-tour-with-museum-beer-t1063716/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/99847f01b3713c0c3676a23d6fd0d0c68ac493dd590972f9b043629fc24189ee.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 1630,
+          "duration": "4 hours"
+        }
+      ],
+      "more": {
+        "href": "https://www.getyourguide.com/medellin-l1215/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+        "label": "All tours"
+      },
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Medellin\",\"location_id\":\"1215\"}",
+      "fetchedAt": "2026-12-19T20:04:22.365Z"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Food & Restaurants In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Though Colombian coffee is globally appreciated, Colombian cuisine often doesn't receive the recognition it deserves on the international stage. The food in Colombia is absolutely delicious and the generous portions will guarantee to keep you filled. And when it comes to Medellin, the restaurant scene has so much going for it!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6d5-65f76d4b9c8e56d53e1d8e20-alambique.jpg",
+      "caption": "Alambique in Medellin, Colombia"
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Dishes To Try In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "When you get to Medellin, ordering a bandeja paisa for your first proper big meal is a must. Bandeja paisa is a traditional Colombian dish featuring a platter of many different foods typically including steak, crispy fried pork belly, beans, rice, plantains, a fried egg, corn cakes, and avocado. Yes, it’s truly a feast!"
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a556e226701df7d482c6dd-65f76d6af60a9e44af73ca1e-chicharon.jpg",
+      "caption": "La Matriarca Chicharonaeria in Medellin, Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Throughout your visit, be sure to sample other local delicacies such as chocolate con queso, mondongo, ajiaco, empanadas, patacón, arepa, and chicharron — some of my personal favourites in Medellin."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Restaurants In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "The restaurant scene in Medellin is top notch ranging from high quality dining to hidden street food gems. Here's a list of mouthwatering restaurants that I really enjoyed during my stay:"
+    },
+    {
+      "type": "link",
+      "text": "Alambique",
+      "url": "https://www.instagram.com/alambiquemedellin/"
+    },
+    {
+      "type": "link",
+      "text": "La Matriarca",
+      "url": "https://www.instagram.com/restaurantelamatriarca"
+    },
+    {
+      "type": "link",
+      "text": "Azulejos",
+      "url": "https://www.instagram.com/azulejos.rest"
+    },
+    {
+      "type": "link",
+      "text": "Ajiaco Y Mondongo",
+      "url": "https://maps.app.goo.gl/oTcBwnnrrSGYfr9y6"
+    },
+    {
+      "type": "link",
+      "text": "Laietana",
+      "url": "https://www.instagram.com/laietana__________/"
+    },
+    {
+      "type": "link",
+      "text": "Al Alma Cafe",
+      "url": "https://www.instagram.com/alalma.cafe"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Partying & Nightlife In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin is infamous for its feral nightlife roaring through the streets of Poblado and Provenza — these neighbourhoods are where all the clubs and bars are at and these areas are pretty safe for tourists after hours as well. Colombians love to party everywhere, from the clubs to the streets to rooftops, they’re guaranteed to show you a good time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin is also the world capital of reggaeton and the birthplace of great artists such as J Balvin, Maluma, Karol G, and Yatra who have made a global mark with their music in this genre."
+    },
+    {
+      "type": "paragraph",
+      "text": "During your time in Medellin, I recommend checking out Gringo Tuesdays at Vintrash for their language exchange and international themed parties."
+    },
+    {
+      "type": "paragraph",
+      "text": "Also, I highly recommend checking out some of the nightlife tours and bar crawls Medellin has to offer. As a solo traveller, I feel this is the best way to make new friends in the city:"
+    },
+    {
+      "type": "gyg",
+      "src": "<div data-gyg-href=\"https://widget.getyourguide.com/default/activities.frame\" data-gyg-locale-code=\"en-US\" data-gyg-widget=\"activities\" data-gyg-number-of-items=\"3\" data-gyg-cmp=\"Medellin\" data-gyg-partner-id=\"S2DTQS4\" data-gyg-tour-ids=\"523918,469245,432838\">",
+      "count": 3,
+      "tours": [
+        {
+          "id": 469245,
+          "title": "Medellín: Nightlife Tour, Rooftops & VIP Clubs, Mature Crowd",
+          "text": "This is not a hostel pub crawl. It's a guided night through Provenza's best rooftops and VIP clubs, with a local host and a relaxed, grown-up crowd. Part of EPIC's 7-city family.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-new-2025-vip-rooftops-secret-bars-local-gems-t469245/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/6fcdc9415bd49b3297a67d8d2764c840b87adcc45f4946c5e2f8ebcafed783c5.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 504,
+          "duration": "4.5 hours"
+        },
+        {
+          "id": 432838,
+          "title": "Medellín Night Chiva Party Bus with DJ & Street Food",
+          "text": "Enjoy a party on wheels in a Chiva or Party Bus with a DJ and guide. Dance while visiting iconic spots like Provenza, enjoy 2 street food tastings, and finish with a final tasting at a VIP restaurant",
+          "url": "https://www.getyourguide.com/medellin-l1215/party-bus-with-dj-included-3-gastronomic-street-tastings-t432838/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/63eab3171e389.jpeg/146.jpg",
+          "stars": 4.3,
+          "reviews": 139,
+          "duration": "4 hours"
+        },
+        {
+          "id": 420286,
+          "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
+          "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 11604,
+          "duration": "4 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Medellin\",\"tour_ids\":\"523918,469245,432838\"}",
+      "fetchedAt": "2026-12-19T20:04:22.652Z"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Where To Stay In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "When it comes to accommodations in Medellín, don’t hesitate – choose Poblado. It's the vibrant heart of social activity and offers an abundance of attractions! This well-designed neighbourhood boasts the best restaurants, cafes, and nightlife venues. With so much to offer, you could easily spend your entire Medellín itinerary exploring El Poblado without running out of things to do, see, eat, and drink."
+    },
+    {
+      "type": "paragraph",
+      "text": "There's no shortage of Airbnbs and hotels in this area. During my stay, I opted for an Airbnb and thoroughly enjoyed the experience. If you’re going to be booking an Airbnb, don’t forget to [use this message template to get a discount on your next Airbnb booking](https://www.niv.travel/posts/airbnb-discount-template)."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Masaya: Recommended Accomodation For Solo Travellers In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "However, I couldn't help but feel a twinge of regret after attending a salsa event at a hostel down my street called Masaya. If I had the chance to redo my trip, I would undoubtedly choose this spot. As a solo traveller, Masaya would've been the ideal base for my trip. Even if the dorm life isn't for you, take a moment and check out the private rooms Masaya has available."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fst%2Fhostels%2Fp%2F308069%2Fmasaya-medellin%2F",
+          "note": "Hostel recommendation",
+          "text": "Masaya is a fantastic hotel in Medellin, offering an urban vibe with top-notch facilities and a bunch of social events. Masaya is huge with 7 floors full of comfort, art, culture and music. If you’re a social solo traveller, I highly recommend staying here.",
+          "button": "Book This Hostel",
+          "photo": "/uploads/webflow/66a556e226701df7d482c6d9-65f770c9cb837c23107e5d6b-masaya.webp",
+          "alt": "Masaya hostel in Medellín",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fst%2Fhostels%2Fp%2F308069%2Fmasaya-medellin%2F",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fst%2Fhostels%2Fp%2F308069%2Fmasaya-medellin%2F",
+            "fetchedAt": "2026-12-20T15:02:13.106Z",
+            "name": "Masaya Medellin",
+            "type": "Hostel",
+            "city": "Medellin",
+            "score": "9.2",
+            "text": "Masaya Hostel is a modern way of shared housing for like-minded people to stay, work, enjoy and connect together.",
+            "photo": "/uploads/stays/hostelworld-308069.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Getting To Medellin By Flight"
+    },
+    {
+      "type": "paragraph",
+      "text": "Getting to Medellin by flight is a straightforward and convenient option, with the city served by José María Córdova International Airport (MDE). Situated approximately 45 minutes from the city center, this modern airport welcomes domestic and international flights from major destinations worldwide such as Bogota, Miami, New York, Madrid, and more."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re still in the planning phase for your Medellin trip, feel free to use our [Skyscanner](https://skyscanner.pxf.io/niv) widget below to explore flight options and prices. Who knows, you might just stumble upon a fantastic deal to be livin' the dream in Medellin."
+    },
+    {
+      "type": "flights",
+      "to": "Medellin",
+      "code": "MDEA"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Safety For Solo Travellers In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "As a whole, Medellin is considered safe for tourists and stands as a thriving travel destination. Medellin has seen a lot of tourism in recent years which is a great thing when it comes to safety. You’ll be just fine in Medellin as long as you’re not drawing too much attention, walking alone at night in secluded areas, or doing anything stupid."
+    },
+    {
+      "type": "paragraph",
+      "text": "It’s definitely a lot safer than the media made it out to be a few years ago through the news and shows like Narcos. While Latin America may not be the safest region globally, my two visits to Colombia were perfectly safe with no issues. In fact, Colombia was the first place I ever traveled to solo and I encountered zero concerns."
+    },
+    {
+      "type": "paragraph",
+      "text": "Though, there are a few things you should be aware of when you visit Medellin. I’d strongly recommend avoiding local cabs on the street and only trusting Ubers and ridesharing apps to get from place to place. Additionally, it's best to avoid wandering outside the city centre at night and stick to well-known touristy areas such as Provenza and Poblado."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Safety For Solo Female Travellers In Medellin"
+    },
+    {
+      "type": "paragraph",
+      "text": "However, I acknowledge that traveling solo as a man differs significantly from traveling solo as a woman. So if you’re a planning to travel solo as a woman, I recommended reading Is [Medellin Safe For Solo Female Travelers by Claire’s Itchy Feet](https://clairesitchyfeet.com/is-medellin-safe/?source=nivtravels). Claire's insights echo my sentiment that Medellin is generally safe, provided you remain vigilant about petty crime and have your wits about you like you would in other touristy cities."
+    },
+    {
+      "type": "image",
+      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
+      "link": "http://www.genki.world/with/niv"
+    },
+    {
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below."
+    },
+    {
+      "type": "heading",
+      "level": "h2",
+      "text": "Medellin For Digital Nomads"
+    },
+    {
+      "type": "paragraph",
+      "text": "Medellin universally charms digital nomads with its delightful weather, affordability, mouthwatering cuisine, and vibrant social atmosphere, securing a spot on my list of [5 Thriving Digital Nomad Cities You Must Visit](https://www.niv.travel/posts/digital-nomad-cities). Medellin has a thriving community of digital nomads that flock to it for its amazing weather, low cost of living, and vibrant culture."
+    },
+    {
+      "type": "paragraph",
+      "text": "Throughout my stay in Medellin, I had no issues with the internet and came across numerous cafes and coworking spaces for a productive work sessions. As a creative digital nomad, I find Colombia's aesthetic and street art scene highly inspiring for the work I undertake with my design studio, [Supercharged](https://supercharged.studio/?utm_source=nivtravels&utm_medium=referral&utm_campaign=website_referral)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Moreover, Colombia offers a digital nomad visa valid for up to 2 years, allowing visa holders to stay in the country for up to 180 days per year. This opportunity is worth exploring if you plan on spending extended periods in Colombia as a digital nomad."
+    },
+    {
+      "type": "paragraph",
+      "text": "Though it's worth noting that there are members of the local community in Medellin who have expressed their distaste for the presence of digital nomads and tourism. One of the key issues here is the rising cost of living in Medellin making it unaffordable for local Colombians whereas digital nomads with higher international salaries are living comfortably."
+    },
+    {
+      "type": "signoff"
+    }
+  ],
+  "legacy": {
+    "webflowId": "65f626e197d28d26b38761dc",
+    "webflowDates": {
+      "createdOn": "2024-03-16T23:10:25.580Z",
+      "lastPublished": "2025-04-18T22:42:11.417Z",
+      "lastUpdated": "2025-04-18T22:41:13.143Z"
+    },
+    "oldUrls": []
+  },
+  "cities": [
+    "medellin"
+  ],
+  "faqs": [
+    {
+      "q": "Is Medellin good for solo travel?",
+      "a": "Absolutely! I've traveled to Medellin solo and had amazing experiences. The city is vibrant, welcoming, and offers plenty of opportunities to meet new people."
+    },
+    {
+      "q": "Can I walk around Medellin at night?",
+      "a": "Yes, generally it's safe to walk around popular areas like Poblado and Provenza at night. Just use common sense, stay aware of your surroundings, and stick to well-lit areas. Avoid the city centre and other neighbourhoods after sunset."
+    },
+    {
+      "q": "Is Medellin a party town?",
+      "a": "Yeah, Medellin is notorious for its wild party cultures you can experience in the form of street parties, luxurious rooftop bars, and feral reggaeton clubs. Medellin is internationally known as one of the best party cities in the world."
+    },
+    {
+      "q": "Is Medellin better than Bogota?",
+      "a": "It's subjective, but personally, I found Medellin more charming with its perfect weather, lively atmosphere, and stunning landscapes. Bogota has its own appeal too, but Medellin’s vibe was more up my alley."
+    },
+    {
+      "q": "Is Medellín good for digital nomads?",
+      "a": "Absolutely! I've worked remotely from Medellin and found it to be a digital nomad paradise. Great weather, affordable living, and plenty of coworking spaces make it ideal for remote work."
+    },
+    {
+      "q": "Is Colombia safe for digital nomads?",
+      "a": "Overall, yes. I've felt safe during my travels there, but like any country, it's essential to stay vigilant, especially in crowded areas or late at night. Using common sense and following local advice goes a long way."
+    },
+    {
+      "q": "What are the cons of Medellin?",
+      "a": "While Medellin is fantastic, some cons include occasional heavy rain, especially during the rainy season, and the potential for petty theft in crowded tourist areas. People might not like the hot and humid weather at times but that's subjective. However, with proper precautions, these issues can be easily managed."
+    }
+  ]
+}

@@ -72,7 +72,9 @@ continue otherwise). Warnings are content to tidy in the editor.
   right (on top on phones), with the Card Highlight's shadow. Filled from the post at render time (`renderBlocks(..., { ctx })`), so it
   never goes stale; a missing or unpublished post shows nothing. The whole card is one internal link. The editor picks the post from a
   list and previews the card (`/api/posts` summaries carry `desc` for it). All 17 Webflow "Recommended Blog Post" embeds were
-  converted, keeping their button words (2026-12-21).
+  converted, keeping their button words (2026-12-21). So were the 12 Card Highlights that recommended one of our own posts ("Recommended
+  Blog", "Featured Blog"); the two that point to other sites stay Card Highlights. So were the 6 Link UI lines to our own posts, and the 7 photos
+  sitting right above a card that linked to the same post were deleted (the card shows that post's photo).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
 - A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
@@ -141,13 +143,13 @@ continue otherwise). Warnings are content to tidy in the editor.
   widget code, or words to search. The tours are fetched on Save (`lib/gyg.js`, from the page GetYourGuide's own widget loads; it has no
   CORS, so browsers can't read it) and stored in the block (`tours`, `more`, `key`, `fetchedAt`), so pages are complete HTML and visitors
   never call GetYourGuide. `npm run tours` (run by publish before the build) refreshes blocks older than a week, writing the post files
-  without touching their dates; a failed fetch keeps the old tours. Layout by count: 1–3 on a desktop (1–2 on a phone) are full cards,
-  stacked (a clay line down the left edge; wherever the photo sits on top, the clay line runs between photo and words instead); 4+ on a desktop are compact cards in rows of 3 with the leftover row on top (4: 2/2, 5: 2/3, 7: 2/2/3) and a "Book ↗" link in place of the button; 3+ on a phone scroll
-  sideways with ← → under the row. Under 761px wide the phone layout applies. City and search results leave out transport (`isTransport()` in `lib/gyg.js`: anything at an airport, private/shared/one-way
+  without touching their dates; a failed fetch keeps the old tours. Layout by count: 1–2 are full cards,
+  stacked (a clay line down the left edge; wherever the photo sits on top, the clay line runs between photo and words instead); 3+ on a desktop are compact vertical cards in rows of 3 with the leftover row on top (3: one row, 4: 2/2, 5: 2/3, 7: 2/2/3) and a "Book ↗" link in place of the button; 3+ on a phone scroll
+  sideways with ← → under the row. With 3 or more, cards sit 16px apart. Under 761px wide the phone layout applies. City and search results leave out transport (`isTransport()` in `lib/gyg.js`: anything at an airport, private/shared/one-way
   transfers, "Transfer from X to Y", shuttles, colectivos, train/ferry/bus tickets, "A to/from B" boats, eSIMs), fetching a few extra so the count holds; activities that include a pickup
   ("… with return transfer") stay, and hand-picked tours are never filtered. Links carry partner ID S2DTQS4 and the widget's `cmp`
   (else the post's slug). Tour photos load from GetYourGuide's CDN (`/146.jpg`, 709 × 532). All 116 GetYourGuide widget embeds were
-  converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block.
+  converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block. The 6 Webflow highlight boxes for one GetYourGuide tour became one-tour Tours blocks (their label, e.g. "Recommended Tour", is the heading).
 - Stays (`stays` block: `items` of `url`, `note`, `name`, `score`, `text`, `button`, `photo`, `alt`; `staysBlock()` in
   `lib/render.js`, styles in `post.css` under "Stays") shows hostels and hotels in our own style, with no title of its own (the heading
   above introduces it): one stay as the Tours full card (off-white, clay line, photo left, note,

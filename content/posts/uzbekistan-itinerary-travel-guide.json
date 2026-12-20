@@ -882,11 +882,8 @@
       "text": "Uzbek food is extremely meat-heavy and occasionally contains local delicacies like horsemeat in some dishes. Vegetarians might have a hard time, whereas hardcore carnivores would thrive with the high-quality meat the country has to offer."
     },
     {
-      "type": "highlight",
-      "title": "7 Uzbek Dishes You Must Try.",
-      "subtitle": "Recommended Blog Post",
-      "url": "https://www.niv.travel/posts/food-in-uzbekistan",
-      "text": "If you want to learn more about Uzbek dishes, check out these 7 uzbek dishes you must try ranging from manti to plov.",
+      "type": "recommended",
+      "post": "food-in-uzbekistan",
       "button": "Read The Blog"
     },
     {

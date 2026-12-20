@@ -344,12 +344,9 @@
       "text": "Though Georgian food can be healthy, its core delicacies like khinkalis and khachapuris can come in the way of a healthy diet. A lot of nomads care about eating clean and staying fit while they travel, so it’s important to find ways to maintain a healthy diet while enjoying all of Georgia’s delicious dishes. You can check out my tips on how to [eat clean and stay fit on the fly as a nomad](https://www.niv.travel/posts/health-and-wellness-for-digital-nomads) for ideas on keeping healthy habits during your travels."
     },
     {
-      "type": "highlight",
-      "button": "Explore Georgian Food",
-      "url": "/posts/georgia-food",
-      "text": "Go on a culinary adventure with this guide to 11 must-try Georgian dishes! From Khinkali to Khachapuri, explore the flavours of Georgia.",
-      "subtitle": "Recommended Blog Post",
-      "title": "11 Mouthwatering Georgian Dishes"
+      "type": "recommended",
+      "post": "georgia-food",
+      "button": "Explore Georgian Food"
     },
     {
       "type": "heading",

@@ -397,17 +397,9 @@
       "text": "I've actually written about some of these awesome day trips from Dublin in detail. If you're looking for a complete list, you can check out the article below."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66b06b5d11ea8ed9cb53c89f-64aab1cc9efaaa195a96ee6e-dublin-day-trips-landscape.jpg",
-      "link": "https://www.niv.travel/posts/dublin-day-trips"
-    },
-    {
-      "type": "highlight",
-      "title": "Scenic Day Trips From Dublin: Explore 4 Superb Destinations In Ireland",
-      "subtitle": "Recommended Blog",
-      "button": "Read More",
-      "url": "https://www.niv.travel/posts/dublin-day-trips",
-      "text": "The Isle of Ireland boasts some of the most beautiful landscapes I have ever seen. Here are 4 scenic day trips you can take from Dublin!"
+      "type": "recommended",
+      "post": "dublin-day-trips",
+      "button": "Read More"
     },
     {
       "type": "heading",

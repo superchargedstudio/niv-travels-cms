@@ -161,9 +161,9 @@
       "text": "If you think you'd be able to handle the insane Medellin nightlife, check out my travel guide for Medellin below."
     },
     {
-      "type": "link",
-      "text": "Medellin Solo Travel Guide",
-      "url": "https://www.niv.travel/posts/medellin-travel-guide"
+      "type": "recommended",
+      "post": "medellin-travel-guide",
+      "button": "Medellin Solo Travel Guide"
     },
     {
       "type": "heading",
@@ -336,9 +336,9 @@
       "text": "Check out this solo travel guide to Dublin to see what the vibe is all about."
     },
     {
-      "type": "link",
-      "text": "Dublin Solo Travel Guide",
-      "url": "https://www.niv.travel/posts/explore-dublin"
+      "type": "recommended",
+      "post": "explore-dublin",
+      "button": "Dublin Solo Travel Guide"
     },
     {
       "type": "heading",
@@ -533,9 +533,9 @@
       "text": "For a deeper dive into Tulum's best party spots, check out the post linked below."
     },
     {
-      "type": "link",
-      "text": "Tulum's Best Nightlife & Party Spots",
-      "url": "https://www.niv.travel/posts/tulum-nightlife-and-party-spots"
+      "type": "recommended",
+      "post": "tulum-nightlife-and-party-spots",
+      "button": "Tulum's Best Nightlife & Party Spots"
     },
     {
       "type": "heading",

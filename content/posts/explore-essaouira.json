@@ -143,12 +143,24 @@
       "text": "When it comes to surfing, Morocco might not be the first destination that springs to mind — but in Essaouira, the unexpected becomes the norm. While you’re here, make the most of the Moroccan coast and catch some waves. There are plenty of surf schools along the beach offering lessons for surfers across all levels."
     },
     {
-      "type": "highlight",
-      "title": "Surf Lesson In Essaouira",
-      "subtitle": "Recommended Activity",
-      "button": "Book Your Surf Lesson Today",
-      "url": "https://www.getyourguide.com/essaouira-l877/essaouira-2-hour-surf-lesson-t240757/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
-      "text": "With waves all year round, and safe enough for all levels, learn everything you need to know about surfing, board control, and picking the right wave."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/essaouira-l877/essaouira-2-hour-surf-lesson-t240757/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+      "count": 1,
+      "heading": "Recommended Activity",
+      "tours": [
+        {
+          "id": 240757,
+          "title": "Essaouira: Surf Lesson at Explora Surf School",
+          "text": "Learn to surf at Essaouira Beach with an experienced instructor. Discover the key techniques of board control and picking the right wave, whether you are a beginner or an experienced surfer.",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-2-hour-surf-lesson-t240757/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/b2ae6743d5a7a2f3a7ced21514a8401bca6c11d8851f80b5a28880d3468fd719.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 130,
+          "duration": "2 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Essaouira\",\"tour_ids\":\"240757\"}",
+      "fetchedAt": "2026-12-20T22:05:16.687Z"
     },
     {
       "type": "paragraph",

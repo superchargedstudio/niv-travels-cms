@@ -482,7 +482,7 @@
 }
 
 /* ---------- Tours block (gygCard() in lib/render.js; ← → run by site.js): GetYourGuide tours in our own style, written into
-   the page on Save (lib/gyg.js). Full cards for 1–3 tours on a desktop (1–2 on a phone), compact cards in rows of 3 for 4+,
+   the page on Save (lib/gyg.js). Full cards for 1–2 tours, compact cards in rows of 3 for 3+ (16px apart),
    a sideways snapping row for 3+ on a phone. Under 761px wide the phone layout applies (the article column is too narrow for 3). */
 /* header: handwritten kicker and "All tours"; on a phone the ← → buttons sit under the row, on the right */
 .gyg { margin: 1em 0 2em; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 14px; row-gap: 16px; }
@@ -498,6 +498,7 @@
 
 /* ---- full cards (desktop 1–3, phone 1–2): stacked, photo left, everything shown ---- */
 .gyg__row { display: grid; gap: clamp(16px, 1.8vw, 24px); }
+.gyg--grid .gyg__row { gap: 16px; } /* 3 or more cards: 16px apart (rows of 3 on a desktop, the sideways row on a phone) */
 .gyg__card { display: flex; background: #fbf8f2; color: var(--ink); text-decoration: none; border-left: 4px solid var(--clay); box-shadow: 0 20px 40px -26px rgba(11,42,46,.45), 0 1px 3px rgba(11,42,46,.06); transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
 .gyg__card:hover { transform: translateY(-3px); box-shadow: 0 28px 46px -24px rgba(11,42,46,.5), 0 1px 3px rgba(11,42,46,.06); }
 .gyg__ph { position: relative; display: block; flex: 0 0 38%; min-height: 220px; overflow: hidden; background: var(--paper-2); }
@@ -522,7 +523,7 @@
 .gyg__go { margin-left: auto; display: inline-flex; align-items: center; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; color: var(--paper); background: var(--clay); border: 2px solid var(--clay); transition: background .25s, color .25s; }
 .gyg__card:hover .gyg__go { background: transparent; color: var(--clay); }
 
-/* ---- compact cards (4+ on a desktop): photo on top, no description, rows of 3 with the leftover row first ---- */
+/* ---- compact cards (3+ on a desktop): photo on top, no description, rows of 3 with the leftover row first ---- */
 @media (min-width: 761px) {
   .gyg--grid .gyg__row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .gyg--grid .gyg__card { grid-column: span 2; flex-direction: column; border-left: 0; }

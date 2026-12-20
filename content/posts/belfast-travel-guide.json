@@ -148,12 +148,24 @@
       "text": "If you choose not to go for the tour, you should definitely try and visit the Peace Wall mentioned earlier in this post."
     },
     {
-      "type": "highlight",
-      "title": "Belfast Black Cab Tour",
-      "subtitle": "Recommended Tour",
-      "button": "Book The Black Cab Tour Today",
-      "url": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-      "text": "Enjoy a guided tour with a Belfast taxi driver showcasing the history of Belfast and the Troubles. Visit murals and hear accounts from both sides of the conflict in the Falls and Shankill."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+      "count": 1,
+      "heading": "Recommended Tour",
+      "tours": [
+        {
+          "id": 264477,
+          "title": "Belfast: Political Taxi Tour",
+          "text": "Enjoy a guided tour with a Belfast taxi driver showcasing the history of Belfast and the Troubles. Visit murals and hear accounts from both sides of the conflict in the Falls and Shankill.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/120f27891e2a8a40.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 6346,
+          "duration": "1 hour"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"264477\"}",
+      "fetchedAt": "2026-12-20T22:05:16.042Z"
     },
     {
       "type": "heading",
@@ -196,12 +208,24 @@
       "caption": "Titanic Building in Belfast, Northern Ireland"
     },
     {
-      "type": "highlight",
-      "title": "The Titanic Experience with SS Nomadic Visit",
-      "subtitle": "Link For Tickets",
-      "button": "Buy Your Titanic Experience Tickets",
-      "url": "https://www.getyourguide.com/titanic-belfast-l5133/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-      "text": "Learn the story of the legendary ocean liner and her fateful journey across the Atlantic at the Belfast Titanic Experience, the world’s largest exhibit dedicated to the Titanic. Journey through 10 galleries at the site of the ship’s construction."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/titanic-belfast-l5133/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+      "count": 1,
+      "heading": "Link For Tickets",
+      "tours": [
+        {
+          "id": 61578,
+          "title": "Belfast: The Titanic Experience with SS Nomadic Visit",
+          "text": "Learn the story of the legendary ocean liner and her fateful journey across the Atlantic at the Belfast Titanic Experience, the world’s largest exhibit dedicated to the Titanic. Journey through 10 galleries at the site of the ship’s construction.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/6464abb38cf50.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8969,
+          "duration": ""
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"61578\"}",
+      "fetchedAt": "2026-12-20T22:05:16.251Z"
     },
     {
       "type": "heading",
@@ -231,12 +255,24 @@
       "text": "The Giants Causeway is 3-4 hours away from Belfast so it's advisable to book a tour to get there. On your way back to Belfast, you can stop by The Dark Hedges, an eerie forest were a famous Game of Thrones scene was shot. Do check it out if you're a Game of Thrones fan!"
     },
     {
-      "type": "highlight",
-      "title": "Giants Causeway and Game of Throne’s Dark Hedges",
-      "subtitle": "Recommended Tour",
-      "button": "Book Your Causeway Trip Today",
-      "url": "https://www.getyourguide.com/belfast-l442/giant-s-causeway-full-day-tour-from-belfast-t23368/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-      "text": "Discover the Giant’s Causeway on a day tour from Belfast. The fully-guided tour takes you to see the famous sights and the stunning scenery along the Antrim coast before reaching the Giant’s Causeway."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/belfast-l442/giant-s-causeway-full-day-tour-from-belfast-t23368/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+      "count": 1,
+      "heading": "Recommended Tour",
+      "tours": [
+        {
+          "id": 23368,
+          "title": "From Belfast: Giant’s Causeway and Game of Thrones Day Tour",
+          "text": "Discover the Giant’s Causeway on a tour from Belfast. The fully guided tour takes you to castles, the rope bridge, Game of Thrones sites, stunning coastal scenery, and the Giant’s Causeway.",
+          "url": "https://www.getyourguide.com/belfast-l442/from-belfast-giant-s-causeway-and-game-of-thrones-day-tour-t23368/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b73d99a66909.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 7874,
+          "duration": "8.5 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"23368\"}",
+      "fetchedAt": "2026-12-20T22:05:16.447Z"
     },
     {
       "type": "heading",
