@@ -77,8 +77,12 @@
       "link": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Graffiti Tour Comuna 13 \"Magic Place\"</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Tour</i></h4>\n\n<p>This was one of the most memorable tours I've ever taken. With over 4000 reviews and a 4.9 star rating, this tour is guaranteed to give you the best insight into the history of Comuna 13 along with stories behind some of the most popular murals in the neighbourhood.</p>\n\n<a href=\"https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour\" target=\"_blank\" class=\"rich-text-button\">Book Your Trip Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Graffiti Tour Comuna 13 \"Magic Place\"",
+      "subtitle": "Recommended Tour",
+      "button": "Book Your Trip Today",
+      "url": "https://www.guruwalk.com/walks/27441-graffiti-tour-comuna-13-magic-place-free-tour",
+      "text": "This was one of the most memorable tours I've ever taken. With over 4000 reviews and a 4.9 star rating, this tour is guaranteed to give you the best insight into the history of Comuna 13 along with stories behind some of the most popular murals in the neighbourhood."
     },
     {
       "type": "heading",
@@ -154,8 +158,12 @@
       "src": "/uploads/webflow/66a556e226701df7d482c6d0-65f76c063750bb40549c21e7-piedra-del-penol.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Guatapé Tour, Lunch, Cruise, &amp; Piedra del Peñol</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Tour</i></h4>\n\n<p>THere’s the link to the tour I took in Medellin to visit Piedra El Peñol. In addition to visiting Piedra El Peñol, this tour gives you time to explore the city of Guatape and takes you on a boat ride through the blue waters. Highly recommended!</p>\n\n<a href=\"https://www.getyourguide.com/medellin-l1215/full-day-tour-to-guatape-t151262/?partner_id=S2DTQS4&amp;utm_medium=online_publisher&amp;cmp=Medellin\" target=\"_blank\" class=\"rich-text-button\">Book Your Trip To Guatapé</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Guatapé Tour, Lunch, Cruise, & Piedra del Peñol",
+      "subtitle": "Recommended Tour",
+      "button": "Book Your Trip To Guatapé",
+      "url": "https://www.getyourguide.com/medellin-l1215/full-day-tour-to-guatape-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+      "text": "THere’s the link to the tour I took in Medellin to visit Piedra El Peñol. In addition to visiting Piedra El Peñol, this tour gives you time to explore the city of Guatape and takes you on a boat ride through the blue waters. Highly recommended!"
     },
     {
       "type": "paragraph",
@@ -350,28 +358,34 @@
       "text": "The restaurant scene in Medellin is top notch ranging from high quality dining to hidden street food gems. Here's a list of mouthwatering restaurants that I really enjoyed during my stay:"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Alambique](https://www.instagram.com/alambiquemedellin/)"
+      "type": "link",
+      "text": "Alambique",
+      "url": "https://www.instagram.com/alambiquemedellin/"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [La Matriarca](https://www.instagram.com/restaurantelamatriarca)"
+      "type": "link",
+      "text": "La Matriarca",
+      "url": "https://www.instagram.com/restaurantelamatriarca"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Azulejos](https://www.instagram.com/azulejos.rest)"
+      "type": "link",
+      "text": "Azulejos",
+      "url": "https://www.instagram.com/azulejos.rest"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Ajiaco Y Mondongo](https://maps.app.goo.gl/oTcBwnnrrSGYfr9y6)"
+      "type": "link",
+      "text": "Ajiaco Y Mondongo",
+      "url": "https://maps.app.goo.gl/oTcBwnnrrSGYfr9y6"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Laietana](https://www.instagram.com/laietana__________/)"
+      "type": "link",
+      "text": "Laietana",
+      "url": "https://www.instagram.com/laietana__________/"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Al Alma Cafe](https://www.instagram.com/alalma.cafe)"
+      "type": "link",
+      "text": "Al Alma Cafe",
+      "url": "https://www.instagram.com/alalma.cafe"
     },
     {
       "type": "heading",
@@ -530,8 +544,11 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below."
     },
     {
       "type": "heading",

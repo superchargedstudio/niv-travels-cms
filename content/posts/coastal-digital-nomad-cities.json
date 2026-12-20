@@ -76,8 +76,9 @@
       "text": "Porto is a perfect digital nomad destination in my books which is why I chose to kick off this list with this Portuguese treasure. Add this one to your list!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/porto-travel-guide\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/64ea7b8c3feded5cf7bf18f7-luis-ponte-i-bridge-porto-ribiera-portugal.jpg);\n\" href=\"/posts/porto-travel-guide\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Ultimate Solo Travel Guide For Porto, Portugal’s Charming Coastal City</h4>\n\n</div>\n\n<a href=\"/posts/porto-travel-guide\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Porto</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "porto-travel-guide",
+      "button": "Explore Porto"
     },
     {
       "type": "heading",
@@ -115,8 +116,9 @@
       "text": "While it may be more expensive than some other destinations in Mexico, Playa del Carmen can still offer a relatively affordable cost of living compared to many Western countries."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/tulum-nightlife-and-party-spots\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/6722b06abcc4104d3305cc0b-6560e58e5c6377d72af51018-cover-compressify-io.jpg);\n\" href=\"/posts/tulum-nightlife-and-party-spots\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Dancing In The Mexican Moonlight: Tulum’s Best Party &amp; Nightlife Spots</h4>\n\n</div>\n\n<a href=\"/posts/tulum-nightlife-and-party-spots\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Tulum</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "tulum-nightlife-and-party-spots",
+      "button": "Explore Tulum"
     },
     {
       "type": "heading",
@@ -203,8 +205,9 @@
       "text": "While Saranda is developing as a travel destination, it has a solid internet infrastructure and plenty of local cafes to work from making it a reliable choice for remote work. The magnetic appeal of this coastal haven is not just a personal favourite; it's a guarantee to resonate with a wide spectrum of tastes and preferences."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/albania-digital-nomad-cities\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/64dfed9043a19b1d32f48d5c-ksamil-albania-cover.jpg);\n\" href=\"/posts/albania-digital-nomad-cities\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Digital Nomad Lifestyle in Albania: Unraveling 7 Cities &amp; Their Vibes</h4>\n\n</div>\n\n<a href=\"/posts/albania-digital-nomad-cities\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Albania</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "albania-digital-nomad-cities",
+      "button": "Explore Albania"
     },
     {
       "type": "heading",
@@ -295,8 +298,9 @@
       "text": "You're likely not going to find Essaouira mentioned in most other lists because most people don't know about it yet. You're bound to be charmed by this hippie fishing town on the north-west coast of Africa."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/explore-essaouira\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/641e30dd915522f5337455b3-essaouira-harbour.jpg);\n\" href=\"/posts/explore-essaouira\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Explore Essaouira: The Essential Travel Guide To Morocco’s Coastal Paradise</h4>\n\n</div>\n\n<a href=\"/posts/explore-essaouira\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Essaouira</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "explore-essaouira",
+      "button": "Explore Essaouira"
     },
     {
       "type": "heading",
@@ -388,8 +392,9 @@
       "text": "But, hold up a sec. In the past few years, Bali has been dealing with extremely heavy amounts of tourism so this is something you need to factor into your decision."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/bali-base-canggu-ubud-uluwatu\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/67afc0e320d4f92fc22d4684-canggu-ubud-ulu-cover.jpg);\n\" href=\"/posts/bali-base-canggu-ubud-uluwatu\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Best Base For Travellers In Bali: Canggu, Ubud, or Uluwatu?</h4>\n\n</div>\n\n<a href=\"/posts/bali-base-canggu-ubud-uluwatu\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Bali</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "bali-base-canggu-ubud-uluwatu",
+      "button": "Explore Bali"
     },
     {
       "type": "heading",
@@ -472,8 +477,9 @@
       "text": "Phuket has digital nomads, expats, and tourists all year round which offers opportunities for networking, socializing, and cultural exchanges. The city has a growing number of cafes and coworking spaces with decent internet connectivity, making it feasible for remote work."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/thailand-digital-nomad-cities\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/67383f083c6b445a00f4af70-phuket-cover.jpg);\n\" href=\"/posts/thailand-digital-nomad-cities\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Digital Nomad Life In Thailand: Exploring 7 Thai Destinations And Their Vibes</h4>\n\n</div>\n\n<a href=\"/posts/thailand-digital-nomad-cities\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Essaouira</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "thailand-digital-nomad-cities",
+      "button": "Explore Thailand"
     },
     {
       "type": "heading",
@@ -560,8 +566,9 @@
       "text": "Though one thing to note here is that the cost of living in Barcelona is higher compared to other Spanish cities. It can be crowded at times and the touristy areas can make some people feel overwhelmed. During peak tourist season, it can be more difficult to find a quiet place to work."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/spain-digital-nomad-cities\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/64640420ec7378b8a1a909d8-city.jpg);\n\" href=\"/posts/spain-digital-nomad-cities\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Escape to Spain: The 6 Best Cities For Digital Nomads In The Country</h4>\n\n</div>\n\n<a href=\"/posts/spain-digital-nomad-cities\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Spain</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "spain-digital-nomad-cities",
+      "button": "Explore Spain"
     },
     {
       "type": "heading",

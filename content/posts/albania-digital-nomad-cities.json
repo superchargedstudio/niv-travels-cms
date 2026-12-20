@@ -676,8 +676,9 @@
       "text": "Alternatively, I recommend checking out [Airalo](https://airalo.pxf.io/R5vNmv) for an eSIM while travelling in Albania. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting for SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM For Albania Today →](https://airalo.pxf.io/jroGQZ)"
+      "type": "link",
+      "text": "Get An Airalo eSIM For Albania Today",
+      "url": "https://airalo.pxf.io/jroGQZ"
     },
     {
       "type": "heading",
@@ -748,8 +749,11 @@
       "text": "Most of the time it's just about showing up to the station and inquiring about intercity bus timings. People usually buy their bus tickets on the spot so be prepared for some uncertainty and chaos - this is normal for travellers in the Balkans. This shouldn’t stop you from visiting."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Book Local Buses In Albania</h3>\n\n<p>Here's a reliable link to book buses within Albania. Remember to print your bus tickets since digital copies won't work.</p>\n\n<a href=\"https://travel.gjirafa.com/\" target=\"_blank\" class=\"rich-text-button\">Book With Gjirafa</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Book Local Buses In Albania",
+      "button": "Book With Gjirafa",
+      "url": "https://travel.gjirafa.com/",
+      "text": "Here's a reliable link to book buses within Albania. Remember to print your bus tickets since digital copies won't work."
     },
     {
       "type": "heading",
@@ -761,8 +765,11 @@
       "text": "The Riviera Bus is a pricey but comfortable & scenic route that takes you from Tirana to the south of Albania at €29.90. You can consider this one if the public bus system can get confusing or overwhelming for you."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Book A Scenic Bus Route With Riviera Bus</h3>\n\n<p>Click the link below to visit the official wesbite of Albania's Riviera from Tirana to the Riviera and back.</p>\n\n<a href=\"https://www.rivierabus.com/?source=nivtravels\" target=\"_blank\" class=\"rich-text-button\">Book Riviera Bus</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Book A Scenic Bus Route With Riviera Bus",
+      "button": "Book Riviera Bus",
+      "url": "https://www.rivierabus.com/?source=nivtravels",
+      "text": "Click the link below to visit the official wesbite of Albania's Riviera from Tirana to the Riviera and back."
     },
     {
       "type": "heading",

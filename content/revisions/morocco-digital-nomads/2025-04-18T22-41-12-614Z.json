@@ -551,36 +551,6 @@
     {
       "type": "paragraph",
       "text": "My experience working remotely from Morocco was truly unforgettable. With the coastal charm of Essaouira, the vibrant energy of Marrakesh, and the laid-back vibes of Tangier as my top digital nomad highlights. However, the country has even more to offer depending on your interests and travel style, with several other captivating cities worth checking out. I hope you get the opportunity to experience this beautiful and culturally rich country for yourself!"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Morocco"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Can you be a digital nomad in Morocco?",
-          "a": "Absolutely! Morocco is a great place for digital nomads, with multiple cities you could consider making as your base like vibrant cities — from big cities like Marrakesh, Casablanca, and Tangier to smaller hubs like Essaouira and Taghazout. Morocco had a mix of modern infrastructure and traditional charm making it a great pick for nomads. The reliable internet connectivity and affordable cost of living make it an excellent destination for remote work."
-        },
-        {
-          "q": "What is the best city in Morocco for digital nomads?",
-          "a": "While each city offers its own unique vibe, I personally found Marrakesh, Essaouira, and Tangier to be the best for digital nomads. Marrakesh is a lively city with coworking spaces and bustling markets, while Tangier provides a relaxed coastal atmosphere, and Essaouira had some beautiful small city hippie energy."
-        },
-        {
-          "q": "Do I need a visa to work remotely in Morocco?",
-          "a": "Morocco doesn't have a specific digital nomad visa, but most travellers can stay between 30 to 90 days depending on their citizenship and visa requirements. It's important to double-check the entry requirements based on your nationality."
-        },
-        {
-          "q": "Is Marrakech good for digital nomads?",
-          "a": "Yes, Marrakesh is a popular choice for digital nomads. The city has a great mix of traditional and modern elements, with plenty of coworking spaces and cafes to get work done. Plus, there's so much to see and explore when you're not working! I spent about 2 weeks working remotely from here and could see myself spending more time in hindsight if I had to take things slower."
-        },
-        {
-          "q": "What is the most tourist-friendly city in Morocco?",
-          "a": "Marrakesh is probably the most tourist-friendly city in Morocco. Its vibrant markets, historical sites, and modern amenities make it a favourite for travellers. Chefchaouen is also a must-see for its stunning blue streets and artistic energy in my opinion."
-        }
-      ]
     }
   ],
   "related": [
@@ -605,5 +575,27 @@
     "essaouira",
     "taghazout",
     "chefchaouen"
+  ],
+  "faqs": [
+    {
+      "q": "Can you be a digital nomad in Morocco?",
+      "a": "Absolutely! Morocco is a great place for digital nomads, with multiple cities you could consider making as your base like vibrant cities — from big cities like Marrakesh, Casablanca, and Tangier to smaller hubs like Essaouira and Taghazout. Morocco had a mix of modern infrastructure and traditional charm making it a great pick for nomads. The reliable internet connectivity and affordable cost of living make it an excellent destination for remote work."
+    },
+    {
+      "q": "What is the best city in Morocco for digital nomads?",
+      "a": "While each city offers its own unique vibe, I personally found Marrakesh, Essaouira, and Tangier to be the best for digital nomads. Marrakesh is a lively city with coworking spaces and bustling markets, while Tangier provides a relaxed coastal atmosphere, and Essaouira had some beautiful small city hippie energy."
+    },
+    {
+      "q": "Do I need a visa to work remotely in Morocco?",
+      "a": "Morocco doesn't have a specific digital nomad visa, but most travellers can stay between 30 to 90 days depending on their citizenship and visa requirements. It's important to double-check the entry requirements based on your nationality."
+    },
+    {
+      "q": "Is Marrakech good for digital nomads?",
+      "a": "Yes, Marrakesh is a popular choice for digital nomads. The city has a great mix of traditional and modern elements, with plenty of coworking spaces and cafes to get work done. Plus, there's so much to see and explore when you're not working! I spent about 2 weeks working remotely from here and could see myself spending more time in hindsight if I had to take things slower."
+    },
+    {
+      "q": "What is the most tourist-friendly city in Morocco?",
+      "a": "Marrakesh is probably the most tourist-friendly city in Morocco. Its vibrant markets, historical sites, and modern amenities make it a favourite for travellers. Chefchaouen is also a must-see for its stunning blue streets and artistic energy in my opinion."
+    }
   ]
 }

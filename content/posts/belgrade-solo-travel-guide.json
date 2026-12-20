@@ -758,8 +758,9 @@
       "text": "If you’re travelling solo and want to meet other fun-seeking travellers, I highly recommend joining [Belgrade’s Nightlife Tour](https://www.viator.com/en-CA/tours/Belgrade/Bar-Tour/d22817-131887P1?pid=P00117825&mcid=42383&medium=link&campaign=Belgrade). Pub and club crawls are an excellent way to experience the city’s vibrant scene while making new friends along the way."
     },
     {
-      "type": "paragraph",
-      "text": "🍻 [Sign Up For Belgrade's Nightlife Your Today →](https://www.viator.com/en-CA/tours/Belgrade/Bar-Tour/d22817-131887P1?pid=P00117825&mcid=42383&medium=link&campaign=Belgrade)"
+      "type": "link",
+      "text": "Sign Up For Belgrade's Nightlife Your Today",
+      "url": "https://www.viator.com/en-CA/tours/Belgrade/Bar-Tour/d22817-131887P1?pid=P00117825&mcid=42383&medium=link&campaign=Belgrade"
     },
     {
       "type": "heading",
@@ -841,8 +842,9 @@
       "text": "Alternatively, I recommend checking out [Airalo](https://airalo.pxf.io/EKo5mn) for an eSIM while travelling in Serbia. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting for SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM For Belgrade Today →](https://airalo.pxf.io/EKo5mn)"
+      "type": "link",
+      "text": "Get An Airalo eSIM For Belgrade Today",
+      "url": "https://airalo.pxf.io/EKo5mn"
     },
     {
       "type": "signoff"

@@ -54,8 +54,12 @@
       "caption": "Sculptures in Old Town Tbilisi"
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight'>\n\n<h3>Tbilisi Walking Tour By Tbilisi Hack</h3>\n<h4 style='margin: 0;'>Recommended Experience</h4>\n\n<p>If you’re looking to get a crash course of Tbilisi’s old town, I highly recommend this walking tour that covers most of the main spots in Tbilisi including stops to for some local Georgian nibbles and sips. Walking tours are great ways to socialize with other travellers and get local recommendations from the guide.</p>\n\n<a href='https://www.guruwalk.com/walks/35468-tbilisi-free-walking-tour-tbilisi-hack' target='_blank' class='rich-text-button'>Book This Tour</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Tbilisi Walking Tour By Tbilisi Hack",
+      "subtitle": "Recommended Experience",
+      "button": "Book This Tour",
+      "url": "https://www.guruwalk.com/walks/35468-tbilisi-free-walking-tour-tbilisi-hack",
+      "text": "If you’re looking to get a crash course of Tbilisi’s old town, I highly recommend this walking tour that covers most of the main spots in Tbilisi including stops to for some local Georgian nibbles and sips. Walking tours are great ways to socialize with other travellers and get local recommendations from the guide."
     },
     {
       "type": "heading",
@@ -132,8 +136,9 @@
       "text": "You'll never have a dull day in Tbilisi with its diverse cuisine offering endless delight! Tbilisi guarantees an exciting adventure with its diverse cuisine offering endless delight. From local markets to gourmet restaurants, the city's culinary scene ensures you’ll always have something to savour."
     },
     {
-      "type": "embed",
-      "html": "<div class='rich-text-blog-post' href='/posts/georgia-food' target='_blank'>\n\n<a class='rich-text-blog-post-image' style=\"background-image: url(&quot;/uploads/webflow/65b5a782fe1ff665b83e4c2c-cover-compressify-io.jpg&quot;);\" href='/posts/georgia-food' target='_blank'></a>\n\n<div class='rich-text-blog-post-right-side'>\n\n<div class='w-layout-vflex header-body-flex'>\n\n<h5 class='font-white'>Recommended Blog Post</h5>\n\n<h4 class='font-white'>Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia</h4>\n\n</div>\n\n<a href='/posts/georgia-food' class='rich-text-button w-button' target='_blank'>Explore Georgian Food</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "georgia-food",
+      "button": "Explore Georgian Food"
     },
     {
       "type": "heading",
@@ -155,8 +160,12 @@
       "text": "Drinking Georgian wine is an opportunity to savour not only the flavours, but also a genuine taste of the culture deeply rooted in this craft."
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight'>\n\n<h3>All About Georgian Wine In A Pocket</h3>\n<h4 style='margin: 0;'>Recommended Experience</h4>\n\n<p>If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to one I tried in a wine shop. We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enojoyed with a small group of 2 other travellers.</p>\n\n<a href='https://www.airbnb.ca/experiences/1515956' target='_blank' class='rich-text-button'>Book Your Wine Tasting</a>\n\n</div>"
+      "type": "highlight",
+      "title": "All About Georgian Wine In A Pocket",
+      "subtitle": "Recommended Experience",
+      "button": "Book Your Wine Tasting",
+      "url": "https://www.airbnb.ca/experiences/1515956",
+      "text": "If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to one I tried in a wine shop. We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enojoyed with a small group of 2 other travellers."
     },
     {
       "type": "heading",
@@ -357,8 +366,12 @@
       "text": "It's an opportunity to explore Tbilisi's energy after sunset, make new friends, drink what the locals drink, and dance the night away!"
     },
     {
-      "type": "embed",
-      "html": "<div class='linkhighlight'>\n\n<h3>Tbilisi Pub Crawl</h3>\n<h4 style='margin: 0;'>Recommended Experience</h4>\n\n<p>If you’re interested in being part of the Tbilisi Pub Crawl, check out the link below to sign up for a fun night!</p>\n\n<a href='https://www.viator.com/en-IN/tours/Tbilisi/TBILISI-PUB-CRAWLS/d22516-63030P1?pid=P00117825&mcid=42383&medium=link&campaign=tbilisi' target='blank' class='rich-text-button'>Book The Pub Crawl</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Tbilisi Pub Crawl",
+      "subtitle": "Recommended Experience",
+      "button": "Book The Pub Crawl",
+      "url": "https://www.viator.com/en-IN/tours/Tbilisi/TBILISI-PUB-CRAWLS/d22516-63030P1?pid=P00117825&mcid=42383&medium=link&campaign=tbilisi",
+      "text": "If you’re interested in being part of the Tbilisi Pub Crawl, check out the link below to sign up for a fun night!"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-11-10T01:54:48.899Z",
   "publishedAt": "2024-11-10T01:54:48.899Z",
-  "updatedAt": "2025-04-18T22:41:08.372Z",
+  "updatedAt": "2026-12-20T21:29:10.566Z",
   "title": "Magical Montenegro Moments: A Solo Travel Guide",
   "intro": "Discover what it’s like to explore Montenegro solo, from popular spots like Kotor and Budva to top attractions, things to do, places to stay, and more!",
   "header": "Magical Montenegro Moments: An Underrated Summer Vacation For Solo Travellers",
@@ -112,6 +112,77 @@
       "type": "image",
       "src": "/uploads/webflow/673127e6c034f24469cf0f81-67312642c09970b51ccd826f-kotor-old-town-hostel.jpg",
       "caption": "Old Town Hostel In Kotor, Montenegro"
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/62434/old-town-hostel/",
+          "note": "Social hostel",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/62434/old-town-hostel/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F62434%2Fold-town-hostel%2F",
+            "fetchedAt": "2026-12-20T21:28:31.002Z",
+            "name": "Old Town Hostel",
+            "type": "Hostel",
+            "city": "Kotor",
+            "score": "9.7",
+            "text": "In best 10 European hostels according to UK's Telegraph!",
+            "photo": "/uploads/stays/hostelworld-62434.jpg"
+          },
+          "text": "A lively hostel inside a historic building in Kotor’s Old Town, with lots of local activities."
+        },
+        {
+          "url": "https://www.hostelworld.com/hostels/p/54306/montenegro-hostel-4u/",
+          "note": "Social hostel",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/54306/montenegro-hostel-4u/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F54306%2Fmontenegro-hostel-4u%2F",
+            "fetchedAt": "2026-12-20T21:28:32.002Z",
+            "name": "Montenegro Hostel 4U",
+            "type": "Hostel",
+            "city": "Kotor",
+            "score": "9.5",
+            "text": "If you want quiet and early nights, we’re probably not it.",
+            "photo": "/uploads/stays/hostelworld-54306.jpg"
+          },
+          "text": "A social hostel in Kotor’s Old Town, best if you want nights out with other travellers."
+        },
+        {
+          "url": "https://www.hostelworld.com/hostels/p/86501/hostel-centrum/",
+          "note": "Social hostel",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/86501/hostel-centrum/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F86501%2Fhostel-centrum%2F",
+            "fetchedAt": "2026-12-20T21:28:33.123Z",
+            "name": "Hostel Centrum",
+            "type": "Hostel",
+            "city": "Kotor",
+            "score": "9.5",
+            "text": "Hello, hello dear world traveler! Welcome to CENTRUM! Welcome to your Kotor home where you will meet new friends, experience Kotor at its finest, feel the spirit of the past centuries in our house which was built in 919!!! Yes, it was built in 10th century and it is 11 centuries old!!!",
+            "photo": "/uploads/stays/hostelworld-86501.jpg"
+          },
+          "text": "A friendly, social hostel in the middle of Kotor’s Old Town."
+        },
+        {
+          "url": "https://booking.tp.st/Q6nCg94t",
+          "note": "For digital nomads",
+          "name": "Kotor Nest",
+          "score": "9.0",
+          "text": "A guesthouse in a historic building in the heart of the Old Town, with a coworking space.",
+          "photo": "/uploads/stays/booking-kotor-nest.jpg",
+          "alt": "Bedroom with a stone wall at Kotor Nest",
+          "auto": {
+            "for": "https://booking.tp.st/Q6nCg94t",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/Q6nCg94t",
+            "fetchedAt": "2026-12-20T21:28:34.316Z"
+          }
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -239,6 +310,28 @@
     {
       "type": "paragraph",
       "text": "If you’re up for the social hostel life, [Freedom Hostel](https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FFreedom%2520Hostel%2FBudva%2F313645) is your highest rated choice. Budva is also packed with [vacation rentals](https://booking.tp.st/HbpHQf1J) and a wide selection of [hotels](https://booking.tp.st/7UxVx78Y) that offer easy access to both beaches and nightlife."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FFreedom%2520Hostel%2FBudva%2F313645",
+          "note": "Highest rated in Budva",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FFreedom%2520Hostel%2FBudva%2F313645",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FFreedom%2520Hostel%2FBudva%2F313645",
+            "fetchedAt": "2026-12-20T21:28:34.316Z",
+            "name": "Freedom Hostel",
+            "type": "Hostel",
+            "city": "Budva",
+            "score": "9.7",
+            "text": "Freedom Hostel Budva has been crowned the best hostel in Budva for 15 consecutive years across all major platforms, earning rave reviews for its location, comfort, and vibrant spirit.",
+            "photo": "/uploads/stays/hostelworld-313645.jpg"
+          },
+          "text": "Budva’s top-rated social hostel, in the Old Town close to the beach and the nightlife."
+        }
+      ]
     },
     {
       "type": "heading",
@@ -457,8 +550,9 @@
       "text": "Alternatively, I recommend checking out [Airalo](https://airalo.pxf.io/MAXXM3) for an eSIM while travelling in Montenegro. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting for SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Explore eSIMs For Montenegro With Airalo →](https://airalo.pxf.io/MAXXM3)"
+      "type": "link",
+      "text": "Explore eSIMs For Montenegro With Airalo",
+      "url": "https://airalo.pxf.io/MAXXM3"
     },
     {
       "type": "heading",

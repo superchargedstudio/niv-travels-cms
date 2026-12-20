@@ -41,8 +41,9 @@
       "text": "Though, if you prefer to dive straight into the Spotify playlist, here's the link:"
     },
     {
-      "type": "paragraph",
-      "text": "🎧 [Listen to 'Globetrotter: Travel Jams' on Spotify](https://open.spotify.com/playlist/6rzL2szDT5MH9T5DLrgMk9?si=ce842615597e4c8c)"
+      "type": "link",
+      "text": "Listen to 'Globetrotter: Travel Jams' on Spotify",
+      "url": "https://open.spotify.com/playlist/6rzL2szDT5MH9T5DLrgMk9?si=ce842615597e4c8c"
     },
     {
       "type": "heading",

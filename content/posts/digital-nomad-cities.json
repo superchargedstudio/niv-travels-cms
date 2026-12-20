@@ -139,8 +139,11 @@
       "caption": "Lisbon, Portugal"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Featured Blog: Things To Do in Lisbon</h3>\n\n<p>Discover 27 memorable things to do in Lisbon – from culture &amp; cuisine to architecture with this comprehensive guide for all travellers.</p>\n\n<a href=\"https://www.niv.travel/posts/things-to-do-in-lisbon\" target=\"_blank\" class=\"rich-text-button\">Explore Lisbon</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Featured Blog: Things To Do in Lisbon",
+      "button": "Explore Lisbon",
+      "url": "https://www.niv.travel/posts/things-to-do-in-lisbon",
+      "text": "Discover 27 memorable things to do in Lisbon – from culture & cuisine to architecture with this comprehensive guide for all travellers."
     },
     {
       "type": "heading",

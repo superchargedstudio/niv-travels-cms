@@ -140,12 +140,25 @@
       "text": "What I loved most was the balance. I could retreat into the calm of everyday neighbourhood life, then hop on my scooter and be in the middle of General Luna in about 10 minutes. Cafes, beaches, and iconic hangout spots were always just a short ride away."
     },
     {
-      "type": "highlight",
-      "title": "Tiny Lodge Siargao",
-      "subtitle": "Where I stayed in Siargao",
-      "text": "A cosy, thoughtfully designed tiny house with a private patio and a garden full of greens. A quiet neighbourhood escape, about 10 minutes by scooter from General Luna.",
-      "button": "Check Availability",
-      "url": "https://booking.tpk.lv/ZN6K7yIj"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/ZN6K7yIj",
+          "note": "Where I stayed in Siargao",
+          "name": "Tiny Lodge Siargao",
+          "score": "",
+          "button": "Check Availability",
+          "text": "A cosy, thoughtfully designed tiny house with a private patio and a garden full of greens. A quiet neighbourhood escape, about 10 minutes by scooter from General Luna.",
+          "photo": "/uploads/stays/booking-tiny-lodge.jpg",
+          "alt": "Living room with two chairs and a bed at Tiny Lodge Siargao",
+          "auto": {
+            "for": "https://booking.tpk.lv/ZN6K7yIj",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/ZN6K7yIj",
+            "fetchedAt": "2026-12-20T21:28:25.090Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -412,7 +425,7 @@
     }
   ],
   "createdAt": "2026-12-15T21:34:44.952Z",
-  "updatedAt": "2026-12-20T18:51:40.841Z",
+  "updatedAt": "2026-12-20T21:28:25.093Z",
   "publishedAt": "2026-12-15T21:59:08.041Z",
   "cardImage": "/uploads/2026/12/18-img-8936-8d81e8.jpg",
   "seo": {

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-10-30T00:16:40.149Z",
   "publishedAt": "2024-10-30T00:16:40.149Z",
-  "updatedAt": "2025-04-28T04:29:38.689Z",
+  "updatedAt": "2026-12-20T21:44:27.155Z",
   "title": "Portugal's Best Digital Nomad Hub: Lisbon, Madeira, Porto?",
   "intro": "Explore the digital nomad life in Lisbon, Porto, and Madeira to see which Portuguese hub best suits your remote work needs and your travel goals.",
   "header": "What Is The Best Hub For Digital Nomads in Portugal: Lisbon, Madeira, or Porto?",
@@ -76,8 +76,9 @@
       "text": "Yes, Lisbon is a fantastic choice for digital nomads and my personal favourite city in the world. Its vibrant mix of tech, culture, and social life makes it ideal for nomads seeking a dynamic and engaging environment."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/things-to-do-in-lisbon\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/640cf28eaa58d3758b4e8baa-alfama-in-lisbon.jpg);\n\" href=\"/posts/things-to-do-in-lisbon\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">26 Memorable Things To Do In Lisbon: A Must-See Guide for Exploring the City</h4>\n\n<p class=\"body-base font-white\" hidden=\"true\"><strong>Explore the digital nomad life in Lisbon, Porto, and Madeira to see which Portuguese city best suits your remote work lifestyle as a digital nomad.</strong></p>\n\n</div>\n\n<a href=\"/posts/things-to-do-in-lisbon\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Lisbon</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "things-to-do-in-lisbon",
+      "button": "Explore Lisbon"
     },
     {
       "type": "heading",
@@ -189,8 +190,9 @@
       "text": "Yes, Madeira is perfect for nomads who prefer tranquillity and nature. Its peaceful pace and strong remote work community suit nomads seeking focus and relaxation without isolation."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/madeira-digital-nomads\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/67144a76fdea83edad123009-madeira-cover.jpg);\n\" href=\"/posts/madeira-digital-nomads\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Madeira for Digital Nomads: A Remote Worker's Guide To Exploring Portugal's Slowmad Island Paradise</h4>\n\n</div>\n\n<a href=\"/posts/madeira-digital-nomads\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Madeira</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "madeira-digital-nomads",
+      "button": "Explore Madeira"
     },
     {
       "type": "heading",
@@ -298,8 +300,9 @@
       "text": "Yes, offers a great balance of culture, affordability, and a relaxed atmosphere. It’s ideal for nomads looking to enjoy Portugal with a cost-effective, laid-back lifestyle without the overwhelming tourism boom of Lisbon."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/porto-travel-guide\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/64ea7b8c3feded5cf7bf18f7-luis-ponte-i-bridge-porto-ribiera-portugal.jpg);\n\" href=\"/posts/porto-travel-guide\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Ultimate Solo Travel Guide For Porto, Portugal’s Charming Coastal City</h4>\n\n</div>\n\n<a href=\"/posts/porto-travel-guide\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Porto</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "porto-travel-guide",
+      "button": "Explore Porto"
     },
     {
       "type": "heading",
@@ -366,15 +369,28 @@
     {
       "type": "heading",
       "level": "h2",
+      "text": "Portugal's Digital Nomad Visa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Portugal’s digital nomad visa is available for up to a year, with renewal options, and requires a fixed monthly income. The visa is affordable, making Portugal an easy choice for long-term stays."
+    },
+    {
+      "type": "link",
+      "text": "More On Portugal’s Nomad Visa",
+      "url": "https://imin-portugal.com/blog/portugal-digital-nomad-visa/"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
       "text": "Final Verdict: What’s The Best Hub For Digital Nomads In Portugal: Lisbon, Madeira, or Porto?"
     },
     {
       "type": "paragraph",
-      "text": "Ultimately, Lisbon takes the crown for me. I loved how energetic the city was and truly the most thriving city in Portugal! I’m a big city guy so Lisbon spoke to me like no other. But of course, everyone’s preferences vary – I’ve met nomads who absolutely loved the tranquillity and natural beauty of Madeira, or the cultural, more relaxed vibe of Porto. Each destination has its charm, so your perfect fit depends on if you’re after urban buzz, island calm, or cultural immersion. If you have the time, you could work from all three, just like I did, and experience the best each one has to offer!"
+      "text": "Ultimately, Lisbon takes the crown for me. I loved how energetic the city was and truly the most thriving city in Portugal! I’m a big city guy so Lisbon spoke to me like no other. But of course, everyone’s preferences vary; I’ve met nomads who absolutely loved the tranquillity and natural beauty of Madeira, or the cultural, more relaxed vibe of Porto. Each destination has its charm, so your perfect fit depends on if you’re after urban buzz, island calm, or cultural immersion. If you have the time, you could work from all three, just like I did, and experience the best each one has to offer!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Digital Nomad Resources for Portugal</h3>\n\n<h4 style=\"margin-top: 10px\">Portugal’s Digital Nomad Visa</h4>\n<p>Portugal’s digital nomad visa is available for up to a year, with renewal options, and requires a fixed monthly income. The visa is affordable, making Portugal an easy choice for long-term stays.</p>\n<a href=\"https://imin-portugal.com/blog/portugal-digital-nomad-visa/\" target=\"_blank\">🌍 More On Portugal’s Nomad Visa →</a>\n\n<h4 style=\"margin-top: 10px\">SIM &amp; eSIM Options</h4>\n<p>Staying connected is crucial. You can grab a local SIM from Vodafone when you arrive in Portugal, but for convenience, I suggest you check out Airalo eSIM – it’s quick, easy, and sometimes even cheaper.</p>\n<a href=\"https://airalo.pxf.io/DKjRLn\" target=\"_blank\">📱 Explore eSIMs In Portugal →</a>\n\n<h4 style=\"margin-top: 10px\">Health Insurance For Nomads</h4>\n<p>To stay covered, I rely on Genki, an insurance provider designed for nomads. It’s perfect for flexibility, offering month-to-month coverage for everything from hiking in Madeira to surfing in Porto.</p>\n<a href=\"http://www.genki.world/with/niv\" target=\"_blank\">💚 Get Digital Nomad Insurance →</a>\n\n</div>"
+      "type": "signoff"
     }
   ],
   "related": [

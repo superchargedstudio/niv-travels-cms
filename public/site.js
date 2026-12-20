@@ -52,7 +52,8 @@
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 })();
 
-// Search: the magnifier opens a search box (or the /search page without JavaScript). Results come from
+// Search: the magnifier, Cmd+K (Ctrl+K) or / opens a search box (or the /search page without JavaScript). Arrows move
+// through the results and Enter opens the highlighted one. Results come from
 // /search.json, a small index of published posts and country pages built with the site. Matches every word typed, in any order;
 // a country page whose name is typed comes first.
 (function () {
@@ -88,13 +89,35 @@
       a.append(img, txt);
       const li = el('li'); li.append(a); ul.append(li);
     });
+    mark(root, -1);
+  }
+  // Keyboard: nothing is highlighted until an arrow is pressed (Down starts at the first result, Up at the last).
+  // Enter opens the highlighted result, or the first one if none is highlighted.
+  function mark(root, i) {
+    const hits = [...root.querySelectorAll('.search__results .hit')];
+    hits.forEach((a, n) => a.classList.toggle('is-on', n === i));
+    root.dataset.at = hits.length ? i : -1;
+    if (hits[i] && i > 0) hits[i].scrollIntoView({ block: 'nearest' });
   }
   function wire(root) {
     const input = root.querySelector('input[type=search]');
     root.querySelector('form').addEventListener('submit', e => {
       e.preventDefault();
-      const first = root.querySelector('.search__results a');
-      if (first) location.href = first.href;
+      const hits = root.querySelectorAll('.search__results .hit');
+      const pick = hits[+root.dataset.at] || hits[0];
+      if (pick) location.href = pick.href;
+    });
+    input.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const n = root.querySelectorAll('.search__results .hit').length;
+      if (!n) return;
+      e.preventDefault();
+      const at = +root.dataset.at;
+      mark(root, at < 0 ? (e.key === 'ArrowDown' ? 0 : n - 1) : (at + (e.key === 'ArrowDown' ? 1 : -1) + n) % n);
+    });
+    root.querySelector('.search__results').addEventListener('mousemove', e => {
+      const a = e.target.closest('.hit');
+      if (a) mark(root, [...root.querySelectorAll('.search__results .hit')].indexOf(a));
     });
     input.addEventListener('input', async () => {
       show(root, input.value, await load());
@@ -109,6 +132,9 @@
     const q = new URLSearchParams(location.search).get('q') || '';
     input.value = q; input.focus();
     if (q) load().then(list => show(root, q, list));
+    document.addEventListener('keydown', e => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); input.focus(); input.select(); }
+    });
     return;
   }
   if (!box) return;
@@ -120,6 +146,7 @@
   box.addEventListener('click', e => { if (e.target === box) close(); });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !box.hidden) close();
+    if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase() === 'k') { e.preventDefault(); box.hidden ? open() : close(); }
     if (e.key === '/' && box.hidden && !/input|textarea|select/i.test(document.activeElement.tagName) && !document.activeElement.isContentEditable) { e.preventDefault(); open(); }
   });
 })();

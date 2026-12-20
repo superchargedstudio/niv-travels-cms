@@ -290,20 +290,24 @@
       "text": "I hope you enjoyed getting to know Abhijit and his journey so far with Hostelmatch. To stay updated with Abhijit and Hostelmatch, check out the links below."
     },
     {
-      "type": "paragraph",
-      "text": "🛌 [Hostelmatch Website →](https://www.hostelmatch.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Hostelmatch Website",
+      "url": "https://www.hostelmatch.com/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "📷 [Hostelmatch Instagram →](https://www.instagram.com/hostelmatch/)"
+      "type": "link",
+      "text": "Hostelmatch Instagram",
+      "url": "https://www.instagram.com/hostelmatch/"
     },
     {
-      "type": "paragraph",
-      "text": "🎥 [Hostelmatch TikTok →](https://www.tiktok.com/@hostelmatch)"
+      "type": "link",
+      "text": "Hostelmatch TikTok",
+      "url": "https://www.tiktok.com/@hostelmatch"
     },
     {
-      "type": "paragraph",
-      "text": "📺 [Hostelmatch Youtube →](https://www.youtube.com/@hostelmatch)"
+      "type": "link",
+      "text": "Hostelmatch Youtube",
+      "url": "https://www.youtube.com/@hostelmatch"
     }
   ],
   "related": [

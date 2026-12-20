@@ -92,8 +92,9 @@
       "text": "Overall, I was super impressed with Lima. It’s hands down the top pick for digital nomads in Peru, offering everything from modern amenities to vibrant culture, all at a reasonable cost. Whether you're here to work, explore, or simply enjoy the food, Lima’s got you covered. It’s a big yes from me for any digital nomads looking for a modern, global hub with an easygoing vibe!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/lima-digital-nomads\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/676c977fcfaea2da550d5c4e-miraflores-lima.jpg);\n\" href=\"/posts/lima-digital-nomads\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">All You Need To Know About The Digital Nomad Life In Lima, Peru: A Travel Guide</h4>\n\n<p class=\"body-base font-white\" hidden=\"true\"><strong>This digital nomad guide to Lima, Peru has you covered from things to do, coworking spaces, cuisine, nightlife, safe neighbourhoods, and more.</strong></p>\n\n</div>\n\n<a href=\"/posts/lima-digital-nomads\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Lima</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "lima-digital-nomads",
+      "button": "Explore Lima"
     },
     {
       "type": "heading",
@@ -727,8 +728,9 @@
       "text": "For the easiest option, I recommend checking out for an eSIM while travelling in Peru. I’ve used it several times during my travels, and it’s been a gamechanger. You can skip the hassle of searching for SIM cards at airports or local shops – simply purchase it on your phone, and you’re ready to go, all at a similar cost!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM For Peru Today →](https://airalo.pxf.io/q45JNL)"
+      "type": "link",
+      "text": "Get An Airalo eSIM For Peru Today",
+      "url": "https://airalo.pxf.io/q45JNL"
     },
     {
       "type": "heading",

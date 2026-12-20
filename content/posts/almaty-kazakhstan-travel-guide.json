@@ -182,8 +182,9 @@
       "text": "Now you’re probably wondering what horse meat tastes like, aren’t you? Well, to put it simply, it tastes like a chewer version of lamb to me with a distinct flavour. If you’re an experimental eater, I’d say it’s definitely worth trying!"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Dine At Sandyq →](https://www.instagram.com/sandyq_restaurant/)"
+      "type": "link",
+      "text": "Dine At Sandyq",
+      "url": "https://www.instagram.com/sandyq_restaurant/"
     },
     {
       "type": "heading",
@@ -213,8 +214,9 @@
       "text": "Don't let a free evening slip by without paying this spot a visit – it's an experience that'll quite literally take your night to new heights!"
     },
     {
-      "type": "paragraph",
-      "text": "🍸 [Barfly at Hotel Kazakhstan →](https://www.instagram.com/barfly.kz)"
+      "type": "link",
+      "text": "Barfly at Hotel Kazakhstan",
+      "url": "https://www.instagram.com/barfly.kz"
     },
     {
       "type": "heading",
@@ -263,8 +265,9 @@
       "caption": "Paintings of Horses in Abylkhan Kasteev State Museum Of Arts in Almaty, Kazakhstan"
     },
     {
-      "type": "paragraph",
-      "text": "🎨 [Abylkhan Kasteev State Museum Of Arts](https://www.gmirk.kz/en/)"
+      "type": "link",
+      "text": "Abylkhan Kasteev State Museum Of Arts",
+      "url": "https://www.gmirk.kz/en/"
     },
     {
       "type": "heading",
@@ -280,8 +283,9 @@
       "text": "This museum covers multiple aspects of Kazakh history from its nomadic roots to the country it is today. It's a bridge between the past and the present, an invaluable resource for anyone looking to connect with Kazakhstan's extraordinary heritage."
     },
     {
-      "type": "paragraph",
-      "text": "🏛️ [Central State Museum of Kazakhstan →](https://csmrk.kz/index.php/en/)"
+      "type": "link",
+      "text": "Central State Museum of Kazakhstan",
+      "url": "https://csmrk.kz/index.php/en/"
     },
     {
       "type": "heading",
@@ -388,12 +392,17 @@
       "text": "If you manage to make it there ensuring ski season between December and March, consider blocking out one day for skiing."
     },
     {
-      "type": "paragraph",
-      "text": "⛷️ [Plan Your Visit To Shymbulak Mountain Resort →](https://shymbulak.com/en)"
+      "type": "link",
+      "text": "Plan Your Visit To Shymbulak Mountain Resort",
+      "url": "https://shymbulak.com/en"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<h4>Worldwide Health Insurance For Travellers</h4>\n\n<p>Since Almaty offers a lot of physically adventurous activities like hiking and skiing, I recommend getting a travel insurance that covers you in case of any injuries.</p>\n\n<p>To stay protected, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below 👇</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Sign Up For Genki Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "subtitle": "Worldwide Health Insurance For Travellers",
+      "button": "Sign Up For Genki Today",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Since Almaty offers a lot of physically adventurous activities like hiking and skiing, I recommend getting a travel insurance that covers you in case of any injuries.\n\nTo stay protected, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below 👇"
     },
     {
       "type": "heading",

@@ -209,8 +209,12 @@
       "link": "https://www.niv.travel/posts/party-cities-with-wild-nightlife-for-solo-travellers"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-blog\">\n\n<h3>Party Cities For Solo Travellers</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>The best nightlife for solo travellers is in Istanbul's clubs, Thailand's Full Moon Party, Dublin's pubs, Lisbon's bars, and Tulum's raves!</p>\n\n<a href=\"https://www.niv.travel/posts/party-cities-with-wild-nightlife-for-solo-travellers\" target=\"_blank\" class=\"rich-text-button\">Read Post</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Party Cities For Solo Travellers",
+      "subtitle": "Recommended Blog",
+      "button": "Read Post",
+      "url": "https://www.niv.travel/posts/party-cities-with-wild-nightlife-for-solo-travellers",
+      "text": "The best nightlife for solo travellers is in Istanbul's clubs, Thailand's Full Moon Party, Dublin's pubs, Lisbon's bars, and Tulum's raves!"
     },
     {
       "type": "heading",

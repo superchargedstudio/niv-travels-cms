@@ -432,8 +432,12 @@
       "text": "Safe travels, and may your passports always be filled with the vibrant stamps of inspiration. Until the next adventure!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Supercharged Studio</h3>\n<h4 style=\"margin: 0;\"><i>Crafting Electrifying Digital Experiences</i></h4>\n\n<p>If you’re interested in the design work I’m doing with my studio, Supercharged, I invite you to visit my website and explore some of our projects and services.</p>\n\n<a href=\"https://supercharged.studio/?utm_source=nivtravels&amp;utm_medium=referral&amp;utm_campaign=designerblog\" target=\"blank\" class=\"rich-text-button\">Visit Supercharged's Website</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Supercharged Studio",
+      "subtitle": "Crafting Electrifying Digital Experiences",
+      "button": "Visit Supercharged's Website",
+      "url": "https://supercharged.studio/?utm_source=nivtravels&utm_medium=referral&utm_campaign=designerblog",
+      "text": "If you’re interested in the design work I’m doing with my studio, Supercharged, I invite you to visit my website and explore some of our projects and services."
     }
   ],
   "related": [

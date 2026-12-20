@@ -713,8 +713,9 @@
       "text": "Alternatively, I recommend checking out [Airalo](https://airalo.pxf.io/niv) for an eSIM while travelling in Thailand. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting for SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Explore eSIMs For Thailand With Airalo →](https://airalo.pxf.io/q45JNL)"
+      "type": "link",
+      "text": "Explore eSIMs For Thailand With Airalo",
+      "url": "https://airalo.pxf.io/q45JNL"
     },
     {
       "type": "heading",

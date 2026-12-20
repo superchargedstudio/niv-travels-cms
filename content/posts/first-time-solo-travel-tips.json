@@ -123,8 +123,12 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<h4>Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads</h4>\n\n<p>When you’re travelling solo, you don’t want to take any chances with your wellbeing. Knowing that Genki has me covered makes life a little less stressful or me.</p>\n\n<p>Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads alike. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Sign Up For Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "subtitle": "Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads",
+      "button": "Sign Up For Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "When you’re travelling solo, you don’t want to take any chances with your wellbeing. Knowing that Genki has me covered makes life a little less stressful or me.\n\nGenki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads alike. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
     },
     {
       "type": "heading",
@@ -248,8 +252,12 @@
       "link": "https://www.niv.travel/posts/first-time-solo-travel-tips"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-blog\">\n\n<h3>How To Make Friends While Travelling Solo</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>Wondering how to make friends? Check out this blog post for 10 tried and tested ways to meet others on your next solo trip.</p>\n\n<a href=\"https://www.niv.travel/posts/how-to-make-friends-while-travelling-solo\" target=\"_blank\" class=\"rich-text-button\">Read Post</a>\n\n</div>"
+      "type": "highlight",
+      "title": "How To Make Friends While Travelling Solo",
+      "subtitle": "Recommended Blog",
+      "button": "Read Post",
+      "url": "https://www.niv.travel/posts/how-to-make-friends-while-travelling-solo",
+      "text": "Wondering how to make friends? Check out this blog post for 10 tried and tested ways to meet others on your next solo trip."
     },
     {
       "type": "heading",

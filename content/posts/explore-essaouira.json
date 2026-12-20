@@ -72,8 +72,12 @@
       "text": "Even if you're a complete novice like I was, you'll find yourself in good hands with the friendly staff, who ensure the best possible ride. Despite my lack of prior horse-riding experience, I had the time of my life."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Sunset Horseback Ride With Ocean Ranch</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Activity</i></h4>\n\n<p>Whether you're an experienced rider or a complete novice, these horse riding tours offer an unforgettable way to explore the sandy shores and watch the sun dip below the horizon in a blaze of colours.</p>\n\n<a href=\"https://www.oceanranch-essaouira.com/?source=nivtravels\" target=\"_blank\" class=\"rich-text-button\">Book Your Experience Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sunset Horseback Ride With Ocean Ranch",
+      "subtitle": "Recommended Activity",
+      "button": "Book Your Experience Today",
+      "url": "https://www.oceanranch-essaouira.com/?source=nivtravels",
+      "text": "Whether you're an experienced rider or a complete novice, these horse riding tours offer an unforgettable way to explore the sandy shores and watch the sun dip below the horizon in a blaze of colours."
     },
     {
       "type": "heading",
@@ -139,8 +143,12 @@
       "text": "When it comes to surfing, Morocco might not be the first destination that springs to mind — but in Essaouira, the unexpected becomes the norm. While you’re here, make the most of the Moroccan coast and catch some waves. There are plenty of surf schools along the beach offering lessons for surfers across all levels."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Surf Lesson In Essaouira</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Activity</i></h4>\n\n<p>With waves all year round, and safe enough for all levels, learn everything you need to know about surfing, board control, and picking the right wave.</p>\n\n<a href=\"https://www.getyourguide.com/essaouira-l877/essaouira-2-hour-surf-lesson-t240757/?partner_id=S2DTQS4&amp;utm_medium=online_publisher&amp;cmp=Essaouira\" target=\"_blank\" class=\"rich-text-button\">Book Your Surf Lesson Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Surf Lesson In Essaouira",
+      "subtitle": "Recommended Activity",
+      "button": "Book Your Surf Lesson Today",
+      "url": "https://www.getyourguide.com/essaouira-l877/essaouira-2-hour-surf-lesson-t240757/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Essaouira",
+      "text": "With waves all year round, and safe enough for all levels, learn everything you need to know about surfing, board control, and picking the right wave."
     },
     {
       "type": "paragraph",
@@ -265,24 +273,28 @@
       "text": "Here are three eateries where I had the pleasure of indulging in Essaouira's culinary delights. Each one embodies the essence of Moroccan coastal cuisine:"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Tres Portes](https://www.tripadvisor.com/Restaurant_Review-g298349-d3246636-Reviews-Les_3_portes-Essaouira_Marrakech_Safi.html)"
+      "type": "link",
+      "text": "Tres Portes",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g298349-d3246636-Reviews-Les_3_portes-Essaouira_Marrakech_Safi.html"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [The Coast](https://goo.gl/maps/wLC3PuhoXjf3HzEg7)"
+      "type": "link",
+      "text": "The Coast",
+      "url": "https://goo.gl/maps/wLC3PuhoXjf3HzEg7"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Restaurant Adwak](https://goo.gl/maps/YnVZV4mb1wuupmkz5)"
+      "type": "link",
+      "text": "Restaurant Adwak",
+      "url": "https://goo.gl/maps/YnVZV4mb1wuupmkz5"
     },
     {
       "type": "paragraph",
       "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds fulfilled. Moroccan food has tons of dishes that are extremely rich in flavour!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/moroccan-food-for-travellers\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/672c0dc2b7e399488198118c-moroccan-food.jpg);\n\" href=\"/posts/moroccan-food-for-travellers\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Taste Of Morocco: 8 Traditional Dishes You Must Try When Travelling In Morocco</h4>\n\n</div>\n\n<a href=\"/posts/moroccan-food-for-travellers\" class=\"rich-text-button w-button\" target=\"_blank\">Read More</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "moroccan-food-for-travellers",
+      "button": "Read More"
     },
     {
       "type": "heading",
@@ -328,8 +340,9 @@
       "text": "Like many Moroccan cities, Essaouira offers numerous cafes and restaurants with good wifi. So, you can set up shop pretty much anywhere and get stuff done while enjoying the local scene. As a nomad, I’d say I could comfortably spend anywhere between 1 to 2 weeks in Essaouira amidst it’s horseriding and surfing experiences to keep me busy."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/morocco-digital-nomads\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/6722b027216d962384bf211d-66284ef8131a0fdd60c87e29-morocco-digtial-nomad-cover.jpg);\n\" href=\"/posts/morocco-digital-nomads\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Digital Nomad Travel Guide To Morocco: Exploring 8 Cities &amp; Their Unique Vibes</h4>\n\n</div>\n\n<a href=\"/posts/morocco-digital-nomads\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Morocco</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "morocco-digital-nomads",
+      "button": "Explore Morocco"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-04-02T22:25:42.501Z",
   "publishedAt": "2025-04-02T22:25:42.501Z",
-  "updatedAt": "2025-04-17T00:39:02.845Z",
+  "updatedAt": "2026-12-20T21:45:30.840Z",
   "title": "Mia’s Wild Journey: Driving Solo Across Asia With A Cat!",
   "intro": "Mia Kercher tells us about her epic road trip as a solo female traveller across 12 countries from Serbia to Vietnam, overlanding with her cat, Cleo!",
   "header": "Mia’s Wild Journey: How This Solo Female Traveller Journeyed Through 12 Countries Overland With Her Cat, Cleo",
@@ -208,23 +208,29 @@
     },
     {
       "type": "paragraph",
-      "text": "Big thanks for Mia for her time and for sharing her journey with us. Mia was such an inspiring soul to meet in Vietnam and I'm glad I got to have multiple valuable exchanges with her."
+      "text": "Big thanks for Mia for her time and for sharing her journey with us. Mia was such an inspiring soul to meet in Vietnam, and I'm glad I got to have multiple valuable exchanges with her."
     },
     {
       "type": "paragraph",
-      "text": "If you'd like to follow Mia and Cleo's wild journey, here are some links you should check out:"
+      "text": "If you'd like to follow Mia & Cleo's wild journey, here are their links:"
     },
     {
-      "type": "paragraph",
-      "text": "[https://www.instagram.com/mia.kercher](https://www.instagram.com/mia.kercher)"
+      "type": "link",
+      "text": "instagram.com/mia.kercher",
+      "url": "https://www.instagram.com/mia.kercher"
     },
     {
-      "type": "paragraph",
-      "text": "[https://substack.com/@miakercher](https://substack.com/@miakercher)"
+      "type": "link",
+      "text": "substack.com/@miakercher",
+      "url": "https://substack.com/@miakercher"
     },
     {
-      "type": "paragraph",
-      "text": "[http://evokewriting.com/](http://evokewriting.com/)"
+      "type": "link",
+      "text": "evokewriting.com",
+      "url": "http://evokewriting.com/"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

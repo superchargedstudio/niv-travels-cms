@@ -610,6 +610,19 @@
       });
       return el;
     }
+    // Rich text that keeps line breaks: Enter adds one, two make a new paragraph (Card Highlight text).
+    function richEditML(tag, cls, obj, key, ph) {
+      const el = h(tag, { class: 'ed-t ' + (cls || ''), contenteditable: 'true', 'data-rich': 'inline', 'data-ph': ph, onpaste: pasteRich,
+        onkeydown: e => { if (e.key === 'Enter') { e.preventDefault(); document.execCommand('insertLineBreak'); } } });
+      el.innerHTML = mdToHtml(obj[key] || '');
+      el.addEventListener('input', () => {
+        const v = cleanML(htmlToMd(el));
+        if (!v && el.innerHTML) el.innerHTML = '';
+        if (v) obj[key] = v; else delete obj[key];
+        changed();
+      });
+      return el;
+    }
     function richEdit(tag, cls, obj, key, ph) {
       const el = h(tag, { class: 'ed-t ' + (cls || ''), contenteditable: 'true', 'data-rich': 'inline', 'data-ph': ph, onkeydown: noEnter, onpaste: pasteRich });
       el.innerHTML = mdToHtml(obj[key] || '');
@@ -1015,9 +1028,32 @@
         case 'highlight': body = h('div', { class: 'cv-tip cv-hl' },
           plainEdit('b', '', b, 'title', 'Title, e.g. Pro tip or Studio Santorini'),
           plainEdit('span', 'cv-hl__s', b, 'subtitle', 'Subtitle (optional), e.g. Canggu rental recommendation'),
-          richEdit('p', '', b, 'text', 'The tip, or why you recommend it'),
+          richEditML('p', '', b, 'text', 'The tip, or why you recommend it. Enter twice for a new paragraph; a line that is only a link shows as a Link UI line.'),
           h('div', { class: 'cv-hl__btn' }, plainEdit('span', 'cv-hl__b', b, 'button', 'Book this spot'),
             h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'Button link  https://', oninput: e => { const v = e.target.value.trim(); if (v) b.url = v; else delete b.url; changed(); } })));
+          break;
+        // Recommended post: pick a post; its title, meta description and photo fill the card (as on the site).
+        case 'recommended': {
+          const card = h('div', { class: 'cv-rp' });
+          const fillCard = () => {
+            const p = POSTS.find(x => x.slug === b.post);
+            fill(card, h('div', { class: 'cv-rp__body' },
+              plainEdit('span', 'cv-rp__k', b, 'kicker', 'Recommended read'),
+              h('span', { class: 'cv-rp__t' }, p ? (p.header || p.title) : 'Pick a post above'),
+              p?.desc ? h('span', { class: 'cv-rp__d' }, p.desc) : null,
+              plainEdit('span', 'cv-rp__btn', b, 'button', 'Read the guide'),
+              p && p.status !== 'published' ? h('span', { class: 'cv-rp__warn' }, 'Draft: hidden on the site until it is published') : null),
+              p?.image ? h('div', { class: 'cv-rp__img' }, h('img', { src: p.image, alt: '' })) : null);
+          };
+          const opts = POSTS.filter(p => p.slug !== ctx.self).map(p => [p.slug, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')]);
+          const pick = h('select', { class: 'cv-rp__pick', onchange: e => { if (e.target.value) b.post = e.target.value; else delete b.post; fillCard(); changed(); } },
+            h('option', { value: '' }, 'Choose a post…'), opts.map(([v, t]) => h('option', { value: v, selected: b.post === v }, t)));
+          fillCard();
+          body = h('div', {}, pick, card);
+          break;
+        }
+        case 'link': body = h('div', { class: 'cv-link' }, plainEdit('span', 'cv-link__t', b, 'text', 'Link words'),
+          h('input', { type: 'url', class: 'cv-url', value: b.url || '', placeholder: 'Link  https://', oninput: e => { const v = e.target.value.trim(); if (v) b.url = v; else delete b.url; changed(); } }));
           break;
         case 'dish': body = h('div', { class: 'cv-dish' }, h('span', { class: 'n' }, '00'), h('span', { class: 'lvl', title: 'Heading level of the title, set by the heading above this list' }), plainEdit('h3', '', b, 'name', 'Name'), richEdit('p', '', b, 'text', 'What it is and where to get it')); break;
         case 'tours': b.items ||= []; body = cardsIsland(b, b.items, { title: 'title', sub: 'for' }, b.links !== false, null, { name: null, title: 'Name (optional)', sub: 'Best for…', text: 'One or two lines on why', add: '+ Add row', numbered: true }); break;
@@ -1411,7 +1447,7 @@
         if (e.key === 'Escape') { clearSel(); return; }
       }
       if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); save(); }
-      if ((e.metaKey || e.ctrlKey) && e.key === 'k' && editHost(getSelection().anchorNode)?.dataset.rich) { e.preventDefault(); openLink(); }
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k' && !e.defaultPrevented && editHost(getSelection().anchorNode)?.dataset.rich) { e.preventDefault(); openLink(); }
     };
     const onPaste = e => { if (!e.defaultPrevented && sel && document.activeElement === sel.el) pastePhotos(e, sel.el); };
     const onDown = e => { if (sel && !sel.el.contains(e.target)) clearSel(); };
@@ -1858,7 +1894,7 @@
   async function citiesView() {
     markNav('cities');
     let [items] = await Promise.all([api('GET', '/api/collections/cities'), api('GET', '/api/posts').then(p => POSTS = p)]);
-    let errors = null, q = '';
+    let errors = null, q = cityQuery; cityQuery = '';
     const ctx = { changed: () => { if (!dirty) setDirty(true); } };
     const cname = id => COLS.countries.find(c => c.id === id)?.name || id;
     const uses = id => POSTS.filter(p => (p.cities || []).includes(id)).length;
@@ -1922,12 +1958,83 @@
       h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Cities'), h('p', {}, 'Tag posts with these. Each country page builds its route from them.')),
         h('div', { style: 'display:flex;gap:10px;align-items:center' }, stateEl(), h('button', { class: 'btn btn--ink', type: 'button', onclick: save }, 'Save'))),
       h('div', { class: 'ct__bar' },
-        h('input', { class: 'ct__search', type: 'search', placeholder: 'Search cities or countries', oninput: e => { q = e.target.value; draw(); } }),
+        h('input', { class: 'ct__search', type: 'search', placeholder: 'Search cities or countries', value: q, oninput: e => { q = e.target.value; draw(); } }),
         count, h('button', { class: 'btn', type: 'button', onclick: addNew }, '+ New city')),
       h('div', { class: 'ct__head' }, h('span', {}, 'City'), h('span', {}, 'Countries'), h('span', {}, 'Used in'), h('span', {}, 'Trip'), h('span')),
       box));
     draw();
   }
+
+  // ---------- Cmd+K search ----------
+  // Cmd+K (Ctrl+K) anywhere opens one search box for posts, countries, cities and the CMS pages. Arrows move, Enter opens,
+  // Esc closes. In post text with words selected (or the caret in a link), Cmd+K still adds a link instead.
+  let cityQuery = '';
+  const linkTarget = () => {
+    const s = getSelection(), n = s.anchorNode, el = n?.nodeType === 1 ? n : n?.parentElement;
+    const host = el?.closest('[contenteditable]');
+    return host?.dataset.rich && (!s.isCollapsed || el.closest('a'));
+  };
+  function palette() {
+    if (document.querySelector('.cmdk')) return document.querySelector('.cmdk__in').select();
+    const back = document.activeElement;
+    const input = h('input', { type: 'search', class: 'cmdk__in', placeholder: 'Search posts, countries, cities…', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Search the CMS' });
+    const list = h('div', { class: 'cmdk__list', role: 'listbox' });
+    const box = h('div', { class: 'cmdk', onmousedown: e => { if (e.target === box) close(); } },
+      h('div', { class: 'cmdk__box', role: 'dialog', 'aria-label': 'Search' }, input, list,
+        h('div', { class: 'cmdk__foot' }, h('span', {}, h('kbd', {}, '↑'), h('kbd', {}, '↓'), ' to move'), h('span', {}, h('kbd', {}, '↵'), ' to open'), h('span', {}, h('kbd', {}, 'esc'), ' to close'))));
+    let at = 0, rows = [];
+    const close = () => { box.remove(); if (back?.isConnected) back.focus({ preventScroll: true }); };
+    const go = r => { box.remove(); if (r.q !== undefined) cityQuery = r.q; if (location.hash === r.href && r.q !== undefined) route(); else location.hash = r.href; };
+    const cname = id => (COLS.countries || []).find(c => c.id === id)?.name || id;
+    const pages = [['Posts', '#/posts'], ['New post', '#/posts/new'], ['Travel tools', '#/collections/tools'], ['Post types', '#/collections/categories'], ['Countries', '#/countries'], ['Cities', '#/collections/cities'], ['Authors', '#/collections/authors']];
+    const all = () => [
+      ...POSTS.map(p => ({ kind: 'Post', label: p.name || p.title, hint: [p.status !== 'published' ? 'Draft' : null, p.city || autoLocation(p), '/posts/' + p.slug].filter(Boolean).join(' · '), find: [p.name, p.title, p.header, p.slug, p.city || autoLocation(p)].join(' '), img: p.image || '', href: '#/posts/' + p.slug, at: p.updatedAt || '' })),
+      ...(COLS.countries || []).filter(c => c.id !== 'worldwide').map(c => ({ kind: 'Country', label: c.name, hint: 'Country page', find: c.name + ' ' + c.id, href: '#/countries/' + encodeURIComponent(c.id) })),
+      ...(COLS.cities || []).map(c => ({ kind: 'City', label: c.name, hint: (c.countries || []).map(cname).join(', '), find: c.name + ' ' + (c.countries || []).map(cname).join(' '), href: '#/collections/cities', q: c.name })),
+      ...pages.map(([label, href]) => ({ kind: 'Page', label, hint: 'Go to ' + label.toLowerCase(), find: label, href }))];
+    const draw = () => {
+      const words = fold(input.value.trim()).split(/\s+/).filter(Boolean);
+      if (!words.length) {
+        // Nothing typed: the posts edited last, then the pages.
+        rows = [...all().filter(r => r.kind === 'Post').sort((a, b) => String(b.at).localeCompare(String(a.at))).slice(0, 6), ...all().filter(r => r.kind === 'Page')];
+      } else {
+        rows = all().map(r => {
+          const t = fold(r.label), f = fold(r.find + ' ' + r.hint);
+          if (!words.every(w => f.includes(w))) return null;
+          const score = words.reduce((n, w) => n + (t.startsWith(w) ? 6 : t.includes(w) ? 4 : 1), 0) + (t === words.join(' ') ? 20 : 0) + (r.kind === 'Post' ? 0.5 : 0);
+          return { ...r, score };
+        }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 40);
+      }
+      at = Math.min(at, Math.max(rows.length - 1, 0));
+      fill(list, rows.length ? rows.map((r, i) => h('button', { type: 'button', role: 'option', class: i === at ? 'on' : '', 'aria-selected': String(i === at),
+          onmousedown: e => e.preventDefault(), onmousemove: () => { if (at !== i) { at = i; mark(); } }, onclick: () => go(r) },
+        r.img !== undefined ? (r.img ? h('img', { src: r.img, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' })) : h('span', { class: 'cmdk__ico' }, r.kind[0]),
+        h('span', { class: 'cmdk__txt' }, r.label, r.hint ? h('small', {}, r.hint) : null),
+        h('span', { class: 'cmdk__kind' }, r.kind))) : h('div', { class: 'pick__none' }, `Nothing matches "${input.value.trim()}"`));
+    };
+    const mark = () => [...list.children].forEach((b, i) => { b.classList.toggle('on', i === at); b.setAttribute('aria-selected', String(i === at)); if (i === at) b.scrollIntoView({ block: 'nearest' }); });
+    input.addEventListener('input', () => { at = 0; draw(); });
+    input.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!rows.length) return; at = (at + (e.key === 'ArrowDown' ? 1 : -1) + rows.length) % rows.length; mark(); }
+      else if (e.key === 'Enter') { if (rows[at]) go(rows[at]); }
+      else if (e.key === 'Escape') close();
+      else return;
+      e.preventDefault(); e.stopPropagation();
+    });
+    document.body.append(box);
+    input.focus();
+    draw();
+    // The posts list may not be loaded yet (e.g. the page opened on a collection): fetch it once, quietly.
+    if (!POSTS.length) api('GET', '/api/posts').then(p => { POSTS = p; if (box.isConnected) draw(); }).catch(() => {});
+  }
+  document.getElementById('cmdk-open')?.addEventListener('click', palette);
+  if (!/Mac|iPhone|iPad/.test(navigator.platform)) document.querySelector('#cmdk-open kbd')?.replaceChildren('Ctrl K');
+  addEventListener('keydown', e => {
+    if (!(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey || e.key.toLowerCase() !== 'k') return;
+    if (document.querySelector('.cmdk')) { e.preventDefault(); return document.querySelector('.cmdk').remove(); }
+    if (linkTarget() || document.querySelector('.modal')) return;
+    e.preventDefault(); palette();
+  });
 
   // ---------- routing ----------
   let current = location.hash;

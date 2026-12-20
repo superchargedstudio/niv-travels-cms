@@ -123,8 +123,11 @@
       "text": "Opt for at-home workouts instead of going to a gym. This is great because you don't have to spend time finding a gym, getting there, and then being in a foreign environment where you may not feel 100% comfortable. When you do at-home workouts, it removes a lot of the obstacles to becoming more active; plus, there are lots of exercises you can do with only your body weight or objects around the house!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Join An Online Workout Session With Me</h3>\n\n<p>If you’re looking at doing home workouts with an awesome group of people, I offer live online group workout sessions. It’s a great way to get a good workout in, and to join a community of like-minded people!</p>\n\n<a href=\"https://www.coachshandi.com/group-coaching-for-nomads/\" target=\"blank\" class=\"rich-text-button\">Join A Remote Workout</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Join An Online Workout Session With Me",
+      "button": "Join A Remote Workout",
+      "url": "https://www.coachshandi.com/group-coaching-for-nomads/",
+      "text": "If you’re looking at doing home workouts with an awesome group of people, I offer live online group workout sessions. It’s a great way to get a good workout in, and to join a community of like-minded people!"
     },
     {
       "type": "heading",
@@ -221,8 +224,11 @@
       "text": "If you’re interested, you can click that button below and sign up for Genki with my referral link 👇"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>Shandi covered some amazing tips on how to manage your health and wellness on the fly in this post. However, for added health &amp; travel protection, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki as my insurance provider. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p><p>\n\n<p>If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</p></div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Shandi covered some amazing tips on how to manage your health and wellness on the fly in this post. However, for added health & travel protection, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki as my insurance provider. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nIf you’re interested, you can use my link and sign up for Genki with my link below."
     },
     {
       "type": "heading",
@@ -238,8 +244,9 @@
       "src": "/uploads/webflow/672567cb8cc708c58184f954-65e38e8606103486699d0ad9-shandi.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Follow Shandi's Nomadic Health Journey</h3>\n\n<p>Discover Shandi's practical tips for a balanced nomadic lifestyle through the links below.</p>\n\n<p>📷 Instagram: <a href=\"https://www.instagram.com/CoachShandi/?source=www.niv.travel\" target=\"blank\">@CoachShandi</a></p>\n\n<p>👍 Facebook: <a href=\"https://www.facebook.com/CoachShandi?source=www.niv.travel\" target=\"blank\">@CoachShandi</a></p>\n\n<p>🖥️ Website: <a href=\"https://www.coachshandi.com/?source=www.niv.travel\" target=\"blank\">coachshandi.com</a></p>\n\n</div>"
+      "type": "highlight",
+      "title": "Follow Shandi's Nomadic Health Journey",
+      "text": "Discover Shandi's practical tips for a balanced nomadic lifestyle through the links below.\n\n📷 Instagram: [@CoachShandi](https://www.instagram.com/CoachShandi/?source=www.niv.travel)\n\n👍 Facebook: [@CoachShandi](https://www.facebook.com/CoachShandi?source=www.niv.travel)\n\n🖥️ Website: [coachshandi.com](https://www.coachshandi.com/?source=www.niv.travel)"
     }
   ],
   "related": [

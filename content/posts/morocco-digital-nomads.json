@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-04-23T23:13:18.366Z",
   "publishedAt": "2024-04-23T23:13:18.366Z",
-  "updatedAt": "2025-04-18T22:41:12.614Z",
+  "updatedAt": "2026-12-20T21:37:03.989Z",
   "title": "Morocco For Digital Nomads: Exploring 8 Cities & Their Vibes",
   "intro": "Discover the best cities for the digital nomad life in Morocco across Marrakesh, Agafay, Tangier, Casablanca, Fez, Essaouira, Taghazout, and Chefchaouen.",
   "header": "The Digital Nomad Travel Guide To Morocco: Exploring 8 Cities & Their Unique Vibes",
@@ -161,8 +161,25 @@
       "text": "**Verdict:** Working from the middle of the desert? Hell yes! It’s awesome for a short getaway stay from Marrakesh."
     },
     {
-      "type": "paragraph",
-      "text": "🌵 [Book Your Desert Camp With Selina Today →](https://expedia.com/affiliates/marrakech-hotels-selina-nomad-camp-agafay.wD5llGp)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://expedia.com/affiliates/marrakech-hotels-selina-nomad-camp-agafay.wD5llGp",
+          "note": "Work from the desert",
+          "name": "Selina Nomad Camp Agafay",
+          "score": "",
+          "button": "Book Your Desert Camp With Selina Today",
+          "photo": "/uploads/webflow/66a5620e5402b6b7b1589900-66284fc4170e5eacc8f53b79-selina-agafay.jpg",
+          "alt": "Tents at Selina Nomad Camp in the Agafay desert",
+          "text": "A desert camp outside Marrakesh set up for digital nomads, with wifi and workspaces, plus camel rides, dune buggies and dinner under the stars.",
+          "auto": {
+            "for": "https://expedia.com/affiliates/marrakech-hotels-selina-nomad-camp-agafay.wD5llGp",
+            "source": "Expedia",
+            "link": "https://expedia.com/affiliates/marrakech-hotels-selina-nomad-camp-agafay.wD5llGp",
+            "fetchedAt": "2026-12-20T21:28:28.406Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -272,8 +289,27 @@
       "text": "**Verdict:** Personally, I wouldn’t recommend Fez — though do your own research to see if Fez would align with what you hope to get out of a Moroccan experience."
     },
     {
-      "type": "paragraph",
-      "text": "🏺 [Book Your Stay at Medina Social Club →](https://expedia.com/affiliates/fes-hotels-medina-social-club-hostel.aOejlg0)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/278502/medina-social-club/",
+          "note": "Where I stayed in Fez",
+          "button": "Book Your Stay at Medina Social Club",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/278502/medina-social-club/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F278502%2Fmedina-social-club%2F",
+            "fetchedAt": "2026-12-20T21:28:28.406Z",
+            "name": "Medina Social Club",
+            "type": "Hostel",
+            "city": "Fez",
+            "score": "9.7",
+            "text": "Medina Social Club is a friendly new hostel located in the heart of the Fes Medina. The hostel is set  in a beautifully renovated Riad, the Medina Social Club Hostel is looking forward to welcoming you. Free breakfast is served daily, a delicious traditional Moroccan is served in our restaurant.",
+            "photo": "/uploads/stays/hostelworld-278502.jpg"
+          },
+          "text": "A renovated riad in the heart of the Fes medina, with a rooftop bar and café and a courtyard that works well as a workspace."
+        }
+      ]
     },
     {
       "type": "heading",
@@ -320,8 +356,27 @@
       "text": "**🏨** [Book Your Stay At NOQTA →](https://noqtaspace.com/?source=nivtravels)"
     },
     {
-      "type": "paragraph",
-      "text": "**🛌** [Book Your Stay At Atlantic Hostel →](https://hostelworld.prf.hn/click/camref:1011lFZH5/%5Bp_id:1011l479488%5D/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/%5Bp_id:1011l479488%5D/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+          "note": "Coliving by the sea",
+          "button": "Book Your Stay At Atlantic Hostel",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/%5Bp_id:1011l479488%5D/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/%5Bp_id:1011l479488%5D/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "fetchedAt": "2026-12-20T21:28:29.505Z",
+            "name": "Atlantic Hostel",
+            "type": "Hostel",
+            "city": "Essaouira",
+            "score": "8.2",
+            "text": "We look forward to hosting you at Atlantic Hostel! and if you've been here before, welcome back!",
+            "photo": "/uploads/stays/hostelworld-71160.jpg"
+          },
+          "text": "A hostel and coliving space in the Essaouira medina, set up for remote work and a short walk from the beach."
+        }
+      ]
     },
     {
       "type": "image",
@@ -364,8 +419,27 @@
       "text": "**Verdict:** Sign up for a surf camp here and work your heart away — though Essa might be your spot if you want similar hippie vibes with more activity."
     },
     {
-      "type": "paragraph",
-      "text": "🏄 [Book BigBlue Hostel For Coworking, Yoga, And Surfing →](https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBigBlue-Hostel-Taghazout%2FTaghazout%2F319182)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBigBlue-Hostel-Taghazout%2FTaghazout%2F319182",
+          "note": "Surf, yoga and coworking",
+          "button": "Book BigBlue Hostel For Coworking, Yoga, And Surfing",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBigBlue-Hostel-Taghazout%2FTaghazout%2F319182",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBigBlue-Hostel-Taghazout%2FTaghazout%2F319182",
+            "fetchedAt": "2026-12-20T21:28:30.149Z",
+            "name": "BigBlue Surf Experience Hostel",
+            "type": "Hostel",
+            "city": "Taghazout",
+            "score": "8.3",
+            "text": "BigBlue Hostel - Taghazout, for Surf, Yoga & Digital Nomads.",
+            "photo": "/uploads/stays/hostelworld-319182.jpg"
+          },
+          "text": "A Taghazout hostel built around surfing, yoga and coworking, for nomads who want waves between work sessions."
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -551,6 +625,9 @@
     {
       "type": "paragraph",
       "text": "My experience working remotely from Morocco was truly unforgettable. With the coastal charm of Essaouira, the vibrant energy of Marrakesh, and the laid-back vibes of Tangier as my top digital nomad highlights. However, the country has even more to offer depending on your interests and travel style, with several other captivating cities worth checking out. I hope you get the opportunity to experience this beautiful and culturally rich country for yourself!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

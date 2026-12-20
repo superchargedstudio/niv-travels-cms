@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-10-19T20:08:58.477Z",
   "publishedAt": "2024-10-19T20:08:58.477Z",
-  "updatedAt": "2025-04-18T22:41:11.848Z",
+  "updatedAt": "2026-12-20T21:33:43.695Z",
   "title": "Madeira For Digital Nomads: A Remote Work & Travel Guide",
   "intro": "Explore Madeira, one of Europe's top remote work destinations with this guide for digital nomads to make the most of the remote work dream.",
   "header": "Madeira For Digital Nomads: A Remote Worker's Guide To Exploring Portugal's Slowmad Island Paradise",
@@ -92,8 +92,9 @@
       "text": "Portugal’s digital nomad visa is a fantastic option for remote workers looking to live and work in this stunning country for up to a year, with the possibility to renew. To qualify, you’ll need to prove a monthly income of at least €3,040 (four times the Portuguese minimum wage) and provide documentation like a work contract or proof of self-employment. The cost of the visa application is around €180, making it an affordable gateway to a laidback lifestyle in beautiful places like Madeira."
     },
     {
-      "type": "paragraph",
-      "text": "🌍 [More Info On Portugal’s Digital Nomad Visa →](https://imin-portugal.com/blog/portugal-digital-nomad-visa/)"
+      "type": "link",
+      "text": "More Info On Portugal’s Digital Nomad Visa",
+      "url": "https://imin-portugal.com/blog/portugal-digital-nomad-visa/"
     },
     {
       "type": "heading",
@@ -400,7 +401,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Funchal – The Social Hub"
+      "text": "Funchal: The Social Hub"
     },
     {
       "type": "paragraph",
@@ -413,7 +414,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ponta do Sol – The Digital Nomad Village"
+      "text": "Ponta do Sol: The Digital Nomad Village"
     },
     {
       "type": "paragraph",
@@ -422,7 +423,7 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Câmara de Lobos – A Peaceful Escape"
+      "text": "Câmara de Lobos: A Peaceful Escape"
     },
     {
       "type": "paragraph",
@@ -437,14 +438,25 @@
       "text": "I stayed here for half of my trip at **Villa Ribeiro Real**, and I found it to be a fantastic option. It’s comfortable, convenient, and makes for a great base for digital nomads seeking a mix of relaxation and accessibility to Funchal’s attractions."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67145078f367de40be88ccdb-578608882.jpg",
-      "alt": "Gallery image of this property",
-      "link": "https://booking.tp.st/G1r7Dr4r"
-    },
-    {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Villa Ribeiro Real</h3>\n<h4 style=\"margin: 0;\"><i>Vacation Rental Recommendation</i></h4>\n\n<p>I spent a week at this modern vacation rental in the heart of Câmara de Lobos, and it’s hands down one of the best places I’ve ever stayed. It’s a two-storey gem with two bedrooms, two bathrooms, and the most stunning ocean views. Absolutely breathtaking!</p>\n\n<a href=\"https://booking.tp.st/G1r7Dr4r\" target=\"_blank\" class=\"rich-text-button\">Book This Spot</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tp.st/G1r7Dr4r",
+          "note": "Vacation Rental Recommendation",
+          "name": "Villa Ribeiro Real",
+          "score": "9.1",
+          "button": "Book This Spot",
+          "photo": "/uploads/webflow/67145078f367de40be88ccdb-578608882.jpg",
+          "alt": "Living room with a large sofa at Villa Ribeiro Real",
+          "text": "I spent a week at this modern vacation rental in the heart of Câmara de Lobos, and it’s hands down one of the best places I’ve ever stayed. It’s a two-storey gem with two bedrooms, two bathrooms, and the most stunning ocean views. Absolutely breathtaking!",
+          "auto": {
+            "for": "https://booking.tp.st/G1r7Dr4r",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/G1r7Dr4r",
+            "fetchedAt": "2026-12-20T21:28:25.100Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -456,40 +468,49 @@
       "text": "Coliving spaces in Madeira offer a great opportunity to stay, work, and live alongside other digital nomads, creating a strong sense of community while enjoying the island’s beauty. Here are some of the top coliving spaces to consider:"
     },
     {
-      "type": "paragraph",
-      "text": "[Outsite – Ponta do Sol →](https://www.outsite.co/locations/madeira-ponta-do-sol?source=nivtravels)"
+      "type": "link",
+      "text": "Outsite – Ponta do Sol",
+      "url": "https://www.outsite.co/locations/madeira-ponta-do-sol?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[A ver o Mar – Funchal →](https://booking.tp.st/xXpGASNs)"
+      "type": "link",
+      "text": "A ver o Mar – Funchal",
+      "url": "https://booking.tp.st/xXpGASNs"
     },
     {
-      "type": "paragraph",
-      "text": "[Banana House – Ponta do Sol →](https://pontadosolcoliving.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Banana House – Ponta do Sol",
+      "url": "https://pontadosolcoliving.com/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[Colive Madeira – Ponta do Sol →](https://colivemadeira.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Colive Madeira – Ponta do Sol",
+      "url": "https://colivemadeira.com/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[A ver o Mar – Santa Cruz →](https://www.averomar.pt/?source=nivtravels)"
+      "type": "link",
+      "text": "A ver o Mar – Santa Cruz",
+      "url": "https://www.averomar.pt/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[Nomadico – Jardim do Mar & Paul do Mar →](https://www.nomadico.io/madeira-coliving?source=nivtravels)"
+      "type": "link",
+      "text": "Nomadico – Jardim do Mar & Paul do Mar",
+      "url": "https://www.nomadico.io/madeira-coliving?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[Madeira Workation – Santa Cruz →](https://madeiraworkation.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Madeira Workation – Santa Cruz",
+      "url": "https://madeiraworkation.com/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[Homeoffice Madeira →](https://en.homeoffice-madeira.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Homeoffice Madeira",
+      "url": "https://en.homeoffice-madeira.com/?source=nivtravels"
     },
     {
-      "type": "paragraph",
-      "text": "[Coworking Santana – Santana →](https://www.coliving-santana.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Coworking Santana – Santana",
+      "url": "https://www.coliving-santana.com/?source=nivtravels"
     },
     {
       "type": "heading",
@@ -510,8 +531,9 @@
       "text": "You’ll definitely need a car to fully explore Madeira. The roads can be windy and steep, but having your own car is essential for accessing the island’s most remote and stunning spots. Public transport is limited, and renting a car will give you the freedom to see everything at your own pace. I highly recommend renting a car to make the most of your travels on the island."
     },
     {
-      "type": "paragraph",
-      "text": "🚘 [Explore Car Rental Options with Expedia →](https://expedia.com/affiliate/yg2FmoC)"
+      "type": "link",
+      "text": "Explore Car Rental Options with Expedia",
+      "url": "https://expedia.com/affiliate/yg2FmoC"
     },
     {
       "type": "heading",
@@ -527,8 +549,9 @@
       "text": "Alternatively, booking tours can be a great way to reach different areas and experience hikes or trails without worrying about transportation."
     },
     {
-      "type": "paragraph",
-      "text": "🚖 [Download Bolt Today →](https://bolt.eu/)"
+      "type": "link",
+      "text": "Download Bolt Today",
+      "url": "https://bolt.eu/"
     },
     {
       "type": "heading",
@@ -566,8 +589,9 @@
       "text": "The best part is that Airalo's prices can sometimes be better than local SIM cards, so it's worth checking out and exploring your options."
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Explore eSIMs For Madeira With Airalo →](https://airalo.pxf.io/DKjRLn)"
+      "type": "link",
+      "text": "Explore eSIMs For Madeira With Airalo",
+      "url": "https://airalo.pxf.io/DKjRLn"
     },
     {
       "type": "heading",
@@ -613,6 +637,9 @@
     {
       "type": "embed",
       "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

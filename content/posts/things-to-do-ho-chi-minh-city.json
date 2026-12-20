@@ -162,8 +162,9 @@
       "text": "If you’re looking to meet other travellers and have a fun night out, I highly recommend signing up for the Saigon Pub Crawl. The host, Steve, is an awesome guy who’ll take you to the best spots and make sure you have a safe and fun time!"
     },
     {
-      "type": "paragraph",
-      "text": "🍻 [Sign Up For The Saigon Pub Crawl Today →](https://pubcrawlsaigon.com/)"
+      "type": "link",
+      "text": "Sign Up For The Saigon Pub Crawl Today",
+      "url": "https://pubcrawlsaigon.com/"
     },
     {
       "type": "heading",

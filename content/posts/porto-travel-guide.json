@@ -114,8 +114,12 @@
       "text": "The morning after I arrived in Porto, I pronto signed up for a walking tour of the city with Porto Walkers. They did a great job covering the main spots such as São Bento railway station, Santa Catarina, Batalha, Bridge Luis I and Sé. This tour gave me a quick taste of the Porto hotspots and helped me identify attractions I’d like to spend more time in during the rest of my days."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Classical Free Walking Tour Of Porto By Porto Walkers</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>Sign up for a free walking tour with Porto Walkers below to explore all the main spots of the city 👇</p>\n\n<a href=\"https://www.portowalkers.pt/free-walking-tours?source=www.niv.travel\" target=\"_blank\" class=\"rich-text-button\">Book It Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Classical Free Walking Tour Of Porto By Porto Walkers",
+      "subtitle": "Recommended Experience",
+      "button": "Book It Today",
+      "url": "https://www.portowalkers.pt/free-walking-tours?source=www.niv.travel",
+      "text": "Sign up for a free walking tour with Porto Walkers below to explore all the main spots of the city 👇"
     },
     {
       "type": "heading",
@@ -153,8 +157,12 @@
       "src": "/uploads/webflow/66b0723cf4aaff0f53a5f910-64d1d90c445c8af2509a322b-porto-portugal-min.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Surfing With João In Porto</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>I had never surfed before but João made sure I rode a handful of waves during our session. It was tons of fun!</p>\n\n<a href=\"https://linktr.ee/SurfCoachingPorto?source=www.niv.travel\" target=\"_blank\" class=\"rich-text-button\">Book A Surf Lesson Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Surfing With João In Porto",
+      "subtitle": "Recommended Experience",
+      "button": "Book A Surf Lesson Today",
+      "url": "https://linktr.ee/SurfCoachingPorto?source=www.niv.travel",
+      "text": "I had never surfed before but João made sure I rode a handful of waves during our session. It was tons of fun!"
     },
     {
       "type": "heading",
@@ -184,8 +192,10 @@
       "caption": "Livraria Lello in Porto, Portugal"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Livraria Lello Online Tickets</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>To save some time, I recommend buying a ticket to Livraria Lello online since the lines here get huge!</p>\n\n<p>📚 <a href=\"https://www.livrarialello.pt/en/store/ticket-voucher?source=www.niv.travel\" target=\"blank\">Book A Visit To Livraria Lello</a></p>\n\n</div>"
+      "type": "highlight",
+      "title": "Livraria Lello Online Tickets",
+      "subtitle": "Recommended Experience",
+      "text": "To save some time, I recommend buying a ticket to Livraria Lello online since the lines here get huge!\n\n[Book A Visit To Livraria Lello](https://www.livrarialello.pt/en/store/ticket-voucher?source=www.niv.travel)"
     },
     {
       "type": "heading",
@@ -228,8 +238,12 @@
       "text": "People love to enjoy port wine as a dessert treat, and it's a perfect match with cheeses, chocolates, and even nuts. Beyond that, it's woven into the fabric of Portuguese culture, showing up in all sorts of dishes and cocktails. It's like a sip of Portugal's charm and flavour in every glass!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Port Wine Tasting at Espaço Porto Cruz</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>For the perfect introduction to Porto's famous port wine, I highly recommend this wine tasting experience at Espaço Porto Cruz! Tried &amp; tested, I had a great time sipping these wines by the riverside.</p>\n\n<a href=\"https://www.viator.com/en-CA/tours/Porto/Porto-Cruz-Wine-Tasting-at-Espaco-Porto-Cruz/d26879-66671P2?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=Porto\" target=\"_blank\" class=\"rich-text-button\">Book It Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Port Wine Tasting at Espaço Porto Cruz",
+      "subtitle": "Recommended Experience",
+      "button": "Book It Today",
+      "url": "https://www.viator.com/en-CA/tours/Porto/Porto-Cruz-Wine-Tasting-at-Espaco-Porto-Cruz/d26879-66671P2?pid=P00117825&mcid=42383&medium=link&campaign=Porto",
+      "text": "For the perfect introduction to Porto's famous port wine, I highly recommend this wine tasting experience at Espaço Porto Cruz! Tried & tested, I had a great time sipping these wines by the riverside."
     },
     {
       "type": "heading",
@@ -353,8 +367,12 @@
       "text": "What's even better is that Porto's nightlife will not break the bank. You can grab a beer for just €1, indulge in cocktails for around €5, and usually, getting into clubs costs less than €10."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Porto Pub Crawl</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>For a fun social experience, consider the Porto Pub Crawl, guiding you to the city's best watering holes with like-minded social travellers.</p>\n\n<a href=\"https://www.getyourguide.com/porto-l151/pub-crawl-t71704/?partner_id=S2DTQS4&amp;utm_medium=online_publisher&amp;cmp=Porto\" target=\"_blank\" class=\"rich-text-button\">Sign Up Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Porto Pub Crawl",
+      "subtitle": "Recommended Experience",
+      "button": "Sign Up Today",
+      "url": "https://www.getyourguide.com/porto-l151/pub-crawl-t71704/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Porto",
+      "text": "For a fun social experience, consider the Porto Pub Crawl, guiding you to the city's best watering holes with like-minded social travellers."
     },
     {
       "type": "heading",
@@ -549,8 +567,9 @@
       "text": "Flixbus runs very regular buses from Porto to Lisbon at extremely affordable costs. It’s a 4 hour bus ride away and it’s the best way to internally get from either of these cities to the other."
     },
     {
-      "type": "paragraph",
-      "text": "🚌 [Flixbus Route From Lisbon To Porto](https://global.flixbus.com/bus-routes/bus-lisbon-porto?source=www.niv.travel)"
+      "type": "link",
+      "text": "Flixbus Route From Lisbon To Porto",
+      "url": "https://global.flixbus.com/bus-routes/bus-lisbon-porto?source=www.niv.travel"
     },
     {
       "type": "heading",
@@ -562,8 +581,11 @@
       "text": "Portugal stands as one of the safest global destinations, with one of the lowest crime rates in the world. Portugal consistently makes it in the rankings as one of the safest countries in the world. Violent crime is pretty much non-existent in the country. Day or night, You’re sure to feel safe in Porto when you visit."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>Though Portugal is super safe, I’ll never take a chance with my health. Especially since I’m travelling solo and trying out new physical activities like surfing which could cause injuries.</p>\n\n<p>To stay protected, I make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"_blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Though Portugal is super safe, I’ll never take a chance with my health. Especially since I’m travelling solo and trying out new physical activities like surfing which could cause injuries.\n\nTo stay protected, I make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below."
     },
     {
       "type": "heading",
@@ -589,8 +611,12 @@
       "src": "/uploads/webflow/66b0723cf4aaff0f53a5f905-66b070adece9c4ab18f58733-taste-of-porto-1.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>The Taste Of Porto: Local Food, Drinks, Wine, Restaurants, And Cafes</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>Embark on a delicious journey through Porto's vibrant food scene, from mouthwatering local dishes to port wines to renowned restaurants.</p>\n\n<a href=\"https://www.niv.travel/posts/taste-of-porto\" target=\"_blank\" class=\"rich-text-button\">Read More</a>\n\n</div>"
+      "type": "highlight",
+      "title": "The Taste Of Porto: Local Food, Drinks, Wine, Restaurants, And Cafes",
+      "subtitle": "Recommended Blog",
+      "button": "Read More",
+      "url": "https://www.niv.travel/posts/taste-of-porto",
+      "text": "Embark on a delicious journey through Porto's vibrant food scene, from mouthwatering local dishes to port wines to renowned restaurants."
     },
     {
       "type": "heading",

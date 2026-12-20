@@ -59,7 +59,20 @@ continue otherwise). Warnings are content to tidy in the editor.
 - The Card Highlight block (`highlight`: pro tips, hotel and tour highlights) renders with Webflow's `linkhighlight` markup and
   classes, so new cards and the imported HTML-embed boxes share one style in `post.css`. Its title and subtitle are styled text
   (`p.lh__t`, `p.lh__s`), not headings: a card is a side note inside a section. Subtitle and button are optional; a link with
-  no label says "Book this spot". It replaced the Tip note (`tip`) block; Price tier (`tier`) was removed (unused).
+  no label says "Book this spot". It replaced the Tip note (`tip`) block; Price tier (`tier`) was removed (unused). Its text keeps paragraphs (a blank
+  line between them; Enter in the editor adds a line break), and a paragraph that is only a link renders as a Link UI line. All the
+  Webflow `linkhighlight` HTML embeds were converted to Card Highlight blocks (2026-12-21): h3 → title, a single h4 → subtitle (several →
+  bold lines), the first `rich-text-button` → button.
+- Link UI (`link` block: `text`, `url`; `linkLine()` in `lib/render.js`) is a line that is only a link, drawn with the site's
+  `.link-arrow` (League Gothic, clay, ↗) as `p.post-link`; external ones carry `rel="sponsored noopener"`. Every body paragraph that
+  was only one link (emoji in front and → after dropped) was converted to it (2026-12-21).
+- Recommended post (`recommended` block: `post` slug, optional `kicker` ("Recommended read") and `button` ("Read the guide");
+  `recommendedCard()` in `lib/render.js`, styles in `post.css` under "Recommended post") is a deep green card: handwritten kicker,
+  the picked post's title, its meta description in full (`seo.description`, else `intro`), a clay button, and its card photo on the
+  right (on top on phones), with the Card Highlight's shadow. Filled from the post at render time (`renderBlocks(..., { ctx })`), so it
+  never goes stale; a missing or unpublished post shows nothing. The whole card is one internal link. The editor picks the post from a
+  list and previews the card (`/api/posts` summaries carry `desc` for it). All 17 Webflow "Recommended Blog Post" embeds were
+  converted, keeping their button words (2026-12-21).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
   `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
 - A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
@@ -134,8 +147,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   transfers, "Transfer from X to Y", shuttles, colectivos, train/ferry/bus tickets, "A to/from B" boats, eSIMs), fetching a few extra so the count holds; activities that include a pickup
   ("… with return transfer") stay, and hand-picked tours are never filtered. Links carry partner ID S2DTQS4 and the widget's `cmp`
   (else the post's slug). Tour photos load from GetYourGuide's CDN (`/146.jpg`, 709 × 532). All 116 GetYourGuide widget embeds were
-  converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block. The old `linkhighlight` tour
-  cards stay as they are.
+  converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block.
 - Stays (`stays` block: `items` of `url`, `note`, `name`, `score`, `text`, `button`, `photo`, `alt`; `staysBlock()` in
   `lib/render.js`, styles in `post.css` under "Stays") shows hostels and hotels in our own style, with no title of its own (the heading
   above introduces it): one stay as the Tours full card (off-white, clay line, photo left, note,

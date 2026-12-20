@@ -130,8 +130,9 @@
       "text": "Vietnamese ATM fees can sting, especially when you're pulling out dong daily for street food, scooters, and tours. I use a [Wise multi-currency card](https://wise.prf.hn/l/aQw3W3A) to dodge most of them. You hold dong (and any other currency you need) at the mid-market rate, with low or zero ATM fees. This is one of my biggest travel money hacks."
     },
     {
-      "type": "paragraph",
-      "text": "💳 [Get Your Wise Card →](https://wise.prf.hn/l/aQw3W3A)"
+      "type": "link",
+      "text": "Get Your Wise Card",
+      "url": "https://wise.prf.hn/l/aQw3W3A"
     },
     {
       "type": "heading",
@@ -785,8 +786,9 @@
       "text": "I never travel without insurance, and I've chosen Genki for full coverage on the road. They cover everything from scooter accidents (essential in Vietnam, where the roads are chaotic) to scuba diving injuries. Knowing I'm covered while exploring remote beaches or diving in An Thoi makes life a little less stressful."
     },
     {
-      "type": "paragraph",
-      "text": "🛡️ [Sign Up For Genki Travel Insurance →](http://www.genki.world/with/niv)"
+      "type": "link",
+      "text": "Sign Up For Genki Travel Insurance",
+      "url": "http://www.genki.world/with/niv"
     },
     {
       "type": "heading",
@@ -820,8 +822,9 @@
       "text": "Alternatively, check out [Airalo](https://airalo.pxf.io/niv) for an eSIM. I've used it on multiple trips and it's been a lifesaver. No hunting at airports or local markets, you just buy it on your phone and you're online."
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM Today →](https://airalo.pxf.io/niv)"
+      "type": "link",
+      "text": "Get An Airalo eSIM Today",
+      "url": "https://airalo.pxf.io/niv"
     },
     {
       "type": "heading",

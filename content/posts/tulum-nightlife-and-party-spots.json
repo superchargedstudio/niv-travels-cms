@@ -126,8 +126,12 @@
       "caption": "Casa Jaguar in Tulum, Mexico"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Keep Track Of The Best Events In Tulum</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Event Website</i></h4>\n\n<p>Tulum’s constantly bringing in the best DJs from all over the world to clubs across the hotel zone such as Mia Beach Club and Bagatelle. Ticketfairy is your go-to hub for Tulum events and tickets.</p>\n\n<a href=\"https://www.ticketfairy.com/events-in-tulum?source=www.niv.travel\" target=\"blank\" class=\"rich-text-button\">Explore Events in Tulum</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Keep Track Of The Best Events In Tulum",
+      "subtitle": "Recommended Event Website",
+      "button": "Explore Events in Tulum",
+      "url": "https://www.ticketfairy.com/events-in-tulum?source=www.niv.travel",
+      "text": "Tulum’s constantly bringing in the best DJs from all over the world to clubs across the hotel zone such as Mia Beach Club and Bagatelle. Ticketfairy is your go-to hub for Tulum events and tickets."
     },
     {
       "type": "image",
@@ -174,8 +178,12 @@
       "caption": "Social Pub Crawl in Tulum, Mexico"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Social Pub Crawl Tulum</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>The wildest night I had in Tulum was with Social Pub Crawl Tulum. They know how to break the ice and they definitely know how to take drinking games to another level!</p>\n\n<a href=\"https://www.viator.com/Tulum/d23012-ttd/p-334852P1?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=SoloNightlife\" target=\"blank\" class=\"rich-text-button\">Book Social Pub Crawl Tulum Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Social Pub Crawl Tulum",
+      "subtitle": "Recommended Experience",
+      "button": "Book Social Pub Crawl Tulum Today",
+      "url": "https://www.viator.com/Tulum/d23012-ttd/p-334852P1?pid=P00117825&mcid=42383&medium=link&campaign=SoloNightlife",
+      "text": "The wildest night I had in Tulum was with Social Pub Crawl Tulum. They know how to break the ice and they definitely know how to take drinking games to another level!"
     },
     {
       "type": "heading",

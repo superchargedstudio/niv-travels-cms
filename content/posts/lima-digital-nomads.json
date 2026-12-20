@@ -77,8 +77,9 @@
       "text": "At the time of writing this article, nothing official has been launched and this program is not official. As soon as there is news, we will update this article."
     },
     {
-      "type": "paragraph",
-      "text": "[Perú's Official Digital Nomad Press Release (November 20, 2023) →](https://www.gob.pe/institucion/migraciones/noticias/868954)"
+      "type": "link",
+      "text": "Perú's Official Digital Nomad Press Release (November 20, 2023)",
+      "url": "https://www.gob.pe/institucion/migraciones/noticias/868954"
     },
     {
       "type": "heading",
@@ -367,8 +368,9 @@
       "text": "Rather than jumping through all these loops like I did for a local SIM card, you can alternatively explore an eSIM plan from [Airalo](https://airalo.pxf.io/niv). It’s a quick, hassle-free solution that gets you online the moment you land. I’ve used eSIMs several times during my travels, and it’s been a gamechanger. You can skip the hassle of searching for SIM cards at airports or local shops – simply purchase it on your phone, and you’re ready to go."
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM For Peru Today →](https://airalo.pxf.io/q45JNL)"
+      "type": "link",
+      "text": "Get An Airalo eSIM For Peru Today",
+      "url": "https://airalo.pxf.io/q45JNL"
     },
     {
       "type": "image",

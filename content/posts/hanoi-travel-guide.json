@@ -166,8 +166,9 @@
       "text": "For more bars, check out Lifestyle Asia’s blog post on top cocktail bars in Hanoi 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🍸 [Visit These 7 Cocktail Bars In Hanoi For A Good Tippling Good Time →](https://www.lifestyleasia.com/bk/travel/visit-these-7-cocktail-bars-in-hanoi-for-a-tippling-good-time/)"
+      "type": "link",
+      "text": "Visit These 7 Cocktail Bars In Hanoi For A Good Tippling Good Time",
+      "url": "https://www.lifestyleasia.com/bk/travel/visit-these-7-cocktail-bars-in-hanoi-for-a-tippling-good-time/"
     },
     {
       "type": "heading",
@@ -385,8 +386,9 @@
       "text": "Hanoi has a thriving community of digital nomads. You'll come across numerous fellow nomads scattered across cafes throughout the city. It's a common sight to see them working, creating a vibrant community of remote workers. To top it all off, Hanoi has no shortage of coworking spaces and it has a growing startup scene. For a list of coworking spaces in Hanoi, I suggest you check out XYZ Labs’ article 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🔗 [Top 23 Coworking Spaces in Hanoi →](https://www.xyzlab.com/post/coworking-spaces-in-hanoi)"
+      "type": "link",
+      "text": "Top 23 Coworking Spaces in Hanoi",
+      "url": "https://www.xyzlab.com/post/coworking-spaces-in-hanoi"
     },
     {
       "type": "paragraph",
@@ -411,24 +413,29 @@
       "text": "Here is a list of awesome, trendy cafes I visited from throughout my stay in Hanoi. All these cafes had a respectful crowd and good wifi and I recommend them as hangout spots as well as remote working spots:"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [The Note Coffee](https://goo.gl/maps/JtsvPnW2oAvzDmjV9)"
+      "type": "link",
+      "text": "The Note Coffee",
+      "url": "https://goo.gl/maps/JtsvPnW2oAvzDmjV9"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Salt Mate](https://goo.gl/maps/WRiVWreMMGZGtQP29)"
+      "type": "link",
+      "text": "Salt Mate",
+      "url": "https://goo.gl/maps/WRiVWreMMGZGtQP29"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [All Day Coffee](https://goo.gl/maps/5q1kZFf2q5LDwFRC6)"
+      "type": "link",
+      "text": "All Day Coffee",
+      "url": "https://goo.gl/maps/5q1kZFf2q5LDwFRC6"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Wiselands](https://goo.gl/maps/N8fkFhJ1kXgB1XUL7)"
+      "type": "link",
+      "text": "Wiselands",
+      "url": "https://goo.gl/maps/N8fkFhJ1kXgB1XUL7"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Nosan Coffee](https://goo.gl/maps/gT5nRbswcYNhCeyf8)"
+      "type": "link",
+      "text": "Nosan Coffee",
+      "url": "https://goo.gl/maps/gT5nRbswcYNhCeyf8"
     },
     {
       "type": "paragraph",
@@ -486,8 +493,9 @@
       "text": "When applying for an e-visa, it is necessary to specify your designated port of entry. You must enter Vietnam through the port that you indicate during the application process. You can apply for your e-visa here online 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🇻🇳 [Vietnam Portal On Immigration →](https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home)"
+      "type": "link",
+      "text": "Vietnam Portal On Immigration",
+      "url": "https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home"
     },
     {
       "type": "paragraph",
@@ -507,8 +515,9 @@
       "text": "In South East Asia, Grab tends to offer a GrabBike option in which a rider on a scooter comes to pick you and it’s such a thrilling local experience!"
     },
     {
-      "type": "paragraph",
-      "text": "🚕 [Grab: The Everyday Everything App →](http://grab.com/)"
+      "type": "link",
+      "text": "Grab: The Everyday Everything App",
+      "url": "http://grab.com/"
     },
     {
       "type": "heading",
@@ -529,8 +538,9 @@
       "text": "Alternatively, I highly recommend checking out [Airalo](https://airalo.pxf.io/R5vNmv) for an eSIM while travelling in Vietnam. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM Today →](https://airalo.pxf.io/R5vNmv)"
+      "type": "link",
+      "text": "Get An Airalo eSIM Today",
+      "url": "https://airalo.pxf.io/R5vNmv"
     },
     {
       "type": "heading",

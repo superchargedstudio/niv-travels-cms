@@ -296,6 +296,30 @@
 .article .linkhighlight p { margin: 0 0 10px; }
 .article .linkhighlight p:last-child { margin-bottom: 0; }
 .article .linkhighlight a:not(.rich-text-button, .link-arrow) { color: var(--clay); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+/* Recommended post (the recommended block): deep green card, post title, its meta description, clay button, photo on the right.
+   The whole card is the link: on hover the button turns to an outline and the photo zooms slowly. */
+.article .rp { display: grid; grid-template-columns: 1fr 42%; margin: 2.4em 0; background: var(--ink); color: var(--paper); text-decoration: none; overflow: hidden; box-shadow: 0 20px 40px -26px rgba(11,42,46,.45); }
+.article .rp--noimg { grid-template-columns: 1fr; }
+.rp__body { display: flex; flex-direction: column; padding: 28px 30px 30px; }
+.rp__k { display: block; margin-bottom: 14px; font-family: var(--f-serif); font-size: 26px; line-height: 1; color: var(--sand); }
+.rp__t { display: block; margin-bottom: 14px; font-family: var(--f-display); font-size: 38px; line-height: .98; text-transform: uppercase; color: var(--paper); }
+.rp__d { display: block; margin-bottom: 24px; font-size: 15px; line-height: 1.55; color: rgba(242,236,226,.72); }
+.article .rp__btn { margin-top: auto; align-self: flex-start; white-space: normal; }
+.article .rp:hover .rp__btn { background: transparent; color: var(--clay); }
+.rp__img { position: relative; min-height: 260px; overflow: hidden; }
+.rp__img img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; transition: transform 1.1s var(--ease); }
+.rp:hover .rp__img img { transform: scale(1.05); }
+@media (max-width: 600px) {
+  .article .rp { grid-template-columns: 1fr; }
+  .rp__img { order: -1; min-height: 200px; }
+  .rp__t { font-size: 32px; }
+}
+/* Link UI (the link block, and a Card Highlight line that is only a link): the site's .link-arrow on its own line. Long words wrap on phones. */
+.article .post-link { margin: 1.1em 0; }
+.article .post-link + .post-link { margin-top: -.35em; }
+.article .linkhighlight .post-link { margin: 14px 0; }
+.article .linkhighlight .post-link + .post-link { margin-top: -4px; }
+.article .post-link .link-arrow { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
 .article .linkhighlight .rich-text-button { display: inline-flex; margin-top: 8px; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); transition: background .25s, color .25s; }
 .article .linkhighlight .rich-text-button:hover { background: transparent; color: var(--clay); }
 

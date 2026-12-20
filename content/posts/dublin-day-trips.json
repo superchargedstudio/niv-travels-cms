@@ -320,8 +320,9 @@
       "text": "Knowing that Genki has me covered makes life a little less stressful for me. If you’re interested, you can use my link and sign up for Genki below."
     },
     {
-      "type": "paragraph",
-      "text": "🏥 [Worldwide Travel Health Insurance For Backpackers, Solo Travellers, and Digital Nomads](http://www.genki.world/with/niv)"
+      "type": "link",
+      "text": "Worldwide Travel Health Insurance For Backpackers, Solo Travellers, and Digital Nomads",
+      "url": "http://www.genki.world/with/niv"
     },
     {
       "type": "heading",

@@ -185,8 +185,12 @@
       "caption": "Port Wine Tasting at Porto Cruz in Gaia, Portugal"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Port Wine Tasting at Espaço Porto Cruz</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>For the perfect introduction to Porto's famous port wine, I highly recommend this wine tasting experience at Espaço Porto Cruz! Tried &amp; tested, I had a great time sipping these wines by the riverside.</p>\n\n<a href=\"https://www.viator.com/en-CA/tours/Porto/Porto-Cruz-Wine-Tasting-at-Espaco-Porto-Cruz/d26879-66671P2?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=Taste-Of-Porto\" target=\"_blank\" class=\"rich-text-button\">Book It Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Port Wine Tasting at Espaço Porto Cruz",
+      "subtitle": "Recommended Experience",
+      "button": "Book It Today",
+      "url": "https://www.viator.com/en-CA/tours/Porto/Porto-Cruz-Wine-Tasting-at-Espaco-Porto-Cruz/d26879-66671P2?pid=P00117825&mcid=42383&medium=link&campaign=Taste-Of-Porto",
+      "text": "For the perfect introduction to Porto's famous port wine, I highly recommend this wine tasting experience at Espaço Porto Cruz! Tried & tested, I had a great time sipping these wines by the riverside."
     },
     {
       "type": "heading",
@@ -272,8 +276,9 @@
       "text": "This spot’s busy so make sure you get a reservation!"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Visit Tascö's Website](https://otasco.pt/en/home)"
+      "type": "link",
+      "text": "Visit Tascö's Website",
+      "url": "https://otasco.pt/en/home"
     },
     {
       "type": "heading",
@@ -290,8 +295,9 @@
       "text": "Zenith is a beloved local brunch spot originated in Porto. People loved this location so much that Zenith has since opened 3 more locations in Lisbon, Madrid, and Barcelona. I’ve been to Zenith and I can vouch for how good the food is!"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Visit Zenith's Website](https://www.zenithcaffe.pt/en/)"
+      "type": "link",
+      "text": "Visit Zenith's Website",
+      "url": "https://www.zenithcaffe.pt/en/"
     },
     {
       "type": "heading",
@@ -303,8 +309,9 @@
       "text": "Locals hold Museu da Avo in high regard, thanks to its delectable small dishes and authentic Portuguese tapas. The ambiance is fantastic, and the intriguing variety of food selections adds to the experience. Plus, it offers excellent value for the quality you receive."
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [See Museu d'Avó On Google Maps](https://goo.gl/maps/rE6FV6qfxiv4MkKs6)"
+      "type": "link",
+      "text": "See Museu d'Avó On Google Maps",
+      "url": "https://goo.gl/maps/rE6FV6qfxiv4MkKs6"
     },
     {
       "type": "heading",
@@ -321,8 +328,9 @@
       "text": "Discover this charming Portuguese restaurant that starts serving at 5pm. The food here is as fresh as can be, featuring delightful local dishes from Portugal. My personal choice was the squid ink pasta adorned with succulent tiger shrimp. To complement the flavors, I went for a refreshing glass of crisp white wine. The experience was nothing short of divine!"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Visit Concept 31's Website](https://concept31.business.site/)"
+      "type": "link",
+      "text": "Visit Concept 31's Website",
+      "url": "https://concept31.business.site/"
     },
     {
       "type": "heading",
@@ -334,8 +342,9 @@
       "text": "Experience authentic traditional cuisine at Flor de Bragança. With a variety of tempting dishes including tender octopus, flavorful codfish, and rich feijoada, this restaurant embodies culinary excellence while providing a glimpse into cherished culinary traditions."
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [See Flor de Bragança On Google Maps](https://goo.gl/maps/Wbex5bynMcWJCJTRA)"
+      "type": "link",
+      "text": "See Flor de Bragança On Google Maps",
+      "url": "https://goo.gl/maps/Wbex5bynMcWJCJTRA"
     },
     {
       "type": "heading",
@@ -352,8 +361,9 @@
       "text": "Vagas is a chill beachside restaurant in Matosinhos! After a great surf session at the beach, I treated myself to a satisfying post-surf meal that was both hearty and delicious. This establishment truly shines as an solid beachside pick."
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Visit Vagas' Website](https://www.vagasrestaurante.pt/en)"
+      "type": "link",
+      "text": "Visit Vagas' Website",
+      "url": "https://www.vagasrestaurante.pt/en"
     },
     {
       "type": "heading",
@@ -365,8 +375,9 @@
       "text": "Allow me to introduce another gem in Matosinhos! This restaurant exudes a local and homestyle charm, offering the freshest seafood in the area."
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [See Tito 2 On Google Maps](https://goo.gl/maps/wxUhx1YYEgxJ295X9)"
+      "type": "link",
+      "text": "See Tito 2 On Google Maps",
+      "url": "https://goo.gl/maps/wxUhx1YYEgxJ295X9"
     },
     {
       "type": "heading",
@@ -387,8 +398,9 @@
       "text": "Nicolau is a charming and delightful cafe that's perfect for socializing with friends or tackling some work tasks. It truly checks all the boxes of a great cafe experience!"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Visit Nicolau Porto's Website](https://www.ilovenicolau.com/en/our-locations/nicolau-porto/)"
+      "type": "link",
+      "text": "Visit Nicolau Porto's Website",
+      "url": "https://www.ilovenicolau.com/en/our-locations/nicolau-porto/"
     },
     {
       "type": "heading",
@@ -400,8 +412,9 @@
       "text": "Cafe Vitoria is a stylish and modern cafe with a welcoming vibe. It's an ideal spot for enjoying an afternoon coffee or grabbing a drink as the sun sets."
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Visit Cafe Vitoria's Website](http://www.cafevitoria.com/)"
+      "type": "link",
+      "text": "Visit Cafe Vitoria's Website",
+      "url": "http://www.cafevitoria.com/"
     },
     {
       "type": "heading",

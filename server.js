@@ -184,7 +184,7 @@ function context(preview = false) {
   return { byId, tools: store.getCollection('tools'), settings: store.getSettings(), posts: Object.fromEntries(store.listPosts().map(p => [p.slug, p])), preview };
 }
 
-const summary = p => ({ slug: p.slug, name: p.name, title: p.title, header: p.header, status: p.status, category: p.category, countries: p.countries, cities: p.cities, city: p.city, publishedAt: p.publishedAt, updatedAt: p.updatedAt, image: p.cardImage || p.hero?.src, blocks: (p.body || []).length, readingTime: readingTime(p) });
+const summary = p => ({ slug: p.slug, name: p.name, title: p.title, header: p.header, status: p.status, category: p.category, countries: p.countries, cities: p.cities, city: p.city, publishedAt: p.publishedAt, updatedAt: p.updatedAt, image: p.cardImage || p.hero?.src, desc: p.seo?.description || p.intro, blocks: (p.body || []).length, readingTime: readingTime(p) });
 
 async function api(req, res, parts) {
   const [, , resource, id, sub, subId] = parts; // ['', 'api', resource, id, sub, subId]

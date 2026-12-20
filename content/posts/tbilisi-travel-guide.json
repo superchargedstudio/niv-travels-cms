@@ -60,8 +60,12 @@
       "caption": "Sculptures in Old Town Tbilisi"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Tbilisi Walking Tour By Tbilisi Hack</h3>\n<h4 style=\"margin: 0;\">Recommended Experience</h4>\n\n<p>If you’re looking to get a crash course of Tbilisi’s old town, I highly recommend this walking tour that covers most of the main spots in Tbilisi including stops to for some local Georgian nibbles and sips. Walking tours are great ways to socialize with other travellers and get local recommendations from the guide.</p>\n\n<a href=\"https://www.guruwalk.com/walks/35468-tbilisi-free-walking-tour-tbilisi-hack\" target=\"_blank\" class=\"rich-text-button\">Book This Tour</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Tbilisi Walking Tour By Tbilisi Hack",
+      "subtitle": "Recommended Experience",
+      "button": "Book This Tour",
+      "url": "https://www.guruwalk.com/walks/35468-tbilisi-free-walking-tour-tbilisi-hack",
+      "text": "If you’re looking to get a crash course of Tbilisi’s old town, I highly recommend this walking tour that covers most of the main spots in Tbilisi including stops to for some local Georgian nibbles and sips. Walking tours are great ways to socialize with other travellers and get local recommendations from the guide."
     },
     {
       "type": "heading",
@@ -138,8 +142,9 @@
       "text": "You'll never have a dull day in Tbilisi as a solo traveller, with its diverse cuisine offering endless delight! Tbilisi guarantees an exciting adventure for solo travellers, with its diverse cuisine offering endless delight. From local markets to gourmet restaurants, the city's culinary scene ensures you’ll always have something to savour."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/georgia-food\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(&quot;/uploads/webflow/65b5a782fe1ff665b83e4c2c-cover-compressify-io.jpg&quot;);\" href=\"/posts/georgia-food\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia</h4>\n\n</div>\n\n<a href=\"/posts/georgia-food\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Georgian Food</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "georgia-food",
+      "button": "Explore Georgian Food"
     },
     {
       "type": "heading",
@@ -161,8 +166,12 @@
       "text": "Drinking Georgian wine is an opportunity to savour not only the flavours, but also a genuine taste of the culture deeply rooted in this craft."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>All About Georgian Wine In A Pocket</h3>\n<h4 style=\"margin: 0;\">Recommended Experience</h4>\n\n<p>If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to one I tried in a wine shop. We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enojoyed with a small group of 2 other travellers.</p>\n\n<a href=\"https://www.airbnb.ca/experiences/1515956\" target=\"_blank\" class=\"rich-text-button\">Book Your Wine Tasting</a>\n\n</div>"
+      "type": "highlight",
+      "title": "All About Georgian Wine In A Pocket",
+      "subtitle": "Recommended Experience",
+      "button": "Book Your Wine Tasting",
+      "url": "https://www.airbnb.ca/experiences/1515956",
+      "text": "If you’re looking to experience an authentic Georgian wine tasting experience, here’s the link to one I tried in a wine shop. We tasted 4 different wines paired with the right nibbles to go along with each sip. This one was a very social activity that I enojoyed with a small group of 2 other travellers."
     },
     {
       "type": "heading",
@@ -277,8 +286,12 @@
       "text": "It's an opportunity to explore Tbilisi's energy after sunset, make new friends, drink what the locals drink, and dance the night away!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Tbilisi Pub Crawl</h3>\n<h4 style=\"margin: 0;\">Recommended Experience</h4>\n\n<p>If you’re interested in being part of the Tbilisi Pub Crawl, check out the link below to sign up for a fun night!</p>\n\n<a href=\"https://www.viator.com/en-IN/tours/Tbilisi/TBILISI-PUB-CRAWLS/d22516-63030P1?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=tbilisi\" target=\"blank\" class=\"rich-text-button\">Book The Pub Crawl</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Tbilisi Pub Crawl",
+      "subtitle": "Recommended Experience",
+      "button": "Book The Pub Crawl",
+      "url": "https://www.viator.com/en-IN/tours/Tbilisi/TBILISI-PUB-CRAWLS/d22516-63030P1?pid=P00117825&mcid=42383&medium=link&campaign=tbilisi",
+      "text": "If you’re interested in being part of the Tbilisi Pub Crawl, check out the link below to sign up for a fun night!"
     },
     {
       "type": "heading",
@@ -668,8 +681,9 @@
       "text": "However, if you’d like to be one step ahead, I recommend checking out [Airalo](https://airalo.pxf.io/9Lg5Y4) for an eSIM for your Georgia trip. I've used Airalo multiple times on my trips around the world, and it's been a gamechanger. It’ll save you the hassle of hunting for SIM cards at airports and local markets. You can purchase it easily on your phone and you're good to go! The best part is that Airalo's prices can sometimes be better than local SIM cards, so it's worth checking out and exploring your options."
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Explore eSIMs For Georgia With Airalo →](https://airalo.pxf.io/9Lg5Y4)"
+      "type": "link",
+      "text": "Explore eSIMs For Georgia With Airalo",
+      "url": "https://airalo.pxf.io/9Lg5Y4"
     },
     {
       "type": "heading",
@@ -706,8 +720,9 @@
       "text": "Adding to its appeal, is its accessible visa policy that allows passport holders from 94 countries to live there visa free."
     },
     {
-      "type": "paragraph",
-      "text": "🧑‍💻 [Read More: Tbilisi For Digital Nomads →](http://www.niv.travel/posts/tbilisi-georgia-digital-nomads)"
+      "type": "link",
+      "text": "Read More: Tbilisi For Digital Nomads",
+      "url": "http://www.niv.travel/posts/tbilisi-georgia-digital-nomads"
     },
     {
       "type": "heading",

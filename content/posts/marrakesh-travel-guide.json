@@ -94,8 +94,9 @@
       "caption": "Jardin Majorelle in Marrakesh, Morocco"
     },
     {
-      "type": "paragraph",
-      "text": "⛲️ [Learn More And Buy Your Tickets For Jardin Majorelle →](https://www.jardinmajorelle.com/en/?source=nivtravels)"
+      "type": "link",
+      "text": "Learn More And Buy Your Tickets For Jardin Majorelle",
+      "url": "https://www.jardinmajorelle.com/en/?source=nivtravels"
     },
     {
       "type": "heading",
@@ -113,8 +114,9 @@
       "caption": "Musée Yves St Laurent in Marrakesh, Morocco"
     },
     {
-      "type": "paragraph",
-      "text": "🧥 [Musée YSL's Official Website →](https://www.museeyslmarrakech.com/?source=nivtravels)"
+      "type": "link",
+      "text": "Musée YSL's Official Website",
+      "url": "https://www.museeyslmarrakech.com/?source=nivtravels"
     },
     {
       "type": "heading",
@@ -234,8 +236,9 @@
       "text": "For a truly relaxing and authentic Moroccan experience, visit Hammam De La Rose. A hammam is a traditional public bathhouse and spa from the Arab world. This highly recommended experience comes with a serene setting where you can unwind and relax with soothing rituals and luxurious treatments that make the hammam unforgettable."
     },
     {
-      "type": "paragraph",
-      "text": "🧼 [Book Your Hammam At Hammam De La Rose →](https://www.hammamdelarose.com/en/?source=nivtravels)"
+      "type": "link",
+      "text": "Book Your Hammam At Hammam De La Rose",
+      "url": "https://www.hammamdelarose.com/en/?source=nivtravels"
     },
     {
       "type": "heading",
@@ -328,8 +331,12 @@
       "link": "https://www.niv.travel/posts/explore-essaouira"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight linkhighlight-blog\">\n\n<h3>The Essential Essaouira Travel Guide</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>If you have more time, I'd highly suggest visiting Essaouira for 1-2 nights because it's THAT good! Here's a detailed travel guide for Essaouira featuring things to do, restaurants, horse riding, digital nomad tips, and more.</p>\n\n<a href=\"https://www.niv.travel/posts/explore-essaouira\" target=\"_blank\" class=\"rich-text-button\">Explore Essaouira</a>\n\n</div>"
+      "type": "highlight",
+      "title": "The Essential Essaouira Travel Guide",
+      "subtitle": "Recommended Blog",
+      "button": "Explore Essaouira",
+      "url": "https://www.niv.travel/posts/explore-essaouira",
+      "text": "If you have more time, I'd highly suggest visiting Essaouira for 1-2 nights because it's THAT good! Here's a detailed travel guide for Essaouira featuring things to do, restaurants, horse riding, digital nomad tips, and more."
     },
     {
       "type": "heading",
@@ -528,8 +535,9 @@
       "text": "If you’d like a fun a guided tour of the nightlife while meeting other likeminded travellers looking for a fun night out, sign up for Marrakesh’s nightlife tour. I've found pub and club crawls to be one of [the best ways to make new friends while travelling solo](https://www.niv.travel/posts/how-to-make-friends-while-travelling-solo)."
     },
     {
-      "type": "paragraph",
-      "text": "🎉 [Sign Up For Marrakesh's Nightlife Tour →](https://www.airbnb.ca/experiences/1555348)"
+      "type": "link",
+      "text": "Sign Up For Marrakesh's Nightlife Tour",
+      "url": "https://www.airbnb.ca/experiences/1555348"
     },
     {
       "type": "heading",
@@ -542,8 +550,9 @@
       "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds fulfilled. Moroccan food has tons of dishes that are extremely rich in flavour!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/moroccan-food-for-travellers\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/672c0dc2b7e399488198118c-moroccan-food.jpg);\n\" href=\"/posts/moroccan-food-for-travellers\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Taste Of Morocco: 8 Traditional Dishes You Must Try When Travelling In Morocco</h4>\n\n</div>\n\n<a href=\"/posts/moroccan-food-for-travellers\" class=\"rich-text-button w-button\" target=\"_blank\">Read More</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "moroccan-food-for-travellers",
+      "button": "Read More"
     },
     {
       "type": "heading",
@@ -717,12 +726,14 @@
       "text": "During my time in Marrakesh, I primarily worked from my cozy Airbnb. However, some days, I'd venture over to Coworking L'BLASSA – a chic coffee shop-connected coworking space – to both work and connect with fellow remote professionals. It's got that modern vibe and quiet atmosphere. So, if you're on the hunt for a work spot, I totally give it a thumbs up!"
     },
     {
-      "type": "paragraph",
-      "text": "💻 [Visit L'BLASSA's Website →](https://lblassa.com/en/?source=nivtravels)"
+      "type": "link",
+      "text": "Visit L'BLASSA's Website",
+      "url": "https://lblassa.com/en/?source=nivtravels"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"rich-text-blog-post\" href=\"/posts/morocco-digital-nomads\" target=\"_blank\">\n\n<a class=\"rich-text-blog-post-image\" style=\"background-image: url(/uploads/webflow/6722b027216d962384bf211d-66284ef8131a0fdd60c87e29-morocco-digtial-nomad-cover.jpg);\n\" href=\"/posts/morocco-digital-nomads\" target=\"_blank\"></a>\n\n<div class=\"rich-text-blog-post-right-side\">\n\n<div class=\"w-layout-vflex header-body-flex\">\n\n<h5 class=\"font-white\">Recommended Blog Post</h5>\n\n<h4 class=\"font-white\">The Digital Nomad Travel Guide To Morocco: Exploring 8 Cities &amp; Their Unique Vibes</h4>\n\n</div>\n\n<a href=\"/posts/morocco-digital-nomads\" class=\"rich-text-button w-button\" target=\"_blank\">Explore Morocco</a></div>\n\n</div>"
+      "type": "recommended",
+      "post": "morocco-digital-nomads",
+      "button": "Explore Morocco"
     },
     {
       "type": "heading",
@@ -754,12 +765,14 @@
       "text": "To navigate Marrakesh efficiently, it's best to use ridesharing apps like Careem and Roby. Taxis may try to overcharge you, so relying on these official apps ensures fair pricing and convenience. Aditionally, as a solo traveller, it's a safer experience to rely on ridesharing apps."
     },
     {
-      "type": "paragraph",
-      "text": "🚕 [Download Careem Today →](https://www.careem.com/)"
+      "type": "link",
+      "text": "Download Careem Today",
+      "url": "https://www.careem.com/"
     },
     {
-      "type": "paragraph",
-      "text": "🚕 [Download Roby Today →](https://www.roby.taxi/)"
+      "type": "link",
+      "text": "Download Roby Today",
+      "url": "https://www.roby.taxi/"
     },
     {
       "type": "heading",
@@ -814,8 +827,12 @@
       "text": "For solo female travellers, the experiences vary. Some women I spoke to felt entirely secure and encountered no issues, while others had reservations about the forward and pushy behaviour of some men."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Is Morocco Safe for Female Travelers?</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>If you'd like to get a woman's perspective on safety in Morocco, check out this blog post by The Blonde Abroad. In the article she talks about how Morocco is a safe country to visit for female travelers and how to remain vigilant as a woman.\n</p>\n\n<a href=\"https://www.theblondeabroad.com/what-its-like-traveling-as-a-woman-in-morocco/?source=nivtravels\" target=\"_blank\" class=\"rich-text-button\" data-gyg-scraped=\"1713913261458\">Read More</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Is Morocco Safe for Female Travelers?",
+      "subtitle": "Recommended Blog",
+      "button": "Read More",
+      "url": "https://www.theblondeabroad.com/what-its-like-traveling-as-a-woman-in-morocco/?source=nivtravels",
+      "text": "If you'd like to get a woman's perspective on safety in Morocco, check out this blog post by The Blonde Abroad. In the article she talks about how Morocco is a safe country to visit for female travelers and how to remain vigilant as a woman."
     },
     {
       "type": "image",
@@ -823,8 +840,11 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>While travelling in Morocco solo, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel &amp; health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"_blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Get Insured With Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "While travelling in Morocco solo, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel & health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below."
     },
     {
       "type": "heading",

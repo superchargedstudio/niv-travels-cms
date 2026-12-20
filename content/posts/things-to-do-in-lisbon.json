@@ -78,8 +78,12 @@
       "src": "/uploads/webflow/66b153670605d597988b4996-64d202297588ef5b1c844c21-lisbon-pub-crawl.jpg"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>The Lisbon Pub Crawl</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Experience</i></h4>\n\n<p>For an insane time, definitely sign up for the The Lisbon Pub Crawl - it's arguably been one of the best pub crawls I've been on!</p>\n\n<a href=\"https://www.viator.com/Lisbon/d538-ttd/p-32794P1?pid=P00117825&amp;mcid=42383&amp;medium=link&amp;campaign=Lisbon\" target=\"blank\" class=\"rich-text-button\">Book The Lisbon Pub Crawl Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "The Lisbon Pub Crawl",
+      "subtitle": "Recommended Experience",
+      "button": "Book The Lisbon Pub Crawl Today",
+      "url": "https://www.viator.com/Lisbon/d538-ttd/p-32794P1?pid=P00117825&mcid=42383&medium=link&campaign=Lisbon",
+      "text": "For an insane time, definitely sign up for the The Lisbon Pub Crawl - it's arguably been one of the best pub crawls I've been on!"
     },
     {
       "type": "heading",

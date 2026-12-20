@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-03-29T23:00:25.335Z",
   "publishedAt": "2023-03-29T23:00:25.335Z",
-  "updatedAt": "2026-12-13T21:10:48.353Z",
+  "updatedAt": "2026-12-20T21:37:26.699Z",
   "title": "Dublin Solo Travel: Things To Do, Nightlife, Hostels, And More!",
   "intro": "Explore Dublin as a solo traveller with this travel guide filled with recommendations and things to do in the capital of The Emerald Isle!",
   "header": "A Solo Traveller’s Guide To Dublin: Things To Do, Culture, Nightlife, Where To Stay, And More!",
@@ -402,8 +402,12 @@
       "link": "https://www.niv.travel/posts/dublin-day-trips"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Scenic Day Trips From Dublin: Explore 4 Superb Destinations In Ireland</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>The Isle of Ireland boasts some of the most beautiful landscapes I have ever seen. Here are 4 scenic day trips you can take from Dublin!</p>\n\n<a href=\"https://www.niv.travel/posts/dublin-day-trips\" target=\"_blank\" class=\"rich-text-button\">Read More</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Scenic Day Trips From Dublin: Explore 4 Superb Destinations In Ireland",
+      "subtitle": "Recommended Blog",
+      "button": "Read More",
+      "url": "https://www.niv.travel/posts/dublin-day-trips",
+      "text": "The Isle of Ireland boasts some of the most beautiful landscapes I have ever seen. Here are 4 scenic day trips you can take from Dublin!"
     },
     {
       "type": "heading",
@@ -446,8 +450,28 @@
       "text": "Jacob's Inn is the place to stay for adventurers exploring the city. This is where I stayed and I met a bunch of other travellers here. It's a very social establishment with a bar, in true Dublin fashion. Jacob's Inn also organizes tons of activities, trips, and tours for travellers."
     },
     {
-      "type": "paragraph",
-      "text": "🛌 [Book Your Stay at Jacob's Inn Inn →](https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FDublin-Hotels-Jacobs-Inn-Hostel.h1249601.Hotel-Information%3Fsiteid%3D1%26langid%3D1033&camref=1011lvm7u&creativeref=1100l68075)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/110/jacobs-inn/",
+          "note": "Where I stayed",
+          "button": "Book Your Stay",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/110/jacobs-inn/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F110%2Fjacobs-inn%2F",
+            "fetchedAt": "2026-12-20T21:28:25.110Z",
+            "name": "Latroupe Jacobs Inn",
+            "type": "Hostel",
+            "city": "Dublin",
+            "score": "8.6",
+            "text": "What do you need to know about Latroupe Jacobs Inn? Jacobs Inn has won *** the Best Hostel in Ireland *** HOSCARs 2024 award!",
+            "photo": "/uploads/stays/hostelworld-110.jpg"
+          },
+          "name": "Jacob’s Inn",
+          "text": "A big, social hostel by Busáras with a bar, privacy pods and free events and tours most nights. Where I stayed and made friends fast."
+        }
+      ]
     },
     {
       "type": "heading",
@@ -459,8 +483,27 @@
       "text": "Generator is an experience & design-led hotel in Dublin city centre. You'll find Generator Dublin in the hip Smithfield neighbourhood; adjacent to the Jameson Distillery and just a short walk from Temple Bar. Generator is equipped with a café/restaurant and a bar on-site. With its reclaimed wood, exposed brickwork and original stonework, the place has an unruffled, industrial feel."
     },
     {
-      "type": "paragraph",
-      "text": "🛌 [Book Your Stay at Generator Dublin →](https://expedia.com/affiliate?siteid=1&landingPage=https%3A%2F%2Fwww.expedia.com%2FDublin-Hotels-Generator-Dublin.h4445809.Hotel-Information%3Fsiteid%3D1%26langid%3D1033&camref=1011lvm7u&creativeref=1100l68075)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.hostelworld.com/hostels/p/48058/generator-dublin/",
+          "note": "Design-led and social",
+          "button": "Book Your Stay",
+          "auto": {
+            "for": "https://www.hostelworld.com/hostels/p/48058/generator-dublin/",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fhostels%2Fp%2F48058%2Fgenerator-dublin%2F",
+            "fetchedAt": "2026-12-20T21:28:26.492Z",
+            "name": "Generator Dublin",
+            "type": "Hostel",
+            "city": "Dublin",
+            "score": "7.4",
+            "text": "Generator Dublin is a design hotel-hostel located in trendy Smithfield, adjacent to the Jameson Distillery and just a short walk from Temple Bar. Guests can choose from shared dorms to private rooms, offering something for everyone.",
+            "photo": "/uploads/stays/hostelworld-48058.jpg"
+          },
+          "text": "A design-led hostel in Smithfield, next to the Jameson Distillery and a short walk from Temple Bar, with its own café and bar."
+        }
+      ]
     },
     {
       "type": "heading",
@@ -531,8 +574,11 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>To stay protected, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below 👇</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"_blank\" class=\"rich-text-button\">Sign Up For Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "button": "Sign Up For Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "To stay protected, I always make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below 👇"
     },
     {
       "type": "heading",
@@ -542,6 +588,9 @@
     {
       "type": "paragraph",
       "text": "To summarize this post: go to the Guinness Storehouse, party in Temple Bar, and check out some of the spots that the Dublin Pass has to offer. If you can, you must Squeeze in a day trip to the Cliffs of Moher or Giant’s Causeway. You’re bound to have a good time! Your wallet’s not going to be too happy but you'll surely have an experience worth remembering!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

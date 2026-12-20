@@ -573,8 +573,12 @@
       "text": "Popular mobile providers in Vietnam include Viettel, MobiFone, and Vinaphone. You can conveniently find kiosks at the arrival area of the airport offering SIM card packages."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>More On SIM Cards In Vietnam</h3>\n\n<h4>Recommended Blog</h4>\n\n<p>For more details on purchasing SIM cards in Vietnam, I highly recommend you check out Travel Tom Tom’s post linked below 👇</p>\n\n<a href=\"https://www.traveltomtom.net/destinations/asia/vietnam/best-prepaid-sim-card-in-vietnam-for-tourists?source=www.niv.travel\" target=\"blank\" class=\"rich-text-button\">Getting A SIM Card For Vietnam</a>\n\n</div>"
+      "type": "highlight",
+      "title": "More On SIM Cards In Vietnam",
+      "subtitle": "Recommended Blog",
+      "button": "Getting A SIM Card For Vietnam",
+      "url": "https://www.traveltomtom.net/destinations/asia/vietnam/best-prepaid-sim-card-in-vietnam-for-tourists?source=www.niv.travel",
+      "text": "For more details on purchasing SIM cards in Vietnam, I highly recommend you check out Travel Tom Tom’s post linked below 👇"
     },
     {
       "type": "heading",
@@ -613,8 +617,11 @@
       "text": "Additionally and more importantly, there is one and only one official workspace in Hoi An called 'Hub Hoi An' and it has A+ reviews. It’s a little away from the city in the middle of the fields but all remote workers are absolutely in awe of this place!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Coworking Space Recommendation: Hub Hoi An</h3>\n\n<p>If you're a digital nomad, it's worth checking out this tropical coworking space.</p>\n\n<a href=\"https://www.hubhoian.com/?source=niv.travel\" target=\"blank\" class=\"rich-text-button\">Visit Hub's Website</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Coworking Space Recommendation: Hub Hoi An",
+      "button": "Visit Hub's Website",
+      "url": "https://www.hubhoian.com/?source=niv.travel",
+      "text": "If you're a digital nomad, it's worth checking out this tropical coworking space."
     },
     {
       "type": "heading",
@@ -675,8 +682,12 @@
       "link": "http://www.genki.world/with/niv"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<h4>Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads</h4>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"blank\" class=\"rich-text-button\">Sign Up For Genki</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Sign Up For Genki Travel Insurance Today",
+      "subtitle": "Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads",
+      "button": "Sign Up For Genki",
+      "url": "http://www.genki.world/with/niv",
+      "text": "Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below."
     },
     {
       "type": "heading",

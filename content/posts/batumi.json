@@ -195,8 +195,9 @@
       "text": "Read more on Georgia’s mouthwatering food scene here 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🍴 [Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia](https://www.niv.travel/posts/georgia-food)"
+      "type": "link",
+      "text": "Exploring Georgian Food: 11 Mouthwatering Local Dishes You Must Taste While Travelling Georgia",
+      "url": "https://www.niv.travel/posts/georgia-food"
     },
     {
       "type": "heading",
@@ -299,8 +300,9 @@
       "text": "Here’s the link to the official website for Georgian Railway tickets 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🚆 [Georgia Railway Tickets](https://tickets.railway.ge/)"
+      "type": "link",
+      "text": "Georgia Railway Tickets",
+      "url": "https://tickets.railway.ge/"
     },
     {
       "type": "paragraph",

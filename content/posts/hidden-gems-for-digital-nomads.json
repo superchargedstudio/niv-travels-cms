@@ -65,8 +65,12 @@
       "link": "https://www.niv.travel/posts/tbilisi-travel-guide"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Tbilisi Travel Guide</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>If Tbilisi has caught your eye, I've got just the thing for you! Check out this awesome travel guide to dive deeper into what Tbilisi has in store for you.</p>\n\n<a href=\"https://www.niv.travel/posts/tbilisi-travel-guide\" target=\"_blank\" class=\"rich-text-button\">Explore Tbilisi</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Tbilisi Travel Guide",
+      "subtitle": "Recommended Blog",
+      "button": "Explore Tbilisi",
+      "url": "https://www.niv.travel/posts/tbilisi-travel-guide",
+      "text": "If Tbilisi has caught your eye, I've got just the thing for you! Check out this awesome travel guide to dive deeper into what Tbilisi has in store for you."
     },
     {
       "type": "heading",
@@ -96,8 +100,12 @@
       "link": "https://www.niv.travel/posts/albania-digital-nomad-cities"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>The Digital Nomad Lifestyle In Albania</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>Explore Albania's digital nomad scene across the coastal charm of Saranda, the urban vibrancy of Tirana, and more hidden gems.</p>\n\n<a href=\"https://www.niv.travel/posts/albania-digital-nomad-cities\" target=\"_blank\" class=\"rich-text-button\">Explore Albania</a>\n\n</div>"
+      "type": "highlight",
+      "title": "The Digital Nomad Lifestyle In Albania",
+      "subtitle": "Recommended Blog",
+      "button": "Explore Albania",
+      "url": "https://www.niv.travel/posts/albania-digital-nomad-cities",
+      "text": "Explore Albania's digital nomad scene across the coastal charm of Saranda, the urban vibrancy of Tirana, and more hidden gems."
     },
     {
       "type": "heading",
@@ -127,8 +135,12 @@
       "link": "https://www.niv.travel/posts/explore-essaouira"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Explore Essaouira, Morocco’s Coastal Paradise</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>Discover Morocco's hidden gem, Essaouira with this guide featuring things to do, restaurants, horse riding, digital nomad tips, and more.</p>\n\n<a href=\"https://www.niv.travel/posts/explore-essaouira\" target=\"_blank\" class=\"rich-text-button\">Explore Essaouira</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Explore Essaouira, Morocco’s Coastal Paradise",
+      "subtitle": "Recommended Blog",
+      "button": "Explore Essaouira",
+      "url": "https://www.niv.travel/posts/explore-essaouira",
+      "text": "Discover Morocco's hidden gem, Essaouira with this guide featuring things to do, restaurants, horse riding, digital nomad tips, and more."
     },
     {
       "type": "heading",
@@ -154,8 +166,12 @@
       "link": "https://www.niv.travel/posts/almaty-kazakhstan-travel-guide"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>The Ultimate Travel Guide To Almaty</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>Explore all Almaty, Kazakhstan has to offer in this travel guide that covers tourist attractions, things to do, day trips, and more!</p>\n\n<a href=\"https://www.niv.travel/posts/almaty-kazakhstan-travel-guide\" target=\"_blank\" class=\"rich-text-button\">Explore Almaty</a>\n\n</div>"
+      "type": "highlight",
+      "title": "The Ultimate Travel Guide To Almaty",
+      "subtitle": "Recommended Blog",
+      "button": "Explore Almaty",
+      "url": "https://www.niv.travel/posts/almaty-kazakhstan-travel-guide",
+      "text": "Explore all Almaty, Kazakhstan has to offer in this travel guide that covers tourist attractions, things to do, day trips, and more!"
     },
     {
       "type": "heading",
