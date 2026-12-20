@@ -8,7 +8,8 @@
 <title>Hostels and hotels: prototype</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Shadows+Into+Light&family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/styles.css">
-<link rel="stylesheet" href="/assets/post.css"><!-- the Tours card (.gyg) lives here -->
+<link rel="stylesheet" href="/assets/post.css">
+<link rel="stylesheet" href="/admin/stays-lab.css"><!-- the Tours card (.gyg) lives here -->
 <style>
   /* ---------- the input: plain on purpose ---------- */
   .lab { font: 14px/1.4 system-ui, sans-serif; padding: 16px; border-bottom: 1px solid #ccc; background: #fff; color: #111; }
@@ -172,14 +173,16 @@
     .sf__t { font-size: 22px; }
     .sf__score { height: 27px; min-width: 31px; font-size: 16px; }
   }
+
 </style>
 </head>
 <body>
 <div class="lab">
-  <nav><a href="/admin/gyg-lab.html">Tours</a><a href="/admin/flights-lab.html">Flights</a><b>Stays</b></nav>
+  <nav><a href="/admin/gyg-lab.html">Tours</a><a href="/admin/flights-lab.html">Flights</a><b>Stays</b><a href="/admin/cards-lab.html">Single cards</a></nav>
   <form id="f">
     <textarea id="in" placeholder="One stay per line: a Hostelworld, Agoda or Booking.com link, then your note after it (optional), e.g.  https://…  |  Best rooftop in Belfast" spellcheck="false"></textarea>
     <label>Show <input id="n" type="number" min="1" max="12" value="6"></label>
+    <label>Kicker <input id="k" type="text" placeholder="Where to stay" style="width:130px"></label>
     <label>Place <input id="h" type="text" placeholder="from the first stay" style="width:150px"></label>
     <button>Show</button>
   </form>
@@ -188,7 +191,7 @@
 </div>
 <div class="stage"><div class="stage__inner" id="out"></div></div>
 <script>
-  const h = document.getElementById('h'), f = document.getElementById('f'), input = document.getElementById('in'), n = document.getElementById('n'), out = document.getElementById('out'), msg = document.getElementById('msg'), notes = document.getElementById('notes');
+  const h = document.getElementById('h'), k = document.getElementById('k'), f = document.getElementById('f'), input = document.getElementById('in'), n = document.getElementById('n'), out = document.getElementById('out'), msg = document.getElementById('msg'), notes = document.getElementById('notes');
   const say = (t, err) => { msg.textContent = t; msg.className = err ? 'err' : ''; };
   // ← → on the phone's sideways row (on the site: the Tours code in site.js, which already handles .gyg--scroll)
   function wire(root) {
@@ -210,20 +213,20 @@
     const lines = input.value.split('\n').filter(l => l.trim()).slice(0, Math.max(1, +n.value || 1));
     if (!lines.length) return;
     say('Fetching…'); notes.hidden = true;
-    const r = await fetch(`/api/stays-lab?${new URLSearchParams({ input: lines.join('\n'), heading: h.value })}`).then(r => r.json()).catch(e => ({ error: e.message }));
+    const r = await fetch(`/api/stays-lab?${new URLSearchParams({ input: lines.join('\n'), heading: h.value, kicker: k.value })}`).then(r => r.json()).catch(e => ({ error: e.message }));
     if (r.error) { out.innerHTML = ''; say(r.error, true); return; }
     out.innerHTML = r.html; wire(out); // prototype only: the real site renders this on the server
     say(`${r.count} place${r.count === 1 ? '' : 's'} (the first ${lines.length} line${lines.length === 1 ? '' : 's'})`);
     notes.innerHTML = (r.notes || []).map(x => `<li>${x.replace(/</g, '&lt;')}</li>`).join(''); notes.hidden = !(r.notes || []).length;
-    history.replaceState(null, '', `?${new URLSearchParams({ q: input.value, n: n.value, h: h.value })}`);
+    history.replaceState(null, '', `?${new URLSearchParams({ q: input.value, n: n.value, h: h.value, k: k.value })}`);
   }
   f.addEventListener('submit', e => { e.preventDefault(); show(); });
-  n.addEventListener('change', show); h.addEventListener('change', show);
+  n.addEventListener('change', show); h.addEventListener('change', show); k.addEventListener('change', show);
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); show(); } });
   const HW = 'https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:';
   const p = new URLSearchParams(location.search);
   if (p.get('n')) n.value = p.get('n');
-  h.value = p.get('h') || '';
+  h.value = p.get('h') || ''; k.value = p.get('k') || '';
   input.value = p.get('q') || [
     HW + 'https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514  |  Where I stayed in Belfast',
     HW + 'https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBalkan-Soul-Hostel%2FBelgrade%2F278242  |  Best social hostel',

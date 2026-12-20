@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- LAB (local only, never published: build.js skips public/admin/). Every card-like block side by side, rendered by the
+     real code (/api/cards-lab), with a table of measured type sizes, CTA sizes and spacing so inconsistencies stand out. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Single cards: side by side</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Shadows+Into+Light&family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/post.css">
+<link rel="stylesheet" href="/admin/stays-lab.css">
+<style>
+  .lab { font: 14px/1.4 system-ui, sans-serif; padding: 16px; border-bottom: 1px solid #ccc; background: #fff; color: #111; }
+  .lab nav { margin-bottom: 10px; display: flex; gap: 14px; }
+  .lab nav a { color: #0645ad; }
+  .lab p { margin: 6px 0 0; color: #555; }
+  .spec { overflow-x: auto; margin-top: 12px; }
+  .spec table { border-collapse: collapse; font: 12px/1.35 ui-monospace, Menlo, monospace; }
+  .spec th, .spec td { border: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; white-space: nowrap; }
+  .spec th { background: #f6f6f6; font-weight: 600; }
+  .spec td.odd { background: #ffe3d6; color: #9a2a0a; }
+  .spec td.na { color: #bbb; }
+  .spec th a { color: inherit; }
+  .stage { padding: clamp(20px, 4vw, 56px) var(--gutter); }
+  .stage__inner { max-width: 760px; margin: 0 auto; }
+  .lab-v { margin: 56px 0 10px; padding-top: 14px; border-top: 1px dashed rgba(14,22,21,.25); font: 600 11px/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .cl:first-child .lab-v { margin-top: 0; }
+  .cl .article > :first-child { margin-top: 0; }
+</style>
+</head>
+<body>
+<div class="lab">
+  <nav><a href="/admin/gyg-lab.html">Tours</a><a href="/admin/flights-lab.html">Flights</a><a href="/admin/stays-lab.html">Stays</a><b>Single cards</b></nav>
+  <p>The single horizontal cards (Tours with one tour, Card Highlight, one stay), rendered by the real code at post width. The table is measured from the page as you see it (resize and it re-measures).
+     <b>Orange cells</b> differ from the others in their row (from Tours ×1 when all three differ).</p>
+  <div class="spec" id="spec"></div>
+</div>
+<div class="stage"><div class="stage__inner" id="out">Loading…</div></div>
+<script src="/assets/site.js" defer></script>
+<script>
+(async () => {
+  const out = document.getElementById('out'), spec = document.getElementById('spec');
+  const r = await fetch('/api/cards-lab').then(r => r.json()).catch(e => ({ error: e.message }));
+  if (r.error) { out.textContent = r.error; return; }
+  out.innerHTML = r.html; // lab only: the page itself is never published
+
+  // What to measure in each block: [row label, selector, kind]
+  const COLS = { tour1: 'Tours ×1', lh: 'Card Highlight', stay1: 'Stay ×1' };
+  const SEL = {
+    tour1: { kick: '.gyg__k', title: '.gyg__t', desc: '.gyg__x', rate: '.gyg__rate', cta: '.gyg__go', body: '.gyg__body', card: '.gyg__card', ph: '.gyg__ph' },
+    lh: { note: '.lh__t', title: '.lh__s', desc: '.lh > p:not([class])', cta: '.rich-text-button', body: '.lh', card: '.lh' },
+    stay1: { kick: '.sw__kick', head: '.sw__h', note: '.sw__mine', title: '.sw__t', desc: '.sw__x', rate: '.sw__score', cta: '.sw__btn', body: '.sw__body', card: '.sw__card', ph: '.sw__ph' },
+  };
+  const px = v => v === 'normal' ? 'normal' : (Math.round(parseFloat(v) * 10) / 10) + (/px$/.test(v) ? 'px' : '');
+  const fam = v => (v.split(',')[0] || '').replace(/["']/g, '').replace('League Gothic', 'League G.').replace('Shadows Into Light', 'Shadows');
+  const pad = cs => [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft].map(px).join(' ');
+  const ROWS = [
+    ['Kicker (handwritten)', 'kick', cs => `${fam(cs.fontFamily)} ${px(cs.fontSize)}`],
+    ['Heading', 'head', cs => `${fam(cs.fontFamily)} ${px(cs.fontSize)}`],
+    ['Note "best for"', 'note', cs => `${fam(cs.fontFamily)} ${px(cs.fontSize)}`],
+    ['Title: font / size', 'title', cs => `${fam(cs.fontFamily)} ${px(cs.fontSize)}`],
+    ['Title: line height', 'title', cs => px(cs.lineHeight)],
+    ['Title: letter spacing', 'title', cs => px(cs.letterSpacing)],
+    ['Description: size / line', 'desc', cs => `${px(cs.fontSize)} / ${px(cs.lineHeight)}`],
+    ['Description: colour', 'desc', cs => cs.color.replace(/\s/g, '')],
+    ['Description: line limit', 'desc', cs => cs.webkitLineClamp && cs.webkitLineClamp !== 'none' ? cs.webkitLineClamp + ' lines' : 'none'],
+    ['Rating', 'rate', (cs, el) => `${fam(cs.fontFamily)} ${px(cs.fontSize)}${el.getBoundingClientRect().height ? ` · ${Math.round(el.getBoundingClientRect().width)}×${Math.round(el.getBoundingClientRect().height)}` : ''}`],
+    ['CTA: kind', 'cta', (cs, el) => (el.textContent.trim() || '(icon)').slice(0, 14)],
+    ['CTA: font / size', 'cta', cs => `${fam(cs.fontFamily)} ${px(cs.fontSize)}`],
+    ['CTA: letter spacing', 'cta', cs => px(cs.letterSpacing)],
+    ['CTA: padding', 'cta', cs => pad(cs)],
+    ['CTA: box (w×h)', 'cta', (cs, el) => { const b = el.getBoundingClientRect(); return `${Math.round(b.width)}×${Math.round(b.height)}`; }],
+    ['CTA: colours', 'cta', cs => `${cs.backgroundColor === 'rgba(0, 0, 0, 0)' ? 'no fill' : 'fill'} · ${cs.borderTopWidth} border`],
+    ['Body: padding', 'body', cs => pad(cs)],
+    ['Body: gap', 'body', cs => px(cs.rowGap)],
+    ['Desc → CTA space', 'cta', (cs, el) => { const p = el.previousElementSibling; return p ? Math.round(el.getBoundingClientRect().top - p.getBoundingClientRect().bottom) + 'px' : ''; }],
+    ['Card: tilt', 'card', cs => cs.rotate === 'none' ? 'none' : cs.rotate],
+    ['Card: background', 'card', cs => cs.backgroundColor.replace(/\s/g, '')],
+    ['Card: left line', 'card', cs => cs.borderLeftWidth === '0px' ? 'none' : `${cs.borderLeftWidth} ${cs.borderLeftColor.replace(/\s/g, '')}`],
+    ['Card: shadow', 'card', cs => cs.boxShadow === 'none' ? 'none' : 'yes'],
+    ['Card: height', 'card', (cs, el) => Math.round(el.getBoundingClientRect().height) + 'px'],
+    ['Photo: share of width', 'ph', (cs, el) => { const c = el.parentElement.getBoundingClientRect().width; return c ? Math.round(el.getBoundingClientRect().width / c * 100) + '%' : ''; }],
+  ];
+  const keys = Object.keys(COLS);
+  function measure() {
+    const rows = ROWS.map(([label, role, fn]) => {
+      const vals = keys.map(k => {
+        const sel = SEL[k][role], root = out.querySelector(`.cl[data-k="${k}"]`);
+        const el = sel && root && root.querySelector(sel);
+        return el ? fn(getComputedStyle(el), el) : null;
+      });
+      const count = {}; vals.forEach(v => v != null && (count[v] = (count[v] || 0) + 1));
+      const top = Object.entries(count).sort((a, b) => b[1] - a[1])[0];
+      const common = top && top[1] > 1 ? top[0] : vals[0];
+      return `<tr><th>${label}</th>${vals.map(v => v == null ? '<td class="na">–</td>' : `<td${common && v !== common ? ' class="odd"' : ''}>${v.replace(/</g, '&lt;')}</td>`).join('')}</tr>`;
+    });
+    spec.innerHTML = `<table><tr><th></th>${keys.map(k => `<th><a href="#${k}">${COLS[k]}</a></th>`).join('')}</tr>${rows.join('')}</table>`;
+  }
+  out.querySelectorAll('.cl').forEach(s => s.id = s.dataset.k);
+  await document.fonts.ready;
+  measure();
+  addEventListener('resize', () => { clearTimeout(measure.t); measure.t = setTimeout(measure, 200); });
+})();
+</script>
+</body>
+</html>

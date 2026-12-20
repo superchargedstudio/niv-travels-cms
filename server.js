@@ -24,6 +24,7 @@ const { localizeImages } = require('./lib/localize');
 const { fillVideos } = require('./lib/videos');
 const { fillFlights } = require('./lib/flights');
 const { fillTours } = require('./lib/gyg');
+const { fillStays } = require('./lib/stays');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
@@ -141,6 +142,8 @@ async function savedBody(req) {
   if (fl) console.log(`Found the Skyscanner code for ${fl} flights block(s)`);
   const tr = await fillTours(r.value);
   if (tr) console.log(`Fetched GetYourGuide tours for ${tr} tours block(s)`);
+  const st = await fillStays(r.value);
+  if (st) console.log(`Read ${st} stay link(s) (Hostelworld, Agoda)`);
   return r.value;
 }
 
@@ -297,6 +300,7 @@ const server = http.createServer(async (req, res) => {
         let c = code; if (!c) { try { c = (await require('./lib/flights').resolve(to)).code; } catch (e) { return json(res, 200, { error: e.message }); } }
         return json(res, 200, { to, code: c, html: require('./lib/render').flightsCard({ to, code: c, heading: url.searchParams.get('heading') || '' }, 0) });
       }
+      if (parts[2] === 'cards-lab') return json(res, 200, require('./lib/cards-lab').handle()); // LAB, local only
       if (parts[2] === 'stays-lab') return json(res, 200, await require('./lib/stays-lab').handle(url)); // PROTOTYPE, local only
       return await api(req, res, parts);
     }

@@ -274,7 +274,7 @@
 .article .linkhighlight p { margin: 0 0 10px; }
 .article .linkhighlight p:last-child { margin-bottom: 0; }
 .article .linkhighlight a:not(.rich-text-button) { color: var(--clay); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-.article .linkhighlight .rich-text-button { display: inline-flex; margin-top: 8px; padding: 12px 22px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); transition: background .25s, color .25s; }
+.article .linkhighlight .rich-text-button { display: inline-flex; margin-top: 8px; padding: 12px 20px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: var(--paper); border: 2px solid var(--clay); transition: background .25s, color .25s; }
 .article .linkhighlight .rich-text-button:hover { background: transparent; color: var(--clay); }
 
 /* ===== Links: headline font, clay, arrow to the top right. On hover the arrow lifts and the colour deepens. ===== */
@@ -321,7 +321,6 @@
    and a tear line with two real half-circle cuts, then a stub (trip, month, Peek at prices). Phone: one column, the stub under a
    horizontal tear line with its cuts at the card's edges. The ticket's shape is drawn by two layers behind the content: ::before
    is the outline, ::after the paper and the dark band; both are masked to cut the notches, so the page shows through. ---------- */
-.flight__k { margin: 0 0 14px; font-family: var(--f-serif); font-size: clamp(26px, 2.6vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
 .flight__l { display: block; margin-bottom: 6px; font: 600 10.5px/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 /* the city boxes: plain text boxes (type to change the place) */
 .flight__place { display: block; min-width: 0; border: 0; border-radius: 0; outline: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -442,7 +441,7 @@
 /* header: handwritten kicker and "All tours"; on a phone the ← → buttons sit under the row, on the right */
 .gyg { margin: 1em 0 2em; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 14px; row-gap: 16px; }
 .gyg__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
-.gyg__row { grid-column: 1 / -1; }
+.gyg__row { grid-column: 1 / -1; margin-top: 8px; } /* 24px under the heading (16px row gap + 8) */
 .gyg__more { grid-column: 3; display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); white-space: nowrap; text-decoration: none; }
 .gyg__nav { grid-column: 2; display: none; gap: 8px; }
 /* the site's ↗ mark, on "All tours" and Book */
@@ -467,8 +466,7 @@
 .gyg__dur { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
 .gyg__dur svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; flex: none; }
 .gyg__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
-.gyg__t { font-family: var(--f-display); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; transition: color .3s; }
-.gyg__card:hover .gyg__t { color: var(--clay); }
+.gyg__t { font-family: var(--f-display); font-size: 24px; line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; }
 .gyg__x { font: 15px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 /* Book: the site's clay button (as on the Flights card) */
 .gyg__foot { margin-top: auto; align-self: stretch; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 6px; }
@@ -513,3 +511,45 @@
 .gyg__arrow[data-dir="-1"]::before { rotate: 180deg; }
 .gyg__arrow:hover:not(:disabled) { background: var(--clay); color: var(--paper); }
 .gyg__arrow:disabled { opacity: .3; cursor: default; }
+
+/* ---------- Stays (staysBlock in lib/render.js) ----------
+   One stay as the full card (the Tours card, .gyg__card),
+   two or more as rows between hairlines (type and arrow as the Content list, .tour). Rating: a 28px clay box. */
+.sw { margin: 1.5em 0 2em; color: var(--ink); }
+.sw .sw__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.sw .sw__list li { display: block; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+.sw__list li::before { content: none; }
+.sw__row { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 22px 0; color: var(--ink); text-decoration: none; }
+.sw__ph { position: relative; display: block; aspect-ratio: 16 / 7.4; overflow: hidden; background: var(--paper-2); }
+.sw__ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease); }
+.sw__ph b { position: absolute; inset: 0; display: grid; place-items: center; font: 400 56px/1 var(--f-display); color: var(--sand); }
+.sw__body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
+.sw__mine { font: 400 21px/1.05 var(--f-serif); color: var(--clay); }
+.sw__name { display: flex; align-items: center; gap: 8px; }
+.sw__score { flex: none; display: grid; place-items: center; width: 28px; height: 28px; background: var(--clay); color: var(--paper); font: 400 16px/1 Tungsten, var(--f-display); letter-spacing: .02em; -webkit-text-stroke: 1px currentColor; paint-order: stroke fill; } /* League Gothic has one weight: a 1px stroke makes it bold */
+.sw__t { font: 400 28px/1 var(--f-display); text-transform: uppercase; color: var(--ink); transition: transform .5s var(--ease); }
+.sw__x { font: 400 15.5px/1.5 var(--f-sans); color: var(--muted); }
+.sw__go { width: 44px; height: 44px; display: grid; place-items: center; border: 1.5px solid var(--clay); border-radius: 50%; color: var(--clay); font-size: 19px; line-height: 1; transition: transform .4s var(--ease), color .3s, background-color .3s; }
+.sw__row:hover .sw__ph img, .sw__row:focus-visible .sw__ph img { transform: scale(1.04); }
+.sw__row:hover .sw__t, .sw__row:focus-visible .sw__t { transform: translateX(6px); }
+.sw__row:hover .sw__go, .sw__row:focus-visible .sw__go { transform: rotate(-45deg); background: var(--clay); color: var(--paper); }
+.sw__row:focus-visible { outline: 2px solid var(--clay); outline-offset: 4px; }
+@media (max-width: 760px) {
+  .sw__row { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 18px 0; }
+  .sw__ph { aspect-ratio: 1; }
+  .sw__go { display: none; }
+}
+/* one stay: the Tours card (off-white, clay line left, photo left), content centred, the button under the text */
+.sw__card { min-height: 300px; } /* off-white, as the Tours card */
+.sw__card .sw__ph { aspect-ratio: auto; flex: 0 0 45%; min-height: 300px; }
+.sw__card .sw__body { justify-content: center; gap: 10px; padding: clamp(24px, 3.4vw, 44px); }
+.sw__card .sw__mine { font-size: 21px; }
+.sw__card .sw__t { font-size: 24px; transform: none; }
+.sw__card .sw__x { font-size: 17px; line-height: 1.6; color: #1d2624; } /* as the Card Highlight's text */
+.sw__card .sw__btn { margin: 6px 0 0; padding: 12px 20px 10px; font-size: 20px; } /* 16px above (10px gap + 6), same size as every card button */
+@media (max-width: 760px) {
+  .sw__card .sw__ph { flex: none; min-height: 0; aspect-ratio: 16 / 10; }
+  .sw__card .sw__body { padding: 20px 20px 24px; }
+  .sw__card .sw__x { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .sw__row * { transition: none !important; } }

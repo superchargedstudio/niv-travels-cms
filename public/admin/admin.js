@@ -867,7 +867,7 @@
             to.textContent = b.to || 'Destination';
             status.textContent = b.code ? b.code : b.to ? 'code found on Save' : '';
             status.classList.toggle('is-wait', !b.code);
-            heading.placeholder = 'Handwritten heading (optional): How much does it cost to fly here?';
+            heading.placeholder = 'Pass title (optional): How much do flights cost?';
           };
           let items = [], timer = 0, ctl = null;
           const pickPlace = p => { b.to = p.name; b.code = p.id; dest.value = p.name; list.hidden = true; draw(); changed(); };
@@ -916,6 +916,40 @@
               h('label', {}, 'Tours ', h('input', { type: 'number', min: 1, max: 12, value: b.count || 4, oninput: e => { const v = Math.min(Math.max(+e.target.value || 0, 0), 12); if (v) b.count = v; else delete b.count; stale(); } })),
               h('input', { type: 'text', class: 'cv-alt', value: b.heading || '', placeholder: 'Handwritten heading (optional): Tours worth booking', oninput: e => { const v = e.target.value.trim(); if (v) b.heading = v; else delete b.heading; changed(); } })),
             h('p', { class: 'cv-fly__help' }, 'Visitors see these tours in our own style, with rating, duration and a Book button (no prices). 4 or more show in rows of 3 on a desktop; 3 or more scroll sideways on a phone. Links carry our partner ID. Tours older than a week are fetched again when you publish.'));
+          break;
+        }
+        case 'stays': {
+          // Hostels and hotels (staysBlock in lib/render.js). Hostelworld and Agoda links are read on Save (lib/stays.js,
+          // into item.auto): their name, rating, photo and description show here greyed as placeholders and on the site.
+          // Anything typed wins. Other sites (Booking.com, Expedia, Airbnb) can't be read: type the details, upload a photo.
+          b.items ||= [];
+          const SITES = /hostelworld\.|agoda\.(com|tpk\.lv|tp\.st)/i;
+          const status = it => {
+            const a = it.auto || {};
+            if (!it.url) return 'Paste the link first.';
+            if (a.for !== it.url) return SITES.test(it.url) ? 'New link: the name, rating, photo and description are read when you save.' : 'Type the name, rating and description, and upload a photo (this site can\'t be read).';
+            if (a.name) return `From ${a.source}: anything you type replaces it. The rating and photo are refreshed every 30 days when you publish.`;
+            return `${a.source || 'This site'} can't be read: type the name, rating and description, and upload a photo.`;
+          };
+          const item = it => {
+            const a = it.url && it.auto?.for === it.url ? it.auto : {};
+            const ph = photo(it, 'photo', changed, { ratio: '4 / 3' });
+            if (!it.photo && a.photo) { ph.style.backgroundImage = `url("${a.photo}")`; ph.classList.add('ph--auto'); }
+            const note = h('p', { class: 'cv-sw__st' }, status(it));
+            return h('div', { class: 'cv-sw__it' }, ph,
+              h('div', { class: 'cv-sw__body' },
+                plainEdit('span', 'cv-sw__mine', it, 'note', 'Handwritten note, e.g. Best for nomads'),
+                h('div', { class: 'cv-sw__name' },
+                  h('input', { type: 'text', class: 'cv-sw__score', value: it.score || '', placeholder: a.score || '9.0', title: 'Rating out of 10', oninput: e => { const v = e.target.value.trim(); if (v) it.score = v; else delete it.score; changed(); } }),
+                  plainEdit('b', 'cv-sw__t', it, 'name', a.name || 'Name')),
+                plainEdit('p', 'cv-sw__x', it, 'text', a.text || 'One or two lines on why'),
+                h('input', { type: 'url', class: 'cv-url', value: it.url || '', placeholder: 'Link: Hostelworld, Agoda, Booking.com, Expedia, Airbnb…  https://', oninput: e => { const v = e.target.value.trim(); if (v) it.url = v; else delete it.url; note.textContent = status(it); changed(); } }),
+                note,
+                it.photo || a.photo ? h('input', { type: 'text', class: 'cv-alt', value: it.alt || '', placeholder: 'Photo alt text (optional)', oninput: e => { const v = e.target.value.trim(); if (v) it.alt = v; else delete it.alt; changed(); } }) : null));
+          };
+          body = h('div', { class: 'cv-sw' },
+            rows(b.items, item, '+ Add stay', redraw),
+            h('p', { class: 'cv-fly__help' }, 'One stay shows as a card with a View stay button; two or more as rows with an arrow. Hostelworld and Agoda links fill themselves in on Save; for other sites, type the details and upload a photo.'));
           break;
         }
         case 'embed': {

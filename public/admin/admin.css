@@ -310,8 +310,8 @@ input.need { border-color: var(--clay) !important; }
 .cv-vid { position: relative; max-width: 100%; }
 .cv-vid--tall { max-width: 300px; margin: 0 auto; }
 .cv-vid .ph { background-color: #1d3a37; background-size: cover; background-position: center; }
-.cv-vid .ph--auto .ph__empty { opacity: 0; }
-.cv-vid .ph--auto:hover .ph__empty { opacity: 1; background: rgba(11,42,46,.55); color: #f2ece2; }
+.cv-vid .ph--auto .ph__empty, .cv-sw .ph--auto .ph__empty { opacity: 0; }
+.cv-vid .ph--auto:hover .ph__empty, .cv-sw .ph--auto:hover .ph__empty { opacity: 1; background: rgba(11,42,46,.55); color: #f2ece2; }
 .cv-vid .ph:not(.ph--empty) { aspect-ratio: inherit; }
 .cv-vid--tall .ph:not(.ph--empty) { aspect-ratio: 9 / 16 !important; }
 .cv-vid:not(.cv-vid--tall) .ph:not(.ph--empty) { aspect-ratio: 16 / 9 !important; }
@@ -528,6 +528,20 @@ select.add { width: 100%; }
 .cv-fly__sugg code { grid-row: 1 / 3; grid-column: 2; align-self: center; font: 600 11px/1 ui-monospace, monospace; color: var(--clay, #e5562e); }
 .cv-fly__sugg small { font-size: 11.5px; color: rgba(14,22,21,.55); }
 .cv-fly__help { margin: 0; font-size: 12px; color: rgba(14,22,21,.55); }
+/* Stays block: one row per stay (photo, note, rating + name, description, link) */
+.cv-sw { display: grid; gap: 6px; padding: 14px 16px; background: #fbf8f2; }
+.cv-sw__it { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; align-items: start; padding: 12px 0; border-top: 1px solid var(--line, rgba(14,22,21,.14)); }
+.cv-sw__it .ph { background-size: cover; background-position: center; }
+.cv-sw__body { display: grid; gap: 6px; min-width: 0; }
+.cv-sw__mine { font: 400 20px/1.1 "Shadows Into Light", cursive; color: var(--clay, #e5562e); }
+.cv-sw__name { display: flex; gap: 8px; align-items: center; }
+.cv-sw__score { flex: none; width: 44px !important; height: 28px; padding: 0 !important; text-align: center; border: 0 !important; background: var(--clay, #e5562e) !important; color: #f2ece2 !important; font: 400 17px/1 "League Gothic", sans-serif !important; }
+.cv-sw__score::placeholder { color: rgba(242,236,226,.6); }
+.cv-sw__t { font: 400 24px/1 "League Gothic", sans-serif; text-transform: uppercase; color: var(--ink, #0b2a2e); flex: 1; min-width: 0; }
+.cv-sw__x { margin: 0; font-size: 15px; line-height: 1.5; color: #1d2624; }
+.cv-sw .cv-url, .cv-sw .cv-alt { margin-top: 2px; width: 100%; }
+.cv-sw__st { margin: 0; font-size: 12px; color: rgba(14,22,21,.55); }
+@media (max-width: 700px) { .cv-sw__it { grid-template-columns: 1fr; } }
 /* Tours block (GetYourGuide): the tours last fetched, then the source box */
 .cv-gyg { display: grid; gap: 8px; padding: 14px 16px; background: #fbf8f2; }
 .cv-gyg__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }

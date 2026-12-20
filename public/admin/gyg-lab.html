@@ -29,7 +29,7 @@
   /* header: handwritten kicker and "All tours"; on a phone the ← → buttons sit under the row, on the right */
   .gyg { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 14px; row-gap: 16px; }
   .gyg__k { font-family: var(--f-serif); font-size: clamp(24px, 2.4vw, 34px); line-height: 1; color: var(--clay); rotate: -1.2deg; }
-  .gyg__row { grid-column: 1 / -1; }
+  .gyg__row { grid-column: 1 / -1; margin-top: 8px; }
   .gyg__more { grid-column: 3; display: inline-flex; align-items: center; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); white-space: nowrap; text-decoration: none; }
   .gyg__nav { grid-column: 2; display: none; gap: 8px; }
   /* the site's ↗ mark, on "All tours" and Book */
@@ -56,7 +56,6 @@
   .gyg__dur svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; flex: none; }
   .gyg__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
   .gyg__t { font-family: var(--f-display); font-size: clamp(24px, 2.2vw, 30px); line-height: 1.02; text-transform: uppercase; letter-spacing: .01em; transition: color .3s; }
-  .gyg__card:hover .gyg__t { color: var(--clay); }
   .gyg__x { font: 15px/1.5 var(--f-sans); color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   /* Book: the site's clay button (as on the Flights card) */
   .gyg__foot { margin-top: auto; align-self: stretch; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 6px; }
