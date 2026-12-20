@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-08-11T07:41:34.713Z",
   "publishedAt": "2024-08-11T07:41:34.713Z",
-  "updatedAt": "2026-12-18T01:07:29.772Z",
+  "updatedAt": "2026-12-20T19:08:58.553Z",
   "title": "Belgrade, Serbia For Solo Travellers: A Must-See Guide",
   "intro": "Planning a solo trip to Belgrade? Discover the best places to visit, where to eat, and how to make the most of your time with this solo travel guide.",
   "header": "Belgrade For Solo Travellers: Things To Do, Cuisine, Nightlife, Attractions, Where To Stay, And More!",
@@ -202,8 +202,25 @@
       "text": "Moskva Hotel is a cultural landmark and functioning luxury hotel from 1908. It's super famous for its Moscow Snit (Cake) that you must try. It's a fruitcake with almonds, sour cherries, and pineapple, that quickly became popular and remains one of the hotel's staples until the present day."
     },
     {
-      "type": "paragraph",
-      "text": "🏨 [Book Your Stay At Hotel Moskva →](https://expedia.com/affiliates/belgrade-hotels-hotel-moskva.0wfGCiz)"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/3ERC3VkZ",
+          "note": "A Belgrade landmark",
+          "name": "Hotel Moskva",
+          "score": "8.9",
+          "text": "The 1908 landmark on Belgrade’s main street, with its famous pastry shop and free use of the spa and gym.",
+          "button": "Book Your Stay At Hotel Moskva",
+          "photo": "/uploads/stays/booking-moskva.jpg",
+          "alt": "Hotel Moskva’s corner tower in Belgrade",
+          "auto": {
+            "for": "https://booking.tpk.lv/3ERC3VkZ",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/3ERC3VkZ",
+            "fetchedAt": "2026-12-20T19:08:55.079Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -560,12 +577,125 @@
       "text": "The best place to stay in Belgrade is Stari Grad (old town) close to Kneza Mihaila and Republic Square. This area has the best access to everything a tourist would need to have a great time in Belgrade and explore the city. You’ll have easy access to all the big cultural hubs, shops, and attractions around Stari Grad."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Belgrade</h3>\n\n<p>Here are some of the highest-rated hotels in Belgrade's heart, close to where all the action is.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/belgrade-hotels-hotel-moskva.0wfGCiz\" target=\"_blank\">Hotel Moskva →</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/belgrade-hotels-courtyard-marriott-belgrade-city-center.y0NPBjm\" target=\"_blank\">Courtyard Marriott Belgrade City Center →</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/belgrade-hotels-zepter-hotel.bN36U0A\" target=\"_blank\">Zepter Hotel Belgrade →</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Belgrade"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels In Belgrade</h3>\n\n<p>If would like to stay in more social setting or if you're a backpacker on a budget, check out some of these top rated hostels in Belgrade. Even if dorms aren't your thing, check out some of the private rooms these hostels have to offer.</p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FEl-Diablo-Hostel-Belgrade%2FBelgrade%2F73749\" target=\"_blank\">El Diablo Hostel →</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBalkan-Soul-Hostel%2FBelgrade%2F278242\" target=\"_blank\">Balkan Soul Hostel →</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FNomad-Hostel%2FBelgrade%2F313893\" target=\"_blank\">Nomad Hostel →</a></p>\n\n</div>"
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Belgrade's heart, close to where all the action is."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/3ERC3VkZ",
+          "note": "A Belgrade landmark",
+          "name": "Hotel Moskva",
+          "score": "8.9",
+          "text": "The 1908 landmark on Belgrade’s main street, with its famous pastry shop and free use of the spa and gym.",
+          "button": "",
+          "photo": "/uploads/stays/booking-moskva.jpg",
+          "alt": "Hotel Moskva’s corner tower in Belgrade",
+          "auto": {
+            "for": "https://booking.tpk.lv/3ERC3VkZ",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/3ERC3VkZ",
+            "fetchedAt": "2026-12-20T19:08:55.079Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/id5bahd3",
+          "note": "Modern and central",
+          "name": "Courtyard by Marriott Belgrade City Center",
+          "score": "8.9",
+          "text": "Bright, modern rooms in the centre of Belgrade, with a restaurant and gym.",
+          "button": "",
+          "photo": "/uploads/stays/booking-courtyard-belgrade.jpg",
+          "alt": "Courtyard by Marriott Belgrade City Center",
+          "auto": {
+            "for": "https://booking.tpk.lv/id5bahd3",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/id5bahd3",
+            "fetchedAt": "2026-12-20T19:08:55.079Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/0rDdWQTU",
+          "note": "Space to spread out",
+          "name": "Zepter Hotel Belgrade",
+          "score": "9.3",
+          "text": "Apartment-style rooms in the city centre, by the National Theatre, galleries and shops.",
+          "button": "",
+          "photo": "/uploads/stays/booking-zepter.jpg",
+          "alt": "Living room in a suite at Zepter Hotel Belgrade",
+          "auto": {
+            "for": "https://booking.tpk.lv/0rDdWQTU",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/0rDdWQTU",
+            "fetchedAt": "2026-12-20T19:08:55.079Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostels In Belgrade"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you'd like to stay in more social setting or if you're a backpacker on a budget, check out some of these top rated hostels in Belgrade. Even if dorms aren't your thing, check out some of the private rooms these hostels have to offer."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FEl-Diablo-Hostel-Belgrade%2FBelgrade%2F73749",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FEl-Diablo-Hostel-Belgrade%2FBelgrade%2F73749",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FEl-Diablo-Hostel-Belgrade%2FBelgrade%2F73749",
+            "fetchedAt": "2026-12-20T19:08:55.079Z",
+            "name": "El Diablo Hostel Belgrade",
+            "type": "Hostel",
+            "city": "Belgrade",
+            "score": "9.4",
+            "text": "El Diablo Hostel - A cozy cauldron of comfort in the heart of Belgrade!",
+            "photo": "/uploads/stays/hostelworld-73749.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBalkan-Soul-Hostel%2FBelgrade%2F278242",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBalkan-Soul-Hostel%2FBelgrade%2F278242",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FBalkan-Soul-Hostel%2FBelgrade%2F278242",
+            "fetchedAt": "2026-12-20T19:08:56.796Z",
+            "name": "Balkan Soul Hostel",
+            "type": "Hostel",
+            "city": "Belgrade",
+            "score": "9.0",
+            "text": "With Balkan Soul Hostel discover your new home in the best location!",
+            "photo": "/uploads/stays/hostelworld-278242.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FNomad-Hostel%2FBelgrade%2F313893",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FNomad-Hostel%2FBelgrade%2F313893",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FNomad-Hostel%2FBelgrade%2F313893",
+            "fetchedAt": "2026-12-20T19:08:57.484Z",
+            "name": "Nomad Hostel",
+            "type": "Hostel",
+            "city": "Belgrade",
+            "score": "9.2",
+            "text": "Hey, and welcome to the Nomad Hostel - your home away from home.",
+            "photo": "/uploads/stays/hostelworld-313893.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-03-24T22:27:57.702Z",
   "publishedAt": "2023-03-24T22:27:57.702Z",
-  "updatedAt": "2026-12-18T19:43:11.625Z",
+  "updatedAt": "2026-12-20T19:09:18.553Z",
   "title": "The Essential Travel Guide To Exploring Essaouira",
   "intro": "Discover Essaouira, Morocco's hidden gem, with this guide featuring things to do, top attractions, restaurants, horse riding, digital nomad tips, and more.",
   "header": "Explore Essaouira: The Essential Travel Guide To Morocco’s Coastal Paradise",
@@ -345,12 +345,110 @@
       "text": "For the full Essaouira experience, I highly recommend finding an accommodation within the medina. This is where all the action and energy of Essaouira can be found, giving you the best possible location to spend your time."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Essaouira</h3>\n\n<p>Here are some of the highest-rated hotels in Essaouira's Medina.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/utbN2vX\" target=\"_blank\">Casa Lila</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/HVQQ9F7\" target=\"_blank\">Riad Perle D'Eau</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/RuVZ6VY\" target=\"_blank\">Dar L'Ouissa</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Essaouira"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels In Essaouira</h3>\n\n<p>If you're backpacking on a budget, here are some of the highest-rated hostels in Essaouira.</p>\n\n<p>🛌 <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FEssaouira-Beach-Hostel%2FEssaouira%2F295448%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1\" target=\"_blank\">Essaouira Beach Hostel</a></p>\n\n<p>🛌 <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1\" target=\"_blank\">Atlantic Hostel</a></p>\n\n<p>🛌 <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Chill-Art%2FEssaouira%2F278861%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1\" target=\"_blank\">The Chill Art</a></p>\n\n</div>"
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Essaouira's Medina."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/qPGXIAJu",
+          "note": "Quiet and characterful",
+          "name": "Casa Lila",
+          "score": "8.6",
+          "text": "A spice merchant’s old house in the heart of the medina, now a calm guesthouse with a hammam and spa.",
+          "button": "",
+          "photo": "/uploads/stays/booking-casa-lila.jpg",
+          "alt": "Lounge with purple sofas at Casa Lila",
+          "auto": {
+            "for": "https://booking.tpk.lv/qPGXIAJu",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/qPGXIAJu",
+            "fetchedAt": "2026-12-20T19:08:59.345Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/aJUTO1ey",
+          "note": "Sea views",
+          "name": "Riad Perle d'Eau",
+          "score": "9.2",
+          "text": "A seafront riad in the medina with two terraces looking over the Atlantic, and a hammam.",
+          "button": "",
+          "photo": "/uploads/stays/booking-perle-deau.jpg",
+          "alt": "Breakfast on a balcony over the ocean at Riad Perle d'Eau",
+          "auto": {
+            "for": "https://booking.tpk.lv/aJUTO1ey",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/aJUTO1ey",
+            "fetchedAt": "2026-12-20T19:08:59.345Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/LrcHouZU",
+          "note": "By the beach",
+          "name": "Riad Dar L'Oussia",
+          "score": "8.8",
+          "text": "Right by the beach, with views of the sea, the port and the medina, plus a spa and hammam.",
+          "button": "",
+          "photo": "/uploads/stays/booking-dar-loussia.jpg",
+          "alt": "Blue doorway at Riad Dar L'Oussia",
+          "auto": {
+            "for": "https://booking.tpk.lv/LrcHouZU",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/LrcHouZU",
+            "fetchedAt": "2026-12-20T19:08:59.345Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostels In Essaouira"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you're backpacking on a budget, here are some of the highest-rated hostels in Essaouira."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FAtlantic-Hostel%2FEssaouira%2F71160%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "fetchedAt": "2026-12-20T19:08:59.806Z",
+            "name": "Atlantic Hostel",
+            "type": "Hostel",
+            "city": "Essaouira",
+            "score": "8.2",
+            "text": "We look forward to hosting you at Atlantic Hostel! and if you've been here before, welcome back!",
+            "photo": "/uploads/stays/hostelworld-71160.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Chill-Art%2FEssaouira%2F278861%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Chill-Art%2FEssaouira%2F278861%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Chill-Art%2FEssaouira%2F278861%3Ffrom%3D2024-08-01%26to%3D2024-08-03%26guests%3D1",
+            "fetchedAt": "2026-12-20T19:09:01.444Z",
+            "name": "The Chill Art",
+            "type": "Hostel",
+            "city": "Essaouira",
+            "score": "9.3",
+            "text": "Are you looking for positive vibes, relaxed atmosphere, comfortable space, chill people, great music and a piece of art? Then you are at the right place! The Chill Art staff is here to show you how to chill to the maximum! Let's master together the Art of Chilling!",
+            "photo": "/uploads/stays/hostelworld-278861.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

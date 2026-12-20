@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-10-22T06:59:12.190Z",
   "publishedAt": "2023-10-22T06:59:12.190Z",
-  "updatedAt": "2025-04-18T22:41:07.839Z",
+  "updatedAt": "2026-12-20T19:08:54.727Z",
   "title": "Belfast Solo Travel Guide: From Pub Crawls to Peace Walls",
   "intro": "Explore all Belfast has to offer for solo travellers through all its attractions, nightlife, scenic landscapes, delicious restaurants, and bustling markets!",
   "header": "Belfast Solo Travel Guide: From Pub Crawls to Peace Walls, Uncover The Best Of Belfast!",
@@ -381,16 +381,151 @@
       "text": "Here are some top recommendations for your accommodations."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Airbnb In Belfast</h3>\n\n<p>During my time in Belfast, I stayed in a beautiful Airbnb right at the edge of Cathedral Quarter and I absolutely loved it! It was centrally located right in the heart of the city.</p>\n\n<p>🏠 <a href=\"https://www.airbnb.ca/rooms/594900885296599732?source=www.niv.travel\" target=\"blank\">Exclusive 2-bedroom apartment in heart of Belfast</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Airbnb In Belfast"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Belfast</h3>\n\n<p>Here are some of the highest-rated hotels in Belfast's city centre.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/6V3Nsw7\" target=\"blank\">The Fitzwilliam Hotel Belfast</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/mCUO5Pr\" target=\"blank\">Holiday Inn Belfast City Centre</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/arQv3pD\" target=\"blank\">Crowne Plaza Belfast</a></p>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.airbnb.ca/rooms/594900885296599732?source=www.niv.travel",
+          "note": "Where I stayed",
+          "name": "Exclusive 2-bedroom apartment in heart of Belfast",
+          "score": "",
+          "button": "",
+          "photo": "/uploads/stays/airbnb-594900885296599732.jpg",
+          "alt": "Living room of a 2-bedroom apartment in central Belfast",
+          "text": "During my time in Belfast, I stayed in a beautiful Airbnb right at the edge of Cathedral Quarter and I absolutely loved it! It was centrally located right in the heart of the city.",
+          "auto": {
+            "for": "https://www.airbnb.ca/rooms/594900885296599732?source=www.niv.travel",
+            "source": "Airbnb",
+            "link": "https://www.airbnb.ca/rooms/594900885296599732?source=www.niv.travel",
+            "fetchedAt": "2026-12-20T19:08:52.211Z"
+          }
+        }
+      ]
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels In Belfast</h3>\n\n<p>Here are some of the highest-rated hostels in Belfast.</p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514\" target=\"blank\">Botanical Backpackers</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVagabonds%2FBelfast%2F36129\" target=\"blank\">Vagabonds</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FGlobal-Village%2FBelfast%2F43490\" target=\"blank\">Global Village</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Belfast"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Belfast's city centre."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/J8bMM2PD",
+          "note": "Boutique luxury",
+          "name": "The Fitzwilliam Hotel Belfast",
+          "score": "9.0",
+          "text": "On Great Victoria Street next to the Grand Opera House, with a stylish restaurant and a cocktail bar.",
+          "button": "",
+          "photo": "/uploads/stays/booking-fitzwilliam.jpg",
+          "alt": "Bedroom with a large window at The Fitzwilliam Hotel Belfast",
+          "auto": {
+            "for": "https://booking.tpk.lv/J8bMM2PD",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/J8bMM2PD",
+            "fetchedAt": "2026-12-20T19:08:52.211Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/nn16H6ox",
+          "note": "Easy to get around",
+          "name": "Holiday Inn Belfast City Centre",
+          "score": "8.8",
+          "text": "Five minutes' walk from Belfast Grand Central Station, and ten from Ulster Hall and Victoria Square.",
+          "button": "",
+          "photo": "/uploads/stays/booking-holiday-inn-belfast.jpg",
+          "alt": "Lobby with a blue sofa at Holiday Inn Belfast",
+          "auto": {
+            "for": "https://booking.tpk.lv/nn16H6ox",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/nn16H6ox",
+            "fetchedAt": "2026-12-20T19:08:52.211Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/BqCqbQgc",
+          "note": "Pool and parking",
+          "name": "Crowne Plaza Belfast",
+          "score": "8.7",
+          "text": "Out by Lagan Valley Regional Park, 15 minutes' drive from the centre, with an indoor pool and free parking.",
+          "button": "",
+          "photo": "/uploads/stays/booking-crowne-plaza-belfast.jpg",
+          "alt": "Crowne Plaza Belfast",
+          "auto": {
+            "for": "https://booking.tpk.lv/BqCqbQgc",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/BqCqbQgc",
+            "fetchedAt": "2026-12-20T19:08:52.211Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostels In Belfast"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hostels in Belfast."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FBotanical-Backpackers%2FBelfast%2F14514",
+            "fetchedAt": "2026-12-20T19:08:52.211Z",
+            "name": "Botanical Backpackers",
+            "type": "Hostel",
+            "city": "Belfast",
+            "score": "9.7",
+            "text": "Welcome to the friendliest and cosiest little hostel in Belfast, we really look forward to having you stay!",
+            "photo": "/uploads/stays/hostelworld-14514.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVagabonds%2FBelfast%2F36129",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVagabonds%2FBelfast%2F36129",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FVagabonds%2FBelfast%2F36129",
+            "fetchedAt": "2026-12-20T19:08:52.946Z",
+            "name": "Vagabonds",
+            "type": "Hostel",
+            "city": "Belfast",
+            "score": "9.3",
+            "text": "Vagabonds Backpackers is Belfast's top-rated hostel as voted for by Hostelworld.com users. Ideally located in the heart of the buzzing Queens Quarter, just a minute's walk from the city centre, popular bars, restaurants and main tourist attractions such as the Ulster Museum and Botanic Gardens.",
+            "photo": "/uploads/stays/hostelworld-36129.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FGlobal-Village%2FBelfast%2F43490",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FGlobal-Village%2FBelfast%2F43490",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FGlobal-Village%2FBelfast%2F43490",
+            "fetchedAt": "2026-12-20T19:08:53.572Z",
+            "name": "Global Village",
+            "type": "Hostel",
+            "city": "Belfast",
+            "score": "8.4",
+            "text": "Belfast's award-winning, long-running, family-owned hostel offers clean, comfortable accommodation in the heart of Belfast city centre.",
+            "photo": "/uploads/stays/hostelworld-43490.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

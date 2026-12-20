@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-07-26T21:16:44.977Z",
   "publishedAt": "2024-07-26T21:16:44.977Z",
-  "updatedAt": "2025-04-18T22:41:14.166Z",
+  "updatedAt": "2026-12-20T19:16:12.284Z",
   "title": "Marrakesh Solo Travel Guide: Attractions, Safety, And More!",
   "intro": "Explore Marrakesh with this extensive solo travel guide covering top attractions, places to stay, safety tips, nightlife, cuisine, day trips, and more.",
   "header": "The Ultimate Marrakesh Solo Travel Guide: Attractions, Where To Stay, Safety, Nightlife, Day Trips, And More!",
@@ -61,7 +61,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Explore Marrakesh’s Medina"
+      "text": "Explore Marrakesh’s Medina",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -79,7 +80,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Discover The Beauty Of Jardin Majorelle"
+      "text": "Discover The Beauty Of Jardin Majorelle",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -97,7 +99,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Immerse Yourself In Art & Fashion At Musée Yves St Laurent"
+      "text": "Immerse Yourself In Art & Fashion At Musée Yves St Laurent",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -115,7 +118,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Take Off On A Camel Or ATV Adventure In La Palmerie"
+      "text": "Take Off On A Camel Or ATV Adventure In La Palmerie",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -176,7 +180,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Step Into The Grandeur Of Bahia Palace"
+      "text": "Step Into The Grandeur Of Bahia Palace",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -185,7 +190,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Admire The Architecture Of Koutoubia Mosque"
+      "text": "Admire The Architecture Of Koutoubia Mosque",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -199,7 +205,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Capture Memories At Maison De La Photographie"
+      "text": "Capture Memories At Maison De La Photographie",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -208,7 +215,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Wander Through The Ruins Of El Badi Palace"
+      "text": "Wander Through The Ruins Of El Badi Palace",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -217,7 +225,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Indulge In A Hammam Experience"
+      "text": "Indulge In A Hammam Experience",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -230,7 +239,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Explore The Exhibits At Musée Des Confluences"
+      "text": "Explore The Exhibits At Musée Des Confluences",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -247,7 +257,7 @@
     },
     {
       "type": "embed",
-      "html": "<div id=\"\"><iframe src=\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.google.com%2Fmaps%2Fd%2Fembed%3Fmid%3D1IIi2dByvvIxtzhlXWMufexG_ede2Uoo%26hl%3Den&amp;display_name=Google+Maps&amp;url=https%3A%2F%2Fwww.google.com%2Fmaps%2Fd%2Fviewer%3Fmid%3D1IIi2dByvvIxtzhlXWMufexG_ede2Uoo%26hl%3Den&amp;image=https%3A%2F%2Fwww.google.com%2Fmaps%2Fd%2Fthumbnail%3Fmid%3D1IIi2dByvvIxtzhlXWMufexG_ede2Uoo%26hl%3Den&amp;key=96f1f04c5f4143bcb0f2e68c87d65feb&amp;type=text%2Fhtml&amp;schema=google\" title=\"Marrakesh, Morocco | Niv Travels - Google My Maps\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\"></iframe></div>"
+      "html": "<iframe src=\"https://www.google.com/maps/d/embed?mid=1IIi2dByvvIxtzhlXWMufexG_ede2Uoo&hl=en&ehbc=2E312F\" width=\"100%\" height=\"480\"></iframe>"
     },
     {
       "type": "heading",
@@ -261,7 +271,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Visit The Coastal Fishing Town Of Essaouira"
+      "text": "Visit The Coastal Fishing Town Of Essaouira",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -321,7 +332,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Marvel At Ouzoud Waterfall"
+      "text": "Marvel At Ouzoud Waterfall",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -363,7 +375,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Journey To Ait Benhaddou's Ancient Kasbah"
+      "text": "Journey To Ait Benhaddou's Ancient Kasbah",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -537,39 +550,146 @@
       "text": "Choosing the right place to stay can significantly change your trip in Marrakesh based on the vibe you’re chasing on your travels. Let’s breakdown three popular neighbourhoods you could consider for your visit."
     },
     {
+      "type": "tours",
+      "links": false,
+      "items": [
+        {
+          "title": "Medina",
+          "text": "The Medina is the central old city, perfect for those seeking a traditional Moroccan experience. Here, you can stay in a Riad or a Dar, which are traditional Moroccan houses with beautiful courtyards and architecture.",
+          "for": "Cultural energy"
+        },
+        {
+          "title": "Gueliz",
+          "text": "Gueliz is the modern part of Marrakesh, known for its shopping malls, European vibe, and vibrant bars. I personally chose to stay in Gueliz in an Airbnb and had an enjoyable stay. This choice suited my longer stay in Marrakesh, especially since I had booked Riads for other cities on my trip.",
+          "for": "Modern feel"
+        },
+        {
+          "title": "Hivernage",
+          "text": "Similar to Gueliz, you’ll have Hivernage which is a modern neighbourhood as well. Hivernage is a high-end area, renowned for its top-notch hotels and clubs. It's an excellent choice for those looking to enjoy luxury accommodations and vibrant nightlife.",
+          "for": "High end"
+        }
+      ]
+    },
+    {
       "type": "heading",
       "level": "h3",
-      "text": "Medina"
+      "text": "Recommended Riads In Marrakesh"
     },
     {
       "type": "paragraph",
-      "text": "The Medina is the central old city, perfect for those seeking a traditional Moroccan experience. Here, you can stay in a Riad or a Dar, which are traditional Moroccan houses with beautiful courtyards and architecture."
+      "text": "If you'd like to stay in a traditional riad style accommodation, here are some of the highest-rated riads in Marrakesh's heart."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/qafrnHgP",
+          "note": "Views of the square",
+          "name": "Riad Andalla",
+          "score": "8.9",
+          "text": "Right by Jemaa el-Fnaa, with a terrace looking out over the square and the medina, and a Moroccan lounge with a fireplace.",
+          "button": "",
+          "photo": "/uploads/stays/booking-riad-andalla.jpg",
+          "alt": "Terrace tables at Riad Andalla looking over Marrakesh",
+          "auto": {
+            "for": "https://booking.tpk.lv/qafrnHgP",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/qafrnHgP",
+            "fetchedAt": "2026-12-20T19:08:47.136Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/ctztgcBv",
+          "note": "Spa and pool",
+          "name": "Ksar Anika Boutique Hotel & Spa",
+          "score": "9.2",
+          "text": "A boutique riad with a spa, an indoor pool and a leafy garden, for when the medina gets loud.",
+          "button": "",
+          "photo": "/uploads/stays/booking-ksar-anika.jpg",
+          "alt": "Pool in the courtyard of Ksar Anika Boutique Hotel & Spa",
+          "auto": {
+            "for": "https://booking.tpk.lv/ctztgcBv",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/ctztgcBv",
+            "fetchedAt": "2026-12-20T19:08:47.136Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/qpYfhIpa",
+          "note": "Pool in the courtyard",
+          "name": "Riad Dar Anika",
+          "score": "9.3",
+          "text": "A courtyard pool and a terrace with medina views, five minutes' walk from Jemaa el-Fnaa and close to Bahia Palace.",
+          "button": "",
+          "photo": "/uploads/stays/booking-dar-anika.jpg",
+          "alt": "Courtyard with palm trees at Riad Dar Anika, seen from above",
+          "auto": {
+            "for": "https://booking.tpk.lv/qpYfhIpa",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/qpYfhIpa",
+            "fetchedAt": "2026-12-20T19:08:47.136Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
       "level": "h3",
-      "text": "Gueliz"
+      "text": "Recommended Hostels In Marrakesh"
     },
     {
       "type": "paragraph",
-      "text": "Gueliz is the modern part of Marrakesh, known for its shopping malls, European vibe, and vibrant bars. I personally chose to stay in Gueliz in an Airbnb and had an enjoyable stay. This choice suited my longer stay in Marrakesh, especially since I had booked Riads for other cities on my trip."
+      "text": "If you'd like to stay in a more social setting or if you're a backpacker on a budget, check out some of these top-rated hostels in Marrakesh. Even if dorms aren't your thing, check out some of the private rooms these hostels have to offer."
     },
     {
-      "type": "heading",
-      "level": "h3",
-      "text": "Hivernage"
-    },
-    {
-      "type": "paragraph",
-      "text": "Similar to Gueliz, you’ll have Hivernage which is a modern neighbourhood as well. Hivernage is a high-end area, renowned for its top-notch hotels and clubs. It's an excellent choice for those looking to enjoy luxury accommodations and vibrant nightlife."
-    },
-    {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Riads In Marrakesh</h3>\n\n<p>If you'd like to stay in a traditional riad style accommodation, here are some of the highest-rated riads in Marrakesh's heart.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/marrakech-hotels-riad-andalla-spa.ilDBKzR\" target=\"blank\">Riad Andalla Spa →</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/marrakech-hotels-ksar-anika.ytPbBed\" target=\"blank\">Ksar Anika Boutique Hotel &amp; Spa →</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/marrakech-hotels-riad-dar-anika.QmLILUi\" target=\"blank\">Riad Dar Anika →</a></p>\n\n</div>"
-    },
-    {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels In Marrakesh</h3>\n\n<p>If you'd like to stay in more social setting or if you're a backpacker on a budget, check out some of these top rated hostels in Marrakesh. Even if dorms aren't your thing, check out some of the private rooms these hostels have to offer.</p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FHostel-Riad-Marrakech-Rouge%2FMarrakech%2F33753\" target=\"blank\">Hostel Riad Marrakech Rouge</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Central-House-Marrakech-Medina%2FMarrakech%2F272422\" target=\"blank\">The Central House Marrakech Medina</a></p>\n\n<p>🛏️ <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FRiad-Dia%2FMarrakech%2F83751\" target=\"blank\">Riad Dia</a></p>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FHostel-Riad-Marrakech-Rouge%2FMarrakech%2F33753",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FHostel-Riad-Marrakech-Rouge%2FMarrakech%2F33753",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FHostel-Riad-Marrakech-Rouge%2FMarrakech%2F33753",
+            "fetchedAt": "2026-12-20T19:08:47.136Z",
+            "name": "Hostel Riad Marrakech Rouge",
+            "type": "Hostel",
+            "city": "Marrakech",
+            "score": "9.5",
+            "text": "Hostel Riad Marrakech Rouge is the bright, soulful home for down to earth, adventurous, happy travellers with an open mind and heart, ready to extend their comfort zone and experience the sparkly maze of Marrakech and beyond.",
+            "photo": "/uploads/stays/hostelworld-33753.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Central-House-Marrakech-Medina%2FMarrakech%2F272422",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Central-House-Marrakech-Medina%2FMarrakech%2F272422",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FThe-Central-House-Marrakech-Medina%2FMarrakech%2F272422",
+            "fetchedAt": "2026-12-20T19:08:48.621Z",
+            "name": "The Central House Marrakech Medina",
+            "type": "Hostel",
+            "city": "Marrakech",
+            "score": "9.2",
+            "text": "Located at only 10-minute walk from Jamal El Fna Square, The Central House Marrakech Medina offers a rooftop terrace & bar with views of the Atlas Mountains and the Kotoubia Mosque. A restaurant-bar and swimming pool is available in the central courtyard.",
+            "photo": "/uploads/stays/hostelworld-272422.jpg"
+          }
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FRiad-Dia%2FMarrakech%2F83751",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FRiad-Dia%2FMarrakech%2F83751",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fwds%2Fhosteldetails.php%2FRiad-Dia%2FMarrakech%2F83751",
+            "fetchedAt": "2026-12-20T19:08:49.756Z",
+            "name": "Riad Dia",
+            "type": "Hostel",
+            "city": "Marrakech",
+            "score": "9.2",
+            "text": "What is Riad Dia?  Quite simply, it is the house that you may have once designed in your head and though 'no, its just not possible I could ever live in a place like this'.",
+            "photo": "/uploads/stays/hostelworld-83751.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -741,18 +861,21 @@
       "text": "Cabs, especially from the airport, can often overcharge. When you land, note that a cab should cost around 30 MAD for a one-way trip to the city from the airport."
     },
     {
+      "type": "image",
+      "src": "/uploads/webflow/66a55d62ba2243c3ecee9094-66a55c887f78e27bf15808ea-medina.jpg",
+      "caption": "Medina in Marrakesh, Morocco"
+    },
+    {
       "type": "heading",
       "level": "h2",
       "text": "And That’s A Wrap!"
     },
     {
       "type": "paragraph",
-      "text": "Travelling in Marrakesh is a culturally rich and sensory stimulating adventure. The city’s vibrant atmosphere, historic sites, and diverse cuisine offer a true taste of Morocco. Marrakesh perfectly captures the essence of the country, making it a favourite destination for solo travellers from around the world. I hope this guide helps you make the most of your time in Marrakesh. Enjoy your trip and safe travels!"
+      "text": "Travelling in Marrakesh is a culturally rich and sensory stimulating adventure. The city’s vibrant atmosphere, historic sites, and diverse cuisine offer a true taste of Morocco. Marrakesh perfectly captures the essence of the country, making it a favourite destination for solo travellers from around the world. I hope this guide helps you make the most of your time in Marrakesh."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a55d62ba2243c3ecee9094-66a55c887f78e27bf15808ea-medina.jpg",
-      "caption": "Medina in Marrakesh, Morocco"
+      "type": "signoff"
     }
   ],
   "related": [
@@ -800,5 +923,6 @@
       "q": "What is the best city in Morocco for digital nomads?",
       "a": "While each city offers its own unique vibe, I personally found Marrakesh, Essaouira, and Tangier to be the best for digital nomads. Marrakesh is a lively city with coworking spaces and bustling markets, while Tangier provides a relaxed coastal atmosphere, and Essaouira had some beautiful small city hippie energy."
     }
-  ]
+  ],
+  "signoff": "Enjoy your trip and safe travels!"
 }

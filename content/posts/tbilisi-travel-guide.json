@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-01-23T00:00:05.836Z",
   "publishedAt": "2024-01-23T00:00:05.836Z",
-  "updatedAt": "2026-12-17T22:06:27.241Z",
+  "updatedAt": "2026-12-20T19:08:51.906Z",
   "title": "Tbilisi Solo Travel Guide: Things To Do, Where To Stay, And More",
   "intro": "Travel solo through Tbilisi with this comprehensive guide, which covers everything from wines to day trips to cultural explorations in Georgia's capital.",
   "header": "Tbilisi Solo Travel Guide: Things To Do, Where To Stay, Day Trips, And More",
@@ -519,16 +519,126 @@
       "text": "Regardless of your choice, both Old Tbilisi and Fabrika promise a memorable stay."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostel In Tbilisi</h3>\n<h4 style=\"margin: 0;\">Fabrika Hostel &amp; Suites</h4>\n\n<p>Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with an infectious energy and fantastic vibes. It became a hub where I forged connections with fellow travelers who chose to call this hostel their temporary home.</p>\n\n<p>In the communal spaces, the atmosphere is vibrant, with solo travelers engaging in conversations and digital nomads engrossed in their work on laptops. Notably, the Tbilisi pub crawl kicks off from this lively spot. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.</p>\n\n<a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820\" target=\"_blank\" class=\"rich-text-button\">Book Your Stay At Fabrika</a>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostel In Tbilisi"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Airbnb In Tbilisi</h3>\n<h4 style=\"margin: 0;\">Old City Charm on Asatiani</h4>\n\n<p>Here is the link to the Airbnb I stayed in Tbilisi. I absolutely loved it and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard. If you’re a cat person, you’re in for a treat because there are a lot of friendly and affectionate cats in the area who’d be happy to spend their free time with you.</p>\n\n<p>Also, if you’re going to be booking an Airbnb, don’t forget to <a href=\"https://www.niv.travel/posts/airbnb-discount-template\" target=\"blank\">use this message template to get a discount on your next Airbnb booking</a>.</p>\n\n<a href=\"https://www.airbnb.ca/rooms/31017117?source_impression_id=p3_1705964229_JUsgXJAiXXyQEEdE\" target=\"_blank\" class=\"rich-text-button\">Book This Airbnb</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+          "note": "My top hostel pick",
+          "name": "Fabrika Hostel & Suites",
+          "score": "",
+          "button": "Book Your Stay At Fabrika",
+          "text": "Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with an infectious energy and fantastic vibes. It became a hub where I forged connections with fellow travelers who chose to call this hostel their temporary home. In the communal spaces, the atmosphere is vibrant, with solo travelers engaging in conversations and digital nomads engrossed in their work on laptops. Notably, the Tbilisi pub crawl kicks off from this lively spot. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+            "fetchedAt": "2026-12-20T19:08:51.233Z",
+            "name": "Fabrika Hostel & Suites",
+            "type": "Hostel",
+            "city": "Tbilisi",
+            "score": "7.3",
+            "text": "We are delighted your wandering feet brought you here. Being adventurers and explorers at heart, we are here to connect you with the local scene, making your stay as authentic and memorable as possible. There is more to our Hostel than comfort, design, amazing facilities, and a superb sleep experience.",
+            "photo": "/uploads/stays/hostelworld-268820.jpg"
+          }
+        }
+      ]
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Tbilisi</h3>\n\n<p>Here are some of the highest-rated hotels in Tbilisi’s city centre.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/nivtravels/tbilisi-best-western\" target=\"_blank\">Best Western Tbilisi City Center</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/nivtravels/tbilisi-tbilisee-hotel\" target=\"_blank\">Tbilisee Hotel</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliates/nivtravels/tbilisi-amante-narikala-hotel\" target=\"_blank\">Amante Narikala Hotel</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Airbnb In Tbilisi"
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.airbnb.ca/rooms/31017117",
+          "note": "Where I stayed",
+          "name": "Old City Charm on Asatiani",
+          "score": "",
+          "button": "Book This Airbnb",
+          "photo": "/uploads/stays/airbnb-31017117.jpg",
+          "alt": "Studio with exposed brick walls at Old City Charm on Asatiani, Tbilisi",
+          "text": "Here is the link to the Airbnb I stayed in Tbilisi. I absolutely loved it and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard. If you’re a cat person, you’re in for a treat because there are a lot of friendly and affectionate cats in the area who’d be happy to spend their free time with you.",
+          "auto": {
+            "for": "https://www.airbnb.ca/rooms/31017117",
+            "source": "Airbnb",
+            "link": "https://www.airbnb.ca/rooms/31017117",
+            "fetchedAt": "2026-12-20T19:08:51.899Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Also, if you’re going to be booking an Airbnb, don’t forget to [use this message template to get a discount on your next Airbnb booking](https://www.niv.travel/posts/airbnb-discount-template)."
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Tbilisi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Tbilisi’s city centre."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/1yTjgk6n",
+          "note": "Reliable and central",
+          "name": "Best Western Tbilisi City Center",
+          "score": "8.5",
+          "text": "Dependable rooms with balconies and work desks, a restaurant on site and an airport shuttle.",
+          "button": "",
+          "photo": "/uploads/stays/booking-bw-tbilisi.jpg",
+          "alt": "Breakfast tray on a bed at Best Western Tbilisi City Center",
+          "auto": {
+            "for": "https://booking.tpk.lv/1yTjgk6n",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/1yTjgk6n",
+            "fetchedAt": "2026-12-20T19:08:51.899Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/wLep4t2q",
+          "note": "City views",
+          "name": "TbiliSee Hotel",
+          "score": "9.3",
+          "text": "Every room has a balcony or terrace looking over the city or the garden, plus a gym and free parking.",
+          "button": "",
+          "photo": "/uploads/stays/booking-tbilisee.jpg",
+          "alt": "Tbilisi lit up at night, seen from TbiliSee Hotel",
+          "auto": {
+            "for": "https://booking.tpk.lv/wLep4t2q",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/wLep4t2q",
+            "fetchedAt": "2026-12-20T19:08:51.900Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/fqfIWFmt",
+          "note": "In the old town",
+          "name": "Amante Narikala Hotel",
+          "score": "9.2",
+          "text": "A boutique hotel on Gomi Street in Old Tbilisi, 500 metres uphill from the sulphur baths, with big views over the city.",
+          "button": "",
+          "photo": "/uploads/stays/booking-amante.jpg",
+          "alt": "Amante Narikala Boutique Hotel in Old Tbilisi",
+          "auto": {
+            "for": "https://booking.tpk.lv/fqfIWFmt",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/fqfIWFmt",
+            "fetchedAt": "2026-12-20T19:08:51.900Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

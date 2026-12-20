@@ -353,16 +353,6 @@
           "duration": "10 hours"
         },
         {
-          "id": 483500,
-          "title": "Belgrade: Private Airport Transfer with Meet & Greet Service",
-          "text": "Skip the stress! Your private Belgrade airport transfer includes a professional driver, meet & greet at arrivals, and a comfortable ride to your hotel.",
-          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-private-airport-transfer-with-meet-greet-service-t483500/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
-          "photo": "https://cdn.getyourguide.com/img/tour/761078bcaa058b9059cebec461868500a850288beb70dbf4f512153c210d1be4.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 68,
-          "duration": "1 hour"
-        },
-        {
           "id": 202822,
           "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
           "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
@@ -379,8 +369,18 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 332,
+          "reviews": 333,
           "duration": "3.5 hours"
+        },
+        {
+          "id": 619982,
+          "title": "Belgrade: Guided Sightseeing Cruise, Danube and Sava rivers",
+          "text": "Experience the highlights of Belgrade from the Sava and Danube rivers. Enjoy cruising with your family and friends with a guided tour.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-guided-sightseeing-cruise-danube-and-sava-rivers-t619982/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/e4b7a2de925e8974f6a567afb98fbc018bf2f67fa40bfd15969eda6534053379.jpg/146.jpg",
+          "stars": 3.8,
+          "reviews": 740,
+          "duration": "1.5 hours"
         },
         {
           "id": 1416961,
@@ -398,7 +398,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belgrade\",\"location_id\":\"1688\"}",
-      "fetchedAt": "2026-12-19T20:04:13.436Z"
+      "fetchedAt": "2026-12-20T17:43:20.889Z"
     },
     {
       "type": "heading",
@@ -715,40 +715,6 @@
       "text": "📱 [Get An Airalo eSIM For Belgrade Today →](https://airalo.pxf.io/EKo5mn)"
     },
     {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Belgrade"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Belgrade good for solo travellers?",
-          "a": "Absolutely! I spent two weeks solo in Belgrade and found it to be both safe and welcoming. The city's lively atmosphere and friendly locals make it easy to explore on your own, and there are plenty of spots where you can meet fellow travellers."
-        },
-        {
-          "q": "Is Belgrade tourist friendly?",
-          "a": "Yes, Belgrade is quite tourist-friendly. The locals are hospitable, and the city is well set up for visitors, with plenty of signs in English and a handful of tourist attractions to enjoy."
-        },
-        {
-          "q": "Can you speak English in Belgrade?",
-          "a": "Yes, English is widely spoken in Belgrade, especially in tourist areas, cafés, and restaurants. I had no trouble communicating during my stay, and most people were eager to help if I needed directions or recommendations."
-        },
-        {
-          "q": "Is Belgrade a walkable city?",
-          "a": "Belgrade is very walkable, particularly around the city centre and Stari Grad. I often strolled between major attractions like Kalemegdan Park, Skadarlija, and Kneza Mihaila Street without needing to rely on public transport. As needed, I took Ubers and public transport. Though if you're in Stari Grad, the area is extremely walkable."
-        },
-        {
-          "q": "Is it safe to walk around Belgrade at night?",
-          "a": "Yes, I found Belgrade to be safe at night, especially in the busy central areas. While it’s always wise to stay aware of your surroundings, I never felt uncomfortable walking around in the evenings, even as a solo traveller."
-        },
-        {
-          "q": "Is Belgrade cheap?",
-          "a": "Belgrade is more affordable compared to most European tourist hubs, making it perfect for solo travellers on a budget. From accommodation to food, you can enjoy a high quality of life without breaking the bank, which was one of the things I loved most about the city."
-        }
-      ]
-    },
-    {
       "type": "signoff"
     }
   ],
@@ -767,5 +733,31 @@
   },
   "cities": [
     "belgrade"
+  ],
+  "faqs": [
+    {
+      "q": "Is Belgrade good for solo travellers?",
+      "a": "Absolutely! I spent two weeks solo in Belgrade and found it to be both safe and welcoming. The city's lively atmosphere and friendly locals make it easy to explore on your own, and there are plenty of spots where you can meet fellow travellers."
+    },
+    {
+      "q": "Is Belgrade tourist friendly?",
+      "a": "Yes, Belgrade is quite tourist-friendly. The locals are hospitable, and the city is well set up for visitors, with plenty of signs in English and a handful of tourist attractions to enjoy."
+    },
+    {
+      "q": "Can you speak English in Belgrade?",
+      "a": "Yes, English is widely spoken in Belgrade, especially in tourist areas, cafés, and restaurants. I had no trouble communicating during my stay, and most people were eager to help if I needed directions or recommendations."
+    },
+    {
+      "q": "Is Belgrade a walkable city?",
+      "a": "Belgrade is very walkable, particularly around the city centre and Stari Grad. I often strolled between major attractions like Kalemegdan Park, Skadarlija, and Kneza Mihaila Street without needing to rely on public transport. As needed, I took Ubers and public transport. Though if you're in Stari Grad, the area is extremely walkable."
+    },
+    {
+      "q": "Is it safe to walk around Belgrade at night?",
+      "a": "Yes, I found Belgrade to be safe at night, especially in the busy central areas. While it’s always wise to stay aware of your surroundings, I never felt uncomfortable walking around in the evenings, even as a solo traveller."
+    },
+    {
+      "q": "Is Belgrade cheap?",
+      "a": "Belgrade is more affordable compared to most European tourist hubs, making it perfect for solo travellers on a budget. From accommodation to food, you can enjoy a high quality of life without breaking the bank, which was one of the things I loved most about the city."
+    }
   ]
 }
