@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-09-29T19:05:17.922Z",
   "publishedAt": "2024-09-29T19:05:17.922Z",
-  "updatedAt": "2026-12-20T19:55:34.991Z",
+  "updatedAt": "2026-12-20T19:58:28.381Z",
   "title": "What Are The Best Cities In Peru For Digital Nomads?",
   "intro": "Discover what it's like to travel and work remotely as a digital nomad in Peru across cities like Lima, Cusco, Arequipa, Puno, and Huacachina.",
   "header": "Explore The Digital Nomad Dream In Peru: What Are The Best Cities For The 'Llamas & Laptops' Life?",
@@ -52,7 +52,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Lima: The Heartbeat of Peru’s Digital Nomad Scene"
+      "text": "Lima: The Heartbeat of Peru’s Digital Nomad Scene",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -179,7 +180,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Cusco: For Creative Nomads, Adventurers, And Culture Buffs"
+      "text": "Cusco: For Creative Nomads, Adventurers, And Culture Buffs",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -314,7 +316,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Arequipa: A Hidden Gem for Digital Nomads"
+      "text": "Arequipa: A Hidden Gem for Digital Nomads",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -445,7 +448,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Puno: A Beautiful But Challenging Spot for Nomads"
+      "text": "Puno: A Beautiful But Challenging Spot for Nomads",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -558,7 +562,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Huacachina: A Fun Getaway, But Not A Good Nomad Base"
+      "text": "Huacachina: A Fun Getaway, But Not A Good Nomad Base",
+      "numbered": true
     },
     {
       "type": "paragraph",
