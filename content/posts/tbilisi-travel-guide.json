@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-01-23T00:00:05.836Z",
   "publishedAt": "2024-01-23T00:00:05.836Z",
-  "updatedAt": "2026-12-20T19:08:51.906Z",
+  "updatedAt": "2026-12-20T19:31:54.101Z",
   "title": "Tbilisi Solo Travel Guide: Things To Do, Where To Stay, And More",
   "intro": "Travel solo through Tbilisi with this comprehensive guide, which covers everything from wines to day trips to cultural explorations in Georgia's capital.",
   "header": "Tbilisi Solo Travel Guide: Things To Do, Where To Stay, Day Trips, And More",
@@ -532,7 +532,7 @@
           "name": "Fabrika Hostel & Suites",
           "score": "",
           "button": "Book Your Stay At Fabrika",
-          "text": "Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with an infectious energy and fantastic vibes. It became a hub where I forged connections with fellow travelers who chose to call this hostel their temporary home. In the communal spaces, the atmosphere is vibrant, with solo travelers engaging in conversations and digital nomads engrossed in their work on laptops. Notably, the Tbilisi pub crawl kicks off from this lively spot. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.",
+          "text": "Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with an infectious energy and fantastic vibes. It became a hub where I forged connections with fellow travellers who chose to call this hostel their home. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.",
           "auto": {
             "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
             "source": "Hostelworld",
@@ -564,7 +564,7 @@
           "button": "Book This Airbnb",
           "photo": "/uploads/stays/airbnb-31017117.jpg",
           "alt": "Studio with exposed brick walls at Old City Charm on Asatiani, Tbilisi",
-          "text": "Here is the link to the Airbnb I stayed in Tbilisi. I absolutely loved it and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard. If you’re a cat person, you’re in for a treat because there are a lot of friendly and affectionate cats in the area who’d be happy to spend their free time with you.",
+          "text": "This is the Airbnb I stayed in Tbilisi. I absolutely loved it, and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard.",
           "auto": {
             "for": "https://www.airbnb.ca/rooms/31017117",
             "source": "Airbnb",
@@ -766,6 +766,9 @@
     {
       "type": "paragraph",
       "text": "From the old-world charm of Old Tbilisi to the eclectic vibes of Fabrika, Tbilisi invites you to immerse yourself in its beauty, culture, and hospitality. Visiting Tbilisi will be an unforgettable journey through Georgia's unique culture. Cheers to the wonders of Tbilisi, a city where art, history, and culture converge, creating travel memories to live on for years. Bon voyage!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [

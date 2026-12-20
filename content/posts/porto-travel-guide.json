@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-08-26T21:59:53.322Z",
   "publishedAt": "2023-08-26T21:59:53.322Z",
-  "updatedAt": "2025-04-18T22:41:06.476Z",
+  "updatedAt": "2026-12-20T19:25:36.008Z",
   "title": "The Ultimate Solo Travel Guide For Porto, Portugal",
   "intro": "Experience all Porto has to offer for solo travellers through its coastal charm, cozy Bohemian allure, and rich Portuguese culture.",
   "header": "The Ultimate Solo Travel Guide For Porto, Portugal’s Charming Coastal City",
@@ -374,16 +374,151 @@
       "text": "However, if you're a fan of timeless charm and want to be captivated by Porto's aesthetics, Ribeira should be on your radar. Just remember, it's a hotspot for tourists, so while the charm is undeniable, the authenticity might be at a 100%."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Airbnb: Porto Central Studio Apartment</h3>\n\n<p>I stayed in a beautiful, cozy studio apartment I found on Airbnb. It was right in the heart of the city, close to the finest of bars and restaurants and just a quick walk away from the Ribiera.</p>\n\n<a href=\"https://www.airbnb.ca/rooms/50583078?source=www.niv.travel\" target=\"_blank\" class=\"rich-text-button\">Book It Today</a>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Airbnb In Porto"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Porto</h3>\n\n<p>Here are some of the highest-rated hotels in Porto's city centre.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/2Ng0dME\" target=\"blank\">InterContintental Porto Palacio Das Cardosas</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/L4ZXhJY\" target=\"blank\">Casa Dos Loios</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/x32C4ji\" target=\"blank\">Hotel Teatro</a></p>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.airbnb.ca/rooms/50583078?source=www.niv.travel",
+          "note": "Where I stayed",
+          "name": "Porto Central Studio Apartment",
+          "score": "",
+          "button": "Book It Today",
+          "photo": "/uploads/stays/airbnb-50583078.jpg",
+          "alt": "Studio apartment in central Porto",
+          "text": "I stayed in a beautiful, cozy studio apartment I found on Airbnb. It was right in the heart of the city, close to the finest of bars and restaurants and just a quick walk away from the Ribeira.",
+          "auto": {
+            "for": "https://www.airbnb.ca/rooms/50583078?source=www.niv.travel",
+            "source": "Airbnb",
+            "link": "https://www.airbnb.ca/rooms/50583078?source=www.niv.travel",
+            "fetchedAt": "2026-12-20T19:25:30.899Z"
+          }
+        }
+      ]
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels In Porto</h3>\n\n<p>Here are some of the highest rated hostels in Porto.</p>\n\n<p>🛏️ <a href=\"https://prf.hn/l/OVo3eDW\" target=\"blank\">Gallery Hostel</a></p>\n\n<p>🛏️ <a href=\"https://prf.hn/l/ERBA21L\" target=\"blank\">Onefam Ribiera</a></p>\n\n<p>🛏️ <a href=\"https://prf.hn/l/8xE1R0J\" target=\"blank\">The House Of Sandeman</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Porto's city centre."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/pbglnHY0",
+          "note": "Palace stay",
+          "name": "InterContinental Porto Palácio das Cardosas",
+          "score": "8.9",
+          "text": "An 18th-century palace on Avenida dos Aliados, 200 metres from the Clérigos Tower.",
+          "button": "",
+          "photo": "/uploads/stays/booking-intercontinental-porto.jpg",
+          "alt": "InterContinental Porto Palácio das Cardosas on Avenida dos Aliados",
+          "auto": {
+            "for": "https://booking.tpk.lv/pbglnHY0",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/pbglnHY0",
+            "fetchedAt": "2026-12-20T19:25:30.899Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/TcezziE4",
+          "note": "Boutique pick",
+          "name": "Casa dos Lóios",
+          "score": "9.0",
+          "text": "A classy guesthouse with modern touches, a short walk from the centre and the Dom Luís I Bridge.",
+          "button": "",
+          "photo": "/uploads/stays/booking-casa-dos-loios.jpg",
+          "alt": "Patio tables at Casa dos Lóios, seen from above",
+          "auto": {
+            "for": "https://booking.tpk.lv/TcezziE4",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/TcezziE4",
+            "fetchedAt": "2026-12-20T19:25:30.899Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/cYjNQmYb",
+          "note": "Theatre district",
+          "name": "PortoBay Teatro",
+          "score": "9.0",
+          "text": "A stylish hotel on the site of an old theatre, in the historic centre, fully refreshed in 2021.",
+          "button": "",
+          "photo": "/uploads/stays/booking-hotel-teatro.jpg",
+          "alt": "Dining room with tall windows at PortoBay Teatro",
+          "auto": {
+            "for": "https://booking.tpk.lv/cYjNQmYb",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/cYjNQmYb",
+            "fetchedAt": "2026-12-20T19:25:30.899Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostels In Porto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest rated hostels in Porto."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.hostelworld.com/pwa/hosteldetails.php/Gallery-Hostel-Porto/Porto/51446",
+          "auto": {
+            "for": "https://www.hostelworld.com/pwa/hosteldetails.php/Gallery-Hostel-Porto/Porto/51446",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FGallery-Hostel-Porto%2FPorto%2F51446",
+            "fetchedAt": "2026-12-20T19:25:30.899Z",
+            "name": "Gallery Hostel Porto",
+            "type": "Hostel",
+            "city": "Porto",
+            "score": "9.6",
+            "text": "Welcome to Gallery Hostel – your home in Porto.",
+            "photo": "/uploads/stays/hostelworld-51446.jpg"
+          }
+        },
+        {
+          "url": "https://www.hostelworld.com/pwa/hosteldetails.php/Onefam-Ribeira/Porto/299858",
+          "auto": {
+            "for": "https://www.hostelworld.com/pwa/hosteldetails.php/Onefam-Ribeira/Porto/299858",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FOnefam-Ribeira%2FPorto%2F299858",
+            "fetchedAt": "2026-12-20T19:25:32.671Z",
+            "name": "Onefam Ribeira",
+            "type": "Hostel",
+            "city": "Porto",
+            "score": "9.8",
+            "text": "The perfect place for solo travelers to connect, explore and party! Join the Onefam Family and let us show you the beautiful city of Porto!",
+            "photo": "/uploads/stays/hostelworld-299858.jpg"
+          }
+        },
+        {
+          "url": "https://www.hostelworld.com/pwa/hosteldetails.php/The-House-of-Sandeman-Hostel-and-Suites/Porto/285947",
+          "auto": {
+            "for": "https://www.hostelworld.com/pwa/hosteldetails.php/The-House-of-Sandeman-Hostel-and-Suites/Porto/285947",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FThe-House-of-Sandeman-Hostel-and-Suites%2FPorto%2F285947",
+            "fetchedAt": "2026-12-20T19:25:34.786Z",
+            "name": "The House of Sandeman - Hostel & Suites",
+            "type": "Hostel",
+            "city": "Porto",
+            "score": "9.7",
+            "text": "Welcome to the world's first Branded Hostel!",
+            "photo": "/uploads/stays/hostelworld-285947.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

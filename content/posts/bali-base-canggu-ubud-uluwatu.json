@@ -3,7 +3,7 @@
   "slug": "bali-base-canggu-ubud-uluwatu",
   "status": "published",
   "createdAt": "2025-02-14T22:33:14.585Z",
-  "updatedAt": "2026-12-16T22:16:53.305Z",
+  "updatedAt": "2026-12-20T19:38:34.851Z",
   "title": "Best Digital Nomad Base In Bali: Canggu, Ubud, or Uluwatu?",
   "intro": "If you're looking for the best base for digital nomads in Bali, read this post to see which of Canggu, Ubud, or Uluwatu is the best pick for your trip.",
   "header": "Which Is The Best Base For Digital Nomads In Bali: Canggu, Ubud, or Uluwatu?",
@@ -117,24 +117,31 @@
       "caption": "Nightlife In Canggu, Bali"
     },
     {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://expedia.tpk.lv/HYbu3d9E",
+          "note": "Canggu Rental Recommendation",
+          "name": "Studio Santorini",
+          "score": "",
+          "button": "Book This Spot",
+          "text": "I found a slice of Greece right in the heart of Canggu! This stunning 1-bedroom loft features bright white interiors and blue accents that perfectly capture the Santorini vibe. It’s stylish, modern, and ideally located for exploring the best cafes and beach clubs in the area. A total dream for design lovers.",
+          "photo": "/uploads/webflow/6990f3100be77dc6a045df94-8440a7ca.jpg",
+          "alt": "Comfort Apartment | Free WiFi - Studio Santorini - 1 BR Loft in Canggu (Canggu)",
+          "auto": {
+            "for": "https://expedia.tpk.lv/HYbu3d9E",
+            "source": "Expedia",
+            "link": "https://expedia.tpk.lv/HYbu3d9E",
+            "fetchedAt": "2026-12-20T19:25:36.039Z"
+          }
+        }
+      ]
+    },
+    {
       "type": "highlight",
       "text": "If you love a social, high-energy environment with endless opportunities to connect, Canggu is for you.",
       "title": "Verdict",
       "subtitle": "Should I stay in Canggu?"
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/6990f3100be77dc6a045df94-8440a7ca.jpg",
-      "alt": "Comfort Apartment | Free WiFi - Studio Santorini - 1 BR Loft in Canggu (Canggu)",
-      "caption": "Studio Santorini"
-    },
-    {
-      "type": "highlight",
-      "title": "Studio Santorini",
-      "subtitle": "Canggu Rental Recommendation",
-      "text": "I found a slice of Greece right in the heart of Canggu! This stunning 1-bedroom loft features bright white interiors and blue accents that perfectly capture the Santorini vibe. It’s stylish, modern, and ideally located for exploring the best cafes and beach clubs in the area. A total dream for design lovers.",
-      "button": "Book This Spot",
-      "url": "https://expedia.tpk.lv/HYbu3d9E"
     },
     {
       "type": "heading",
@@ -256,24 +263,37 @@
       "caption": "Kecak Dance In Ubud, Bali"
     },
     {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/xCnCnq3F",
+          "note": "Ubud Rental Recommendation",
+          "name": "Paradise Villa",
+          "score": "",
+          "button": "Book This Spot",
+          "text": "If you’re looking for peace and quiet, this villa is the ultimate sanctuary. Tucked away in the lush greenery of Ubud, it offers a beautiful blend of traditional Balinese architecture and modern luxury. Waking up to the sounds of the jungle and dipping into the private pool was the highlight of my trip. It truly lives up to its name!",
+          "photo": "/uploads/webflow/6990f372bbe6fdf48987cb3d-489638478.jpg",
+          "alt": "Surrounding environment",
+          "auto": {
+            "for": "https://agoda.tpk.lv/xCnCnq3F",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/xCnCnq3F",
+            "fetchedAt": "2026-12-20T19:25:36.039Z",
+            "name": "Ubud Paradise Villa",
+            "type": "Hotel",
+            "city": "Bali",
+            "score": "9.5",
+            "text": "Nestled amidst the lush greenery of Bali, Indonesia, Ubud Paradise Villa offers a serene escape from the hustle and bustle of everyday life. With its picturesque setting and warm hospitality, this 3-star hotel is the perfect choice for travelers seeking tranquility and relaxation.",
+            "photo": "/uploads/stays/agoda-920688.jpg"
+          }
+        }
+      ]
+    },
+    {
       "type": "highlight",
       "title": "Verdict",
       "subtitle": "Should I stay in Ubud?",
       "text": "If you’re after a well-rounded experience with nature, culture, and adventure, Ubud is your spot."
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/6990f372bbe6fdf48987cb3d-489638478.jpg",
-      "alt": "Surrounding environment",
-      "caption": "Paradise Villa"
-    },
-    {
-      "type": "highlight",
-      "title": "Paradise Villa",
-      "subtitle": "Ubud Rental Recommendation",
-      "text": "If you’re looking for peace and quiet, this villa is the ultimate sanctuary. Tucked away in the lush greenery of Ubud, it offers a beautiful blend of traditional Balinese architecture and modern luxury. Waking up to the sounds of the jungle and dipping into the private pool was the highlight of my trip. It truly lives up to its name!",
-      "button": "Book This Spot",
-      "url": "https://agoda.tpk.lv/xCnCnq3F"
     },
     {
       "type": "heading",
@@ -378,24 +398,31 @@
       ]
     },
     {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/a0aF3V62",
+          "note": "Uluwatu Rental Recommendation",
+          "name": "Bingin Sun & Moon Villas",
+          "score": "",
+          "button": "Book This Spot",
+          "text": "Coastal chic at its absolute finest! These villas are perfectly positioned for enjoying the surf and sunset vibes of Bingin Beach. The design is minimalist and breezy, with private pools and open-air living spaces that make you feel like you’re in a high-end boutique resort. It’s the perfect base for a relaxed Uluwatu getaway.",
+          "photo": "/uploads/webflow/6990f3ec7ead7017924a7104-771577955.jpg",
+          "alt": "a swimming pool with white lounge chairs next to a house at Bingin Sun & Moon Villas in Uluwatu",
+          "auto": {
+            "for": "https://booking.tpk.lv/a0aF3V62",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/a0aF3V62",
+            "fetchedAt": "2026-12-20T19:25:37.456Z"
+          }
+        }
+      ]
+    },
+    {
       "type": "highlight",
       "title": "Verdict",
       "subtitle": "Should I stay in Uluwatu?",
       "text": "For me, Ulu was a bit too quiet. I prefer a bit of daily hustle and bustle. But if you’re looking for a peaceful escape with unbeatable ocean views, Ulu is the place to be."
-    },
-    {
-      "type": "image",
-      "src": "/uploads/webflow/6990f3ec7ead7017924a7104-771577955.jpg",
-      "alt": "a swimming pool with white lounge chairs next to a house at Bingin Sun & Moon Villas in Uluwatu",
-      "caption": "Bingin Sun & Moon Villas"
-    },
-    {
-      "type": "highlight",
-      "title": "Bingin Sun & Moon Villas",
-      "subtitle": "Uluwatu Rental Recommendation",
-      "text": "Coastal chic at its absolute finest! These villas are perfectly positioned for enjoying the surf and sunset vibes of Bingin Beach. The design is minimalist and breezy, with private pools and open-air living spaces that make you feel like you’re in a high-end boutique resort. It’s the perfect base for a relaxed Uluwatu getaway.",
-      "button": "Book This Spot",
-      "url": "https://booking.tpk.lv/a0aF3V62"
     },
     {
       "type": "heading",

@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-09-24T05:28:27.133Z",
   "publishedAt": "2023-09-24T05:28:27.133Z",
-  "updatedAt": "2026-12-13T20:56:47.828Z",
+  "updatedAt": "2026-12-20T19:25:30.620Z",
   "title": "Almaty Travel Guide: Top Attractions, Things To Do + More!",
   "intro": "Explore all Almaty, Kazakhstan has to offer in this travel guide that covers tourist attractions, things to do, day trips, and more!",
   "header": "The Ultimate Travel Guide To Almaty, Kazakhstan: The Metropolitan Hidden Gem Of Central Asia",
@@ -427,12 +427,92 @@
       "text": "Staying in this vibrant hub means you're within easy walking distance of most of the city's top attractions, ensuring that you can make the most of your time exploring Almaty."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Airbnb: Almaty Central 2 Bedroom Apartment</h3>\n\n<p>When I visited Almaty, we chose an apartment that was just a short walk from Zenkov's Cathedral, and we couldn't have been happier with our choice. The apartment itself was extremely modern and located within a gated building that also had a convenience store.</p>\n\n<a href=\"https://www.airbnb.ca/rooms/580997499437337231?source=www.niv.travel\" target=\"blank\" class=\"rich-text-button\">Book This Airbnb Today</a>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Airbnb In Almaty"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hotels In Almaty</h3>\n\n<p>Here are some of the highest-rated hotels in Almaty's city centre.</p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/PwJZIHj\" target=\"blank\">Novotel Almaty City Centre</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/FXtJ9Ti\" target=\"blank\">InterContinental Almaty</a></p>\n\n<p>🏨 <a href=\"https://expedia.com/affiliate/lMNPCN3\" target=\"blank\">Ibis Almaty Jetisu</a></p>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.airbnb.ca/rooms/580997499437337231?source=www.niv.travel",
+          "note": "Where I stayed",
+          "name": "Almaty Central 2 Bedroom Apartment",
+          "score": "",
+          "button": "Book This Airbnb Today",
+          "photo": "/uploads/stays/airbnb-580997499437337231.jpg",
+          "alt": "Living room of a 2-bedroom apartment in central Almaty",
+          "text": "When I visited Almaty, we chose an apartment that was just a short walk from Zenkov's Cathedral, and we couldn't have been happier with our choice. The apartment itself was extremely modern and located within a gated building that also had a convenience store.",
+          "auto": {
+            "for": "https://www.airbnb.ca/rooms/580997499437337231?source=www.niv.travel",
+            "source": "Airbnb",
+            "link": "https://www.airbnb.ca/rooms/580997499437337231?source=www.niv.travel",
+            "fetchedAt": "2026-12-20T19:25:30.614Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hotels In Almaty"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here are some of the highest-rated hotels in Almaty's city centre."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://booking.tpk.lv/WBoX1zQ9",
+          "note": "Mountain views",
+          "name": "Novotel Almaty City Centre",
+          "score": "8.4",
+          "text": "Modern rooms with views of the mountains or the city, plus a spa, in the middle of town.",
+          "button": "",
+          "photo": "/uploads/stays/booking-novotel-almaty.jpg",
+          "alt": "Novotel Almaty City Center with the mountains behind",
+          "auto": {
+            "for": "https://booking.tpk.lv/WBoX1zQ9",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/WBoX1zQ9",
+            "fetchedAt": "2026-12-20T19:25:30.614Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/V9mZBw0i",
+          "note": "The grand one",
+          "name": "InterContinental Almaty",
+          "score": "8.6",
+          "text": "An 11-storey landmark on Republic Square, with a spa and views of the Tian Shan mountains.",
+          "button": "",
+          "photo": "/uploads/stays/booking-intercontinental-almaty.jpg",
+          "alt": "Almaty skyline from the InterContinental Almaty",
+          "auto": {
+            "for": "https://booking.tpk.lv/V9mZBw0i",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/V9mZBw0i",
+            "fetchedAt": "2026-12-20T19:25:30.614Z"
+          }
+        },
+        {
+          "url": "https://booking.tpk.lv/1pJkaayD",
+          "note": "Best value",
+          "name": "Ibis Almaty Jetisu",
+          "score": "8.9",
+          "text": "Simple, comfortable rooms at a fair price in the cultural centre of Almaty.",
+          "button": "",
+          "photo": "/uploads/stays/booking-ibis-almaty.jpg",
+          "alt": "Ibis Almaty Jetisu with snowy peaks behind",
+          "auto": {
+            "for": "https://booking.tpk.lv/1pJkaayD",
+            "source": "Booking.com",
+            "link": "https://booking.tpk.lv/1pJkaayD",
+            "fetchedAt": "2026-12-20T19:25:30.614Z"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

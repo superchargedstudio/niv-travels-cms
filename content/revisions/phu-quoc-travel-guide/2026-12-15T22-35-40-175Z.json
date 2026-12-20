@@ -739,48 +739,6 @@
     {
       "type": "image",
       "src": "/uploads/webflow/69f7f7463e5c4a450e821619-9-img-3650.jpg"
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Phu Quoc"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Phu Quoc worth visiting?",
-          "a": "Yes, especially if you want a more affordable, less-touristed alternative to Bali or Phuket. Phu Quoc ranked third in Asia-Pacific's best islands for 2025 and tourism is booming, but it still has pockets that feel undiscovered."
-        },
-        {
-          "q": "How many days do you need in Phu Quoc?",
-          "a": "Three days will hit the highlights, five days lets you slow down and explore the north, and a full week is ideal for genuine island living and digital-nomad work-and-travel rhythms."
-        },
-        {
-          "q": "Do I need a visa for Vietnam?",
-          "a": "Most travellers can apply for the 90-day Vietnam e-visa online before arrival. Some nationalities qualify for visa-free entry up to 15 or 45 days. Always double-check your country's requirements before booking."
-        },
-        {
-          "q": "Is Phu Quoc better than Bali?",
-          "a": "Different vibes. Bali is bigger, busier, and has a deep nomad and yoga community. Phu Quoc is quieter, beachier, and cheaper. If you're after slow island time and great seafood, Phu Quoc wins. If you want surf and a thick expat scene, Bali wins."
-        },
-        {
-          "q": "What currency does Phu Quoc use?",
-          "a": "Vietnamese Dong (VND). USD is accepted at some resorts, but you'll want dong for street food, scooters, and markets. ATMs are everywhere in Duong Dong."
-        },
-        {
-          "q": "Is Phu Quoc family-friendly?",
-          "a": "Very. VinWonders, Vinpearl Safari, and the cable car are all built for families, and the beaches are calm and shallow. Sunset Town in particular is set up with kids in mind."
-        },
-        {
-          "q": "What's the best beach in Phu Quoc?",
-          "a": "Sao Beach gets the postcards, but Ong Lang is quieter, Khem is whiter, and Long Beach has the best sunsets. Hop a few before you settle in."
-        },
-        {
-          "q": "Can I drink the tap water in Phu Quoc?",
-          "a": "No, stick to bottled or filtered water. Most hotels provide complimentary bottles."
-        }
-      ]
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you make a purchase through a link, I may earn a wee commission at no additional cost to you. I promise I'll use that $ to keep this blog running and on my next Vietnamese salt coffee. Cheers!",
@@ -799,5 +757,39 @@
   ],
   "cities": [
     "phu-quoc"
+  ],
+  "faqs": [
+    {
+      "q": "Is Phu Quoc worth visiting?",
+      "a": "Yes, especially if you want a more affordable, less-touristed alternative to Bali or Phuket. Phu Quoc ranked third in Asia-Pacific's best islands for 2025 and tourism is booming, but it still has pockets that feel undiscovered."
+    },
+    {
+      "q": "How many days do you need in Phu Quoc?",
+      "a": "Three days will hit the highlights, five days lets you slow down and explore the north, and a full week is ideal for genuine island living and digital-nomad work-and-travel rhythms."
+    },
+    {
+      "q": "Do I need a visa for Vietnam?",
+      "a": "Most travellers can apply for the 90-day Vietnam e-visa online before arrival. Some nationalities qualify for visa-free entry up to 15 or 45 days. Always double-check your country's requirements before booking."
+    },
+    {
+      "q": "Is Phu Quoc better than Bali?",
+      "a": "Different vibes. Bali is bigger, busier, and has a deep nomad and yoga community. Phu Quoc is quieter, beachier, and cheaper. If you're after slow island time and great seafood, Phu Quoc wins. If you want surf and a thick expat scene, Bali wins."
+    },
+    {
+      "q": "What currency does Phu Quoc use?",
+      "a": "Vietnamese Dong (VND). USD is accepted at some resorts, but you'll want dong for street food, scooters, and markets. ATMs are everywhere in Duong Dong."
+    },
+    {
+      "q": "Is Phu Quoc family-friendly?",
+      "a": "Very. VinWonders, Vinpearl Safari, and the cable car are all built for families, and the beaches are calm and shallow. Sunset Town in particular is set up with kids in mind."
+    },
+    {
+      "q": "What's the best beach in Phu Quoc?",
+      "a": "Sao Beach gets the postcards, but Ong Lang is quieter, Khem is whiter, and Long Beach has the best sunsets. Hop a few before you settle in."
+    },
+    {
+      "q": "Can I drink the tap water in Phu Quoc?",
+      "a": "No, stick to bottled or filtered water. Most hotels provide complimentary bottles."
+    }
   ]
 }

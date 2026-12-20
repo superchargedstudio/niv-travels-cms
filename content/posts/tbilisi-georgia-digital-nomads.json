@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-12-01T22:38:19.083Z",
   "publishedAt": "2024-12-01T22:38:19.083Z",
-  "updatedAt": "2026-12-19T23:10:50.077Z",
+  "updatedAt": "2026-12-20T19:33:02.977Z",
   "title": "A Digital Nomad's Guide To Tbilisi, Georgia",
   "intro": "Thinking about visiting Tbilisi as a digital nomad? Explore this guide to learn about the top attractions, where to stay, workspaces, cost of living, and more!",
   "header": "A Digital Nomad's Guide To Tbilisi, Georgia: Lifestyle, Cost Of Living, Things To Do, Workspaces, And More!",
@@ -221,12 +221,64 @@
       "caption": "The Leaning Clock Tower Of Tbilisi"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\"><h3>Recommended Hostel For Digital Nomads In Tbilisi</h3>\n\n<h4 style=\"margin: 0;\">Fabrika Hostel &amp; Suites</h4>\n\n<p>Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with infectious energy and fantastic vibes. It became a hub where I forged connections with fellow travellers who chose to call this hostel their temporary home.</p>\n\n<p>In the communal spaces, the atmosphere is vibrant, with travellers engaging in conversations and digital nomads engrossed working away on laptops. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.</p>\n\n<a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820\" target=\"_blank\" class=\"rich-text-button\">Book Your Stay At Fabrika</a>\n\n</div>"
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Hostel For Digital Nomads In Tbilisi"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Airbnb In Tbilisi</h3>\n<h4 style=\"margin: 0;\">Old City Charm on Asatiani</h4>\n\n<p>Here is the link to the Airbnb I stayed in Tbilisi. I absolutely loved it and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard. If you’re a cat person, you’re in for a treat because there are a lot of friendly and affectionate cats in the area who’d be happy to spend their free time with you.</p>\n\n<p>Also, if you’re going to be booking an Airbnb, don’t forget to <a href=\"https://www.niv.travel/posts/airbnb-discount-template\" target=\"blank\">use this message template to get a discount on your next Airbnb booking</a>.</p>\n\n<a href=\"https://www.airbnb.ca/rooms/31017117?source_impression_id=p3_1705964229_JUsgXJAiXXyQEEdE\" target=\"_blank\" class=\"rich-text-button\">Book This Airbnb</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+          "note": "My top hostel pick",
+          "name": "Fabrika Hostel & Suites",
+          "score": "",
+          "button": "Book Your Stay At Fabrika",
+          "text": "Throughout my stay in Tbilisi, I found myself drawn to Fabrika Hostel on a couple of occasions. The hostel pulsates with infectious energy and fantastic vibes. If I were to opt for a hostel experience in Tbilisi, without a doubt, Fabrika Hostel would be my top choice.",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/[p_id:1011l479488]/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFabrika-Hostel-Suites%2FTbilisi%2F268820",
+            "fetchedAt": "2026-12-20T19:25:29.316Z",
+            "name": "Fabrika Hostel & Suites",
+            "type": "Hostel",
+            "city": "Tbilisi",
+            "score": "7.3",
+            "text": "We are delighted your wandering feet brought you here. Being adventurers and explorers at heart, we are here to connect you with the local scene, making your stay as authentic and memorable as possible. There is more to our Hostel than comfort, design, amazing facilities, and a superb sleep experience.",
+            "photo": "/uploads/stays/hostelworld-268820.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": "h3",
+      "text": "Recommended Airbnb In Tbilisi"
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://www.airbnb.ca/rooms/31017117",
+          "note": "Where I stayed",
+          "name": "Old City Charm on Asatiani",
+          "score": "",
+          "button": "Book This Airbnb",
+          "photo": "/uploads/stays/airbnb-31017117.jpg",
+          "alt": "Studio with exposed brick walls at Old City Charm on Asatiani, Tbilisi",
+          "text": "This is the Airbnb I stayed in Tbilisi. I absolutely loved it and it matched my personality to a tee! It’s a beautiful studio at the edge of Old Tbilisi with exposed brick walls and a spacious courtyard.",
+          "auto": {
+            "for": "https://www.airbnb.ca/rooms/31017117",
+            "source": "Airbnb",
+            "link": "https://www.airbnb.ca/rooms/31017117",
+            "fetchedAt": "2026-12-20T19:25:30.089Z"
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Also, if you’re going to be booking an Airbnb, don’t forget to [use this message template to get a discount on your next Airbnb booking](https://www.niv.travel/posts/airbnb-discount-template)."
     },
     {
       "type": "heading",
