@@ -559,3 +559,7 @@ select.add { width: 100%; }
 .cv-gyg__row { display: flex; gap: 10px; align-items: center; }
 .cv-gyg__row label { display: flex; gap: 6px; align-items: center; font-size: 13px; white-space: nowrap; }
 .cv-gyg__row input[type=number] { width: 56px; padding: 6px; }
+
+.cv-sw__more { display: grid; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed #d8d0c2; }
+.cv-sw__sw { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+.cv-sw__more .cv-sw__it { margin-top: 6px; }

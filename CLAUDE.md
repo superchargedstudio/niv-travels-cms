@@ -124,7 +124,11 @@ continue otherwise). Warnings are content to tidy in the editor.
   `lib/render.js`, styles in `post.css` under "Stays") shows hostels and hotels in our own style, with no title of its own (the heading
   above introduces it): one stay as the Tours full card (off-white, clay line, photo left, note,
   a 28px clay rating box, name, the whole description, a button: `button`, else "Book Now"), or two or more as rows between hairlines (Content list type
-  and round arrow). Hostelworld and Agoda links are read on Save (`lib/stays.js`, into `item.auto`: name, rating, photo, description,
+  and round arrow). An optional link to more stays (`more`: `url`, `label`, `note`, `text`, `photo`, `alt`; e.g. a Booking.com search for
+  the city), off until switched on in the editor. With two or more stays it is a "Not your style?" last row with a general photo of the
+  city (a clay + tile without one); on a single card it is a clay "More stays" link at the top right above the card, and the card's
+  handwritten note moves out to the left of it as the kicker (the Tours block's header). Its words say "More stays" and its note "Not your style?" unless typed. When
+  converting old hotel lists, switch it on only if the old list had a "see more" link. Hostelworld and Agoda links are read on Save (`lib/stays.js`, into `item.auto`: name, rating, photo, description,
   city); words typed in the editor always win. Other sites (Booking.com, Expedia, Airbnb) can't be read: the editor types the details
   and uploads a photo. Photos are downloaded to `content/uploads/stays/`. `npm run tours` (run by publish) refreshes `auto` older than 30
   days. Hostelworld links always go through our Partnerize camref. No prices (they would go stale).

@@ -540,6 +540,12 @@
   .sw__go { display: none; }
 }
 /* one stay: the Tours card (off-white, clay line left, photo left), content centred, the button under the text */
+/* the optional "Not your style?" row (rows only): a general photo of the city, or a clay + tile without one */
+.sw__row--more .sw__ph b { font-size: 44px; color: var(--clay); }
+/* a single card with a "More stays" link: its note becomes the kicker above it, the link sits top right (the Tours block's header) */
+.sw__head { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 16px; }
+.sw__head .gyg__more:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) { .sw__head { flex-wrap: wrap; } .sw__head .gyg__more { font-size: 19px; } }
 .sw__card { min-height: 300px; } /* off-white, as the Tours card */
 .sw__card .sw__ph { aspect-ratio: auto; flex: 0 0 45%; min-height: 300px; }
 .sw__card .sw__body { justify-content: center; gap: 10px; padding: clamp(24px, 3.4vw, 44px); }

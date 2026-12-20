@@ -948,8 +948,27 @@
                 h('input', { type: 'text', class: 'cv-alt', value: it.button || '', placeholder: 'Button label (shown when there is one stay): Book Now', oninput: e => { const v = e.target.value.trim(); if (v) it.button = v; else delete it.button; changed(); } }),
                 it.photo || a.photo ? h('input', { type: 'text', class: 'cv-alt', value: it.alt || '', placeholder: 'Photo alt text (optional)', oninput: e => { const v = e.target.value.trim(); if (v) it.alt = v; else delete it.alt; changed(); } }) : null));
           };
+          // Optional link to more stays (b.more), off unless switched on, e.g. a Booking.com search for the city: with two or
+          // more stays a "Not your style?" last row with a general photo of the city; with one, a link at the top right above the card.
+          const more = (key, ph) => h('input', { type: key === 'url' ? 'url' : 'text', class: key === 'url' ? 'cv-url' : 'cv-alt', value: b.more?.[key] || '', placeholder: ph,
+            oninput: e => { const v = e.target.value.trim(); if (v) b.more[key] = v; else delete b.more[key]; changed(); } });
+          const one = b.items.length < 2;
+          const moreBox = h('div', { class: 'cv-sw__more' },
+            h('label', { class: 'cv-sw__sw' }, h('input', { type: 'checkbox', checked: !!b.more, onchange: e => { if (e.target.checked) b.more = {}; else delete b.more; changed(); redraw(); } }),
+              one ? ' Add a “More stays” link at the top right (the handwritten note moves above the card)' : ' Add a “Not your style?” row (a link to more stays, with a photo of the city)'),
+            ...(!b.more ? [] : one ? [
+              more('url', 'Link, e.g. a Booking.com search for the city  https://'),
+              more('label', 'Link words: More stays')] : [
+              h('div', { class: 'cv-sw__it' }, photo(b.more, 'photo', changed, { ratio: '4 / 3' }),
+                h('div', { class: 'cv-sw__body' },
+                  more('url', 'Link, e.g. a Booking.com search for the city  https://'),
+                  more('label', 'Link words: More stays'),
+                  more('note', 'Handwritten note: Not your style?'),
+                  more('text', 'Description (optional)'),
+                  more('alt', 'Photo alt text (optional)')))]));
           body = h('div', { class: 'cv-sw' },
             rows(b.items, item, '+ Add stay', redraw),
+            moreBox,
             h('p', { class: 'cv-fly__help' }, 'One stay shows as a card with a button (Book Now unless you type another label); two or more as rows with an arrow. Hostelworld and Agoda links fill themselves in on Save; for other sites, type the details and upload a photo.'));
           break;
         }

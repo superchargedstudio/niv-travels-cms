@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-19T20:50:56.197Z",
+  "updatedAt": "2026-12-20T16:33:08.560Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -198,29 +198,47 @@
       "caption": "Mercure Tashkent"
     },
     {
-      "type": "tours",
-      "links": true,
+      "type": "stays",
       "items": [
         {
-          "for": "The popular choice",
-          "text": "A top-rated favourite for many travellers, offering reliable comfort and a central location.",
           "url": "https://booking.tp.st/avgewoRg",
-          "title": "Mercure Tashkent",
-          "pick": true
+          "note": "The popular choice",
+          "name": "Mercure Tashkent",
+          "score": "8.9",
+          "text": "A top-rated favourite for many travellers, offering reliable comfort and a central location.",
+          "button": "",
+          "photo": "/uploads/stays/booking-mercure-tashkent.jpg",
+          "alt": "Mercure Tashkent South, a cream-coloured building with wrought-iron balconies",
+          "auto": {
+            "for": "https://booking.tp.st/avgewoRg",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/avgewoRg",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         },
         {
-          "for": "Residence style",
           "url": "https://booking.tp.st/LGdZdXlP",
-          "title": "Stylo Residences",
-          "text": "The ideal \"opt-in\" if you prefer high-end apartment living over a traditional hotel room."
-        },
-        {
-          "for": "More options",
-          "title": "Explore More Tashkent Accommodations",
-          "url": "https://booking.tp.st/iHtSGaWL",
-          "text": "See what other properties and booking options are available in Tashkent."
+          "note": "Residence style",
+          "name": "Stylo Residences",
+          "score": "9.5",
+          "text": "The ideal \"opt-in\" if you prefer high-end apartment living over a traditional hotel room.",
+          "button": "",
+          "photo": "/uploads/stays/booking-stylo.jpg",
+          "alt": "Pools and gardens in the courtyard of STYLO Residences, seen from above",
+          "auto": {
+            "for": "https://booking.tp.st/LGdZdXlP",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/LGdZdXlP",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         }
-      ]
+      ],
+      "more": {
+        "url": "https://booking.tp.st/iHtSGaWL",
+        "label": "Explore More Tashkent Accommodations",
+        "text": "See what other properties and booking options are available in Tashkent.",
+        "photo": "https://plus.unsplash.com/premium_photo-1697729496343-32e85c0793f0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+      }
     },
     {
       "type": "heading",
@@ -387,35 +405,64 @@
       "text": "I spent three wonderful nights in Samarkand. Here is my personal top pick along with other highly-rated alternatives."
     },
     {
-      "type": "tours",
-      "links": true,
+      "type": "stays",
       "items": [
         {
-          "for": "Top recommendation",
-          "pick": true,
-          "title": "Continental Hotel",
           "url": "https://booking.tp.st/PpsCJFlo",
-          "text": "This is my \"tried and tested\" favorite for a perfect, reliable stay in the city."
+          "note": "Top recommendation",
+          "name": "Continental Hotel",
+          "score": "8.4",
+          "text": "This is my \"tried and tested\" favorite for a perfect, reliable stay in the city.",
+          "button": "",
+          "photo": "/uploads/stays/booking-continental-samarkand.jpg",
+          "alt": "The Continental Hotel in Samarkand lit up at dusk",
+          "auto": {
+            "for": "https://booking.tp.st/PpsCJFlo",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/PpsCJFlo",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         },
         {
-          "text": "A fantastic, high-end option known for its excellent service and style.",
           "url": "https://booking.tp.st/b5nxIHHi",
-          "title": "DiliMah Premium",
-          "for": "Premium choice"
+          "note": "Premium choice",
+          "name": "DiliMah Premium",
+          "score": "9.3",
+          "text": "A fantastic, high-end option known for its excellent service and style.",
+          "button": "",
+          "photo": "/uploads/stays/booking-dilimah.jpg",
+          "alt": "DiliMah Premium in Samarkand at sunset",
+          "auto": {
+            "for": "https://booking.tp.st/b5nxIHHi",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/b5nxIHHi",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         },
         {
-          "text": "A highly-rated spot that is definitely worth exploring for your trip.",
-          "for": "Alternative pick",
           "url": "https://booking.tp.st/L1QZGNNI",
-          "title": "Zarafshon Parkside"
-        },
-        {
-          "text": "See what other properties and booking options are available in Samarkand.",
-          "for": "More options",
-          "url": "https://booking.tp.st/FJRvhybZ",
-          "title": "See More Samarkand Stays"
+          "note": "Alternative pick",
+          "name": "Zarafshon Parkside",
+          "score": "9.2",
+          "text": "A highly-rated spot that is definitely worth exploring for your trip.",
+          "button": "",
+          "photo": "/uploads/stays/booking-zarafshon-parkside.jpg",
+          "alt": "The columned entrance of Zarafshon Parkside at night",
+          "auto": {
+            "for": "https://booking.tp.st/L1QZGNNI",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/L1QZGNNI",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         }
-      ]
+      ],
+      "more": {
+        "url": "https://booking.tp.st/FJRvhybZ",
+        "label": "See More Samarkand Stays",
+        "text": "See what other properties and booking options are available in Samarkand.",
+        "photo": "/uploads/webflow/682e317745cb3841d63dc861-reigstan.jpg",
+        "alt": "Registan Square in Samarkand"
+      }
     },
     {
       "type": "heading",
@@ -603,24 +650,29 @@
       "text": "If you only take one recommendation from this guide, let it be this one—this was hands down the best stay of our entire trip!"
     },
     {
-      "type": "tours",
-      "links": true,
-      "numbered": false,
+      "type": "stays",
       "items": [
         {
-          "for": "Luxury",
-          "text": "Simply perfect. Between the incredible location, amazing food, and high-quality rooms, it’s the ultimate choice for your Bukhara stay.",
           "url": "https://booking.tp.st/W5sHI2rf",
-          "title": "Mercure Bukhara Old Town",
-          "pick": true
-        },
-        {
-          "for": "More options",
-          "title": "See More Bukhara Stays",
-          "text": "See what other properties and booking options are available in Bukhara.",
-          "url": "https://booking.tp.st/4XityrMo"
+          "note": "Luxury",
+          "name": "Mercure Bukhara Old Town",
+          "score": "8.8",
+          "text": "Simply perfect. Between the incredible location, amazing food, and high-quality rooms, it’s the ultimate choice for your Bukhara stay.",
+          "button": "",
+          "photo": "/uploads/stays/booking-mercure-bukhara.jpg",
+          "alt": "Mercure Bukhara Old Town, low brick buildings with wooden eaves",
+          "auto": {
+            "for": "https://booking.tp.st/W5sHI2rf",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/W5sHI2rf",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         }
-      ]
+      ],
+      "more": {
+        "url": "https://booking.tp.st/4XityrMo",
+        "label": "See More Bukhara Stays"
+      }
     },
     {
       "type": "heading",
@@ -778,24 +830,29 @@
       "text": "When it comes to staying in Khiva, one property consistently stands out as the gold standard for travelers."
     },
     {
-      "type": "tours",
-      "links": true,
-      "numbered": false,
+      "type": "stays",
       "items": [
         {
-          "for": "Top choice",
-          "pick": true,
+          "url": "https://booking.tp.st/fKwUrKvd",
+          "note": "Top choice",
+          "name": "Farovon Khiva Hotel",
+          "score": "9.0",
           "text": "Widely rated as the #1 hotel in Khiva across almost every booking platform for its unmatched quality and service.",
-          "title": "Farovon Khiva Hotel",
-          "url": "https://booking.tp.st/fKwUrKvd"
-        },
-        {
-          "text": "Explore more hotels and stays in Khiva.",
-          "url": "https://booking.tp.st/Lp5j0LAJ",
-          "title": "More Khiva stays",
-          "for": "More options"
+          "button": "",
+          "photo": "/uploads/stays/booking-farovon-khiva.jpg",
+          "alt": "The courtyard fountain at Farovon Khiva Hotel in the evening",
+          "auto": {
+            "for": "https://booking.tp.st/fKwUrKvd",
+            "source": "Booking.com",
+            "link": "https://booking.tp.st/fKwUrKvd",
+            "fetchedAt": "2026-12-20T16:06:56.468Z"
+          }
         }
-      ]
+      ],
+      "more": {
+        "url": "https://booking.tp.st/Lp5j0LAJ",
+        "label": "More Khiva stays"
+      }
     },
     {
       "type": "heading",
