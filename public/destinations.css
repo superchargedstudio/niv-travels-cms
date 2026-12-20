@@ -211,7 +211,7 @@
 .dx-fly .kick { color: var(--paper); }
 .dx-do { background: var(--paper-2); padding: clamp(72px, 8vw, 120px) var(--gutter); border-top: 1px solid var(--line); }
 .dx-do__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 48px; margin-bottom: clamp(28px, 3vw, 44px); }
-.dx-do__head .display, .dx-fly__head .display { margin: 0; font-size: clamp(44px, 5.4vw, 80px); line-height: 1; }
+.dx-do__head .display, .dx-fly__head .display { margin: 0; font-size: clamp(64px, 9vw, 150px); line-height: 1; } /* the size of "All about {Country}" (.s-head h2) */
 .dx-do__all { margin-bottom: 10px; } /* the Tours block's All tours link (.gyg__more) */
 .dx-do .gyg { margin: 0; display: block; }
 .dx-do .gyg__row { margin: 0; }
@@ -220,7 +220,7 @@
   .dx-do .gyg--grid .gyg__card { grid-column: auto; }
 }
 @media (min-width: 1241px) {
-  .dx-do .gyg--grid[data-n="6"] .gyg__row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .dx-do .gyg--grid[data-n="6"] .gyg__row { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
   .dx-do .gyg--grid[data-n="6"] .gyg__t { font-size: clamp(19px, 1.45vw, 23px); }
   .dx-do .gyg--grid[data-n="6"] .gyg__ph { aspect-ratio: 4 / 5; } /* 6 across: taller photos (4:5), as in the first design */
 }

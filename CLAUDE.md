@@ -72,9 +72,8 @@ continue otherwise). Warnings are content to tidy in the editor.
   the country, else Worldwide (several places, or none set). The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
 - A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
 - Country pages end with two full-width sections, after "All about {Country}" (or the Field notes when that's not shown) and before
-  "Next stop": "Things to do" (sand band, "Make the most of {Country}", the Tours block's own cards: 6 in a row on wide screens (4:5 photos), 3 + 3 on
-  medium (4:3), the Tours sideways scroll on phones; 3 to 5 tours show one row of 3, fewer hide it; "All {Country} tours" link) and "Book a
-  flight" (clay band, the full-width boarding pass, with the Trip menu shown even for a country). Data: `plan.tours` (a `gyg` block,
+  "Next stop": "Things to do" (sand band, "Experience {Country}", the Tours block's own cards: 6 in a row on wide screens (4:5 photos), 3 + 3 on
+  medium (4:3), the Tours sideways scroll on phones; 3 to 5 tours show one row of 3, fewer hide it; "All {Country} tours" link) and "Ready for boarding" (clay band, "Fly to {Country}", the full-width boarding pass, with the Trip menu shown even for a country). Data: `plan.tours` (a `gyg` block,
   default search = the country name, tracked as `cmp=destination-<id>`) and `plan.flights` (a `flights` block: `to`, `code`), set in
   the editor's "Plan your trip" panel; switching one off removes it. `planSections()` in `lib/pages.js`, styles in `destinations.css`.
   `npm run tours` refreshes `content/countries.json` too. Georgia searches "Tbilisi" (plain "Georgia" returns the US state); Scotland
