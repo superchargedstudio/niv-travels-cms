@@ -143,16 +143,6 @@
           "duration": "35 minutes"
         },
         {
-          "id": 770278,
-          "title": "Holbox Ferry To Playa del Carmen Shared Shuttle (Colectivo)",
-          "text": "We offer 4 daily departures from Chiquila to Playa del Carmen by shared shuttle. Book the easiest way to get to Playa del Carmen in a shared shuttle van.",
-          "url": "https://www.getyourguide.com/playa-del-carmen-l308/holbox-ferry-to-playa-del-carmen-shared-shuttle-colectivo-t770278/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/c41e1238d8b9ec0bb6054b6ee6459510032bdbb3e8e27cc002f61cf7d2206931.jpeg/146.jpg",
-          "stars": 3.8,
-          "reviews": 29,
-          "duration": "2 hours"
-        },
-        {
           "id": 1467591,
           "title": "Holbox: Quick Excursion to Paradise",
           "text": "Head straight to Holbox and enjoy a day in this Caribbean paradise. We'll pick you up from Cancún and bring you back. Discover the island and enjoy an unforgettable, hassle-free experience.",
@@ -171,6 +161,16 @@
           "stars": 4.9,
           "reviews": 121,
           "duration": "10 hours"
+        },
+        {
+          "id": 503731,
+          "title": "From Riviera Maya: Tulum, Cenote, & Akumal Turtle Swim Trip",
+          "text": "Explore the striking natural wonders of Tulum and embark on an unforgettable trip through the mesmerizing landscapes of Akumal. Seize the chance to swim in a cenote and alongside sea turtles.",
+          "url": "https://www.getyourguide.com/riviera-maya-l1099/from-riviera-maya-tulum-cenote-akumal-turtle-swim-trip-t503731/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/d785767a1d4c3adee10c1d99deb56133bacdfa04ef4052480588c2fb8343388d.png/146.jpg",
+          "stars": 4.5,
+          "reviews": 402,
+          "duration": "8 - 10 hours"
         }
       ],
       "more": {
@@ -178,7 +178,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"308\"}",
-      "fetchedAt": "2026-12-19T20:04:13.720Z"
+      "fetchedAt": "2026-12-20T17:43:21.410Z"
     },
     {
       "type": "heading",
@@ -313,34 +313,24 @@
       "count": 4,
       "tours": [
         {
-          "id": 687850,
-          "title": "Essaouira: Surf Lessons",
-          "text": "You want to discover surfing and stand up on the board for the first time\nOr you want to improve your surfing technique\nJoin us for a friendly moment\n2-hour group surf lesson\n1 instructor for 4 people",
-          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-surf-lessons-t687850/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/a2af416bdff30ff2c7f48667d935d72925b944e6a6a7f585e49377139920669c.jpeg/146.jpg",
-          "stars": 4.9,
-          "reviews": 697,
-          "duration": "2 hours"
-        },
-        {
           "id": 1455551,
           "title": "Essaouira: Guided Quad Biking Tour on the Beach and Dunes",
           "text": "Discover Essaouira on a guided quad biking excursion between the beach and the dunes. Enjoy round-trip transportation from Bab Sbaa, a tea break, fresh water and souvenir photos – all included.",
           "url": "https://www.getyourguide.com/essaouira-l877/essaouira-guided-quad-biking-tour-on-the-beach-and-dunes-t1455551/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/4ceb862e4cb1416eecf148882499c165d643ce57c108539043b080a87caa8eac.jpeg/146.jpg",
           "stars": 5,
-          "reviews": 74,
+          "reviews": 75,
           "duration": "2 hours"
         },
         {
-          "id": 548965,
-          "title": "From Marrakech: Private Transfer to Essaouira",
-          "text": "Enjoy stress-free travel from Marrakech to Essaouira with this private transfer service. Relax in air-conditioned comfort, enjoy hotel and riad pickup, and stop for breaks whenever you need.",
-          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-private-transfer-to-essaouira-t548965/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/2d30a2f82388ed33.jpeg/146.jpg",
+          "id": 687850,
+          "title": "Essaouira: Surf Lessons",
+          "text": "You want to discover surfing and stand up on the board for the first time\nOr you want to improve your surfing technique\nJoin us for a friendly moment\n2-hour group surf lesson\n1 instructor for 4 people",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-surf-lessons-t687850/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/a2af416bdff30ff2c7f48667d935d72925b944e6a6a7f585e49377139920669c.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 303,
-          "duration": "2.5 - 3 hours"
+          "reviews": 698,
+          "duration": "2 hours"
         },
         {
           "id": 1203214,
@@ -349,8 +339,18 @@
           "url": "https://www.getyourguide.com/essaouira-l877/essaouira-horseback-ride-with-scenic-tea-break-t1203214/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/254444c4e3e10dadaa4c0ce70ad2e2e2662bceb6cb94087f3f211881f2e9980b.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 78,
+          "reviews": 82,
           "duration": "3 hours"
+        },
+        {
+          "id": 642091,
+          "title": "From Marrakesh: Essaouira Coastal Day Tour with Lunch",
+          "text": "Escape to Essaouira on a day trip from Marrakech. Discover its charming medina, historic port, and breezy beaches.\nA perfect blend of culture, sea, and relaxation.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-essaouira-coastal-day-tour-with-lunch-t642091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/f39974048dfd9df123442a2f38f0c3c072c6b0c1d8f8ceff1044f86c01fbe375.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 15434,
+          "duration": "11.5 hours"
         }
       ],
       "more": {
@@ -358,7 +358,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"877\"}",
-      "fetchedAt": "2026-12-19T20:04:14.256Z"
+      "fetchedAt": "2026-12-20T17:43:21.806Z"
     },
     {
       "type": "heading",
@@ -490,44 +490,44 @@
       "count": 4,
       "tours": [
         {
-          "id": 132999,
-          "title": "Phuket Airport: Private Hotel Transfer with Meet & Greet",
-          "text": "Pre-book a private transfer between Phuket Airport and your hotel. Avoid taxi queues, meet your driver easily, and travel in air-conditioned comfort.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-private-airport-transfers-to-or-from-phuket-hotels-t132999/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/f589b1eeb9399d9b48a6d099f8a494f68a31afcad656c7606c52d4fd2d763088.png/146.jpg",
-          "stars": 4.7,
-          "reviews": 1121,
-          "duration": "45 minutes - 3 hours"
-        },
-        {
-          "id": 431461,
-          "title": "Phuket: Maya, Phi Phi, and Bamboo Island with Buffet Lunch",
-          "text": "Experience the beauty of the Phi Phi Islands on a speedboat cruise from Phuket. Discover Maya Bay, view the Viking Cave, enjoy a delicious buffet lunch, and snorkel on the heart-shaped Bamboo Island.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-phi-phi-and-bamboo-island-trip-with-buffet-lunch-t431461/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/491d72cdb7be1ca21e15cdcd8cab743810f39592f5f42a342abeb7ec0b8ab7cb.jpg/146.jpg",
-          "stars": 4.6,
-          "reviews": 23242,
-          "duration": "8 hours"
-        },
-        {
-          "id": 157608,
-          "title": "Phuket Airport: VIP Fast-Track Service & Hotel Transfer",
-          "text": "Take the worry out of your arrival or departure at Phuket Airport & enjoy a VIP service through the airport formalities. Enjoy fast-track immigration assistance and a hotel transfer.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-airport-vip-immigration-fast-track-service-lounge-t157608/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/4a863f11bdefa16e0788d6f4eeb59ec24adcfba1abff608a06ccc627622bf236.png/146.jpg",
-          "stars": 4.7,
-          "reviews": 321,
-          "duration": "1.5 - 2.5 hours"
-        },
-        {
           "id": 176829,
           "title": "Similan Islands Early-Bird Tour From Phuket and Khao Lak!",
           "text": "Embark on an early-bird speedboat tour of the Similan Islands from Phuket and Khao Lak hotels. Discover white-sand beaches and snorkel in crystal-clear waters at 3 locations!",
           "url": "https://www.getyourguide.com/phuket-l32123/from-phuketkhaolak-similan-islands-early-bird-day-trip-t176829/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/f3aa92cebb1ae3bf.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 4879,
+          "reviews": 4894,
           "duration": "10 - 13 hours"
+        },
+        {
+          "id": 863629,
+          "title": "Phuket: Khao Sok 3-Day, 2-Night Adventure Escape with 7 Meals",
+          "text": "Embark on a 3-day adventure in Khao Sok National Park. Explore the Cheow Lan Lake on a longtail boat, and spend the night on a floating raft.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-khao-sok-3-day-2-night-adventure-escape-with-7-meal-t863629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/19cdb8f3addb25faa4b8400f707741a156e0fcd6146eadc9537701dfcc83ce22.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 16,
+          "duration": "3 days"
+        },
+        {
+          "id": 1272417,
+          "title": "James Bond, Phang Nga Bay and Hong Island Tour from Phuket",
+          "text": "Explore James Bond Island from Phuket on a Phang Nga Bay tour. Canoe through Panak and Hong Island caves and lagoons, enjoy scenic limestone views, hotel transfers, and tasty lunch included on board.",
+          "url": "https://www.getyourguide.com/ko-panyi-l144953/james-bond-phang-nga-bay-and-hong-island-tour-from-phuket-t1272417/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/83c742018e76ee200629c7c46a309d8c8b0dd5b3b363dbb148797d3f47bdf632.png/146.jpg",
+          "stars": 4.7,
+          "reviews": 1539,
+          "duration": "8 - 9 hours"
+        },
+        {
+          "id": 849918,
+          "title": "Phuket: Racha and Coral Islands Speedboat Trip with Lunch",
+          "text": "Escape to the pristine shores of Racha Island and Coral Islands with a thrilling day of adventure. Hop on a speedboat and cruise through crystal-clear waters to reach this stunning tropical paradise.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-racha-and-coral-islands-speedboat-trip-with-lunch-t849918/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/3f7137c2f4e6624d25d24db08c64e918ab43ec06177940a5e61158e45809617d.png/146.jpg",
+          "stars": 4.6,
+          "reviews": 139,
+          "duration": "7.5 hours"
         }
       ],
       "more": {
@@ -535,7 +535,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"32123\"}",
-      "fetchedAt": "2026-12-19T20:04:14.969Z"
+      "fetchedAt": "2026-12-20T17:43:22.186Z"
     },
     {
       "type": "heading",

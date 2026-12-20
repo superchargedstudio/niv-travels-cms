@@ -485,6 +485,9 @@
 .gyg__rate b { font-weight: 600; color: var(--ink); }
 .gyg__meta { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
 .gyg__n { color: var(--muted); }
+.gyg__n--k { display: none; } /* vertical cards show (7.9K) instead of (7,950) */
+@media (min-width: 761px) { .gyg--grid .gyg__n--full { display: none; } .gyg--grid .gyg__n--k { display: inline; } }
+@media (max-width: 760px) { .gyg__n--full { display: none; } .gyg__n--k { display: inline; } }
 .gyg__dur { display: flex; align-items: center; gap: 5px; font: 400 13px/1 var(--f-sans); color: var(--muted); }
 .gyg__dur svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; flex: none; }
 .gyg__rate--new { font-weight: 600; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); }
@@ -502,7 +505,7 @@
   .gyg--grid .gyg__card--half { grid-column: span 3; }
   .gyg--grid .gyg__ph { flex: none; min-height: 0; aspect-ratio: 4 / 3; }
   .gyg--grid .gyg__card--half .gyg__ph { aspect-ratio: 2 / 1; } /* as tall as a third-wide 4:3 photo */
-  .gyg--grid .gyg__body { padding: 14px 16px 18px; }
+  .gyg--grid .gyg__body { padding: 14px 16px 18px; border-top: 3px solid var(--clay); } /* the clay line between photo and words */
   .gyg--grid .gyg__x { display: none; }
   .gyg--grid .gyg__t { font-size: clamp(22px, 1.9vw, 26px); }
   .gyg--grid .gyg__go, .gyg--grid .gyg__card:hover .gyg__go { padding: 0 0 2px; font-size: 20px; background: none; border: 0; color: var(--clay); } /* rows of 3: a Book ↗ link, not a button */
@@ -512,7 +515,8 @@
   .gyg__more { grid-column: 2; grid-row: 1; font-size: 19px; }
   .gyg__nav { grid-column: 1 / -1; grid-row: 3; justify-self: end; }
   /* full cards on a phone: photo on top */
-  .gyg__card { flex-direction: column; border-left: 0; } /* the clay line is for desktop full cards only */
+  .gyg__card { flex-direction: column; border-left: 0; } /* photo on top: the clay line moves between photo and words */
+  .gyg__body { border-top: 3px solid var(--clay); }
   .gyg__ph { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
   /* 3 or more: a sideways row that snaps card by card, scrollbar hidden, the next card peeking in, ← → in the header */
   .gyg--scroll .gyg__nav { display: flex; }

@@ -232,28 +232,8 @@
           "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
           "photo": "https://cdn.getyourguide.com/img/tour/1d0a215a5b58a450ede839899f705bd166b31fe0dae24254e1e5265a52bc35de.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 7922,
+          "reviews": 7950,
           "duration": "10 hours"
-        },
-        {
-          "id": 550711,
-          "title": "Haneda Airport HND Private Transfer to/from Tokyo Region",
-          "text": "Experience a smooth, reliable, and comfortable journey from Haneda Intl. Airport (HND) to any of the 24 wards in Tokyo with our specialized transportation service.",
-          "url": "https://www.getyourguide.com/tokyo-l193/haneda-airport-hnd-private-transfer-tofrom-tokyo-region-t550711/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
-          "photo": "https://cdn.getyourguide.com/img/tour/044841687c7477e0.jpeg/146.jpg",
-          "stars": 4.7,
-          "reviews": 314,
-          "duration": "1 hour"
-        },
-        {
-          "id": 626550,
-          "title": "Narita Airport (NRT): Private One-Way Transfer to/from Tokyo",
-          "text": "Take the stress out of traveling with a comfortable and reliable private one-way transfer from Tokyo to Narita Airport (NRT) or vice versa. Arrive at your hotel or the airport with time to spare.",
-          "url": "https://www.getyourguide.com/narita-l153599/narita-airport-nrt-private-one-way-transfer-tofrom-tokyo-t626550/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
-          "photo": "https://cdn.getyourguide.com/img/tour/f7679eaa672111cd8a540cdfd31f5b9824634f716dea72b2f1230fe9df6809e7.png/146.jpg",
-          "stars": 4.8,
-          "reviews": 1565,
-          "duration": "1.5 - 3.5 hours"
         },
         {
           "id": 1122052,
@@ -262,7 +242,7 @@
           "url": "https://www.getyourguide.com/tokyo-l193/shining-theater-shinagawa-tokyo-show-ticket-t1122052/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
           "photo": "https://cdn.getyourguide.com/img/tour/00e3e64aa81dd763bb53c7a4d55b7a3fa7295d65311de8416137c170c91ef6bc.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 262,
+          "reviews": 264,
           "duration": "1.5 hours"
         },
         {
@@ -272,8 +252,18 @@
           "url": "https://www.getyourguide.com/tokyo-l193/tokyo-fast-furious-tokyo-drift-filming-locations-tour-t1379680/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
           "photo": "https://cdn.getyourguide.com/img/tour/0ec960d86bc0cc3e7a764f7ac9ea8471a877b77ffaa77ed34c7e6b50624962b4.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 1275,
+          "reviews": 1281,
           "duration": "3.5 - 4 hours"
+        },
+        {
+          "id": 1468531,
+          "title": "Tokyo Shinjuku Kabukicho: Sumo Show with Chanko Meal Option",
+          "text": "Experience live sumo in Kabukicho, Shinjuku. Watch powerful matches, learn the traditions with an English-speaking MC, enjoy interactive moments, and add an optional Chanko hot pot to your experience.",
+          "url": "https://www.getyourguide.com/tokyo-l193/tokyo-shinjuku-kabukicho-live-sumo-show-with-drink-photo-t1468531/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
+          "photo": "https://cdn.getyourguide.com/img/tour/9e9f6c33fe01c127ba161e32a746c3e5cdd67a2089d7b22a125bdfb23048e6aa.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 1857,
+          "duration": "75 minutes"
         },
         {
           "id": 1206557,
@@ -282,8 +272,18 @@
           "url": "https://www.getyourguide.com/mitaka-l152620/ghibli-museum-mitaka-tour-with-local-guide-ticket-t1206557/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
           "photo": "https://cdn.getyourguide.com/img/tour/5f6861b893c7680f5e605709f3042ad448b01dba6e1c7bcabff0a1191ba7e24f.jpeg/146.jpg",
           "stars": 4.3,
-          "reviews": 898,
+          "reviews": 902,
           "duration": "1.5 hours"
+        },
+        {
+          "id": 1486939,
+          "title": "Tokyo: Gotemba Premium Outlets Private Shopping Luxury Tour",
+          "text": "Enjoy a private shopping trip to Gotemba Premium Outlets from Tokyo. Travel in comfort with a driver-guide and comfortable van, shop at hundreds of stores, and take in views of Mount Fuji.",
+          "url": "https://www.getyourguide.com/tokyo-l193/tokyo-gotemba-premium-outlets-private-shopping-guided-trip-t1486939/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Shiba%20Park",
+          "photo": "https://cdn.getyourguide.com/img/tour/ea598ceefb359c3b3c0143570c76193eff11908bc430c8a4282213610a1f9e5b.png/146.jpg",
+          "stars": 5,
+          "reviews": 12,
+          "duration": "10 hours"
         }
       ],
       "more": {
@@ -291,7 +291,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Shiba Park\",\"location_id\":\"193\"}",
-      "fetchedAt": "2026-12-19T20:04:29.003Z"
+      "fetchedAt": "2026-12-20T17:43:24.741Z"
     }
   ],
   "disclosure": "**Affiliate Disclosure:** If you book through a link in this post, I may earn a small commission at no extra cost to you. It helps keep this blog running, and all opinions remain my own. Shiba Park Hotel hosted my stay, but the words and photos are all mine.",

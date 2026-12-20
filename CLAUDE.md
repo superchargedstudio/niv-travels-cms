@@ -71,6 +71,14 @@ continue otherwise). Warnings are content to tidy in the editor.
   `lib/render.js`: the post's Location tag field (stored as `city`) if filled, else 1 city → the city, else 1 country →
   the country, else Worldwide (several places, or none set). The editor mirrors this rule (`autoLocation()` in admin.js) and shows it as a tooltip.
 - A country page's route is built from its posts' Cities (cities that belong to that country), not the location tag.
+- Country pages end with two full-width sections, after "All about {Country}" (or the Field notes when that's not shown) and before
+  "Next stop": "Things to do" (sand band, "Make the most of {Country}", the Tours block's own cards: 6 in a row on wide screens (4:5 photos), 3 + 3 on
+  medium (4:3), the Tours sideways scroll on phones; 3 to 5 tours show one row of 3, fewer hide it; "All {Country} tours" link) and "Book a
+  flight" (clay band, the full-width boarding pass, with the Trip menu shown even for a country). Data: `plan.tours` (a `gyg` block,
+  default search = the country name, tracked as `cmp=destination-<id>`) and `plan.flights` (a `flights` block: `to`, `code`), set in
+  the editor's "Plan your trip" panel; switching one off removes it. `planSections()` in `lib/pages.js`, styles in `destinations.css`.
+  `npm run tours` refreshes `content/countries.json` too. Georgia searches "Tbilisi" (plain "Georgia" returns the US state); Scotland
+  flies to Edinburgh (EDI). The Field notes list marks the section being read (`site.js`), like a post's contents list.
 - Country page title: `Explore {Country}: Travel Guides, Facts, & Tips {build year}` ("the" before United Kingdom etc.).
   Meta description: `{Subheading}. {n} travel posts featuring {Country}, including {top 3 cities}.`, dropping cities until it fits 158 characters.
 - `/destinations` (`renderDestinations` in `lib/pages.js`) shows every country with published posts as a postcard: up to 3
@@ -109,14 +117,17 @@ continue otherwise). Warnings are content to tidy in the editor.
   listing every city's cheapest fare that month, as a return trip (the trip menu hides). Month options are names only, put in
   order by site.js (This month, Next month, then names), so built pages never go stale. Skyscanner widget code pasted on an empty line becomes a Flights block.
 - Tours (`gyg` block: `src`, `count`, optional `heading`; `gygCard()` in `lib/render.js`, styles in `post.css`, the phone's ← → in `site.js`)
-  shows GetYourGuide tours in our own style: photo, title, description (full cards only), rating with its count, duration, and a Book
+  shows GetYourGuide tours in our own style: photo, title, description (full cards only), rating with its count (on vertical cards, i.e. rows of 3, phones and country pages, 1,000+ shortens to one decimal: 7,950 → (7.9K);
+  horizontal full cards keep the full number), duration, and a Book
   button; no prices (they would go stale). `src` is what the editor pasted: a GetYourGuide link (city, tour or several tours, search),
   widget code, or words to search. The tours are fetched on Save (`lib/gyg.js`, from the page GetYourGuide's own widget loads; it has no
   CORS, so browsers can't read it) and stored in the block (`tours`, `more`, `key`, `fetchedAt`), so pages are complete HTML and visitors
   never call GetYourGuide. `npm run tours` (run by publish before the build) refreshes blocks older than a week, writing the post files
   without touching their dates; a failed fetch keeps the old tours. Layout by count: 1–3 on a desktop (1–2 on a phone) are full cards,
-  stacked; 4+ on a desktop are compact cards in rows of 3 with the leftover row on top (4: 2/2, 5: 2/3, 7: 2/2/3) and a "Book ↗" link in place of the button; 3+ on a phone scroll
-  sideways with ← → under the row. Under 761px wide the phone layout applies. Links carry partner ID S2DTQS4 and the widget's `cmp`
+  stacked (a clay line down the left edge; wherever the photo sits on top, the clay line runs between photo and words instead); 4+ on a desktop are compact cards in rows of 3 with the leftover row on top (4: 2/2, 5: 2/3, 7: 2/2/3) and a "Book ↗" link in place of the button; 3+ on a phone scroll
+  sideways with ← → under the row. Under 761px wide the phone layout applies. City and search results leave out transport (`isTransport()` in `lib/gyg.js`: anything at an airport, private/shared/one-way
+  transfers, "Transfer from X to Y", shuttles, colectivos), fetching a few extra so the count holds; activities that include a pickup
+  ("… with return transfer") stay, and hand-picked tours are never filtered. Links carry partner ID S2DTQS4 and the widget's `cmp`
   (else the post's slug). Tour photos load from GetYourGuide's CDN (`/146.jpg`, 709 × 532). All 116 GetYourGuide widget embeds were
   converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block. The old `linkhighlight` tour
   cards stay as they are.

@@ -284,3 +284,19 @@
     row.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
   });
 })();
+
+// Destination pages: the Field notes list marks the section being read, like a post's contents list (post.js).
+{
+  const links = [...document.querySelectorAll('.dx-notes__side ol a')];
+  if (links.length) {
+    const heads = links.map(a => document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))));
+    const mark = () => {
+      let cur = 0;
+      heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top < innerHeight * 0.3) cur = i; });
+      links.forEach((l, i) => l.classList.toggle('active', i === cur));
+    };
+    addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    addEventListener('resize', mark);
+    mark();
+  }
+}

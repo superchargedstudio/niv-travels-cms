@@ -572,3 +572,14 @@ select.add { width: 100%; }
 .cv-sw__more { display: grid; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed #d8d0c2; }
 .cv-sw__sw { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
 .cv-sw__more .cv-sw__it { margin-top: 6px; }
+
+/* Country page: Plan your trip panel (planPanel() in admin.js) */
+.pl { display: grid; gap: 10px; }
+.pl__sw { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13.5px; cursor: pointer; }
+.pl__body { display: grid; gap: 8px; margin: 0 0 8px 24px; }
+.pl__body label { display: grid; gap: 4px; }
+.pl__body label span { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.pl__body small { font-size: 12px; color: var(--muted); line-height: 1.4; }
+.pl__two { grid-template-columns: 1fr 1fr; }
+.pl__two small { grid-column: 1 / -1; }
+.pl__tours { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.4; color: var(--ink); }

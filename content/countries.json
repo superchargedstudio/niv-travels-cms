@@ -152,7 +152,87 @@
         "type": "paragraph",
         "text": "I worked from Deosma in Barranco, and my favourite café to work from was Puku Puku. In Cusco and Arequipa, I worked from Selina, with plenty of cosy cafés for backup. Peru is mostly Spanish-speaking, and while you'll find English in tourist areas, a few basic phrases will save you from accidentally ordering something strange. Trust me on that."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Peru",
+        "count": 6,
+        "tours": [
+          {
+            "id": 479944,
+            "title": "Paracas: Ballestas Islands Guided Boat Tour",
+            "text": "Explore the Ballestas Islands on a guided tour from Paracas in a boat. Discover the Candelabra of Paracas, penguins, sea lions, and thousands of guano birds.",
+            "url": "https://www.getyourguide.com/paracas-l32470/paracas-ballestas-islands-guided-boat-tour-t479944/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/9dcccbfe4d58dcae62ef2735b757d78b5ba216c1fa134a2a4a420ef7fe03085d.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1396,
+            "duration": "2 hours"
+          },
+          {
+            "id": 633161,
+            "title": "From Arequipa: Colca Canyon Full-Day Guided Tour with Meals",
+            "text": "Discover the Colca Canyon on a day trip from Arequipa. See the Andean condor in its natural habitat at the Condor's Cross, and enjoy a buffet lunch of traditional Andean dishes.",
+            "url": "https://www.getyourguide.com/arequipa-l2859/from-arequipa-colca-canyon-full-day-guided-tour-with-meals-t633161/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/495d40be6dd2377c66ad38c139d718f0ff015e0e9c6ecb875729c7697743ff26.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 1878,
+            "duration": "14 hours"
+          },
+          {
+            "id": 313598,
+            "title": "Lima: Paracas & Huacachina Premium Day Trip and Sunset Toast",
+            "text": "Explore Paracas and Huacachina by luxury bus on a day trip from Lima with hotel pickup. Enjoy a Ballestas Islands tour, visit a pisco vineyard, ride dune buggies, sandboard, and enjoy a desert sunset.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 3078,
+            "duration": "1 day"
+          },
+          {
+            "id": 782590,
+            "title": "Huacachina: Real Sandboarding/Sandskiing, Dune Buggy, Après-Ski, and Sunset Bonfire",
+            "text": "Experience the ultimate Huacachina adventure!\nExtreme dune buggy, professional sandskiing or sandboarding, professional instructors, sunset with snacks, cocktails, and après-ski!",
+            "url": "https://www.getyourguide.com/ica-l1608/huacachina-real-sandboardsandski-experience-at-sunset-on-a-crazy-dune-buggy-t782590/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/d27740dc1c1a5130476c2b2d33dc33212deab2b3d8a169a82bf082d68d667400.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 756,
+            "duration": "4 hours"
+          },
+          {
+            "id": 1026192,
+            "title": "Huacachina: Sandboarding, sunset, bonfire, Insta360 camera, drone and 4WD dune buggy",
+            "text": "Drone and Insta360 video in the desert with professional snowboarding or skiing gear.\nDune buggy ride, ending at sunset with snacks and pisco/wine, as well as a campfire and marshmallows on the dune",
+            "url": "https://www.getyourguide.com/ica-l1608/huacachina-sandboardingsand-skiingsunset-videos-with-drone-and-4wd-dune-buggy-t1026192/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/9e0b0612c01623a56d0997f9d67f01ee12b6f5f49a5a6b2a082d3a3d14de6cf2.jpeg/146.jpg",
+            "stars": 5,
+            "reviews": 368,
+            "duration": "4 hours"
+          },
+          {
+            "id": 590957,
+            "title": "Machu Picchu: Official Ticket – Choose Circuit 1, 2 or 3",
+            "text": "Book your official Machu Picchu ticket and choose Circuit 1, 2 or 3. We handle the booking process with the Ministry of Culture and send your entry ticket as a PDF via WhatsApp and email.",
+            "url": "https://www.getyourguide.com/urubamba-l164518/machu-picchu-entrance-ticket-to-circuit-2-t590957/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+            "photo": "https://cdn.getyourguide.com/img/tour/23368dd1a6cbed1e0cf9f9948e85356c015816e18e12caadd46105dd7b8cc0b8.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 376,
+            "duration": "2.5 - 6 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Peru&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-peru",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-peru\",\"q\":\"Peru\"}",
+        "fetchedAt": "2026-12-20T17:44:30.726Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Peru",
+        "code": "PE"
+      }
+    }
   },
   {
     "name": "Japan",
@@ -282,7 +362,91 @@
         "type": "paragraph",
         "text": "For a first stop in Japan, that contrast was a gift. Arriving somewhere calm helped me ease into the culture: I could take in Tokyo on my own terms, then return to silence at the end of a loud day. If you'd rather be in the middle of the noise, Shibuya or Shinjuku are your neighbourhoods."
       }
-    ]
+    ],
+    "topPosts": [
+      "park-hotel-tokyo-review",
+      "shiba-park-hotel-tokyo-review"
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Japan",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1507565,
+            "title": "From Kanazawa: Shirakawa-go and Takayama Day Trip by Bus",
+            "text": "Discover Shirakawa-go and Takayama on a full-day bus tour from Kanazawa. Explore the UNESCO World Heritage village of Shirakawa-go and the historic town of Takayama at your own pace.",
+            "url": "https://www.getyourguide.com/kanazawa-l32537/from-kanazawa-shirakawa-go-and-takayama-day-trip-by-bus-t1507565/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/f468ee8e3e1ff8c286b2830cdc51b886029a512b52c2851d70d3cef80a6441ef.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 218,
+            "duration": "8 hours"
+          },
+          {
+            "id": 643114,
+            "title": "Hiroshima Peace Park, Museum & Atomic Bomb Dome \"Group Tour\"",
+            "text": "Join a walking tour of Hiroshima Peace Memorial Park and Museum. Explore the Atomic Bomb Dome, Peace Memorial Museum, Cenotaph, and hidden gems while learning Hiroshima’s message of peace.",
+            "url": "https://www.getyourguide.com/hiroshima-l32662/private-historical-highlights-of-hiroshima-t643114/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/dbaaa6d009acf49924c7c862d1fab392bbeba61fc3f6ffe87bf27d07333bae3f.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 690,
+            "duration": "2 hours"
+          },
+          {
+            "id": 1164649,
+            "title": "Sapporo Teine All-Inclusive Ski & Snowboard Private Class",
+            "text": "An all-inclusive ski day at Sapporo Teine with round-trip transfers, equipment rental, lift tickets, and on-site assistance from a local driver. Enjoy a smooth and worry-free winter experience.",
+            "url": "https://www.getyourguide.com/sapporo-l32644/sapporo-teine-premium-small-group-all-inclusive-ski-day-t1164649/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/438d86666b96e05e67fd67802718935df15bc651c9e909b0a64db29d1b57a652.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 15,
+            "duration": "5 - 8 hours"
+          },
+          {
+            "id": 1294774,
+            "title": "Kyoto: Sumo Show, Challenge & Wrestler Photo with Drinks",
+            "text": "Watch live sumo matches, with selected guests invited into the ring for a once-in-a-lifetime cultural experience in Kyoto.",
+            "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-sumo-show-with-sushi-dinner-interactive-experience-t1294774/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/daa6dfa75b4bf1e43c6c4e2bb1025a0db566280875b0defb4be89c8af395e94c.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 2383,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1074537,
+            "title": "Hiroshima & Miyajima: 2 UNESCO Sites 1-Day Small Group Tour",
+            "text": "Discover Hiroshima in a day: visit Miyajima’s Itsukushima Shrine, stroll Omotesando, and explore the Atomic Bomb Dome and Peace Memorial Museum.",
+            "url": "https://www.getyourguide.com/hiroshima-l32662/hiroshima-miyajima-65h-guided-tour-dome-park-shrine-t1074537/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/c733df5a5b3cc9df26588433a47a0cddf76522b501d491fcd31530e12a0671d1.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 344,
+            "duration": "6.5 hours"
+          },
+          {
+            "id": 792363,
+            "title": "Tokyo: Mt Fuji & Oishi Park & Lake Kawaguchi & Oshino Hakkai",
+            "text": "Embark on a day trip from Tokyo to Mount Fuji area. Capture the picture-perfect Chureito Pagoda, discover Oshino Hakkai and Saiko Village, unwind with tranquil walks by Lake Kawaguchiko & Oishi Park.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+            "photo": "https://cdn.getyourguide.com/img/tour/1d0a215a5b58a450ede839899f705bd166b31fe0dae24254e1e5265a52bc35de.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 7950,
+            "duration": "10 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Japan&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-japan",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-japan\",\"q\":\"Japan\"}",
+        "fetchedAt": "2026-12-20T17:44:31.150Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Japan",
+        "code": "JP"
+      }
+    }
   },
   {
     "name": "Colombia",
@@ -435,7 +599,87 @@
         "type": "paragraph",
         "text": "I had no issues with the internet throughout my stay and came across plenty of cafés and coworking spaces for productive work sessions. I stayed in an Airbnb and thoroughly enjoyed it. El Poblado, Medellín's hip, trendy neighbourhood of chic restaurants and cute cafés, is the centre of it all."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Colombia",
+        "count": 6,
+        "tours": [
+          {
+            "id": 829043,
+            "title": "Coffee tour at Finca Ocaso de Salento in English",
+            "text": "On our traditional tour, you'll get a firsthand look at the process of producing Colombian coffee. You'll get to see our plantations and pick coffee like a true Colombian picker.",
+            "url": "https://www.getyourguide.com/salento-colombia-l32675/salento-ocaso-farm-coffee-sightseeing-tour-english-tour-t829043/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/020a5bc69a03349afcecbe93f5c7404d09dfaf9acef217d5d4406277ceb8c870.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 432,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 162638,
+            "title": "Medellin: Guatape Tour with Boat, Breakfast, Lunch & Llamas",
+            "text": "Join a tour from Medellin and explore Guatapé in style with premium transport, an expert guide, a boat tour, and local cuisine. Visit a llama farm and the Piedra del Peñol, and so much more.",
+            "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 15938,
+            "duration": "10.5 hours"
+          },
+          {
+            "id": 443366,
+            "title": "Medellín: Comuna 13 Graffiti Tour w/Street Food & Cable Car",
+            "text": "Experience Medellín’s powerful transformation on a guided tour through Comuna 13. Meet inspiring locals, taste street food, and ride the cable car for unforgettable views.",
+            "url": "https://www.getyourguide.com/medellin-l1215/medellincomuna-13-graffitistreet-food-cable-carpanoramic-t443366/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/2dae0e445cd442eeffe7259e68f0dc9b459875825ad8bb0954f9a3541c2b94a9.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 7415,
+            "duration": "4 hours"
+          },
+          {
+            "id": 420286,
+            "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
+            "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
+            "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 11611,
+            "duration": "4 hours"
+          },
+          {
+            "id": 886628,
+            "title": "Zipaquira & Guatavita Lake: Visit Top 5 Sights/Pickup",
+            "text": "Visit 5 must-see places, including Zipaquira Salt Cathedral and Guatavita Lagoon. Enjoy guidance in English and Spanish, plus pickup and drop-off, while maximizing your day and saving money.",
+            "url": "https://www.getyourguide.com/bogota-l361/new-cheapest-zipaquira-guatavita-lake-top-5-sites-pickup-t886628/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/556987f1e255a93b24bda264078618374c6014c7431f07c030d145f399858a87.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1270,
+            "duration": "12 hours"
+          },
+          {
+            "id": 1441720,
+            "title": "Guatapé from Medellín: Piedra del Peñol, Boat Ride + Giant Head and Lunch",
+            "text": "Discover Guatapé from Medellín: visit the Piedra del Peñol, cruise the reservoir, take in unique landscapes, and see the impressive 3D Giant Head for an unforgettable experience.",
+            "url": "https://www.getyourguide.com/guatape-l114702/guatape-from-medellin-piedra-del-penol-boat-ride-giant-christ-and-lunch-t1441720/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+            "photo": "https://cdn.getyourguide.com/img/tour/fc4317e75d3a89065f576445eca57c7d9a2588638c707c4e72028d5cda930077.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 542,
+            "duration": "10.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Colombia&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-colombia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-colombia\",\"q\":\"Colombia\"}",
+        "fetchedAt": "2026-12-20T17:44:32.257Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Colombia",
+        "code": "CO"
+      }
+    }
   },
   {
     "name": "Vietnam",
@@ -628,7 +872,87 @@
         "label": "Regions",
         "value": "North, Centre, South"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Vietnam",
+        "count": 6,
+        "tours": [
+          {
+            "id": 659753,
+            "title": "Hanoi: 2-Day Lan Ha & Halong Bay 5-Star Cruise with Balcony",
+            "text": "Discover Lan Ha and Ha Long Bays aboard a 5-star luxury cruise with private balcony cabins and bathtubs in every room. Enjoy kayaking, swimming, cooking classes, sunset parties, and stunning bay views",
+            "url": "https://www.getyourguide.com/hanoi-l205/hanoi-2-days-lan-ha-halong-bay-5-star-cruise-with-balcony-t659753/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/4280428f5e2784649fed0f34aaf0788ae6b8c1922e17cdf6e891feb02bf5b445.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 6230,
+            "duration": "2 days"
+          },
+          {
+            "id": 60689,
+            "title": "Cu Chi Tunnels Guided Tour with AM/PM Departure",
+            "text": "Discover Cu Chi Tunnels on this tour from Ho Chi Minh City. Venture underground to explore the tunnel system, learn how local fighters lived, and try your hand at the shooting range.",
+            "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 25854,
+            "duration": "7 hours"
+          },
+          {
+            "id": 753131,
+            "title": "Can Tho: Floating Market & Mekong's Legacy (About 6 Pax)",
+            "text": "The only Can Tho tour with exclusive local experiences — operated only by our company: Sunrise, Floating Market, unique breakfast, untouched canals, village walk and wood-fired cooking with locals",
+            "url": "https://www.getyourguide.com/can-tho-l164341/can-tho-floating-market-mekong-s-legacy-max-6-pax-t753131/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/fb0d18caa6991ab9c8401eadf62a74f91927208b6774828e45af571fc542d2be.jpg/146.jpg",
+            "stars": 5,
+            "reviews": 2171,
+            "duration": "6 - 6.5 hours"
+          },
+          {
+            "id": 62912,
+            "title": "Hanoi: Water Puppet Show Tickets",
+            "text": "Book your tickets for the Hanoi Water Puppet Show in advance and avoid long queuing and waiting in line at the theater.",
+            "url": "https://www.getyourguide.com/hanoi-l205/hanoi-water-puppet-tickets-with-hotel-delivery-t62912/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/8ad54358a94a59d1f0070016ab0409c353ffe1bcb543e22277a52c829adbade6.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 10308,
+            "duration": "30 - 50 minutes"
+          },
+          {
+            "id": 420319,
+            "title": "Hanoi: Ninh Binh, Bai Dinh/Hoa Lu, Trang An, & Mua Cave Tour",
+            "text": "Discover Vietnam's nature and history on a day trip from Hanoi to Ninh Binh with a buffet lunch. Explore the Bai Dinh/Hoa Lu Temples, take a boat through Trang An, admire the views from Mua Caves.",
+            "url": "https://www.getyourguide.com/hanoi-l205/hanoi-ninh-binh-bai-dinhhoa-lu-trang-an-mua-cave-tour-t420319/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/decfee7a565833bd151b423b3cbf74a944127592a977be85e88994ae7682d50d.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 12744,
+            "duration": "1 day"
+          },
+          {
+            "id": 121656,
+            "title": "Cu Chi Tunnels & Mekong Delta with Coconut Village Tour",
+            "text": "Discover Cu Chi Tunnels & Mekong Delta on this tour from Ho Chi Minh City. Crawl through historic tunnels, enjoy a sampan boat ride, savor a local lunch and experience the region’s rich culture.",
+            "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-full-day-cu-chi-tunnels-mekong-delta-t121656/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+            "photo": "https://cdn.getyourguide.com/img/tour/a53be1d39de681d5.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 15406,
+            "duration": "10 - 11 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Vietnam&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-vietnam",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-vietnam\",\"q\":\"Vietnam\"}",
+        "fetchedAt": "2026-12-20T17:44:32.801Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Vietnam",
+        "code": "VN"
+      }
+    }
   },
   {
     "name": "Portugal",
@@ -802,7 +1126,87 @@
         "label": "Time zone",
         "value": "UTC +0"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Portugal",
+        "count": 6,
+        "tours": [
+          {
+            "id": 391326,
+            "title": "Aveiro: Moliceiro Boat Cruise + tasting of a local product",
+            "text": "Marvel at the charming city of Aveiro from the comfort of a traditional Moliceiro Boat. Enjoy the picturesque views of the canals while learning some secrets of the beautiful city of Aveiro.",
+            "url": "https://www.getyourguide.com/aveiro-l2459/aveiro-moliceiro-boat-trip-t391326/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/42ed080d34684a652c73120c420f73b3b2f8e027026daae439767394a7482dca.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 1642,
+            "duration": "45 minutes"
+          },
+          {
+            "id": 79596,
+            "title": "Sintra: Pena Palace and Park Entrance Ticket",
+            "text": "Marvel at Pena Palace, one of the most magnificent and recognisable tourist attractions of Portugal. The palace exemplifies the 19th century Romanticism style of architecture and stands atop a rocky peak, which is the second highest point in Sintra Hills.",
+            "url": "https://www.getyourguide.com/sintra-l99/pena-palace-park-skip-the-line-entrance-ticket-t79596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/4091db92aa4fe9d9.jpeg/146.jpg",
+            "stars": 4.3,
+            "reviews": 22482,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 426409,
+            "title": "From Funchal: Ecological Catamaran Dolphin and Whale Watching",
+            "text": "Experience the ultimate dolphin and whale watching experience on our custom-built Eco-catamaran. Cruise offshore in comfort to see marine wildlife, then visit Cabo Girão.",
+            "url": "https://www.getyourguide.com/madeira-l67/from-funchal-ecological-catamaran-dolphin-whale-watching-t426409/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/62f8bc5edd4a8.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 11446,
+            "duration": "2.5 - 3 hours"
+          },
+          {
+            "id": 73660,
+            "title": "From Porto: Douro Valley w/ Boat Tour, Wine Tasting & Lunch",
+            "text": "Take in the landscapes of the Douro Valley on this full-day trip from Porto. Taste port wine and olive oil, enjoy a traditional lunch, and relax with a cruise along the Douro River.",
+            "url": "https://www.getyourguide.com/porto-l151/from-porto-douro-valley-w-boat-tour-wine-tasting-lunch-t73660/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/f2dbaec4f9a85b65.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 24211,
+            "duration": "7 - 10 hours"
+          },
+          {
+            "id": 623626,
+            "title": "Quinta da Regaleira: Skip-the-Line Ticket and Audio Guide",
+            "text": "Explore the Quinta da Regaleira in Sintra at your own pace with a skip-the-ticket line entry and an engaging self-guided audio tour on your smartphone. Learn about the palace, garden, and fountains.",
+            "url": "https://www.getyourguide.com/sintra-l99/quinta-da-regaleira-skip-the-line-ticket-and-audioguide-t623626/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/346730669b92d34fbcee3c29dc046a6107fea4d6d87780a1a28d19dd91dd97a4.jpeg/146.jpg",
+            "stars": 4.3,
+            "reviews": 5480,
+            "duration": "80 minutes"
+          },
+          {
+            "id": 440176,
+            "title": "Lisbon: Sintra, Pena, Regaleira & Cabo da Roca & Cascais Coast",
+            "text": "Discover the magic of Sintra with the iconic Pena Palace and Quinta da Regaleira, with free time at Cabo da Roca and panoramic views of Cascais, Guincho Beach and Estoril. An unforgettable experience!",
+            "url": "https://www.getyourguide.com/lisbon-l42/lisbon-sintra-pena-regaleira-cabo-da-roca-cascais-t440176/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+            "photo": "https://cdn.getyourguide.com/img/tour/63c56ca916676.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 25383,
+            "duration": "9.5 - 10 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Portugal&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-portugal",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-portugal\",\"q\":\"Portugal\"}",
+        "fetchedAt": "2026-12-20T17:44:33.335Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Portugal",
+        "code": "PT"
+      }
+    }
   },
   {
     "name": "Albania",
@@ -936,7 +1340,87 @@
     ],
     "topPosts": [
       "albania-cities-for-travellers"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Albania",
+        "count": 6,
+        "tours": [
+          {
+            "id": 396207,
+            "title": "From Tirana/Durres: Berat UNESCO Heritage & Belshi Lake Tour",
+            "text": "Explore UNESCO-listed Berat with an informative guide. Visit Mangalem and Gorica, explore Berat Castle, snap great photos, and enjoy a scenic stop at Belsh Lake on this fun and relaxed day tour.",
+            "url": "https://www.getyourguide.com/berat-l2798/from-tirana-berat-unesco-heritage-belshi-lake-tour-t396207/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/6446b80315dfe.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 8627,
+            "duration": "9.5 hours"
+          },
+          {
+            "id": 648562,
+            "title": "From Tirana/Durres: Bovilla Lake & Gamti Mountain Day Tour",
+            "text": "Escape Tirana for a scenic adventure to Bovilla Lake and Gamti Mountain. Hike to a spectacular panoramic viewpoint, enjoy fresh mountain air, and travel with convenient pickup and drop-off included.",
+            "url": "https://www.getyourguide.com/tirana-l2468/from-tirana-bovilla-lake-gamti-mountain-hiking-day-trip-t648562/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/d4af68f5b8454fe91c769a7d59425542028e69d8339fb497c35e4a8994f0fb11.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 8253,
+            "duration": "5 - 6 hours"
+          },
+          {
+            "id": 396228,
+            "title": "From Tirana: Kruja Castle, Old Bazaar & Sari Salltik View",
+            "text": "Explore the historic Kruja Castle, one of Albania's most significant landmarks. Discover the country's largest bazaar and browse local handicrafts, and enjoy the Sari Salltik mountain viewpoint.",
+            "url": "https://www.getyourguide.com/kruje-l120770/from-tirana-kruja-castle-old-bazaar-sari-salltik-view-t396228/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/b892d7a712902b291902ded125df2bb5974e14a661d5e3a51288b6a889c7a7ac.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 4247,
+            "duration": "8 hours"
+          },
+          {
+            "id": 1517408,
+            "title": "From Tirana: Bovilla Lake, Kruja Castle and Old Bazaar Day Trip",
+            "text": "Discover Bovilla Lake and Kruja on a day trip from Tirana, Durres, or Golem. Hike to a panoramic viewpoint, explore Kruja Castle, and stroll through the traditional Kruja Old Bazaar.",
+            "url": "https://www.getyourguide.com/durres-l2796/tiranadurresgolem-bovilla-lake-kruja-day-trip-t1517408/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/28076b78abd3e2fd485d711be75a4ee48b594d55d0f933e5aa8f92e1faf33435.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 307,
+            "duration": "8 - 9 hours"
+          },
+          {
+            "id": 1376242,
+            "title": "Durrës: Guided ATV Quad Bike Adventure with Coastal Views",
+            "text": "Discover the natural beauty of Durrës on a thrilling ATV quad bike adventure. Ride through scenic coastal trails, countryside roads, and off-road tracks with a guide.",
+            "url": "https://www.getyourguide.com/durres-l2796/durres-guided-atv-quad-bike-adventure-with-coastal-views-t1376242/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/4a35b0d67cdbc327dba47540ff7c1ead757b20e8961aecabbccf04e5b4ceb022.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 185,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1157949,
+            "title": "Durres/Tirana: Firearms Shooting Adventure with Hotel Pickup",
+            "text": "Discover Albania's most modern shooting range, the newest facility in the Balkans! Real guns, certified instructors and hotel pickup. A bucket-list adventure you won't find elsewhere!",
+            "url": "https://www.getyourguide.com/tirana-l2468/guided-shooting-range-experience-from-durres-or-golem-t1157949/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+            "photo": "https://cdn.getyourguide.com/img/tour/a52249f1341fa37987028e1c593a40c600adabadcc0ef337c830710708ab0da9.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1129,
+            "duration": "2.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Albania&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-albania",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-albania\",\"q\":\"Albania\"}",
+        "fetchedAt": "2026-12-20T17:44:33.763Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Albania",
+        "code": "AL"
+      }
+    }
   },
   {
     "name": "Ireland",
@@ -1072,7 +1556,87 @@
         "label": "Time zone",
         "value": "UTC +0"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Ireland",
+        "count": 6,
+        "tours": [
+          {
+            "id": 45105,
+            "title": "Dublin: Guinness Storehouse Experience",
+            "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
+            "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 27693,
+            "duration": ""
+          },
+          {
+            "id": 91047,
+            "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
+            "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
+            "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 28699,
+            "duration": "13 hours"
+          },
+          {
+            "id": 427062,
+            "title": "Dublin: Cliffs of Moher, Galway & Burren day tour",
+            "text": "Discover the Cliffs of Moher, the colorful city of Galway and the Burren National Park – a perfect blend of nature, history, and Irish culture in one unforgettable trip!",
+            "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 2908,
+            "duration": "13 hours"
+          },
+          {
+            "id": 136751,
+            "title": "From Galway: Full-Day Cliffs of Moher & Burren Guided Tour",
+            "text": "Experience the beauty and wonder of the Wild Atlantic Way as your driver and guide takes you from Galway to the majestic Cliffs of Moher with plenty of stops along the way.",
+            "url": "https://www.getyourguide.com/galway-l804/from-galway-full-day-cliffs-of-moher-burren-guided-tour-t136751/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/f9c60f5327a30291.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 4491,
+            "duration": "8 hours"
+          },
+          {
+            "id": 45319,
+            "title": "From Cork: Ring of Kerry Guided Day Trip",
+            "text": "The Ring of Kerry is a mystical and unspoiled part of Ireland that has attracted visitors for centuries. Spend a day on a tour from Cork to enjoy its spectacular beauty and ancient heritage. Stop in quaint villages and marvel at stunning coastal views.",
+            "url": "https://www.getyourguide.com/cork-l1605/ring-of-kerry-day-tour-from-cork-t45319/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/97a323190a26444a6ba0780ee275b7ba4137272eae5ab873d6fd93de0bc03aa1.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 1951,
+            "duration": "11 hours"
+          },
+          {
+            "id": 21729,
+            "title": "Cork: Jameson Irish Whiskey & Midleton Distillery Experience",
+            "text": "Discover the heart and soul of Irish whiskey at Midleton Distillery Experience. Visit the home of Jameson, Redbreast, Powers, Midleton Very Rare, The Spot Whiskeys, Method and Madness, and Knappogue.",
+            "url": "https://www.getyourguide.com/cork-l1605/jameson-experience-whiskey-tour-in-cork-t21729/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+            "photo": "https://cdn.getyourguide.com/img/tour/af4d1cc3e542fcae6260f34fa1c140be9691aafc2127b0044e438b8a94aa49cb.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 749,
+            "duration": "75 minutes"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Ireland&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-ireland",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-ireland\",\"q\":\"Ireland\"}",
+        "fetchedAt": "2026-12-20T17:44:34.086Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Ireland",
+        "code": "IE"
+      }
+    }
   },
   {
     "name": "Worldwide",
@@ -1250,7 +1814,87 @@
         "label": "Time zone",
         "value": "UTC +4"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Tbilisi",
+        "count": 6,
+        "tours": [
+          {
+            "id": 573712,
+            "title": "From Tbilisi to Kazbegi, Ananuri, Gudauri & Gergeti",
+            "text": "Embark on a full-day tour from Tbilisi to the Caucasus Mountains. Explore Ananuri Fortress, visit Gergeti Church, enjoy stunning views from Gudauri, and experience traditional Georgian honey tasting",
+            "url": "https://www.getyourguide.com/tbilisi-l1379/from-tbilisi-to-kazbegi-ananuri-gudauri-gergeti-t573712/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/118201313bc23c24ae26248e5cd5e0205aff46a3e1a0da02407bab5bde72e2ff.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 7682,
+            "duration": "10.5 hours"
+          },
+          {
+            "id": 488105,
+            "title": "Kakheti Wine Region Tour + 10 Premium Wine Tastings & Sunset",
+            "text": "Get an in-depth look at the traditional winemaking process and discover the highlights of the Kakheti Wine Region on a guided trip from Tbilisi. Savor the nuances of 10 wines during included tastings.",
+            "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-kakheti-wine-region-tour-with-10-wine-tastings-t488105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/64afbe001ae25.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 3906,
+            "duration": "10 hours"
+          },
+          {
+            "id": 465573,
+            "title": "Mtskheta, Jvari, Bazaar, Chronicles of Georgia & Wine Cellar",
+            "text": "A 5-hour soulful journey through UNESCO sites, calm views, bazaar tastes, and quiet emotions. Not a history lesson, but inner peace, connection, and unforgettable sacred moments.",
+            "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-mtskheta-jvari-bazaar-chronicles-of-georgia-wine-t465573/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/c8fed9d81fddd3899956fb0bc2cf8fd8e468b22df5e9fb2b61640ded7332f80e.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 2271,
+            "duration": "5 hours"
+          },
+          {
+            "id": 465021,
+            "title": "Tbilisi: Khinkali & Khachapuri Cooking Class with Wine",
+            "text": "Make Khinkali. Bake Khachapuri. Sip Georgian Wine. Fall in love with Georgia! Looking for things to do in Tbilisi or fun indoor activities? Join a Georgian cooking class at St.Bunny.",
+            "url": "https://www.getyourguide.com/georgia-l169103/sooking-slass-khinkali-khachapuri-in-tbilisi-t465021/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/c92674e9217ad67e.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1727,
+            "duration": "2.5 hours"
+          },
+          {
+            "id": 1431482,
+            "title": "From Tbilisi: Kazbegi & Gudauri Tour with Flexible Return",
+            "text": "Visit Zhinvali, Ananuri Fortress, Gudauri, and Gergeti. Travel with your luggage, stay in Gudauri or Kazbegi (Stepantsminda), and return to Tbilisi on your chosen date from Gudauri or Kazbegi!",
+            "url": "https://www.getyourguide.com/stepantsminda-l2762/from-tbilisi-kazbegi-gudauri-tour-with-flexible-return-t1431482/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/7e9f6833f4716149e1fa5bd6dc658160ea889bde40fc195e10886e14bd2dcd35.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 524,
+            "duration": "8 hours"
+          },
+          {
+            "id": 1392592,
+            "title": "From Tbilisi: Daily Armenia Tour – Sevan, Dilijan & Yerevan",
+            "text": "Discover Armenia from Tbilisi! Visit Haghpat Monastery, Lake Sevan, Sevanavank, Dilijan, and Yerevan’s Cascade Complex and iconic landmarks on a scenic journey.",
+            "url": "https://www.getyourguide.com/tbilisi-l1379/from-tbilisi-armenia-day-tour-lake-sevan-dilijan-yereva-t1392592/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+            "photo": "https://cdn.getyourguide.com/img/tour/399e58a6aba7e805f9941d5c002b8bb7461a18c6ae5bf36626cc929bac62fe0e.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 126,
+            "duration": "16.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Tbilisi&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-georgia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-georgia\",\"q\":\"Tbilisi\"}",
+        "fetchedAt": "2026-12-20T17:44:55.051Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Georgia",
+        "code": "GE"
+      }
+    }
   },
   {
     "id": "malaysia",
@@ -1403,7 +2047,87 @@
         "type": "paragraph",
         "text": "By day, Penang Hill is uber touristy, cheesy and gimmicky, with a good view. What made the trip worth it was The Habitat, a rainforest discovery centre tucked away from the crowds. It's an eco-conscious escape into lush greenery, and for a moment, it felt like I had the entire forest to myself."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Malaysia",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1326681,
+            "title": "Cameron Highlands: Mossy Forest Land Rover Memories Half-day",
+            "text": "Explore the Cameron Highlands on a guided tour in a classic Land Rover. Visit the Mossy Forest, BOH Sungei Palas Tea Plantation, and a strawberry farm.",
+            "url": "https://www.getyourguide.com/cameron-highlands-l182324/cameron-highlands-mossy-forest-land-rover-memories-t1326681/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/ce8bbfebe21aaca5aa45b2d45793fea1b7440837b6d4448344c1b4b551789b12.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 308,
+            "duration": "4 hours"
+          },
+          {
+            "id": 1069974,
+            "title": "Sandakan: 3D2N The Wild Heart of Borneo River Secrets",
+            "text": "Travel from Sandakan to the Kinabatangan wilderness to spot wildlife beneath lush forest canopies. Stay in air-conditioned accommodation with a private bathroom, with airport transfers included.",
+            "url": "https://www.getyourguide.com/sandakan-l1894/sandakan-3d2n-the-wild-heart-of-borneo-river-secrets-t1069974/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/c23ff554d349161fcf3d109d05d1248d099d1b3ccbaae28d4425e786ec62f6ba.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 207,
+            "duration": "3 days"
+          },
+          {
+            "id": 672622,
+            "title": "Penang Plates Food Tour with 15+ Tastings",
+            "text": "Take a deep dive into Penang's rich food culture and history. Meet the people behind the food, salivate over 15+ tastings, and discover what makes up this island's vibrant food scene.",
+            "url": "https://www.getyourguide.com/george-town-malaysia-l35680/penang-plates-food-tour-with-15-tastings-t672622/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/c6f0a9a5b514bf938ba64fc18440238e2a264a707238ed0c8e95dd18fbcf3818.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1194,
+            "duration": "4 hours"
+          },
+          {
+            "id": 1149414,
+            "title": "Kuching: Bako Nature & Wildlife Discovery",
+            "text": "Explore Borneo’s premier national park on a guided day trip with thrilling boat rides, wildlife encounters, and jungle trekking before returning to Kuching.",
+            "url": "https://www.getyourguide.com/kuching-l2067/kuching-guided-day-trip-to-bako-national-park-t1149414/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/3c6251820e05024525e8f256023a52b13e620cf497b752fc3ea48bf33d722667.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 65,
+            "duration": "7 hours"
+          },
+          {
+            "id": 1362689,
+            "title": "Cameron Highlands: Mossy Forest, Tea Plantation & Rover Tour",
+            "text": "Discover the Cameron Highlands on a guided tour. Explore the Mossy Forest, visit the BOH Tea Plantation, and enjoy a scenic ride in a Land Rover.",
+            "url": "https://www.getyourguide.com/boh-tea-plantation-l144951/cameron-highlands-mossy-forest-tea-plantation-rover-tour-t1362689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/aaa73c14ceaa6b0a54735247cd983b1b97da7cd30f07a0e38f67250150e8be8a.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 65,
+            "duration": "4 hours"
+          },
+          {
+            "id": 804771,
+            "title": "Langkawi Jet Ski Tour to Dayang Bunting with Free Drone Video",
+            "text": "Get ready for an unforgettable 3–4-hour Langkawi escape, perfect for thrill seekers and nature lovers.\n\nBrowse our listings for the new Kilim Mangrove Jet Ski Tour!\nPrice starts at RM499 only!",
+            "url": "https://www.getyourguide.com/langkawi-l903/langkawi-jet-ski-tour-dayang-bunting-free-drone-video-t804771/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+            "photo": "https://cdn.getyourguide.com/img/tour/d33540f0509f2c36481521c1443523af7b6ed28aabee6325e301e42ce6b38a08.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 733,
+            "duration": "4 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Malaysia&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malaysia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-malaysia\",\"q\":\"Malaysia\"}",
+        "fetchedAt": "2026-12-20T17:44:34.928Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Malaysia",
+        "code": "MY"
+      }
+    }
   },
   {
     "id": "united-kingdom",
@@ -1537,7 +2261,87 @@
         "type": "paragraph",
         "text": "Up the coast, the Giant's Causeway comes with a myth I really enjoyed: the Irish giant Finn MacCool is said to have stood up its hexagonal rocks one by one to build a path to Scotland, so the Scottish giant who'd been challenged to a duel had no excuse not to show up."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "United Kingdom",
+        "count": 6,
+        "tours": [
+          {
+            "id": 394918,
+            "title": "Edinburgh: Ride Hogwarts Express, Glenfinnan & Highland Tour",
+            "text": "Escape the city for a day and head to the Scottish Highlands. Follow in the footsteps of the world’s most famous wizard, Harry Potter, and hop aboard the Hogwarts Express on the Jacobite Steam Train.",
+            "url": "https://www.getyourguide.com/edinburgh-l44/from-edinburgh-scottish-highlands-and-hogwarts-express-t394918/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/5fdcbca1545f3.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 918,
+            "duration": "13 hours"
+          },
+          {
+            "id": 1458181,
+            "title": "Margam: Christmas Light Trail at Gothic Castle Entry Ticket",
+            "text": "Experience a festive after-dark Christmas light trail at Margam Country Park with this entry ticket. See the Gothic castle come alive with digital animation and explore interactive light displays.",
+            "url": "https://www.getyourguide.com/port-talbot-l155910/margam-christmas-light-trail-at-gothic-castle-entry-ticket-t1458181/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/0793587a016d7e324ccb41d2b4e692eea736a55726da0bdfd246e39eb9e4a435.png/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1608474,
+            "title": "The London Cabaret Club Show & City Audio Tour",
+            "text": "Enjoy a night of live cabaret in London’s historic Bloomsbury Ballroom. Discover spectacular performances, optional gourmet dining, after-show entertainment and a self-guided city audio tour.",
+            "url": "https://www.getyourguide.com/london-l57/the-london-cabaret-club-show-city-audio-tour-t1608474/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/e56d8e2ba93b33b7e05bd27af6284d37925572500e5f5aafb4b3803fa90a47a9.jpg/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "3 hours"
+          },
+          {
+            "id": 388700,
+            "title": "London by Night Bus Tour with Christmas Lights & Live Guide",
+            "text": "Experience the wonder and excitement of London at Christmas time with an open-top bus tour of the best festive light displays.",
+            "url": "https://www.getyourguide.com/london-l57/london-christmas-lights-bus-tour-with-live-guide-t388700/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/618e3673c233f.png/146.jpg",
+            "stars": 4,
+            "reviews": 5962,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1428451,
+            "title": "North Wales Underground Christmas Experience: Zipmas",
+            "text": "Experience Christmas magic in Santa’s underground grotto in North Wales. Explore the Zip World Llechwedd caverns, meet Santa, and enjoy festive activities.",
+            "url": "https://www.getyourguide.com/blaenau-ffestiniog-l160348/north-wales-underground-christmas-experience-zipmas-t1428451/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/ea17542df8e935867677d0e9a2e388a64a012b6dc24cf13005a8cf471c6f84ea.jpg/146.jpg",
+            "stars": 2,
+            "reviews": 1,
+            "duration": "2 hours"
+          },
+          {
+            "id": 1462497,
+            "title": "Coombe Abbey: Christmas Light Trail Entry Ticket",
+            "text": "Experience the magic of Christmas at Coombe Abbey with this entry ticket. Follow a festive light trail through woodland and parkland, and enjoy interactive installations and firepits.",
+            "url": "https://www.getyourguide.com/coventry-england-l32561/coombe-abbey-christmas-light-trail-entry-ticket-t1462497/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+            "photo": "https://cdn.getyourguide.com/img/tour/febeaa5cc9d23d6ee78d36ea531f4f659a4b2526111fedce8d0bfd97710b50a7.png/146.jpg",
+            "stars": 3.7,
+            "reviews": 3,
+            "duration": "1.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=United%20Kingdom&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-united-kingdom",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-united-kingdom\",\"q\":\"United Kingdom\"}",
+        "fetchedAt": "2026-12-20T17:44:35.459Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "United Kingdom",
+        "code": "UK"
+      }
+    }
   },
   {
     "id": "indonesia",
@@ -1700,7 +2504,87 @@
         "type": "paragraph",
         "text": "As for where to base yourself: social buzz, Canggu; culture and nature, Ubud; quiet ocean escape, Uluwatu. Or do what I did: try them all and see what feels right. Just know that Bali has been dealing with heavy tourism in recent years, so factor that into your plans."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Indonesia",
+        "count": 6,
+        "tours": [
+          {
+            "id": 599722,
+            "title": "From Labuan Bajo: Komodo Island Day Tour with Snorkeling",
+            "text": "Discover the top sites of Komodo Island on this full-day trip from Labuan Bajo. Explore Padar Island, relax at Pink Beach, visit Manta Point, and search for Komodo dragons in Komodo National Park.",
+            "url": "https://www.getyourguide.com/labuan-bajo-l106237/labuan-bajo-a-day-tour-of-komodo-island-with-6-destinations-t599722/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/2263622804ce8dcb3ef57c1612ca6fc151ca5acfe37462bd556d5be3cecfdf93.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 2079,
+            "duration": "10 hours"
+          },
+          {
+            "id": 860425,
+            "title": "Yogyakarta Borobudur and Prambanan Temple Tour All Inclusive",
+            "text": "Visit Prambanan in the peaceful morning and Borobudur in the afternoon for a quiet, intimate experience. Enjoy both temples with comfortable hotel pickup and drop-off service in Yogyakarta city area.",
+            "url": "https://www.getyourguide.com/yogyakarta-l349/borobudur-and-prambanan-temple-tour-free-pickup-from-hotel-t860425/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/93f0389dab566576ef89a8723ce3ff6f8fd8e1e82080a8211ef82f16ded84614.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 262,
+            "duration": "4 - 10 hours"
+          },
+          {
+            "id": 651913,
+            "title": "Surabaya or Malang: Tumpak Sewu Bromo & Ijen 3-Day Trip",
+            "text": "Explore East Java on a 3-day, 2-night tour starting from Surabaya or Malang. Visit Tumpak Sewu Waterfall, watch sunrise at Mount Bromo, and hike to the Mount Ijen crater area with a local guide.",
+            "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 1483,
+            "duration": "3 days"
+          },
+          {
+            "id": 1088422,
+            "title": "Bali: Uluwatu Temple Kecak & Fire Dance Show Ticket",
+            "text": "Watch the iconic Kecak & Fire Dance at Uluwatu Temple, a stunning Balinese cultural performance set against the backdrop of a dramatic sunset by the Indian Ocean.",
+            "url": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg/146.jpg",
+            "stars": 4.2,
+            "reviews": 2161,
+            "duration": "1 hour"
+          },
+          {
+            "id": 97437,
+            "title": "Bali: Sunrise Mount Batur Guided Hike with Breakfast",
+            "text": "Hike to the summit of Mount Batur on a guided early-morning trek and watch the sunrise over Bali’s volcanic landscape. Enjoy a light breakfast at the top before descending with your guide.",
+            "url": "https://www.getyourguide.com/bali-l347/bali-sunrise-mount-batur-hike-with-breakfast-t97437/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/3a59e3fbcf6c148c.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 11776,
+            "duration": "5 - 10 hours"
+          },
+          {
+            "id": 620891,
+            "title": "From Malang: 1-Day Mount Bromo Shared Trip",
+            "text": "Experience an unforgettable Mount Bromo tour with stunning sunrise views, a hike to the crater, and hotel pickup. Perfect for adventurers seeking a hassle-free, budget-friendly experience.",
+            "url": "https://www.getyourguide.com/malang-l153180/from-malang-1-day-mount-bromo-shared-trip-t620891/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+            "photo": "https://cdn.getyourguide.com/img/tour/989257418261b56658c606ce15741371cd0d4639ad69814f821b2e36d50ff19e.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 1428,
+            "duration": "10 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Indonesia&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-indonesia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-indonesia\",\"q\":\"Indonesia\"}",
+        "fetchedAt": "2026-12-20T17:44:35.912Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Indonesia",
+        "code": "ID"
+      }
+    }
   },
   {
     "id": "spain",
@@ -1815,7 +2699,87 @@
         "type": "paragraph",
         "text": "Barcelona has beaches, museums, a strong artistic tradition and a thriving tech scene, though it's pricier than other Spanish cities and gets crowded in peak season. Adam, a Canadian travel blogger who lives in Bilbao, weighed up Málaga, Bilbao, Madrid, Valencia, Granada and Barcelona for me in [the best Spanish cities for digital nomads](/posts/spain-digital-nomad-cities)."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Spain",
+        "count": 6,
+        "tours": [
+          {
+            "id": 54011,
+            "title": "Granada: Alhambra & Nasrid Palaces Tour with Tickets",
+            "text": "Discover the Alhambra on a small guided tour. Enjoy priority access to the Alhambra, including the Nasrid Palaces, El Generalife, the Alhambra Gardens, the Medina, and the Alcazaba.",
+            "url": "https://www.getyourguide.com/granada-l207/skip-the-line-alhambra-and-generalife-guided-tour-t54011/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/4d9dcddd2b8d52f0.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 24804,
+            "duration": "3 hours"
+          },
+          {
+            "id": 569659,
+            "title": "Caminito del Rey: Guided Tour and Entry Ticket",
+            "text": "Embark on adventure along the King's Little Path, a one-of-a-kind pathway secured against the sheer cliffs of a narrow ravine in the Málaga province. Enjoy pickup and drop off with a bilingual guide.",
+            "url": "https://www.getyourguide.com/el-chorro-l143817/caminito-del-rey-guided-tour-with-official-guides-and-entry-t569659/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/0dc9f1fd52483eed.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 17742,
+            "duration": "2 hours"
+          },
+          {
+            "id": 194657,
+            "title": "Madrid: Tour Bernabéu Entry Ticket",
+            "text": "Step inside Real Madrid’s iconic home, explore interactive exhibits, and enjoy exclusive access to the changing rooms and benches. Capture panoramic views and discover the club’s legendary history.",
+            "url": "https://www.getyourguide.com/madrid-l46/madrid-tour-bernabeu-entry-ticket-t194657/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/c1547be86dcd0c5c67bb45d16de822a5f4bbade047559e5f68a91e29fca2e32d.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 27867,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 131232,
+            "title": "Seville: Royal Alcázar Entry Ticket",
+            "text": "Enjoy this ticket to the Royal Alcázar of Seville, a beautiful medieval palace that was declared a World Heritage Site in 1987.",
+            "url": "https://www.getyourguide.com/seville-l48/skip-the-line-ticket-royal-alcazar-of-seville-t131232/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/659e0b9da63a5bf7.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 38281,
+            "duration": ""
+          },
+          {
+            "id": 46763,
+            "title": "Jerez de la Frontera: How the Andalusian Horses Dance",
+            "text": "Watch a balletic display by Andalusian horses at the “How the Andalusian Horses Dance\" show in Jerez. Marvel at the skills of the horses and riders as they demonstrate different choreographies.",
+            "url": "https://www.getyourguide.com/jerez-de-la-frontera-l413/-how-the-andalusian-horses-dance--t46763/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/5c0f99f72d766.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 7047,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1233880,
+            "title": "From El Rocío: Doñana National Park 4x4 Tour with Guide",
+            "text": "Explore Doñana National Park on a guided 4x4 tour from El Rocío. Discover the park's diverse ecosystems, learn about its ecology, and spot wildlife with the help of a shared telescope.",
+            "url": "https://www.getyourguide.com/el-rocio-l164357/from-el-rocio-donana-national-park-4x4-tour-with-guide-t1233880/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+            "photo": "https://cdn.getyourguide.com/img/tour/e6c1e09e91f8569f2b781f34baa29d9e73c0b70f9bc2853439a6a1c8d38d88bc.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 210,
+            "duration": "3.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Spain&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-spain",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-spain\",\"q\":\"Spain\"}",
+        "fetchedAt": "2026-12-20T17:44:36.502Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Spain",
+        "code": "ES"
+      }
+    }
   },
   {
     "id": "greece",
@@ -1927,7 +2891,87 @@
         "type": "paragraph",
         "text": "Embrace the tranquillity, relish the uncrowded streets, and witness a quieter side of Greece that only a few get to see. Every island has its own personality too: Crete for food and history, Naxos for authentic island life without the crowds, Milos for landscapes out of a dream."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Greece",
+        "count": 6,
+        "tours": [
+          {
+            "id": 181448,
+            "title": "Athens: Acropolis, Parthenon & Acropolis Museum Guided Tour",
+            "text": "See and learn about the most significant monument in Greece on a group tour or more intimate private experience. Visit the new Acropolis Museum and marvel at findings from this archaeological site.",
+            "url": "https://www.getyourguide.com/athens-l91/acropolis-and-acropolis-museum-tour-t181448/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/5c8a5f89925aa.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 14680,
+            "duration": "2 - 4 hours"
+          },
+          {
+            "id": 406661,
+            "title": "Adamas: Milos & Polyaigos Full-Day Sailboat Tour with Lunch",
+            "text": "Explore the island of Milos and visit the crystal blue waters of the uninhabited Poliaigos Island. Snorkel around the caves of Kleftiko and swim in spots only accessible by boat.",
+            "url": "https://www.getyourguide.com/adamantas-l114062/adamas-milos-polyaigos-full-day-sailboat-tour-with-lunch-t406661/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/8f5e85f309f3fc99.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 2164,
+            "duration": "10 hours"
+          },
+          {
+            "id": 460815,
+            "title": "Naxos: Rina Cave & Koufonisia Full-Day Cruise with BBQ",
+            "text": "Explore paradise on Earth on a cruise from Agia Anna to Koufonisia. Swim and snorkel in turquoise waters, visit the stunning Rina Cave, stop at a secluded island, and enjoy a delicious BBQ on board.",
+            "url": "https://www.getyourguide.com/naxos-l145614/naxos-rina-cave-koufonisi-cruise-rina-cave-swim-with-bbq-t460815/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/644846bf7d898.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 869,
+            "duration": "9.5 hours"
+          },
+          {
+            "id": 691,
+            "title": "Athens: Mythology of Delphi, Museum and Arachova Guided Tour",
+            "text": "Travel to the center of Ancient Greece on a full-day tour from Athens to Delphi. Discover the classical Greek world with a visit to the hilltop ruins, the Temple of Apollo, and more.",
+            "url": "https://www.getyourguide.com/athens-l91/athens-mythology-of-delphi-museum-and-arachova-guided-tour-t691/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/520b1efedb5f6761d50f5581777845a60f44def9490405506520c533f4e95697.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 6312,
+            "duration": "10 hours"
+          },
+          {
+            "id": 331161,
+            "title": "Athens: Acropolis Ticket, Optional Guide & Free Cancellation",
+            "text": "Experience the Acropolis of Athens with a pre-booked ticket sent directly to your phone and two audio guide options. Explore at your own pace and see the UNESCO-listed Parthenon Temple.",
+            "url": "https://www.getyourguide.com/athens-l91/athens-acropolis-skip-the-line-entry-ticket-t331161/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/148d7a9523d6a3b9754217e1c8e4e643fe1136c5423e16c2dbb0105c87184002.jpg/146.jpg",
+            "stars": 4.2,
+            "reviews": 13904,
+            "duration": "2 hours"
+          },
+          {
+            "id": 509492,
+            "title": "From Paros: Antiparos and Despotiko Full-Day Swim Cruise",
+            "text": "Relax, swim, and explore the unique beauty of the Cycladic Sea on a full-day cruise from Paros to Antiparos, Despotiko, and the Blue Lagoon. Discover caves and enjoy Greek food with drinks.",
+            "url": "https://www.getyourguide.com/paros-l88737/from-paros-around-antiparos-and-despotiko-swim-cruise-t509492/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+            "photo": "https://cdn.getyourguide.com/img/tour/68bbd4cc5886e4d5824237676d562788e3d13e2ea132115fbc1381cc771f2b0a.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 800,
+            "duration": "7 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Greece&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-greece",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-greece\",\"q\":\"Greece\"}",
+        "fetchedAt": "2026-12-20T17:44:36.911Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Greece",
+        "code": "GR"
+      }
+    }
   },
   {
     "id": "thailand",
@@ -2080,7 +3124,87 @@
         "type": "paragraph",
         "text": "You can live comfortably on $1,000 to $2,000 a month, and the Destination Thailand Visa lets remote workers stay up to 180 days a year over five years. Pick up a DTAC, True Move or AIS SIM at any 7-Eleven. Thailand is one of the safest countries in South East Asia, too: you'll only find trouble if you go looking for it."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Thailand",
+        "count": 6,
+        "tours": [
+          {
+            "id": 466861,
+            "title": "Koh Lanta: Koh Rok & Koh Haa Snorkel Tour with Lunch Buffet",
+            "text": "Escape by speedboat from Koh Lanta to Koh Rok & Koh Haa, Thailand's premier snorkel spots! Snorkel with Nemo, discover vibrant coral reefs, relax on pristine beaches, and savor a tasty lunch buffet.",
+            "url": "https://www.getyourguide.com/ko-lanta-l32301/lanta-koh-rok-koh-haa-snorkel-beach-tour-by-speedboat-t466861/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/d64552645fdb62d245c33226d26c50d8b308ceb86cb59507f3571b9bbabcaa21.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 975,
+            "duration": "7 - 8.5 hours"
+          },
+          {
+            "id": 539381,
+            "title": "From Koh Samui: Tree Bridge Zipline and Café Experience",
+            "text": "Glide through Koh Samui's jungle, passing hidden waterfalls and panoramic treetop views on this ziplining adventure, with all gear included. Later, recharge at the Tree Bridge Zipline & Café.",
+            "url": "https://www.getyourguide.com/ko-samui-l898/from-koh-samui-tree-bridge-zipline-and-cafe-t539381/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/770d51f214e98c75.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 3344,
+            "duration": "2 hours"
+          },
+          {
+            "id": 448735,
+            "title": "Koh Tao: Islands Snorkeling Highlights Day Tour & Lunch",
+            "text": "Explore the stunning natural beauty of Koh Tao and Koh Nangyuan on a snorkeling day tour. Sail to five of the islands' snorkeling gems, walk on the iconic beach at Nangyuan, and enjoy lunch on board.",
+            "url": "https://www.getyourguide.com/ko-tao-l1563/5-island-day-trip-around-koh-tao-koh-nangyuan-by-sangthong-t448735/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/e108eda365642c23.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 5176,
+            "duration": "7 hours"
+          },
+          {
+            "id": 161331,
+            "title": "Grand Canyon Water Park Ticket",
+            "text": "Enjoy a fun-filled day at Grand Canyon Water Park, the only outdoor water park in Northern Chiang Mai. Float, slide, play, and zipline through a stunning natural canyon with full safety and facilities",
+            "url": "https://www.getyourguide.com/chiang-mai-l271/grand-canyon-water-park-ticket-t161331/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/4a88b2f75428862c0de61bf9002b14df3d35e884a087fef6ef54e52d5b5bf926.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 2764,
+            "duration": ""
+          },
+          {
+            "id": 466582,
+            "title": "Koh Lanta: 4 Islands, Emerald Cave & Koh Kradan by Longtail",
+            "text": "Explore Koh Lanta’s islands by traditional longtail boat with Emerald Cave, snorkeling, and a beach buffet lunch on Koh Ngai. Choose between 2 options, including a route visiting famous Koh Kradan.",
+            "url": "https://www.getyourguide.com/ko-lanta-l32301/koh-lanta-4-islands-emerald-cave-koh-kradan-by-longtail-t466582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/9f3a8a3c2b3e22327fafc54db692a7562eb92f310697acb88448c5af68e6b65f.png/146.jpg",
+            "stars": 4.4,
+            "reviews": 1320,
+            "duration": "7 - 8 hours"
+          },
+          {
+            "id": 1244171,
+            "title": "From Phi Phi: HalfDay Longtail Tour to Maya Bay & Snorkeling",
+            "text": "Explore the stunning Phi Phi Islands on a longtail boat tour. Visit Monkey Beach, Viking Cave, Pileh Lagoon, Loh Samah Bay, and Maya Bay. Snorkel in crystal-clear waters and relax on the beach.",
+            "url": "https://www.getyourguide.com/muang-krabi-l214034/from-phi-phi-half-day-longtail-tour-to-maya-bay-snorkelin-t1244171/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+            "photo": "https://cdn.getyourguide.com/img/tour/09c8e22a83ad0468994146c15fd9ccf541963608aee18c36ba6f257b12a7d0d3.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 931,
+            "duration": "4 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Thailand&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-thailand",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-thailand\",\"q\":\"Thailand\"}",
+        "fetchedAt": "2026-12-20T17:44:37.467Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Thailand",
+        "code": "TH"
+      }
+    }
   },
   {
     "id": "uzbekistan",
@@ -2195,7 +3319,87 @@
         "type": "paragraph",
         "text": "Start with plov, the #1 Uzbek dish, then work your way through streetside shashliks (or have them served dramatically on swords at Khan Chapan in Tashkent), manti dumplings with sour cream, and samsa fresh out of the tandoor. As someone who loves dumplings and momos, manti was the perfect starter, and Platan in Samarkand does amazing ones."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Uzbekistan",
+        "count": 6,
+        "tours": [
+          {
+            "id": 854629,
+            "title": "Seven Lakes Day Trip from Samarkand with Lunch & Tickets",
+            "text": "Cross into Tajikistan for a day at the Seven Lakes of Haft-Kul. See all seven lakes, share warm village bread, and enjoy a lakeside plov lunch in the Fann Mountains.",
+            "url": "https://www.getyourguide.com/samarkand-l32506/tajikistan-seven-lakes-day-tripfrom-samarkand-t854629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/ddf6ce9878031d370785512b912b2f17ae645796476c68279c98f41dadec639f.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1356,
+            "duration": "11 - 12.5 hours"
+          },
+          {
+            "id": 748804,
+            "title": "Best of Tashkent: Premium Amirsoy, Chimgan and Charvak Lake",
+            "text": "Discover Amirsoy, one of the world’s top 25 premier mountain destinations, and enjoy a guided Chimgan Mountains adventure. Glide up the slopes by chairlift and cruise turquoise Charvak Lake by boat.",
+            "url": "https://www.getyourguide.com/tashkent-l1418/tashkent-day-tour-premium-amirsoy-chimgan-and-charvak-lake-t748804/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/f9a559db107f4b69cff5e64b451df30270143f8fd16caaca307cef5ccae93e99.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1479,
+            "duration": "8.5 - 9 hours"
+          },
+          {
+            "id": 1161335,
+            "title": "Tajikistan’s Seven Lakes – All-Inclusive Mountain Adventure",
+            "text": "Haft Kul, Panjakent city– All-Inclusive Seven Lakes Mountain Adventure\nExplore all seven breathtaking lakes of Tajikistan’s Fann Mountains, with transport, guide, and all essential services included.",
+            "url": "https://www.getyourguide.com/panjakent-tajikistan-l190008/samarkand-seven-lakes-day-trip-with-lunch-in-tajikistan-t1161335/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/dce731a219c063078051f1b3c51f8f80ebf259f083385bcb3fc361d20ff851ff.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 362,
+            "duration": "12 hours - 1 day"
+          },
+          {
+            "id": 859232,
+            "title": "Samarkand: Historical Monuments Guided Walking Tour",
+            "text": "Embark on a guided walking tour of Samarkand's historical monuments. Visit the iconic Gur-e-Amir Mausoleum, Registan Square, the Bibi-Khanym Mosque, and the Shah-i-Zinda necropolis.",
+            "url": "https://www.getyourguide.com/samarkand-l32506/samarkand-historical-monuments-guided-walking-tour-t859232/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/74472ea26534254c192e98c9afe465d169a9617beafec38fa76263a9137a76ff.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 1304,
+            "duration": "4 - 4.5 hours"
+          },
+          {
+            "id": 865557,
+            "title": "Bukhara: Ancient City Guided Walking Tour in a Small Group.",
+            "text": "Join a small-group tour with a professional guide to discover Bukhara’s hidden gems and UNESCO World Heritage Sites. Admire the city's architecture as you learn about local history, life, and culture.",
+            "url": "https://www.getyourguide.com/bukhara-l143829/bukhara-walking-tour-with-a-small-group-t865557/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/b2b642e4e2d0d0eff27691d29f5e795f383c8bc6f2ad0ee1937dcb160d773fac.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 714,
+            "duration": "3.5 - 4 hours"
+          },
+          {
+            "id": 917108,
+            "title": "Khiva: Historical City Highlights Guided Walking Tour",
+            "text": "Discover the historic heart of Khiva on a guided walking tour. Explore the UNESCO World Heritage site of Itchan Kala and visit the Allakuli Khan Madrasah, the Islam Khoja Minaret, and more.",
+            "url": "https://www.getyourguide.com/khiva-l179618/khiva-historical-city-highlights-guided-walking-tour-t917108/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+            "photo": "https://cdn.getyourguide.com/img/tour/63432faa73e973c76a50a1cd34fc1f2949f8dbf9644bde0ff430236119475bbe.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 361,
+            "duration": "4 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Uzbekistan&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-uzbekistan",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-uzbekistan\",\"q\":\"Uzbekistan\"}",
+        "fetchedAt": "2026-12-20T17:44:37.805Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Uzbekistan",
+        "code": "UZ"
+      }
+    }
   },
   {
     "id": "mexico",
@@ -2329,7 +3533,87 @@
         "type": "paragraph",
         "text": "Being in the heart of the Americas makes your money stretch further if you're coming from up north, all in the same time zone. And the growing expat and nomad communities mean networking events, meetups and collaborations."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Mexico",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1465855,
+            "title": "Mexico City: Frida Kahlo Casa Azul Ticket + Walking Tour",
+            "text": "Your official timed-entry ticket to Frida Kahlo's Casa Azul, which often sells out days ahead, plus a guided Historic Center walking tour. Reach both points on your own.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-museum-official-entry-ticket-t1465855/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/82a92eab1c5d20c6537cf2e72de0b1814e843139b027f897b4b2ed8a9bdc1b50.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 183,
+            "duration": "1 hour"
+          },
+          {
+            "id": 1519091,
+            "title": "Mexico City: Frida Kahlo’s Casa Azul Ticket & Audio Guide",
+            "text": "Beyond the blue walls, meet Frida through the home she lived in. Explore Casa Azul with museum admission and an audio guide that brings her story closer, at your own pace.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-s-casa-azul-ticket-audio-guide-t1519091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/6ba299b4a9f380a40f197e6de2005c368640500e52db9c33268ed94836d65fa4.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 5,
+            "duration": "2 hours"
+          },
+          {
+            "id": 425721,
+            "title": "Mexico City: Frida Kahlo Museum or Casa Kahlo Entry Ticket",
+            "text": "Visit Frida Kahlo’s legendary Blue House with a ticket, or explore her family story at the brand-new Casa Kahlo Museum (Red House) in Coyoacán.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-museum-ticket-with-digital-guide-t425721/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/107920612add0f4430e60eb105e693e325ad4300843aed5499804a030d4e4b36.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 1625,
+            "duration": "1 hour"
+          },
+          {
+            "id": 1540171,
+            "title": "Pyramids of Teotihuacan & Pre-Hispanic Cave (Small Groups)",
+            "text": "Visit the Pyramids of the Sun and the Moon in a small group, with pickup from your hotel. Walk the Avenue of the Dead, enter a pre-Hispanic cave, and taste Mexican spirits.",
+            "url": "https://www.getyourguide.com/san-juan-teotihuacan-l165488/from-cdmx-pyramids-of-teotihuacan-and-cave-in-a-small-group-t1540171/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/c377b65a588c4f8fa22b83073950ae59c951689435001f701ccf1a76bcefb81c.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 61,
+            "duration": "6 hours"
+          },
+          {
+            "id": 1392500,
+            "title": "Mexico City: Anthropology Museum Tour with Archaeologist",
+            "text": "Explore Mexico's most important museum with a certified archaeologist in a small group of up to 10. Uncover Teotihuacan, Maya, and Mexica treasures — plus lesser-known gems. French tour available.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-anthropology-museum-tour-with-archaeologist-t1392500/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/726eb199547ffd71130456dc7ce131c83dc907864ec2dae71108ac040936f21c.jpeg/146.jpg",
+            "stars": 5,
+            "reviews": 233,
+            "duration": "2.5 hours"
+          },
+          {
+            "id": 1035572,
+            "title": "Frida Kahlo: Blue House Museum Entry Ticket",
+            "text": "Skip the lines and explore the Frida Kahlo Museum (Blue House) in Mexico City. Explore her world, admire her artwork, and discover her legacy!",
+            "url": "https://www.getyourguide.com/mexico-city-l194/frida-kahlo-blue-house-museum-entry-ticket-t1035572/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+            "photo": "https://cdn.getyourguide.com/img/tour/b135b939f751881d1609d1a5a1002f4e95c96ef92c9365eb1dc8a2a56d3ddadf.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 257,
+            "duration": "1 hour"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Mexico&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-mexico",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-mexico\",\"q\":\"Mexico\"}",
+        "fetchedAt": "2026-12-20T17:44:38.120Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Mexico",
+        "code": "MX"
+      }
+    }
   },
   {
     "id": "turkey",
@@ -2403,7 +3687,87 @@
         "type": "paragraph",
         "text": "When you've recovered, go beyond the city: Cappadocia for landscape, the Aegean coast for a slower rhythm, and Istanbul for the full immersive chaos of a city that's been at the centre of the world for a very long time."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Turkey",
+        "count": 6,
+        "tours": [
+          {
+            "id": 26992,
+            "title": "Cappadocia: Göreme Sunrise Balloon Flight Discovery Balloons",
+            "text": "Soar above the unique rock formations of Cappadocia on a hot air balloon flight. Admire the fairy chimneys from a unique perspective, 2,000 feet above the ground, and take in the panoramic vistas.",
+            "url": "https://www.getyourguide.com/cappadocia-l1400/cappadocia-goreme-hot-air-balloon-flight-at-sunrise-t26992/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/caccca8a22c6a7ae078da95e06abce30857983cd234a07ba8e3a835aa9b2e1ba.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 6383,
+            "duration": "3 hours"
+          },
+          {
+            "id": 523484,
+            "title": "Istanbul: Basilica Cistern Fast-Track Entry and Audio Guide",
+            "text": "Enjoy fast-track entry with a complimentary multilingual audio guide app in 11 languages. The skip-the-line ticket is valid all day; visit anytime during official opening hours.",
+            "url": "https://www.getyourguide.com/istanbul-l56/istanbul-basilica-cistern-fast-track-entry-and-audio-guide-t523484/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/d466378b1687f75deb90288044cac96585e152611c32afd1c9da4595b802352f.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 10567,
+            "duration": "1 hour"
+          },
+          {
+            "id": 415437,
+            "title": "Istanbul: Bosphorus Dinner Cruise & Show with Private Table",
+            "text": "Take in sights of the Bosphorus on board the Mega Lüfer Yachts. Enjoy the city view with a 3-course meal while you listen to music and watch live stage performances at private tables.",
+            "url": "https://www.getyourguide.com/istanbul-l56/istanbul-bosphorus-dinner-cruise-show-with-private-table-t415437/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/d45f40745dc8d18a1e48967b1a23508f4fb79653120313b26bf7b6d03fb21424.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 77244,
+            "duration": "3 hours"
+          },
+          {
+            "id": 1498985,
+            "title": "Topkapi Palace and Harem Guided Tour - Skip-the-Ticket-Line",
+            "text": "* Explore Topkapi Palace with a professional licensed guide\n* Save time with skip-the-ticket-line entry\n* Discover the fascinating history of the Ottoman sultans",
+            "url": "https://www.getyourguide.com/istanbul-l56/topkapi-palace-and-harem-guided-tour-skip-the-ticket-line-t1498985/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/a5f705185c5e27abd9eafd12d0405f2b9d87e6c212f4bf74b5ac2ccd5adeacee.jpeg/146.jpg",
+            "stars": 4.1,
+            "reviews": 81,
+            "duration": "20 minutes - 3 hours"
+          },
+          {
+            "id": 592667,
+            "title": "Cappadocia: Sunrise Balloon Flight, Standard or Premium",
+            "text": "Experience a magical sunrise hot air balloon ride in Cappadocia. Choose a premium flight with cave breakfast or a standard option. Both include hotel transfers, champagne, and a flight certificate.",
+            "url": "https://www.getyourguide.com/goreme-l984/cappadocia-sunrise-balloon-flight-standard-or-premium-t592667/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/797be2fcf07473e7596adcec2c71a24efbf552f2275f6478ba18e5aa67761fb5.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1521,
+            "duration": "3 hours"
+          },
+          {
+            "id": 709111,
+            "title": "Istanbul: Hagia Sophia Skip-the-Line Ticket & Museum Option",
+            "text": "Visit Istanbul's Hagia Sophia Grand Mosque with a skip-the-line ticket. Stand in awe of the grand dome, stunning minarets, and exquisite mosaics that reflect its rich history.",
+            "url": "https://www.getyourguide.com/istanbul-l56/istanbul-hagia-sophia-skip-the-line-ticket-museum-option-t709111/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+            "photo": "https://cdn.getyourguide.com/img/tour/bfbacf76d9648b933dcc16824c609e459fcbc2a62049853975671067108da5e0.jpg/146.jpg",
+            "stars": 3.6,
+            "reviews": 7199,
+            "duration": "1 hour"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Turkey&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-turkey",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-turkey\",\"q\":\"Turkey\"}",
+        "fetchedAt": "2026-12-20T17:44:38.529Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Turkey",
+        "code": "TR"
+      }
+    }
   },
   {
     "id": "morocco",
@@ -2574,7 +3938,87 @@
         "label": "Time zone",
         "value": "UTC +1"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Morocco",
+        "count": 6,
+        "tours": [
+          {
+            "id": 593175,
+            "title": "Marrakesh: Majorelle Garden Entry Tickets",
+            "text": "Explore the captivating beauty of Marrakesh's Majorelle Garden, a masterpiece by Jacques Majorelle. Immerse yourself in lush botanical wonders and serene ambiance.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/majorelle-gardens-with-optional-ysl-and-berber-museum-ticket-t593175/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/2bdd5704b794f49d325c0dc75b310f9e0b6d3c75f15687051bb1ab3bb01087cb.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 14742,
+            "duration": "1 hour"
+          },
+          {
+            "id": 743273,
+            "title": "Marrakech: Balloon Activity, Berber Breakfast & Certificate",
+            "text": "Marvel at spectacular views of the Atlas Mountains on a hot air balloon flight near Marrakech. Enjoy a Berber breakfast and receive a commemorative flight certificate - a morning you'll never forget.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-certificate-t743273/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/f4c57fcc36a35d89538182fbef53bc68e3f16a20c4c0307d436268f6a0e702a0.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 18136,
+            "duration": "5 hours"
+          },
+          {
+            "id": 278302,
+            "title": "Marrakech: 2-Day Mount Toubkal Summit Trek 4167m with Meals",
+            "text": "Climb Mount Toubkal (4167m) on a thrilling 2-day trek from Marrakech. Reach the highest peak in North Africa with a professional guide, stunning High Atlas views, and an unforgettable summit adventure",
+            "url": "https://www.getyourguide.com/atlas-mountains-l7918/mt-toubkal-ascent-express-trek-2-days-1-nights-t278302/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/22e8274ac64403185f20755f88f0c4a55f72314d6db71a6fad78e4a3a956ffc0.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 1822,
+            "duration": "2 days"
+          },
+          {
+            "id": 532268,
+            "title": "Fes Medina Walking Tour with Local Guide (3 Hours)",
+            "text": "A 3-hour walking tour of Fes Medina with a licensed local guide. Tanneries, medieval madrasas, hidden alleys — the real Fes that most tourists never find.",
+            "url": "https://www.getyourguide.com/fes-l829/explore-fes-unforgettable-guided-walking-tour-of-the-medina-t532268/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/793fe0aad7e325c889cb6d89b99716d2ab1496c982a8697167898bf1149198c7.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 2107,
+            "duration": "3 - 4.5 hours"
+          },
+          {
+            "id": 665852,
+            "title": "Marrakech: Majorelle Garden, YSL, and Berber Museum Entry",
+            "text": "Discover stunning desert gardens and uncover local art, history with this combo ticket. Encounter Marrakesh's stunning Majorelle, and visit the Yves Saint Laurent Museum and the Museum of Berber Arts.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/majorelle-garden-yves-saint-laurent-berber-museum-entry-t665852/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/dfa9ba8af04bcb3fefc0f1aef50a79c3c33f54397d73463c227e9e20fcff8b0b.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 9657,
+            "duration": "2 hours"
+          },
+          {
+            "id": 601980,
+            "title": "Marrakech: Balloon Flight, Kasbah Rooftop & Berber Breakfast",
+            "text": "Discover Marrakech’s only balloon tour with its own Kasbah. Watch the balloons from the rooftop, then fly for sweeping desert and Atlas views, followed by Berber breakfast and a flight certificate.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-hot-air-balloon-flight-with-berber-breakfast-t601980/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+            "photo": "https://cdn.getyourguide.com/img/tour/7bb33b92a95cd4c95d57616f18fd4938fd259098e5163fc011b5889368230336.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 11518,
+            "duration": "4 - 4.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Morocco&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-morocco",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-morocco\",\"q\":\"Morocco\"}",
+        "fetchedAt": "2026-12-20T17:44:39.009Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Morocco",
+        "code": "MA"
+      }
+    }
   },
   {
     "id": "scotland",
@@ -2629,7 +4073,87 @@
         "type": "paragraph",
         "text": "The best way to take it all in is by walking, hiking or biking through its stunning natural landscapes, which is why it's one of my [countries with mindblowing landscapes](/posts/6-countries-with-mindblowing-landscapes)."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Scotland",
+        "count": 6,
+        "tours": [
+          {
+            "id": 420965,
+            "title": "Edinburgh: Glenfinnan Viaduct, Glencoe & Highlands Day Tour",
+            "text": "Experience the beauty of Glencoe, Fort William, and Glenfinnan Viaduct on a guided day trip from Edinburgh. See the filming sites of many Harry Potter scenes, historic Glencoe, and Loch Shiel.",
+            "url": "https://www.getyourguide.com/edinburgh-l44/from-edinburgh-glenfinnan-glencoe-and-highlands-day-trip-t420965/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/3f0f5a3e3895ce3a.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 10117,
+            "duration": "12 hours"
+          },
+          {
+            "id": 407882,
+            "title": "Edinburgh Castle: Guided Walking Tour with Entry Ticket",
+            "text": "Explore one of the most important fortresses in Scotland’s history with this ticket to Edinburgh Castle. Visit the Great Hall and discover the castle’s action-packed past on a guided walking tour.",
+            "url": "https://www.getyourguide.com/edinburgh-l44/edinburgh-castle-skip-the-line-guided-walking-tour-t407882/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/947d5e9fffeda2d1.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 15017,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1087039,
+            "title": "Lerwick: The Puffin Express - 3-hour South Mainland Tour",
+            "text": "Join us on the Puffin Express, brand new for 2026, as we journey from Lerwick, Shetland's capital, to the very south of Mainland in search of Shetland's favourite birds.",
+            "url": "https://www.getyourguide.com/lerwick-l4558/lerwick-the-puffin-express-3hr-south-mainland-tour-t1087039/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/5c0e84600a6e5dec4d830c69bb636ec65b7672342b77692f5fdfde00539dc44d.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 197,
+            "duration": "3 hours"
+          },
+          {
+            "id": 34299,
+            "title": "Stirling: Stirling Castle Admission Ticket",
+            "text": "Explore a symbol of Scottish independence and a source of national pride with this entry ticket to the castle. Learn about the knights who flocked to the Royal Court to revel in the castle's grandeur.",
+            "url": "https://www.getyourguide.com/stirling-l2624/stirling-stirling-castle-admission-ticket-t34299/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/59ca55f9dbfe7.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 371,
+            "duration": ""
+          },
+          {
+            "id": 560167,
+            "title": "Orkney: West Mainland Group Day Tour",
+            "text": "Join this small group tour and discover some of the most fabulous spots on the West Mainland of Orkney. See dramatic cliffs, coastal scenery, ancient Neolithic sites and more.",
+            "url": "https://www.getyourguide.com/kirkwall-l126233/orkney-west-mainland-group-day-tour-t560167/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/0f2b8df3708ee10e7d472be224319af9697cfcec0acba18e857af17ca9cdac25.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 281,
+            "duration": "5 hours"
+          },
+          {
+            "id": 190023,
+            "title": "Inverness: Isle of Skye and Eilean Donan Castle Day Trip",
+            "text": "See the best of the Isle of Skye on a day tour from Inverness. Discover the island's capital of Portree, explore Lealt Falls, and admire Loch Ness and Eilean Donan Castle along the way.",
+            "url": "https://www.getyourguide.com/kyle-of-lochalsh-l115852/isle-of-skye-and-eilean-donan-castle-tour-from-inverness-t190023/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+            "photo": "https://cdn.getyourguide.com/img/tour/3ebc9c5090b8d10653ac46d727e704baa7c974a516301113a6a143320aa197bd.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 5147,
+            "duration": "12 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Scotland&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-scotland",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-scotland\",\"q\":\"Scotland\"}",
+        "fetchedAt": "2026-12-20T17:44:39.526Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Edinburgh",
+        "code": "EDI"
+      }
+    }
   },
   {
     "id": "kazakhstan",
@@ -2744,7 +4268,87 @@
         "type": "paragraph",
         "text": "If you're a visual person like me, you'll love the Abylkhan Kasteev State Museum of Arts, with its balanced blend of traditional pieces and modern creations. And don't miss Zenkov's Cathedral, a golden, glittering cathedral in Panfilov Park that's said to be the second-tallest wooden church in the world."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Kazakhstan",
+        "count": 6,
+        "tours": [
+          {
+            "id": 565634,
+            "title": "Almaty: Charyn Canyon, Kolsay, and Kaindy Lakes Day Trip",
+            "text": "Discover the natural treasures of Almaty on this guided day trip. Marvel at the peaceful Kaindy and Kolsai lakes before exploring the towering cliffs and red rocks of Black and Charyn Canyons.",
+            "url": "https://www.getyourguide.com/almaty-city-l1414/almaty-charyn-canyon-kolsay-and-kaindy-lakes-day-trip-t565634/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/4e085a0e775a54b6e298d315d3a2210098a024fd1d984018b39f761cb86a5eed.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 2577,
+            "duration": "17 hours"
+          },
+          {
+            "id": 950118,
+            "title": "Winter Shymbulak, Kok Tobe and Big Almaty Lake Without Hiking",
+            "text": "Discover four iconic destinations in one day: Big Almaty Lake, Shymbulak Mountain Resort, Kok Tobe, and the natural hot springs of Alma-Arasan.",
+            "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-and-legendary-almaty-apple-orchard-t950118/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/2a3792aaa0459e85bc11fca6061dc9610e20d3a534bf5503329c9a2cf5b14750.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 528,
+            "duration": "12 hours"
+          },
+          {
+            "id": 489855,
+            "title": "2-Day Tour: Kolsai Kaindy Lakes & Charyn Canyons",
+            "text": "Join a 2-day adventure in Almaty Region with stunning lakes, canyons, and authentic Kazakh culture. Stay in a yurt, enjoy local food, bonfires, and travel with a fun international group of tourists.",
+            "url": "https://www.getyourguide.com/almaty-city-l1414/almaty-kolsai-kaindy-lakes-charyn-canyons-2-day-tour-t489855/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/3ddf2a92d93878ce0e94cafa74467cdc3582d60622ac85f18b568c8761448382.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 1192,
+            "duration": "2 days"
+          },
+          {
+            "id": 921139,
+            "title": "Kolsai, Kaindy, Charyn & Black Canyons: Small-Group Tour",
+            "text": "Tours may be rescheduled due to weather. We’ll notify you in advance.",
+            "url": "https://www.getyourguide.com/almaty-city-l1414/from-almaty-kolsay-lake-charyn-black-canyon-day-tour-t921139/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/140c014abcd1546cfee0893d8493f5aff3f988c95504a0c6f6c203c22cd0ae22.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 648,
+            "duration": "15 hours"
+          },
+          {
+            "id": 921564,
+            "title": "Shymbulak, Bogdanovich Glacier and Oktyabrskaya Cave Hike",
+            "text": "Enjoy a guided hike to Bogdanovich Glacier and Oktyabrskaya Cave after a scenic cable car ride to Shymbulak Ski Resort. Difficulty level: Medium (not suitable for beginners with low fitness levels).",
+            "url": "https://www.getyourguide.com/almaty-city-l1414/shymbulak-bogbanovisch-glacier-and-oktyabrskaya-cave-hike-t921564/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/5236a5175c277d9b642b6955a056ce44ce3e4fcc45b0de4a5126ffbf1d8e484f.png/146.jpg",
+            "stars": 5,
+            "reviews": 134,
+            "duration": "7 hours"
+          },
+          {
+            "id": 1131777,
+            "title": "Aktau: 3-Day Private Mangystau Jeep Tour & Camping",
+            "text": "630 km on-road + 240 km off-road | Private 4WD Jeep | 3 Days / 2 Nights | Camping",
+            "url": "https://www.getyourguide.com/mangystau-l191788/aktau-3-day-mangystau-jeep-tour-with-camping-t1131777/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+            "photo": "https://cdn.getyourguide.com/img/tour/0ae5c16218dbbbed232c6f339f17424e5ef298be70f851852b714d770b64c005.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 56,
+            "duration": "3 days"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Kazakhstan&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-kazakhstan",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-kazakhstan\",\"q\":\"Kazakhstan\"}",
+        "fetchedAt": "2026-12-20T17:44:39.819Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Kazakhstan",
+        "code": "KZ"
+      }
+    }
   },
   {
     "id": "serbia",
@@ -2897,7 +4501,87 @@
         "type": "paragraph",
         "text": "The tech scene is thriving, and I've had the pleasure of collaborating with some of the best creatives here, including my digital design business partners at Nauci Dizajn, Sava Designs and Motion by Staki. English is widely spoken, Ubers are cheap, and a Yettel SIM gave me strong speeds and a generous data package."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Serbia",
+        "count": 6,
+        "tours": [
+          {
+            "id": 139223,
+            "title": "From Belgrade: Novi Sad & Sremski Karlovci Full-Day Tour",
+            "text": "Explore the highlights of northern Serbia on this full-day tour from Belgrade. Discover the charming town of Sremski Karlovci, the historic city of Novi Sad, the unique taste of Bermet wine, and more.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-full-day-northern-serbia-pannonia-legacy-tour-t139223/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/5e6a5802aa21c.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1449,
+            "duration": "8 hours"
+          },
+          {
+            "id": 209859,
+            "title": "From Belgrade: Gems of Eastern Serbia Tour",
+            "text": "Visit the medieval monastery, Manasija. Take a stroll through an 80-million-year-old Resava Cave and unwind in the pristine natural beauty surrounding Veliki Buk Waterfall and Krupaj Spring.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-gems-of-eastern-serbia-tour-t209859/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/a575233d228a36b6.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 651,
+            "duration": "10 hours"
+          },
+          {
+            "id": 41640,
+            "title": "Nis City Tour: Full-Day Trip from Sofia",
+            "text": "Discover Nis, the third largest city in Serbia, on a tour from Sofia. Explore highlights in one of the oldest cities in Europe that has long been considered a gateway between the East and the West.",
+            "url": "https://www.getyourguide.com/sofia-l158/day-tour-to-nis-serbia-from-sofia-t41640/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/9750cf58378509a1ba53a1788ccd91d69b889ed8fc7eabe5bc119aaf49910c00.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 262,
+            "duration": "9.5 hours"
+          },
+          {
+            "id": 183380,
+            "title": "From Sofia: Day Tour to Nis, Serbia with Tickets and Pickup",
+            "text": "A day tour to Serbia from Sofia to better understand the Balkans in all their complexity, history and colorful mixture of cultures and habits.",
+            "url": "https://www.getyourguide.com/nis-siberia-l2081/from-sofia-day-tour-to-nis-serbia-t183380/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/5ba3b51942ed1.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 387,
+            "duration": "10 hours"
+          },
+          {
+            "id": 202822,
+            "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
+            "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-golubac-fortress-and-iron-gate-gorge-tour-t202822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/fb393d0d78ef5f27.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 389,
+            "duration": "10 - 12 hours"
+          },
+          {
+            "id": 529906,
+            "title": "Belgrade: Street Food and Drinks Tour with 20+ Tastings",
+            "text": "Delight your senses with local flavors immersed in stories and local people on a guided food tour of Belgrade. Learn how Serbian cuisine blends global flavors with authentic dishes.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+            "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 333,
+            "duration": "3.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Serbia&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-serbia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-serbia\",\"q\":\"Serbia\"}",
+        "fetchedAt": "2026-12-20T17:44:40.192Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Serbia",
+        "code": "RS"
+      }
+    }
   },
   {
     "id": "montenegro",
@@ -3031,7 +4715,87 @@
         "type": "paragraph",
         "text": "From there, Lake Skadar, the largest lake in southern Europe, is ideal for a peaceful day out among the lily pads by boat or kayak. Hikers and adventurers should head north to Durmitor National Park, with its thrilling hikes and a descent into the Tara River Canyon, Europe's deepest gorge."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Montenegro",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1092604,
+            "title": "Kotor: Boat Tour with Blue Cave, Perast & Submarine Tunnels",
+            "text": "Enjoy a 2h 45min speedboat tour filled with thrills, swimming in crystal-clear waters, and unforgettable moments—experience Kotor Bay like never before!",
+            "url": "https://www.getyourguide.com/kotor-l32202/kotor-boat-tour-with-blue-cave-visit-and-boka-bay-t1092604/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/d91cfc1cb76f0f1bb4415900d8059bd9b4f09cac4ccd23a5eb75f43a8240d808.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 1136,
+            "duration": "3 hours"
+          },
+          {
+            "id": 515446,
+            "title": "From Kotor: 3-Hour Blue Cave Swim and War Tunnels Tour",
+            "text": "Visit the stunning Blue Cave and capture photos to last a lifetime! Explore submarine tunnels, see Mamula Island, snorkel in crystal-clear waters, and admire Our Lady of the Rocks.",
+            "url": "https://www.getyourguide.com/kotor-l32202/kotor-blue-cave-submarine-tunnels-lady-of-the-rocks-tour-t515446/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/cf9fb92cfabf75678c7ab3284a30ebe0c21d11b261c0c042c316e9169ddc9cbf.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 2695,
+            "duration": "3 - 7 hours"
+          },
+          {
+            "id": 1042383,
+            "title": "Bar: Montenegro Highlights Tour for Cruise Passengers",
+            "text": "Make the most of your time in Montenegro on this carefully timed shore excursion. Discover medieval towns, breathtaking viewpoints, and stunning natural landscapes - all with back on time guaranteed.",
+            "url": "https://www.getyourguide.com/bar-montenegro-l145988/bar-montenegro-shore-excursion-with-skadar-lake-cruise-t1042383/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/1951bf87c621fde9051908d23471714aaf252091c25b29c9a0e0e565f3165889.jpg/146.jpg",
+            "stars": 4,
+            "reviews": 115,
+            "duration": "6 hours"
+          },
+          {
+            "id": 436777,
+            "title": "✪ Kotor: Blue Cave, Submarine Base, and Lady of the Rocks Tour",
+            "text": "Cruise on a comfortable speedboat through the Bay of Kotor to the Blue Cave, Our Lady of the Rocks, and a Hidden Submarine Base, a journey through Montenegro’s natural and historic beauty.",
+            "url": "https://www.getyourguide.com/kotor-l32202/kotor-blue-cave-submarine-base-and-lady-of-the-rocks-tour-t436777/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/ea7e38d041283fd0b48bbba4b7c2262bb98445b511cccf5102653d576a511eb1.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 5203,
+            "duration": "3 hours"
+          },
+          {
+            "id": 383087,
+            "title": "From Dubrovnik: Montenegro Day Trip with Boat Cruise",
+            "text": "Discover the unspoiled nature and beauty of the Montenegrin coast and boat combination tour. This tour is a unique way to explore the stunning scenery of Kotor Bay from both the land and sea.",
+            "url": "https://www.getyourguide.com/kotor-l32202/from-dubrovnik-montenegro-day-trip-with-boat-cruise-t383087/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/61b0c4887e1ad.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 2062,
+            "duration": "11 hours"
+          },
+          {
+            "id": 1059127,
+            "title": "From Žabljak: Rafting in Durmitor National Park",
+            "text": "Experience the thrill of rafting down the Tara River in Montenegro. Take a break at the Ljutica River, and enjoy a photo safari under the Tara Bridge.",
+            "url": "https://www.getyourguide.com/pljevlja-l204916/from-zabljak-rafting-in-durmitor-national-park-14km-t1059127/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+            "photo": "https://cdn.getyourguide.com/img/tour/baf2c9ac9586dc0d55ec80d4d9b872ea73e06608b6795f26e296547ac9ea35e3.jpg/146.jpg",
+            "stars": 4.2,
+            "reviews": 134,
+            "duration": "3 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Montenegro&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-montenegro",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-montenegro\",\"q\":\"Montenegro\"}",
+        "fetchedAt": "2026-12-20T17:44:40.638Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Montenegro",
+        "code": "ME"
+      }
+    }
   },
   {
     "name": "India",
@@ -3074,7 +4838,87 @@
         "label": "Time zone",
         "value": "UTC +5:30"
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "India",
+        "count": 6,
+        "tours": [
+          {
+            "id": 492804,
+            "title": "Jaipur: Private Full-Day Sightseeing Tour by Car with Guide",
+            "text": "Explore Jaipur, a UNESCO World Heritage City, on a private full-day tour by air-conditioned car with a guide. Visit iconic landmarks, discover royal history, and enjoy a personalized experience",
+            "url": "https://www.getyourguide.com/jaipur-l1149/jaipur-private-full-day-sightseeing-tour-by-car-with-guide-t492804/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/0fbad54de9a8f88abd54fde9dfaf428e41d4e54b81bbd58a213389595a243b0f.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 2570,
+            "duration": "7 - 8 hours"
+          },
+          {
+            "id": 388225,
+            "title": "Mumbai: Full-Day Sightseeing Tour of Mumbai",
+            "text": "Explore Mumbai on this guided tour with an expert driver guide or a dedicated tour guide, based on the tour option selected and travel in the comfort of an air-conditioned car.",
+            "url": "https://www.getyourguide.com/mumbai-l201/best-of-mumbai-all-inclusive-sightseeing-tour-of-mumbai-t388225/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/5ecb57cb2c80e.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 2306,
+            "duration": "4 - 10 hours"
+          },
+          {
+            "id": 388226,
+            "title": "Mumbai: Elephanta Caves Half-Day Guided Tour with an Expert Guide",
+            "text": "Discover the ancient culture and architecture surrounding the unmissable Elephanta Caves, a UNESCO World Heritage Site, on this tour. Learn about the history and stories from your guide.",
+            "url": "https://www.getyourguide.com/mumbai-l201/mumbai-elephanta-caves-half-day-guided-tour-with-expert-t388226/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/5ecbc64cafa4a.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 1394,
+            "duration": "1.5 - 6 hours"
+          },
+          {
+            "id": 465775,
+            "title": "Agra: Skip-the-Line Taj Mahal & Agra Fort Private Tour",
+            "text": "Explore 2 stunning UNESCO World Heritage Sites on a private guided tour in Agra. See the iconic Taj Mahal at sunrise, explore Agra Fort, and benefit from skip-the-line entry tickets.",
+            "url": "https://www.getyourguide.com/agra-l824/agra-skip-the-line-taj-mahal-agra-fort-private-tour-t465775/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/902df882f302683e54bdf7353c8c072b59ef0f81306a805328abb4b593a84102.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1955,
+            "duration": "3 - 5 hours"
+          },
+          {
+            "id": 363590,
+            "title": "Delhi: Old and New Delhi Private Full or Half-Day Tour",
+            "text": "Join a private half or full-day guided tour of Old and New Delhi with optional entry tickets. Explore Jama Masjid, Chandni Chowk, Humayun’s Tomb, Lotus Temple, India Gate, Qutub Minar, and more.",
+            "url": "https://www.getyourguide.com/new-delhi-l231/delhi-old-and-new-delhi-private-tour-with-optional-lunch-t363590/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/f02ebcec574fe49037f929cd1521c9f39346b44fa92d628d52077f0ae86a5459.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 4897,
+            "duration": "4 - 8 hours"
+          },
+          {
+            "id": 790434,
+            "title": "Munnar: Tea Trail, Tea Factory, and Tea Tasting Tour",
+            "text": "Enjoy a guided walk through a Munnar tea plantation and learn about the local culture and history of tea. Visit the Lockhart Tea Factory and learn about tea tasting.",
+            "url": "https://www.getyourguide.com/munnar-l1555/munnar-tea-trail-tea-factory-and-tea-tasting-tour-t790434/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+            "photo": "https://cdn.getyourguide.com/img/tour/20d29aefb9972c3bdaa3675ea564b77c0cfb28f51e1ad3ecda359667c86b7dcf.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 105,
+            "duration": "3 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=India&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-india",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-india\",\"q\":\"India\"}",
+        "fetchedAt": "2026-12-20T17:44:41.211Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "India",
+        "code": "IN"
+      }
+    }
   },
   {
     "name": "Italy",
@@ -3136,7 +4980,87 @@
         "type": "paragraph",
         "text": "The entire culture is organised around the pleasure of slowing down: three-hour lunches, handmade pasta and wine from the local hills. Tuscany is the obvious answer for a reason, but don't sleep on the Amalfi Coast for scenery, or Bologna for eating that will ruin every other city for you. No wonder it tops my list of [the best countries for Taurus travel](/posts/taurus-travel-countries)."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Italy",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1581560,
+            "title": "Lumagica Merano: Walking tour of the light park – entry ticket",
+            "text": "LUMAGICA Merano – the light park in the gardens of Trauttmansdorff Castle",
+            "url": "https://www.getyourguide.com/merano-l2144/lumagica-merano-2425-t1581560/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/025d14918c73da365cab85d475e12162232480fda65755de63f97105827dc59c.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 23,
+            "duration": ""
+          },
+          {
+            "id": 1046882,
+            "title": "Guided Tour of Giotto's Scrovegni Chapel",
+            "text": "Travel back in time in the Scrovegni Chapel, where art and spirituality come together in frescoes that tell stories like a great visual poem.",
+            "url": "https://www.getyourguide.com/padua-l388/guided-tour-of-giotto-s-scrovegni-chapel-t1046882/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/c32dec364631b91f323259fa2e936ea78be28712f98191f3587c6880b3bbf0de.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 455,
+            "duration": "1 - 1.5 hours"
+          },
+          {
+            "id": 261282,
+            "title": "Matera: Sassi Tour with Cave House and Rupestrian Church",
+            "text": "Explore Matera’s Sassi with entry to a Cave House and a Rupestrian Church. Enjoy an immersive tour and a special encounter with a local who shares authentic stories of life in the ancient quarters.",
+            "url": "https://www.getyourguide.com/matera-l1060/matera-2-hour-guided-tour-of-sassi-t261282/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/4dd0842e147f7c8a.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 8036,
+            "duration": "2 hours"
+          },
+          {
+            "id": 321528,
+            "title": "Ravenna: UNESCO Monuments and Mosaics Guided Tour",
+            "text": "Discover the eternal beauty of the mosaics guarded inside Ravenna's most famous UNESCO World Heritage Sites. Experience incredible monuments on a guided tour with an expert.",
+            "url": "https://www.getyourguide.com/ravenna-l1190/ravenna-unesco-monuments-and-mosaics-guided-tour-t321528/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/625402c56baf3.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 4019,
+            "duration": "2 - 3 hours"
+          },
+          {
+            "id": 161715,
+            "title": "Pompeii: Entry Ticket and Guided Tour with an Archaeologist",
+            "text": "Explore the historic ruins of Pompeii on a guided tour led by an experienced archaeologist. Discover key landmarks such as the Casa del Fauno, the Temple of Jupiter, and the House of Menander.",
+            "url": "https://www.getyourguide.com/pompei-campania-l156880/pompeii-entry-ticket-and-guided-tour-with-an-archaeologist-t161715/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/1d74e333fea7f4b28634bb607ebb5176ad0635bd127e83f857e3ec8f5f222b2d.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 25207,
+            "duration": "2 hours"
+          },
+          {
+            "id": 144159,
+            "title": "Naples: Naples Underground Entry Ticket and Guided Tour",
+            "text": "Enjoy a fascinating guided tour underneath the city of Naples. See Naples' development from its beginnings until the present day, in the heart of the historic center.",
+            "url": "https://www.getyourguide.com/naples-l162/naples-underground-entrance-ticket-t144159/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+            "photo": "https://cdn.getyourguide.com/img/tour/b84d5803ef1b81e6.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 26847,
+            "duration": "1.5 - 2 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Italy&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-italy",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-italy\",\"q\":\"Italy\"}",
+        "fetchedAt": "2026-12-20T17:44:41.762Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Italy",
+        "code": "IT"
+      }
+    }
   },
   {
     "name": "France",
@@ -3208,7 +5132,87 @@
         "type": "paragraph",
         "text": "Paris scratches the art and architecture itch, and Provence scratches everything else. Go out, try new things and make memories that will last a lifetime, ideally over a long dinner with the people closest to you."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "France",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1503489,
+            "title": "Orléans: Luminiscence immersive show at Sainte-Croix Cathedral",
+            "text": "Experience Orléans Cathedral in a different way. For 45 minutes, 360° video mapping, narration and a live choir reveal the history and architecture of this Gothic gem.",
+            "url": "https://www.getyourguide.com/orleans-l220/orleans-luminiscence-immersive-show-at-sainte-croix-cathedral-t1503489/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/72a33df76880711fff8298fbc99ecf57b339528df2742036a423ecb9ffa61d3f.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 143,
+            "duration": "45 minutes"
+          },
+          {
+            "id": 1466790,
+            "title": "Lille: Luminiscence sound and light show at Lille Cathedral",
+            "text": "Immerse yourself in the history of Lille with LUMINISCENCE: a 360° immersive show combining video mapping, live music and heritage in the heart of Notre-Dame de la Treille Cathedral.",
+            "url": "https://www.getyourguide.com/lille-l643/lille-luminiscence-sound-and-light-show-at-the-cathedral-of-notre-dame-de-la-treille-t1466790/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/1a33dad4af54366bbbabf7340667068a5e404eaa701c84d8cdcdeb7a1a2c4e95.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 64,
+            "duration": "45 minutes"
+          },
+          {
+            "id": 395320,
+            "title": "Disneyland® Paris 1-Day Ticket (1 or 2 parks)",
+            "text": "Step into a world of wonder at Disneyland® Paris. Explore magical lands, thrilling rides, and meet beloved Disney characters.",
+            "url": "https://www.getyourguide.com/paris-l16/disneyland-paris-2-parks-ticket-1-2-3-4-5-day-t395320/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/fea1f058382affdd2d631301246d665ee1005bb0b412acb3281a06f777f2191a.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 61958,
+            "duration": ""
+          },
+          {
+            "id": 193940,
+            "title": "Paris: 1-Hour Seine Cruise from the Eiffel Tower, 360° Views",
+            "text": "Discover Paris in 1 hour from a modern boat with a 360° terrace. Learn about each monument with a guide on board and commentary in 14 languages. Ticket valid for 30 days after the booked date.",
+            "url": "https://www.getyourguide.com/paris-l16/paris-1-hour-seine-cruise-departing-from-the-eiffel-tower-t193940/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/0df590a52b7317867beb7ebc2935e2fb019fbbac9d405608326c1f8a06d690be.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 93201,
+            "duration": "1 hour"
+          },
+          {
+            "id": 766754,
+            "title": "Chantilly: Chateau of Chantilly Skip-the-Line Entry Ticket",
+            "text": "Discover the estate of the Duke of Aumale, the son of the last King of France, with a skip-the-line entry ticket to the Chateau of Chantilly. Explore the chateau, the Great Stables, and the gardens.",
+            "url": "https://www.getyourguide.com/chantilly-l2361/paris-chateau-of-chantilly-skip-the-line-entry-ticket-t766754/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/ca476e5b0a1b7eb1.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 864,
+            "duration": ""
+          },
+          {
+            "id": 1282311,
+            "title": "Paris: Evening Lights Cruise with Legendary Bateaux-Mouches®",
+            "text": "Experience the magic of Paris after dark on an evening cruise with Bateaux-Mouches. Glide along the Seine and admire the city's most famous landmarks beautifully illuminated.",
+            "url": "https://www.getyourguide.com/paris-l16/paris-bateaux-mouches-evening-cruise-souvenir-postcard-t1282311/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+            "photo": "https://cdn.getyourguide.com/img/tour/115954509470854c4b5876061d932af25b3db3397d3dcd3b63c6a94855f52a90.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 7918,
+            "duration": "70 minutes - 1.5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=France&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-france",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-france\",\"q\":\"France\"}",
+        "fetchedAt": "2026-12-20T17:44:42.288Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "France",
+        "code": "FR"
+      }
+    }
   },
   {
     "name": "Malta",
@@ -3274,7 +5278,87 @@
         "type": "paragraph",
         "text": "If you want somewhere to read, eat well, swim in clear water and do nothing that needs a plan, Malta delivers without demanding anything back."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Malta",
+        "count": 6,
+        "tours": [
+          {
+            "id": 197872,
+            "title": "Malta: Gozo & Comino Islands, Blue Lagoon & Sea Caves Tour",
+            "text": "Discover Malta’s two smaller islands, Gozo and Comino, on this full-day boat tour from Bugibba. Cruise along the rugged coastline to reach the Crystal and Blue lagoons with their turquoise waters.",
+            "url": "https://www.getyourguide.com/malta-l90/malta-gozo-comino-islands-blue-lagoon-seacaves-tour-t197872/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/2a558fd3dd72f847.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 22267,
+            "duration": "7 hours"
+          },
+          {
+            "id": 465513,
+            "title": "From Sliema: Gozo, Comino and Blue Lagoon Cruise",
+            "text": "Enjoy a cruise and full-day adventure to Gozo and Comino islands from Sliema, which includes two stops in Gozo, Qala Belvedere, and Victoria, and a stop at the famous Blue Lagoon in Comino.",
+            "url": "https://www.getyourguide.com/sliema-l117585/from-sliema-gozo-comino-and-blue-lagoon-cruise-t465513/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/d6c3c9128db6e934b668b032270dadb17a87fe1547977cc6f1c25c43f76e60b3.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 6489,
+            "duration": "7.5 hours"
+          },
+          {
+            "id": 733299,
+            "title": "Malta: Blue Lagoon, Gozo, Comino & Crystal Lagoon Sea Caves",
+            "text": "Explore Comino’s Blue Lagoon and Crystal Lagoon, passing by Santa Maria Battery, Elephant Rock, St. Marija Bay, St. Marija Caves, St. Nicholas Bay, and Mgarr Harbour in Gozo on a scenic boat tour.",
+            "url": "https://www.getyourguide.com/mgarr-l143615/malta-blue-lagoon-comino-gozo-crystal-lagoon-sea-caves-t733299/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/1b1844c8bcf60bc843114ac3bd565fb8ffa926d2280e43b445665bdb76a1ddea.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 5607,
+            "duration": "3 - 5 hours"
+          },
+          {
+            "id": 1128148,
+            "title": "Maltese Wine Tasting with Local Cheeses & Cured Hams",
+            "text": "Indulge in a 120-minute guided wine tasting experience in St. Julian's. Sample 6 local wines paired with cheeses and cured hams, and learn about Malta's winemaking heritage.",
+            "url": "https://www.getyourguide.com/st-julian-s-l91116/maltese-wine-tasting-with-local-cheeses-cured-hams-t1128148/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/3b7995e5c2e78fd14a3321faf4d160a76ad617611028f149f3d99a445593e6f1.png/146.jpg",
+            "stars": 4.5,
+            "reviews": 348,
+            "duration": "2 hours"
+          },
+          {
+            "id": 988889,
+            "title": "Malta: Mount Etna and Catania Guided Day Trip by Catamaran",
+            "text": "Hop on a catamaran for a 1-day thrilling guided trip all the way to Sicily from Malta. Be wowed by the volcano of Mount Etna and Catania and travel round the island on a fascinating bus tour.",
+            "url": "https://www.getyourguide.com/marsa-l174834/malta-mount-etna-and-catania-guided-day-trip-by-catamaran-t988889/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/85c4b042fd123a7269e89a2fe2c4382be2c53654f541997408a25410a05ff766.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 136,
+            "duration": "1 day"
+          },
+          {
+            "id": 494963,
+            "title": "St Paul's Bay: Malta National Aquarium Entry Ticket",
+            "text": "Visit Malta's National Aquarium with an entry ticket and embark on a family-friendly experience. Enjoy educational facilities, such as a walk-through tunnel, themed displays, and detailed habitats.",
+            "url": "https://www.getyourguide.com/st-paul-s-bay-l143154/malta-national-aquarium-amission-ticket-t494963/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+            "photo": "https://cdn.getyourguide.com/img/tour/7b3278a60ae9a642.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 3383,
+            "duration": ""
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Malta&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-malta",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-malta\",\"q\":\"Malta\"}",
+        "fetchedAt": "2026-12-20T17:44:42.587Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Malta",
+        "code": "MT"
+      }
+    }
   },
   {
     "name": "Singapore",
@@ -3340,7 +5424,87 @@
         "type": "paragraph",
         "text": "Gardens by the Bay is not a tourist trap: it's actually extraordinary. And everything here works, from the spotless public transport to the greenery woven into the skyline, which makes it one of the [best countries for Taurus travel](/posts/taurus-travel-countries)."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Singapore",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1451559,
+            "title": "Gardens by the Bay Pass: 3 Attractions with Skyway Access",
+            "text": "Discover the magic of Gardens by the Bay in Singapore with this entry ticket. Explore the futuristic gardens, admire the towering Supertrees, and visit the Flower Dome and Cloud Forest.",
+            "url": "https://www.getyourguide.com/singapore-l170/gardens-by-the-bay-entry-ticket-t1451559/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/aedad4e8066af52afd17e6ccc538882ba3edb41d333a7611bf0bbdc57f3b7c28.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 186,
+            "duration": ""
+          },
+          {
+            "id": 1498384,
+            "title": "Singapore River Cruise, Gardens & Spectra Light Shows Tour",
+            "text": "Enjoy a hassle-free evening with Singapore River Cruise and stories of its past, light shows at Gardens by the Bay and Marina Bay Sands, then end with local flavours at Lau Pa Sat Hawker Centre.",
+            "url": "https://www.getyourguide.com/singapore-l170/singapore-river-cruise-gardens-spectra-light-shows-tour-t1498384/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/ae55f6c8b6cb8efb357f4790ae79556480fa754b8a166bab3befe6136db6ae60.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 521,
+            "duration": "3.5 - 4 hours"
+          },
+          {
+            "id": 1072669,
+            "title": "Singapore River Cruise, Gardens & Spectra Light Shows Tour",
+            "text": "Explore Singapore at night with hotel pick up/drop off with guide. Visit Merlion Park, enjoy river cruise from Clarke Quay, and watch the Garden Rhapsody and Spectra light shows. Relax without hassle.",
+            "url": "https://www.getyourguide.com/singapore-l170/singapore-river-cruise-night-garden-rhapsody-spectra-show-t1072669/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/fe2d349974f42953798003e5ab5cbbbdd9fbd014c6a41f96a24c8bd44a3f540a.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 2207,
+            "duration": "4 hours"
+          },
+          {
+            "id": 1465429,
+            "title": "Gardens by the Bay Flower Dome & Cloud Forest Entry Tickets",
+            "text": "Discover the Gardens by the Bay in Singapore with this entry ticket. Explore the Flower Dome and Cloud Forest, and admire the world's largest glass greenhouse and a spectacular indoor waterfall.",
+            "url": "https://www.getyourguide.com/singapore-l170/gardens-by-the-bay-2-dome-entry-tickets-shared-transfers-t1465429/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/dbf765fdc7f970b97f04f3b563d56d3fd7443aafa8efbb14bee69ec6c97d84f6.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 13,
+            "duration": "7 hours"
+          },
+          {
+            "id": 204940,
+            "title": "Singapore: Big Bus Hop-On Hop-Off Tour by Open-Top Bus",
+            "text": "See the best of Singapore onboard an open-top double-decker bus. Cruise by iconic landmarks like the Marina Bay Sands, Singapore Flyer, Gardens by the Bay, and the Merlion along two different routes.",
+            "url": "https://www.getyourguide.com/singapore-l170/singapore-big-bus-hop-on-hop-off-tour-by-open-top-bus-t204940/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/5d932431cfe95.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 4175,
+            "duration": ""
+          },
+          {
+            "id": 1587013,
+            "title": "Singapore: Christmas Wonderland Lights at Gardens by the Bay",
+            "text": "Experience the magic of Christmas Wonderland at Gardens by the Bay with this entry ticket. Enjoy festive light displays, carnival games, and rides, and shop for unique holiday gifts.",
+            "url": "https://www.getyourguide.com/singapore-l170/christmas-wonderland-entry-tickets-located-at-gbb-t1587013/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+            "photo": "https://cdn.getyourguide.com/img/tour/d2417cb3a87bebcfa9e8eed221d0e066c2b11b71292a7a12e7a41ac3e267c030.jpeg/146.jpg",
+            "stars": 4.1,
+            "reviews": 9,
+            "duration": ""
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Singapore&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-singapore",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-singapore\",\"q\":\"Singapore\"}",
+        "fetchedAt": "2026-12-20T17:44:42.995Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Singapore",
+        "code": "SG"
+      }
+    }
   },
   {
     "name": "Switzerland",
@@ -3402,7 +5566,87 @@
         "type": "paragraph",
         "text": "When you need to genuinely decompress, Switzerland delivers every time: pristine lakes, mountain air that feels medicinal, and trains that run on time past scenery you'd frame. The wellness culture is serious too, with thermal baths, altitude hikes and silence."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Switzerland",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1361,
+            "title": "Interlaken: Tandem Paragliding Flight with Pilot",
+            "text": "Paraglide to lofty heights and admire spectacular views of the mountains and lakes. Discover Interlaken from above on a tandem flight with a skilled, experienced pilot.",
+            "url": "https://www.getyourguide.com/interlaken-l793/from-amisbuhl-tandem-paragliding-in-jungfrau-region-t1361/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/3a593d7cc9f060cb.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 2845,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1380996,
+            "title": "Zurich: Grindelwald, Interlaken & Lauterbrunnen Day Trip",
+            "text": "Visit Interlaken and Grindelwald on a full-day Alpine tour from Zurich with an optional Lucerne pickup, returning through the spectacular Lauterbrunnen Valley.",
+            "url": "https://www.getyourguide.com/lucerne-l867/zurich-grindelwald-interlaken-lauterbrunnen-day-trip-t1380996/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/76130ac0875d46ab02305422a76700c091ead10a68c415c4ae1e2bcfc9f733fe.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 638,
+            "duration": "12 hours"
+          },
+          {
+            "id": 396265,
+            "title": "Lindt Home of Chocolate Museum Entry Ticket",
+            "text": "Experience the world of chocolate with all your senses — from its history to its production and cultural significance. Find out fascinating facts about chocolate through multimedia exhibits, and benefit from unlimited chocolate tasting.",
+            "url": "https://www.getyourguide.com/zurich-l55/lindt-home-of-chocolate-museum-entry-ticket-t396265/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/3afe43d2a4128dba.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 12139,
+            "duration": "1 hour"
+          },
+          {
+            "id": 838102,
+            "title": "From Milan to the Swiss Alps: Bernina Red Train & St. Moritz",
+            "text": "Discover the stunning Bernina Range on a guided tour with a train ride. Marvel at the panoramic views of snow-capped peaks, crystal-clear lakes, and lush valleys.",
+            "url": "https://www.getyourguide.com/milan-l139/from-milan-bernina-train-guided-tour-to-st-moritz-t838102/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/9823e2f6c61b87e7fd3895c46a547d6a5b00a9b9be93e4f3e6879b455c81d6d7.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 5513,
+            "duration": "11 hours"
+          },
+          {
+            "id": 932671,
+            "title": "Broc: Entrance ticket to the Maison Cailler Chocolate Factory",
+            "text": "Visit the Maison Cailler chocolate factory in Broc. On an interactive guided tour, you will learn about the history of chocolate and the process of making it.",
+            "url": "https://www.getyourguide.com/broc-l143182/broc-entrance-ticket-to-the-maison-cailler-chocolate-factory-t932671/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/2134b405d139d8caf9a9b3fb51b79880096b0edfce428167cb55afe6077a32d5.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 211,
+            "duration": "1 hour"
+          },
+          {
+            "id": 446352,
+            "title": "Lucerne: Round-Trip Catamaran Cruise on Lake Lucerne",
+            "text": "Take in unbeatable views of the city and mountains from Lake Lucerne on a round-trip catamaran trip. Unwind as you cruise by the lush greenery of Mount Pilatus, Rigi, and Bürgenstock.",
+            "url": "https://www.getyourguide.com/lucerne-l867/1-hour-catamaran-cruise-on-lake-lucerne-t446352/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+            "photo": "https://cdn.getyourguide.com/img/tour/63f37c359ef04.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 1551,
+            "duration": "1 hour"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Switzerland&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-switzerland",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-switzerland\",\"q\":\"Switzerland\"}",
+        "fetchedAt": "2026-12-20T17:44:43.338Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Switzerland",
+        "code": "CH"
+      }
+    }
   },
   {
     "name": "Panama",
@@ -3474,7 +5718,87 @@
         "type": "paragraph",
         "text": "Use it as a base to explore Bocas del Toro and the San Blas Islands, beachy islands with crystal water that the Panamanians I met described simply as *paraíso*. Just note that Panama is a little pricier than its neighbours."
       }
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Panama",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1297344,
+            "title": "Volcan Baru 4x4 Sunrise Ascent with Breakfast & Pickup",
+            "text": "Do you want to reach Volcan Baru—the highest point in Panama—but aren't up to the strenuous hike? We got you! This 4x4 vehicle tour is exactly what you're looking for.",
+            "url": "https://www.getyourguide.com/boquete-l206044/boquete-volcan-baru-4x4-ascent-with-breakfast-pickup-t1297344/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/5a4dca9a81ad682ed88f18518f73160c1ff0412f04ba1fb0f6996d7412fa1a27.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 22,
+            "duration": "6.5 hours"
+          },
+          {
+            "id": 821629,
+            "title": "Panama Canal Eco-Tour: The Most Complete Wildlife Experience",
+            "text": "Monkey Island Boat Safari, exclusive Sloth Truck Safari, scenic rainforest walk for all ages, private café stop, great chances to spot sloths, toucans & more wildlife. 2,300+ 5-star reviews!",
+            "url": "https://www.getyourguide.com/panama-city-l811/panama-canalmonkey-islandsloth-safari-natural-pool-hike-t821629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/50a86870251e8127de79a9431f3fc4692af98218bfd2d6074fefc905d4084d78.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 2438,
+            "duration": "5.5 hours"
+          },
+          {
+            "id": 649262,
+            "title": "From Santa Catalina: Coiba National Park Boat Trip",
+            "text": "Dive into the heart of marine and terrestrial biodiversity by exploring Coiba National Park. Enjoy breathtaking landscapes and exceptional wildlife for an unforgettable experience.",
+            "url": "https://www.getyourguide.com/santa-catalina-panama-l32448/parque-national-coiba-t649262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/78e171b65ae577957f35422c0d4abff4b551c9a61c9044714a7ea547f32ccaa6.png/146.jpg",
+            "stars": 4,
+            "reviews": 56,
+            "duration": "8 hours"
+          },
+          {
+            "id": 784418,
+            "title": "Bocas del Toro: Cayos Zapatilla Tour & Cayo Coral Snorkeling",
+            "text": "Discover Caribbean beaches on a Zapatilla Island tour from Bocas del Toro. Snorkel at Cayo Coral, look for dolphins and sloths, and visit the Hollywood Natural Pool. Fruit and water included.",
+            "url": "https://www.getyourguide.com/bocas-del-toro-l32250/zapatilla-island-hopping-day-tour-t784418/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/a065b70893b4094b88d4f2a3ba4667f37b11fd1c45abc860d34a185477a498a8.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 383,
+            "duration": "6 hours"
+          },
+          {
+            "id": 492343,
+            "title": "From Panama City: San Blas Islands Tour with Island Hopping",
+            "text": "Enjoy a San Blas Islands tour from Panama City with three island stops and the Natural Pool. Snorkel a shipwreck, relax on white-sand beaches, and enjoy lunch with a drink. Transfers included.",
+            "url": "https://www.getyourguide.com/panama-city-l811/san-blas-island-hopping-day-tour-t492343/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/344de352c19edc6ac9bff80df6923a5348c0d9c43dafb0b6746723f843e8f542.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 1212,
+            "duration": "14 hours"
+          },
+          {
+            "id": 326268,
+            "title": "From Panama: 3-Day San Blas Islands Tour",
+            "text": "Enjoy a 3-day 2-night tour of the San Blas islands from Panama City. Visit various islands, swim in natural pools, meet the local Guna community, and stay in a private beach cabin on Pelicano Island.",
+            "url": "https://www.getyourguide.com/panama-city-l811/from-panama-3-day-san-blas-islands-tour-t326268/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+            "photo": "https://cdn.getyourguide.com/img/tour/5dcad4376e7c9.jpeg/146.jpg",
+            "stars": 4.3,
+            "reviews": 249,
+            "duration": "2.5 days"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Panama&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-panama",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-panama\",\"q\":\"Panama\"}",
+        "fetchedAt": "2026-12-20T17:44:43.723Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Panama",
+        "code": "PA"
+      }
+    }
   },
   {
     "id": "philippines",
@@ -3625,6 +5949,86 @@
     ],
     "topPosts": [
       "siargao-philippines-photo-journal"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Philippines",
+        "count": 6,
+        "tours": [
+          {
+            "id": 180785,
+            "title": "From Puerto Princesa: Underground River Full-Day Trip",
+            "text": "Explore the Puerto Princesa Underground River and admire the natural beauty of Palawan on a full-day trip. Sail along the world's longest navigable underground river and enjoy an authentic lunch.",
+            "url": "https://www.getyourguide.com/puerto-princesa-l1000/from-puerto-princesa-underground-river-full-day-trip-t180785/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/51d0d9afd311b633.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 1814,
+            "duration": "8 - 10 hours"
+          },
+          {
+            "id": 880027,
+            "title": "Coron Ultimate Tour: 7 Destinations with Lunch & Transfers",
+            "text": "If you only have one day in Coron, this is the tour to book—7 iconic stops from Kayangan to Barracuda Lake, with island hopping, snorkeling, lunch, and hotel transfers all included.",
+            "url": "https://www.getyourguide.com/coron-l105241/coron-ultimate-tour-7-destinations-with-lunch-transfers-t880027/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/f4dc1330088b9de1b3f13ca44068521603c75b3c249899b1495a05bb75091acb.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1773,
+            "duration": ""
+          },
+          {
+            "id": 713382,
+            "title": "Cebu Moalboal: Kawasan Canyoneering Adventure with Lunch",
+            "text": "Embark on a canyoneering adventure down the Matutinao River and jump from waterfalls. Enjoy a homemade lunch prepared by a local Filipino mom and benefit from hotel pickup and drop-off.",
+            "url": "https://www.getyourguide.com/moalboal-l105184/cebu-kawasan-falls-canyoneering-adventure-with-lunch-t713382/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/6aa309b0158001b393865b5039beaad1339dde18716a5df2ff85d005f81647e6.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1157,
+            "duration": "6 hours"
+          },
+          {
+            "id": 884530,
+            "title": "El Nido Tour A & C: Two Iconic Tours in One Day by Speedboat",
+            "text": "Experience the best of El Nido’s Tour A & C in one exciting day! Travel faster by speedboat and discover breathtaking lagoons, hidden beaches, scenic islands, and vibrant snorkeling spots.",
+            "url": "https://www.getyourguide.com/el-nido-l974/el-nido-private-cadlao-lagoon-and-beaches-tour-t884530/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/1eebc3a9a4f79bbc288698ef05a1e4e619de5bcd1c569ebcee1a4bc703f6f4a0.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 151,
+            "duration": "7 hours"
+          },
+          {
+            "id": 217227,
+            "title": "El Nido: Island Hopping Tour A: Lagoons and Beaches",
+            "text": "Discover Bacuit Bay on a shared or private boat tour in El Nido. Stop to explore the Secret Lagoon and relax on the sandy beaches at Shimizu Island and Seven Commandos.",
+            "url": "https://www.getyourguide.com/el-nido-l974/el-nido-island-hopping-tour-a-lagoons-and-beaches-t217227/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/5c7755427d7f7.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 2113,
+            "duration": "6 - 8 hours"
+          },
+          {
+            "id": 891844,
+            "title": "Bohol: Premium Chocolate Hills, Tarsiers & River Experience",
+            "text": "Visit the Chocolate Hills, the Tarsier and the Man-Made Forest in one day, with hotel pickup in Panglao. At the Loboc River, choose a river buffet cruise or lunch at our partner restaurant.",
+            "url": "https://www.getyourguide.com/panglao-l217868/bohol-premium-chocolate-hills-tarsiers-river-experience-t891844/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+            "photo": "https://cdn.getyourguide.com/img/tour/d8bcbd0fd21bb19199d0a6b897eebccabc542c457f77594333e3a96a1372859b.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1417,
+            "duration": "7.5 hours - 2 days"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Philippines&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-philippines",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-philippines\",\"q\":\"Philippines\"}",
+        "fetchedAt": "2026-12-20T17:44:44.099Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Philippines",
+        "code": "PH"
+      }
+    }
   }
 ]

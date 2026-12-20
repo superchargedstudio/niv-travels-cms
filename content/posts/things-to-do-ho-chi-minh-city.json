@@ -371,7 +371,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 25828,
+          "reviews": 25854,
           "duration": "7 hours"
         },
         {
@@ -381,7 +381,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-full-day-cu-chi-tunnels-mekong-delta-t121656/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/a53be1d39de681d5.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 15396,
+          "reviews": 15406,
           "duration": "10 - 11 hours"
         },
         {
@@ -391,28 +391,8 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/hcmc-cu-chi-tunnels-tour-to-ben-duoc-non-touristy-tunnel-t125645/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/e5647fc3a079092feb25b675a72ee4a956c8a0ba85cb8b0e27683c650d3d82b6.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 908,
+          "reviews": 920,
           "duration": "7 - 7.5 hours"
-        },
-        {
-          "id": 841254,
-          "title": "Vietnam Airports Fast Track: Skip The Queue On Arrival",
-          "text": "Enjoy a stress-free arrival in Vietnam with our Fast-track airport service. Skip long immigration lines at Ha Noi, Ho Chi Minh, Cam Ranh or Da Nang airports.",
-          "url": "https://www.getyourguide.com/hanoi-l205/fast-track-service-skip-the-line-at-vietnam-major-airports-t841254/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
-          "photo": "https://cdn.getyourguide.com/img/tour/20e6c1858012faa35e8bee83ad5b5bf4f0b05e56851db8fdd5094aeb87fe0ca4.jpg/146.jpg",
-          "stars": 4.7,
-          "reviews": 1859,
-          "duration": "15 minutes"
-        },
-        {
-          "id": 388435,
-          "title": "Saigon: Premium Scooter Street Food Tour (Michelin Optional)",
-          "text": "Discover the award-winning #1 rated food tour globally for 10 consecutive years! Explore Ho Chi Minh City by scooter with a local rider, with Michelin options available.",
-          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/saigon-food-tasting-sightseeing-by-motorbike-safe-fun-t388435/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
-          "photo": "https://cdn.getyourguide.com/img/tour/aabb8670bde2a651dd04e2561eb71f15b2e20d2f82de95bc0fff6556bb13599b.jpeg/146.jpg",
-          "stars": 4.9,
-          "reviews": 6400,
-          "duration": "3 - 4 hours"
         },
         {
           "id": 199345,
@@ -421,8 +401,28 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/mekong-delta-small-group-tour-my-tho-ben-tre-t199345/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/5e09f89f526b2.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 6065,
+          "reviews": 6079,
           "duration": "9 hours"
+        },
+        {
+          "id": 388435,
+          "title": "Saigon: Premium Scooter Street Food Tour (Michelin Optional)",
+          "text": "Discover the award-winning #1 rated food tour globally for 10 consecutive years! Explore Ho Chi Minh City by scooter with a local rider, with Michelin options available.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/saigon-food-tasting-sightseeing-by-motorbike-safe-fun-t388435/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/aabb8670bde2a651dd04e2561eb71f15b2e20d2f82de95bc0fff6556bb13599b.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 6408,
+          "duration": "3 - 4 hours"
+        },
+        {
+          "id": 195248,
+          "title": "HCM: Cu Chi Tunnels Morning or Afternoon - Small Group Tour",
+          "text": "Discover the immense network of connecting underground tunnels located in the Cu Chi District of HCM City. Visit the various traps used during the war and enter and crawl through one of the tunnels.",
+          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-luxury-group-tour-ampm-t195248/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/bf9db3718ec482aa84de7bd343197ada4bea70cdc52b0aff7961a432571cb4ba.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 8487,
+          "duration": "7 hours"
         }
       ],
       "more": {
@@ -430,7 +430,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"HCMC_Blog\",\"location_id\":\"272\"}",
-      "fetchedAt": "2026-12-19T20:04:35.941Z"
+      "fetchedAt": "2026-12-20T17:43:27.574Z"
     },
     {
       "type": "signoff"

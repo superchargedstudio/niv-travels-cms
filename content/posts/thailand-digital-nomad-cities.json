@@ -101,34 +101,14 @@
       "count": 4,
       "tours": [
         {
-          "id": 593729,
-          "title": "Bangkok: Suvarnabhumi Airport Fast-Track Service & Assistant",
-          "text": "Book a fast-track arrival or departure service at Suvarnabhumi Airport and enjoy VIP assistance that lets you cruise past people disembarking from planes, skip long lines at immigration, and customs.",
-          "url": "https://www.getyourguide.com/bangkok-l169/bangkok-fast-track-at-suvarnabhumi-airport-bundle-service-t593729/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/fe158a977f108f344fe40699582848baf10728e7847d7e7b0f0dbb4eca7c98cd.jpg/146.jpg",
-          "stars": 4.8,
-          "reviews": 1206,
-          "duration": "1 hour"
-        },
-        {
           "id": 505196,
           "title": "Bangkok: Muay Thai Boxing Tickets at Rajadamnern Stadium",
           "text": "The World's First Muay Thai Stadium Presents the First-Ever Immersive Muay Thai Experience",
           "url": "https://www.getyourguide.com/bangkok-l169/bangkok-muay-thai-boxing-tickets-at-rajadamnern-stadium-t505196/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/efe3b0d1ac169529e392d0a037252f6ba13133b99d736aee3ac613ab946522f0.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 17966,
+          "reviews": 18014,
           "duration": "3 - 4 hours"
-        },
-        {
-          "id": 561213,
-          "title": "Bangkok Airport: VIP Fast-Track Arrival & Meet and Greet",
-          "text": "Enjoy a smoother Bangkok airport experience with a personal assistant, priority lane support where available, and guided help through arrival or departure procedures.",
-          "url": "https://www.getyourguide.com/bangkok-l169/bangkok-airport-butler-service-with-priority-lane-t561213/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/22c5b4226534d5c80af4473f474f87e75c9d6bdcf117b417f6d3a9d91baca2d3.png/146.jpg",
-          "stars": 4.5,
-          "reviews": 410,
-          "duration": "30 minutes"
         },
         {
           "id": 960991,
@@ -137,8 +117,28 @@
           "url": "https://www.getyourguide.com/bangkok-l169/bangkok-the-newest-luxury-5-star-bangkok-chao-phraya-cruise-t960991/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/9fe08db7b14f7f104e5198d523ae6f02c3f4b092d5820094a963a7e6cbabedbe.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 6059,
+          "reviews": 6073,
           "duration": "2 - 3.5 hours"
+        },
+        {
+          "id": 1027531,
+          "title": "Bangkok: Floating Market and Train Market Experience",
+          "text": "Touristy, but truly unique. Ride a train through a market, cruise the canals, and discover rural Thailand where tradition meets tourism with an English-speaking guide and audio guide in 28 languages.",
+          "url": "https://www.getyourguide.com/pattaya-l182/bangkok-floating-market-and-train-market-experience-t1027531/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/85484e2260f9a47e72d6bf37611ce808a7e74f1439b266bed5fd3db9e76276cf.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 14951,
+          "duration": "8.5 hours"
+        },
+        {
+          "id": 1265462,
+          "title": "Bangkok: Canal Long-Tail Boat Tour: Wat Paknam & Local Life",
+          "text": "Cruise Bangkok’s historic canals by longtail boat, discover local riverside life, see the towering Big Buddha at Wat Paknam, and finish beside iconic Wat Arun on the Chao Phraya River.",
+          "url": "https://www.getyourguide.com/bangkok-l169/bangkok-canal-tour-river-local-life-wat-arun-guide-visit-t1265462/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/1309a82a571d3d7433230dceb1a09ea742fbb614be5181c53dc6955eecddd53b.png/146.jpg",
+          "stars": 4.5,
+          "reviews": 1277,
+          "duration": "2 hours"
         }
       ],
       "more": {
@@ -146,7 +146,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"169\"}",
-      "fetchedAt": "2026-12-19T20:04:33.629Z"
+      "fetchedAt": "2026-12-20T17:43:26.398Z"
     },
     {
       "type": "heading",
@@ -279,34 +279,24 @@
       "count": 4,
       "tours": [
         {
-          "id": 132999,
-          "title": "Phuket Airport: Private Hotel Transfer with Meet & Greet",
-          "text": "Pre-book a private transfer between Phuket Airport and your hotel. Avoid taxi queues, meet your driver easily, and travel in air-conditioned comfort.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-private-airport-transfers-to-or-from-phuket-hotels-t132999/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/f589b1eeb9399d9b48a6d099f8a494f68a31afcad656c7606c52d4fd2d763088.png/146.jpg",
-          "stars": 4.7,
-          "reviews": 1121,
-          "duration": "45 minutes - 3 hours"
-        },
-        {
           "id": 431461,
           "title": "Phuket: Maya, Phi Phi, and Bamboo Island with Buffet Lunch",
           "text": "Experience the beauty of the Phi Phi Islands on a speedboat cruise from Phuket. Discover Maya Bay, view the Viking Cave, enjoy a delicious buffet lunch, and snorkel on the heart-shaped Bamboo Island.",
           "url": "https://www.getyourguide.com/phuket-l32123/phuket-phi-phi-and-bamboo-island-trip-with-buffet-lunch-t431461/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/491d72cdb7be1ca21e15cdcd8cab743810f39592f5f42a342abeb7ec0b8ab7cb.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 23242,
+          "reviews": 23268,
           "duration": "8 hours"
         },
         {
-          "id": 157608,
-          "title": "Phuket Airport: VIP Fast-Track Service & Hotel Transfer",
-          "text": "Take the worry out of your arrival or departure at Phuket Airport & enjoy a VIP service through the airport formalities. Enjoy fast-track immigration assistance and a hotel transfer.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-airport-vip-immigration-fast-track-service-lounge-t157608/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/4a863f11bdefa16e0788d6f4eeb59ec24adcfba1abff608a06ccc627622bf236.png/146.jpg",
+          "id": 1272417,
+          "title": "James Bond, Phang Nga Bay and Hong Island Tour from Phuket",
+          "text": "Explore James Bond Island from Phuket on a Phang Nga Bay tour. Canoe through Panak and Hong Island caves and lagoons, enjoy scenic limestone views, hotel transfers, and tasty lunch included on board.",
+          "url": "https://www.getyourguide.com/ko-panyi-l144953/james-bond-phang-nga-bay-and-hong-island-tour-from-phuket-t1272417/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/83c742018e76ee200629c7c46a309d8c8b0dd5b3b363dbb148797d3f47bdf632.png/146.jpg",
           "stars": 4.7,
-          "reviews": 321,
-          "duration": "1.5 - 2.5 hours"
+          "reviews": 1539,
+          "duration": "8 - 9 hours"
         },
         {
           "id": 176829,
@@ -315,8 +305,18 @@
           "url": "https://www.getyourguide.com/phuket-l32123/from-phuketkhaolak-similan-islands-early-bird-day-trip-t176829/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/f3aa92cebb1ae3bf.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 4879,
+          "reviews": 4894,
           "duration": "10 - 13 hours"
+        },
+        {
+          "id": 1568790,
+          "title": "Phuket: VIP Top-Speed Jet Ski Safari to 7 Islands with Lunch",
+          "text": "Explore Phuket’s stunning Andaman Sea on private 4-hour jet skies Safari. Visit 7 beautiful islands, discover hidden spots, crystal-clear waters, and an unforgettable island-hopping at your own pace.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-private-luxury-jet-ski-7-islands-tour-4-hours-t1568790/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/50dc401e8eeb90f67ee2f9fb8bdf3e2c41b3d4159337c28e8ce7416c764ed7aa.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 45,
+          "duration": "5 hours"
         }
       ],
       "more": {
@@ -324,7 +324,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"32123\"}",
-      "fetchedAt": "2026-12-19T20:04:34.090Z"
+      "fetchedAt": "2026-12-20T17:43:26.812Z"
     },
     {
       "type": "heading",
@@ -375,7 +375,7 @@
           "url": "https://www.getyourguide.com/pattaya-l182/pattaya-exclusive-3-island-catamaran-tour-with-buffet-lunch-t966065/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/b2b3655cde19a018ad6e854595c59e151b3e44b48f30cc4a2b47507a8447b9c5.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 988,
+          "reviews": 995,
           "duration": "7.5 hours"
         },
         {
@@ -385,7 +385,7 @@
           "url": "https://www.getyourguide.com/pattaya-l182/bangkok-floating-market-and-train-market-experience-t1027531/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/85484e2260f9a47e72d6bf37611ce808a7e74f1439b266bed5fd3db9e76276cf.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 14900,
+          "reviews": 14951,
           "duration": "8.5 hours"
         },
         {
@@ -399,14 +399,14 @@
           "duration": "5 hours"
         },
         {
-          "id": 728573,
-          "title": "Private Transfer from Bangkok and Pattaya | Thailand",
-          "text": "Enjoy a private airport transfer between Bangkok Airports, Bangkok City, and Pattaya. Travel comfortably with a professional driver, fixed pricing, and hotel pickup or drop-off.",
-          "url": "https://www.getyourguide.com/bangkok-l169/private-transfer-from-bangkok-and-pattaya-thailand-t728573/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/c942a5efd483eb1d66e39a3c391e9e5ff3a7c8fcc02a00ee810a1cff6837c986.jpg/146.jpg",
-          "stars": 4.6,
-          "reviews": 418,
-          "duration": "3 hours"
+          "id": 168095,
+          "title": "Pattaya: Half-Day Rescued Elephant Sanctuary with Lunch",
+          "text": "Spend time with a small herd of rescued elephants. Walk along jungle trails, observe natural behaviors, and learn how your visit supports ethical elephant care with no riding, shows, or bullhooks.",
+          "url": "https://www.getyourguide.com/pattaya-l182/pattaya-s-ethical-choice-elephant-sanctuary-visit-t168095/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/fde8b05bc42a71bade6428da64c58a173c980fd0d6502016ee09ad9ef667daf3.png/146.jpg",
+          "stars": 4.8,
+          "reviews": 359,
+          "duration": "375 minutes"
         }
       ],
       "more": {
@@ -414,7 +414,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"182\"}",
-      "fetchedAt": "2026-12-19T20:04:34.368Z"
+      "fetchedAt": "2026-12-20T17:43:27.175Z"
     },
     {
       "type": "heading",

@@ -331,7 +331,7 @@
           "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 27685,
+          "reviews": 27693,
           "duration": ""
         },
         {
@@ -341,7 +341,7 @@
           "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 28694,
+          "reviews": 28699,
           "duration": "13 hours"
         },
         {
@@ -351,18 +351,8 @@
           "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 2899,
+          "reviews": 2908,
           "duration": "13 hours"
-        },
-        {
-          "id": 1057582,
-          "title": "DUB Dublin International Airport Lounge Access",
-          "text": "Enjoy access to a variety of airport lounges in Dublin International Airport. Relax in comfort and style before your flight with a range of amenities.",
-          "url": "https://www.getyourguide.com/dublin-l31/dub-dublin-international-airport-the-liffey-lounge-access-t1057582/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
-          "photo": "https://cdn.getyourguide.com/img/tour/5f2ba6da733566419b345e675ff49139e49f84cb030becbe44413fe878b4c7fb.jpeg/146.jpg",
-          "stars": 4.2,
-          "reviews": 31,
-          "duration": "3 hours"
         },
         {
           "id": 96594,
@@ -383,6 +373,16 @@
           "stars": 4.8,
           "reviews": 189,
           "duration": "2 hours"
+        },
+        {
+          "id": 138878,
+          "title": "Dublin: Teeling Whiskey Distillery Tour & Tasting",
+          "text": "Experience the Spirit of Dublin on a fully-guided tour of an operational distillery, the first new distillery to open in Dublin in over 125 years, followed by a tasting of award-winning whiskeys.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-teeling-whiskey-distillery-tour-tasting-t138878/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/502b0b0b706f71f4533ebdd2b980ff4be63d70e9e7a3b19f3d3a27e88534fe3e.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 1349,
+          "duration": "1 hour"
         }
       ],
       "more": {
@@ -390,7 +390,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"EPIC\",\"location_id\":\"31\"}",
-      "fetchedAt": "2026-12-19T20:04:17.072Z"
+      "fetchedAt": "2026-12-20T17:43:22.579Z"
     },
     {
       "type": "signoff"

@@ -213,28 +213,8 @@
           "url": "https://www.getyourguide.com/madeira-l67/from-funchal-ecological-catamaran-dolphin-whale-watching-t426409/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/62f8bc5edd4a8.jpeg/146.jpg",
           "stars": 4.6,
-          "reviews": 11445,
+          "reviews": 11446,
           "duration": "2.5 - 3 hours"
-        },
-        {
-          "id": 1413454,
-          "title": "PR1 Private Transfer: Achada do Teixeira to Pico do Areeiro",
-          "text": "Skip the parking scramble. We drive you from Achada do Teixeira up to the PR1 start at Pico do Arieiro by private SUV — enjoy the peaks from your window, then hike one-way back to your own car.",
-          "url": "https://www.getyourguide.com/curral-das-freiras-l185713/madeira-private-pr1-hiker-transfer-to-pico-do-arieiro-t1413454/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/9274ddd5db483672d9fa78023d0007fead87559e945f135b48febf2116f4cf33.png/146.jpg",
-          "stars": 4.9,
-          "reviews": 68,
-          "duration": "1 hour"
-        },
-        {
-          "id": 567040,
-          "title": "From Achada do Teixeira: One-Way Transfer to Pico do Arieiro",
-          "text": "Enjoy a convenient transfer service connecting Pico do Areeiro and Achada do Teixeira, designed for hikers completing the PR1 trail or starting and ending at different points.",
-          "url": "https://www.getyourguide.com/madeira-l67/pick-up-at-achada-do-teixeira-return-to-pico-areeiro-pax-t567040/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/b2c00ca38d3515634ac095c4ba2c545858817c19ac2779b825c8bc8dfdb621b8.jpeg/146.jpg",
-          "stars": 4.8,
-          "reviews": 431,
-          "duration": "1 hour"
         },
         {
           "id": 210618,
@@ -243,8 +223,28 @@
           "url": "https://www.getyourguide.com/madeira-l67/funchal-dolphin-and-whale-watching-catamaran-cruise-t210618/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/3cd006be43bf82d64353a5962b05fc7fc6de93872ee74dd9dd8624ac8bed83e3.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 8163,
+          "reviews": 8166,
           "duration": "3 hours"
+        },
+        {
+          "id": 1170917,
+          "title": "Funchal: PR13 Vereda do Fanal Hiking with Transfers",
+          "text": "Walk at your own pace and get to know Fanal Forest, part of the famous Laurissilva Forest, and experience the enchanted and mystical foggy forest.",
+          "url": "https://www.getyourguide.com/madeira-natural-park-l148146/funchal-vereda-do-fanal-pr13-hiking-with-transfer-guide-t1170917/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/e10716ae266a0ca28d7211c53bee2c309b8c53f8f4bdd791d61c468c8334373c.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 309,
+          "duration": "8 hours"
+        },
+        {
+          "id": 418009,
+          "title": "Rabaçal: 25 Fontes & Risco Levada Hike with Transfer and Permit",
+          "text": "Explore Rabaçal Park and the 25 Fontes trail at your own pace with a self-guided hiking day with a round-trip transfer from Funchal. The hiking permit is included.",
+          "url": "https://www.getyourguide.com/madeira-l67/rabacal-25-fontes-risco-levada-transfer-hike-t418009/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Portugal%20Digital%20Nomad%20Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/eb64efae1362254fdf9a6af3be18db2c2f5eab28315e13b0f35adf70003238b5.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 2554,
+          "duration": "8 hours"
         }
       ],
       "more": {
@@ -252,7 +252,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Portugal Digital Nomad Cities\",\"location_id\":\"67\"}",
-      "fetchedAt": "2026-12-19T20:04:28.332Z"
+      "fetchedAt": "2026-12-20T17:43:24.329Z"
     },
     {
       "type": "heading",

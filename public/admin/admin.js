@@ -1454,6 +1454,36 @@
         h('div', { class: 'f' }, tl, t, h('span', { class: 'hint' }, 'Shown in search results as "<title> | Niv Travels", like Webflow.')));
     }
     // Everything in post.seo is optional and falls back like Webflow's post template (lib/seo.js), so it sits below the post.
+    // Country pages: "Things to do" (GetYourGuide, fetched on Save; transfers and airport services left out) and "Book a flight"
+    // (the boarding pass). Each switch adds or removes its block in post.plan; planSections() in lib/pages.js draws them.
+    function planPanel() {
+      const box = h('div', { class: 'pl' });
+      const input = (obj, k, ph, after) => h('input', { type: 'text', value: obj[k] || '', placeholder: ph, oninput: e => { const v = e.target.value.trim(); if (v) obj[k] = v; else delete obj[k]; if (after) after(); changed(); } });
+      const toggle = (key, label, make) => h('label', { class: 'pl__sw' }, h('input', { type: 'checkbox', checked: !!post.plan?.[key], onchange: e => {
+        post.plan ||= {};
+        if (e.target.checked) post.plan[key] = make(); else delete post.plan[key];
+        if (!Object.keys(post.plan).length) delete post.plan;
+        changed(); draw();
+      } }), h('span', {}, label));
+      function draw() {
+        const t = post.plan?.tours, f = post.plan?.flights;
+        const list = (t?.tours || []);
+        fill(box,
+          toggle('tours', 'Things to do (GetYourGuide)', () => ({ type: 'gyg', src: post.name || '', count: 6 })),
+          t ? h('div', { class: 'pl__body' },
+            h('label', {}, h('span', {}, 'Search, link or tour links'), input(t, 'src', post.name || 'Country name', () => { delete t.fetchedAt; })),
+            h('small', {}, t.fetchedAt && list.length ? `${list.length} tours, fetched ${new Date(t.fetchedAt).toLocaleDateString()}. Shows 6 (3 when there are 3 to 5; hidden under 3). Transfers and airport services are left out. Save to fetch again.` : 'Save to fetch the tours.'),
+            list.length ? h('ol', { class: 'pl__tours' }, list.slice(0, 6).map(x => h('li', {}, x.title))) : null) : null,
+          toggle('flights', 'Book a flight (boarding pass)', () => ({ type: 'flights', to: post.name || '', code: '' })),
+          f ? h('div', { class: 'pl__body pl__two' },
+            h('label', {}, h('span', {}, 'To'), input(f, 'to', post.name || 'Country')),
+            h('label', {}, h('span', {}, 'Skyscanner code'), input(f, 'code', 'JP, LOND or EDI')),
+            h('small', {}, 'A country (JP) opens Skyscanner\'s list of every city\'s cheapest fare. Without a code the section hides.')) : null);
+      }
+      draw();
+      return panel('Plan your trip', 'Things to do and Book a flight, after the stories', box);
+    }
+
     const seoExtraPanel = () => panel('More SEO', 'Optional. Meta description, canonical, sharing and indexing', field({ ...P.seo, flat: true }, post, 'seo', ctx));
     function tocPanel() {
       const box = h('div', { class: 'pn__body' });
@@ -1582,7 +1612,7 @@
     }
     function drawCountrySettings() {
       const idDef = { type: 'slug', label: 'ID', hint: orig ? 'The page address: /destinations/<id>. Changing it updates every post tagged with this country.' : 'The page address: /destinations/<id>. Fills in from the name.' };
-      fill(sideTop, panel('Country', 'Search title and description are made from the name', pairUp([field(idDef, post, 'id', ctx)])), postsPanel(), citiesPanel());
+      fill(sideTop, panel('Country', 'Search title and description are made from the name', pairUp([field(idDef, post, 'id', ctx)])), postsPanel(), citiesPanel(), planPanel());
       fill(sideBottom, tocPanel(), panel('Migration', 'Webflow ID', pairUp(field({ ...K.P.legacy, flat: true }, post, 'legacy', ctx))));
     }
     function drawSettings() {

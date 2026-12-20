@@ -536,18 +536,8 @@
           "url": "https://www.getyourguide.com/tirana-l2468/tirana-albanian-night-cultural-dance-music-experience-t895971/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Albania",
           "photo": "https://cdn.getyourguide.com/img/tour/747594114bd0015b925386d8cbc7bcc48537b6a02faff324f24cbcd7ddc6d1ce.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 637,
+          "reviews": 638,
           "duration": "1.5 - 4 hours"
-        },
-        {
-          "id": 1389027,
-          "title": "Shkoder to Valbona Transfer: Komani Ferry + Bus Ticket",
-          "text": "Enjoy a hassle-free journey from Shkodër to Valbonë with a ferry ride across Koman Lake and a transfer to your hotel. Admire the stunning landscapes of Albania as you travel.",
-          "url": "https://www.getyourguide.com/fierze-l246406/from-shkoder-komani-ferry-and-valbone-transfer-t1389027/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Albania",
-          "photo": "https://cdn.getyourguide.com/img/tour/8aacf68fa943ca987f4b30aabdc8113cc1912f2db955a3294c2f8c3c0ac1cafb.jpeg/146.jpg",
-          "stars": 4.7,
-          "reviews": 24,
-          "duration": "7 hours"
         },
         {
           "id": 1362798,
@@ -568,6 +558,16 @@
           "stars": 4.2,
           "reviews": 141,
           "duration": "10 hours"
+        },
+        {
+          "id": 732584,
+          "title": "Shala River Day Trip from Koman Lake/Tirana/Shkoder/Durres",
+          "text": "Our boat departs from Komani Port. Optional transport is available from Shkodra, Tirana, Durres, Golem, Lalez, Lezha & Spille. Please select the correct option when booking.",
+          "url": "https://www.getyourguide.com/koman-l209900/boat-tour-to-shala-river-komani-lake-t732584/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Albania",
+          "photo": "https://cdn.getyourguide.com/img/tour/ffdb6e69b948540d54a0b679ae536b5d20e7c7f2e641f5d5af6d7aca3537d5ef.png/146.jpg",
+          "stars": 4.5,
+          "reviews": 789,
+          "duration": "6 - 14 hours"
         }
       ],
       "more": {
@@ -575,7 +575,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Albania\",\"location_id\":\"2828\"}",
-      "fetchedAt": "2026-12-19T20:04:08.476Z"
+      "fetchedAt": "2026-12-20T17:43:19.194Z"
     },
     {
       "type": "heading",

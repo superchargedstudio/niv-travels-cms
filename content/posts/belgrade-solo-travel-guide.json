@@ -353,16 +353,6 @@
           "duration": "10 hours"
         },
         {
-          "id": 483500,
-          "title": "Belgrade: Private Airport Transfer with Meet & Greet Service",
-          "text": "Skip the stress! Your private Belgrade airport transfer includes a professional driver, meet & greet at arrivals, and a comfortable ride to your hotel.",
-          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-private-airport-transfer-with-meet-greet-service-t483500/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
-          "photo": "https://cdn.getyourguide.com/img/tour/761078bcaa058b9059cebec461868500a850288beb70dbf4f512153c210d1be4.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 68,
-          "duration": "1 hour"
-        },
-        {
           "id": 202822,
           "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
           "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
@@ -379,8 +369,18 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 332,
+          "reviews": 333,
           "duration": "3.5 hours"
+        },
+        {
+          "id": 619982,
+          "title": "Belgrade: Guided Sightseeing Cruise, Danube and Sava rivers",
+          "text": "Experience the highlights of Belgrade from the Sava and Danube rivers. Enjoy cruising with your family and friends with a guided tour.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-guided-sightseeing-cruise-danube-and-sava-rivers-t619982/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/e4b7a2de925e8974f6a567afb98fbc018bf2f67fa40bfd15969eda6534053379.jpg/146.jpg",
+          "stars": 3.8,
+          "reviews": 740,
+          "duration": "1.5 hours"
         },
         {
           "id": 1416961,
@@ -398,7 +398,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belgrade\",\"location_id\":\"1688\"}",
-      "fetchedAt": "2026-12-19T20:04:13.436Z"
+      "fetchedAt": "2026-12-20T17:43:20.889Z"
     },
     {
       "type": "heading",

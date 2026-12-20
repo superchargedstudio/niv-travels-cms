@@ -223,16 +223,6 @@
           "duration": "5.5 hours"
         },
         {
-          "id": 1379414,
-          "title": "From the Wild Caucasus Mountains to the Black Sea and Batumi",
-          "text": "This is a guided tour from Kutaisi. During the tour, we will discover the wild nature of the Caucasus Mountains and local traditions. Then we will relax by the Black Sea and tour Batumi.",
-          "url": "https://www.getyourguide.com/khulo-l252011/kutaisi-from-the-wild-caucasus-mountains-to-the-black-sea-t1379414/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
-          "photo": "https://cdn.getyourguide.com/img/tour/bfa0e845291e5e26c18c218e4f54b88428c8197b40cdac6603b315f1347150c9.jpeg/146.jpg",
-          "stars": 0,
-          "reviews": 0,
-          "duration": "4 days"
-        },
-        {
           "id": 598864,
           "title": "Tbilisi to Batumi Train Ticket",
           "text": "The train from Tbilisi to Batumi is a smooth, scenic and comfortable ride to the Black Sea coast.",
@@ -243,24 +233,24 @@
           "duration": "5.5 hours"
         },
         {
-          "id": 554147,
-          "title": "Batumi: Goderdzi Ski Resort Snow Tour & Adventure",
-          "text": "Experience snow at Goderdzi Resort! Enjoy skiing, snowmobile and a scenic cable car ride. Travel by 4×4 vehicle through stunning snowy mountains. Perfect for families, friends, and winter adventurers.",
-          "url": "https://www.getyourguide.com/batumi-l32542/batumi-full-day-off-road-adventure-in-forest-waterfalls-t554147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
-          "photo": "https://cdn.getyourguide.com/img/tour/53c6d72dcad2841a8fe2cf1894921f25566ff3eabb568b21809aedcee9a14977.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 7,
-          "duration": "10 hours"
-        },
-        {
-          "id": 821295,
-          "title": "Private Transfer: Kutaisi Airport to Batumi City",
-          "text": "Relax in comfort with a private transfer from Kutaisi Airport to Batumi city. Enjoy the scenic ride in our sleek sedan.",
-          "url": "https://www.getyourguide.com/kutaisi-l90033/private-transfer-kutaisi-airport-to-batumi-city-t821295/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
-          "photo": "https://cdn.getyourguide.com/img/tour/4dcb6381a88e645155b50b4197f92952ff779def39753368cfc1a21673360630.jpeg/146.jpg",
+          "id": 1379414,
+          "title": "From the Wild Caucasus Mountains to the Black Sea and Batumi",
+          "text": "This is a guided tour from Kutaisi. During the tour, we will discover the wild nature of the Caucasus Mountains and local traditions. Then we will relax by the Black Sea and tour Batumi.",
+          "url": "https://www.getyourguide.com/khulo-l252011/kutaisi-from-the-wild-caucasus-mountains-to-the-black-sea-t1379414/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/bfa0e845291e5e26c18c218e4f54b88428c8197b40cdac6603b315f1347150c9.jpeg/146.jpg",
           "stars": 0,
           "reviews": 0,
-          "duration": "2.5 hours"
+          "duration": "4 days"
+        },
+        {
+          "id": 1578342,
+          "title": "From Batumi: 3-Day Private Goderdzi Ski Resort Tour",
+          "text": "Discover the winter beauty of Georgia on a 3-day private tour from Batumi to Goderdzi Ski Resort. Enjoy a flexible itinerary with a local driver-guide, and explore the mountains of Adjara.",
+          "url": "https://www.getyourguide.com/batumi-l32542/from-batumi-3-day-private-goderdzi-ski-resort-tour-t1578342/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/dae8ec86f22843261cbac3eb84405160443cb8b0d6096aff2235ab301ab7402f.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "3 days"
         },
         {
           "id": 1313380,
@@ -271,6 +261,16 @@
           "stars": 5,
           "reviews": 1,
           "duration": "6 days"
+        },
+        {
+          "id": 1227469,
+          "title": "Tbilisi: e-SIM with Unlimited 5G Internet in Georgia",
+          "text": "Get unlimited 5G data in Georgia. Stay connected without limits! Choose Airport transfer option to make your trip smooth and hassle free!",
+          "url": "https://www.getyourguide.com/tbilisi-l1379/tbilisi-walking-tour-with-airport-transfer-and-city-card-t1227469/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Batumi",
+          "photo": "https://cdn.getyourguide.com/img/tour/b7445f8b83d8540f30828feb0acedb6530365749e989038bf59541f0ad6cc550.png/146.jpg",
+          "stars": 4.5,
+          "reviews": 42,
+          "duration": "5 - 15 days"
         }
       ],
       "more": {
@@ -278,7 +278,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Batumi\",\"location_id\":\"32542\"}",
-      "fetchedAt": "2026-12-19T20:04:12.413Z"
+      "fetchedAt": "2026-12-20T17:43:20.086Z"
     },
     {
       "type": "heading",
