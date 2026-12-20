@@ -53,7 +53,8 @@
 })();
 
 // Search: the magnifier opens a search box (or the /search page without JavaScript). Results come from
-// /search.json, a small index of published posts built with the site. Matches every word typed, in any order.
+// /search.json, a small index of published posts and country pages built with the site. Matches every word typed, in any order;
+// a country page whose name is typed comes first.
 (function () {
   const box = document.getElementById('search');
   const onPage = document.body.classList.contains('page--search');
@@ -67,7 +68,7 @@
     return list.map(p => {
       const t = norm(p.t), meta = norm(`${p.c} ${p.w} ${p.d}`), all = `${t} ${meta} ${norm(p.x)}`;
       if (!words.every(w => all.includes(w))) return null;
-      const score = words.reduce((n, w) => n + (t.includes(w) ? 5 : 0) + (meta.includes(w) ? 2 : 0) + 1, 0);
+      const score = words.reduce((n, w) => n + (t.includes(w) ? 5 : 0) + (meta.includes(w) ? 2 : 0) + 1, 0) + (p.k === 'd' && words.some(w => t.includes(w)) ? 100 : 0);
       return { p, score };
     }).filter(Boolean).sort((a, b) => b.score - a.score).map(r => r.p);
   }
@@ -76,9 +77,9 @@
     const ul = root.querySelector('.search__results'), hint = root.querySelector('.search__hint');
     ul.replaceChildren();
     const hits = rank(q, list);
-    hint.textContent = !q.trim() ? 'Type to search every post.' : hits.length ? `${hits.length} ${hits.length === 1 ? 'post' : 'posts'} found` : `Nothing found for "${q.trim()}". Try a country, a city or a dish.`;
+    hint.textContent = !q.trim() ? 'Type to search posts and destinations.' : hits.length ? `${hits.length} ${hits.length === 1 ? 'result' : 'results'} found` : `Nothing found for "${q.trim()}". Try a country, a city or a dish.`;
     hits.slice(0, onPage ? 50 : 8).forEach(p => {
-      const a = el('a', 'hit'); a.href = p.u;
+      const a = el('a', p.k === 'd' ? 'hit hit--dest' : 'hit'); a.href = p.u;
       const img = el('span', 'hit__img');
       if (p.i) { const i = el('img'); i.src = p.i; i.alt = ''; i.loading = 'lazy'; img.append(i); }
       const txt = el('span', 'hit__txt');

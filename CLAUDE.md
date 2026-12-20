@@ -29,8 +29,8 @@ continue otherwise). Warnings are content to tidy in the editor.
 - Every link in `content/home.json` (boarding gates, Vietnam guides, city lists, the Airbnb hack) points to a published
   post. Never leave `#`: ask the owner where it should go.
 - New homepage content goes in the template (`lib/home.js`) with its data in the CMS or `content/home.json`.
-- The one exception is search: `public/site.js` reads `/search.json` (built from published posts by
-  `searchIndex()` in `lib/render.js`) to show results. `/search` is noindex and stays out of the sitemap.
+- The one exception is search: `public/site.js` reads `/search.json` (built from published posts and every country page by
+  `searchIndex()` in `lib/render.js`; country entries carry `k: 'd'`, show as "Destination", and come first when their name is typed) to show results. `/search` is noindex and stays out of the sitemap.
 - The second exception is the Flights card's From and To boxes: `public/site.js` asks Skyscanner's place search from the browser as
   the visitor types. Suggestions only: the card is complete in the HTML without them, and a short built-in city list
   stands in if Skyscanner doesn't answer.
