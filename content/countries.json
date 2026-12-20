@@ -201,7 +201,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Japan is a mindblowing blend of modern technology and ancient culture. My six-week trip here started in the most fitting way possible for a designer who loves books: in a library."
+        "text": "Japan is a mindblowing blend of modern technology and ancient culture. My six-week trip here started in the most fitting way possible for a designer who loves books: in a library, and it carried on in a painting."
       },
       {
         "type": "paragraph",
@@ -231,13 +231,23 @@
         "text": "Day one, bags barely down, I settled into a reading nook and picked up *Tokyo Ghoul*. It felt almost poetic, and I hadn't even left the hotel yet."
       },
       {
+        "type": "paragraph",
+        "text": "From there I moved to its sister hotel, [Park Hotel Tokyo](/posts/park-hotel-tokyo-review), where the art is on the walls. More than 50 Artist Rooms are each hand-painted by a different artist, and you choose yours from a flipbook at check-in. Mine was Borrowed Scenery by Teppei Ikehila: forests and wildlife wrapped around every wall, with Tokyo Tower framed in the window."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/park-hotel-tokyo-borrowed-scenery-room.avif",
+        "alt": "Borrowed Scenery Artist Room at Park Hotel Tokyo, with a forest mural and a patchwork ceiling of water paintings",
+        "caption": "Borrowed Scenery Artist Room, Park Hotel Tokyo"
+      },
+      {
         "type": "heading",
         "level": "h2",
         "text": "Working Remotely In Tokyo"
       },
       {
         "type": "paragraph",
-        "text": "As a digital nomad who runs a design studio, finding a place where I can do real deep work matters as much as the bed. The hotel's library lounge delivered: comfortable chairs, the right tables and excellent Wi-Fi."
+        "text": "As a digital nomad who runs a design studio, finding a place where I can do real deep work matters as much as the bed. Shiba Park's library lounge delivered: comfortable chairs, the right tables and excellent Wi-Fi."
       },
       {
         "type": "image",
@@ -263,6 +273,10 @@
         "src": "/uploads/webflow/6b1c5625e273404e25628691-tokyo-tower.jpg",
         "alt": "Tokyo Tower, Tokyo",
         "caption": "Tokyo Tower, Tokyo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Next door in Shiodome, Hamarikyu Gardens has its own pocket of calm. It was once the Tokugawa shoguns' garden, and you walk through it the old-style way, then look behind you and it's lined with skyscrapers."
       },
       {
         "type": "paragraph",
