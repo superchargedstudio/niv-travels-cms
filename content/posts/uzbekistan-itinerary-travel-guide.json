@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2025-05-21T17:34:00.517Z",
   "publishedAt": "2025-05-21T17:34:00.517Z",
-  "updatedAt": "2026-12-20T16:33:08.560Z",
+  "updatedAt": "2026-12-20T16:35:38.315Z",
   "title": "Uzbekistan Uncovered: A 7-10 Day Itinerary & Travel Guide 2026",
   "intro": "Explore Uzbekistan in a week across Tashkent, Samarkand, Bukhara & Khiva. Discover things to do, attractions, where to stay & more with this travel guide",
   "header": "Uzbekistan Uncovered: Full Itinerary & Travel Guide To Explore Tashkent, Samarkand, Bukhara, And Khiva",
@@ -654,7 +654,7 @@
       "items": [
         {
           "url": "https://booking.tp.st/W5sHI2rf",
-          "note": "Luxury",
+          "note": "For luxury lovers",
           "name": "Mercure Bukhara Old Town",
           "score": "8.8",
           "text": "Simply perfect. Between the incredible location, amazing food, and high-quality rooms, it’s the ultimate choice for your Bukhara stay.",
@@ -670,8 +670,7 @@
         }
       ],
       "more": {
-        "url": "https://booking.tp.st/4XityrMo",
-        "label": "See More Bukhara Stays"
+        "url": "https://booking.tp.st/4XityrMo"
       }
     },
     {
@@ -850,8 +849,7 @@
         }
       ],
       "more": {
-        "url": "https://booking.tp.st/Lp5j0LAJ",
-        "label": "More Khiva stays"
+        "url": "https://booking.tp.st/Lp5j0LAJ"
       }
     },
     {
