@@ -25,6 +25,7 @@ const { fillVideos } = require('./lib/videos');
 const { fillFlights } = require('./lib/flights');
 const { fillTours } = require('./lib/gyg');
 const { fillStays } = require('./lib/stays');
+const { partnerLinks } = require('./lib/travelpayouts');
 const store = require('./lib/store');
 const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
@@ -142,6 +143,8 @@ async function savedBody(req) {
   if (fl) console.log(`Found the Skyscanner code for ${fl} flights block(s)`);
   const tr = await fillTours(r.value);
   if (tr) console.log(`Fetched GetYourGuide tours for ${tr} tours block(s)`);
+  const tp = await partnerLinks(r.value);
+  if (tp) console.log(`Made ${tp} Travelpayouts partner link(s)`);
   const st = await fillStays(r.value);
   if (st) console.log(`Read ${st} stay link(s) (Hostelworld, Agoda)`);
   return r.value;

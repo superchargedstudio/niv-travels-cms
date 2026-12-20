@@ -120,14 +120,19 @@ continue otherwise). Warnings are content to tidy in the editor.
   (else the post's slug). Tour photos load from GetYourGuide's CDN (`/146.jpg`, 709 × 532). All 116 GetYourGuide widget embeds were
   converted (widgets of 7 became 6); GetYourGuide widget code pasted on an empty line becomes a Tours block. The old `linkhighlight` tour
   cards stay as they are.
-- Stays (`stays` block: `items` of `url`, `note`, `name`, `score`, `text`, `photo`, `alt`; `staysBlock()` in
+- Stays (`stays` block: `items` of `url`, `note`, `name`, `score`, `text`, `button`, `photo`, `alt`; `staysBlock()` in
   `lib/render.js`, styles in `post.css` under "Stays") shows hostels and hotels in our own style, with no title of its own (the heading
   above introduces it): one stay as the Tours full card (off-white, clay line, photo left, note,
-  a 28px clay rating box, name, the whole description, a View stay button), or two or more as rows between hairlines (Content list type
+  a 28px clay rating box, name, the whole description, a button: `button`, else "Book Now"), or two or more as rows between hairlines (Content list type
   and round arrow). Hostelworld and Agoda links are read on Save (`lib/stays.js`, into `item.auto`: name, rating, photo, description,
   city); words typed in the editor always win. Other sites (Booking.com, Expedia, Airbnb) can't be read: the editor types the details
   and uploads a photo. Photos are downloaded to `content/uploads/stays/`. `npm run tours` (run by publish) refreshes `auto` older than 30
   days. Hostelworld links always go through our Partnerize camref. No prices (they would go stale).
+- Travelpayouts partner links (`lib/travelpayouts.js`, on every editor save, before Stays are filled): a plain agoda.com or booking.com
+  link anywhere in a post (text, Stays, Card Highlight, embeds) becomes our short partner link (agoda.tpk.lv/…, booking.tpk.lv/…) through
+  Travelpayouts' partner links API, with the post's slug as `sub_id`. Links that already carry a partner ID (`cid=`/`aid=`) and short
+  links are left alone. Needs TRAVELPAYOUTS_TOKEN, TRAVELPAYOUTS_TRS and TRAVELPAYOUTS_MARKER in `.env` (git-ignored; never commit
+  the token). Without them, or if the API fails, links stay as typed and the save goes on.
 - Editor shortcuts: ⌘⌥2…⌘⌥6 make a line H2…H6, ⌘⌥0 body text (`e.code`, since Option changes `e.key` on a Mac).
 - Editor + menu: also opens by typing "/" on an empty line (letters after it filter; arrows, Enter, Esc). Text boxes inside
   blocks (`richEdit`) paste with links, bold and italic kept (`pasteRich`); single-line boxes paste plain text.

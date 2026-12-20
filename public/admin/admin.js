@@ -945,11 +945,12 @@
                 plainEdit('p', 'cv-sw__x', it, 'text', a.text || 'One or two lines on why'),
                 h('input', { type: 'url', class: 'cv-url', value: it.url || '', placeholder: 'Link: Hostelworld, Agoda, Booking.com, Expedia, Airbnb…  https://', oninput: e => { const v = e.target.value.trim(); if (v) it.url = v; else delete it.url; note.textContent = status(it); changed(); } }),
                 note,
+                h('input', { type: 'text', class: 'cv-alt', value: it.button || '', placeholder: 'Button label (shown when there is one stay): Book Now', oninput: e => { const v = e.target.value.trim(); if (v) it.button = v; else delete it.button; changed(); } }),
                 it.photo || a.photo ? h('input', { type: 'text', class: 'cv-alt', value: it.alt || '', placeholder: 'Photo alt text (optional)', oninput: e => { const v = e.target.value.trim(); if (v) it.alt = v; else delete it.alt; changed(); } }) : null));
           };
           body = h('div', { class: 'cv-sw' },
             rows(b.items, item, '+ Add stay', redraw),
-            h('p', { class: 'cv-fly__help' }, 'One stay shows as a card with a View stay button; two or more as rows with an arrow. Hostelworld and Agoda links fill themselves in on Save; for other sites, type the details and upload a photo.'));
+            h('p', { class: 'cv-fly__help' }, 'One stay shows as a card with a button (Book Now unless you type another label); two or more as rows with an arrow. Hostelworld and Agoda links fill themselves in on Save; for other sites, type the details and upload a photo.'));
           break;
         }
         case 'embed': {

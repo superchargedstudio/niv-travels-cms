@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-07-21T18:17:34.354Z",
   "publishedAt": "2023-07-21T18:17:34.354Z",
-  "updatedAt": "2026-12-13T21:10:51.655Z",
+  "updatedAt": "2026-12-20T15:38:03.793Z",
   "title": "Hoi An For Solo Travellers, Backpackers, Digital Nomads",
   "intro": "Discover the captivating charm of Hoi An, a Vietnamese small city gem that allures solo travellers, backpackers, and digital nomads.",
   "header": "The Hoi An Travel Guide For Solo Travellers, Backpackers, And Digital Nomads",
@@ -257,7 +257,8 @@
       "type": "video",
       "url": "https://www.youtube.com/shorts/w7Y9sAuqKz4",
       "cover": "/uploads/video/youtube-w7Y9sAuqKz4.jpg",
-      "title": "Firebreathing Dragon Bridge in Da Nang, Vietnam | Travel With Niv"
+      "title": "Firebreathing Dragon Bridge in Da Nang, Vietnam | Travel With Niv",
+      "tall": true
     },
     {
       "type": "paragraph",
@@ -327,78 +328,52 @@
       "text": "Recommended Cafes & Restaurants"
     },
     {
-      "type": "heading",
-      "level": "h4",
-      "text": "Châu Kitchen & Bar"
-    },
-    {
-      "type": "paragraph",
-      "text": "Delicious food in the heart of Hoi An with great vegetarian options. Arguably the best meal I had in Hoi An!"
-    },
-    {
-      "type": "paragraph",
-      "text": "🔗 [Châu Kitchen & Bar](https://goo.gl/maps/zH6dbqKyN8PjdXMb7)"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "A Little Kitchen / Nho Oi Cafe"
-    },
-    {
-      "type": "paragraph",
-      "text": "This place was so good I came back twice! Their lunch and cafe menus are absolutely delicious."
-    },
-    {
-      "type": "paragraph",
-      "text": "🔗 [A Little Kitchen](https://goo.gl/maps/nephew2RuBKyvckM7)"
-    },
-    {
       "type": "image",
       "src": "/uploads/webflow/66b155124e9368b3f549763d-64bad4a3bc1a889eb2a7d5c3-ginger-chicken-in-hoi-an.jpg",
+      "alt": "Ginger chicken at A Little Kitchen in Hoi An",
       "caption": "Ginger Chicken at A Little Kitchen in Hoi An, Vietnam"
     },
     {
-      "type": "heading",
-      "level": "h4",
-      "text": "Madam Lau"
-    },
-    {
-      "type": "paragraph",
-      "text": "A humble homestyle restaurant known for its Cao Lau. This is where I first tried Cao Lau and fell in love with it."
-    },
-    {
-      "type": "paragraph",
-      "text": "🔗 [Madam Lau](https://goo.gl/maps/D9uV99pxwF2ZQphNA)"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "Aimee Cafe"
-    },
-    {
-      "type": "paragraph",
-      "text": "A busy cafe close to the Japanese Bridge known for it’s vast selection of Vietnamese drinks."
-    },
-    {
-      "type": "paragraph",
-      "text": "🔗 [Aimee Cafe](https://goo.gl/maps/Ko7kiD1NxGj7z6fF6)"
-    },
-    {
-      "type": "heading",
-      "level": "h4",
-      "text": "Faifo Coffee"
-    },
-    {
-      "type": "paragraph",
-      "text": "Such a vibey cafe with a range of delicious beverages and an awesome view from the rooftop!"
-    },
-    {
-      "type": "paragraph",
-      "text": "🔗 [Faifo Coffee](https://goo.gl/maps/vUrrMjmHsPXMQHrf8)"
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "title": "Châu Kitchen & Bar",
+          "text": "Delicious food in the heart of Hoi An with great vegetarian options. Arguably the best meal I had in Hoi An!",
+          "url": "https://goo.gl/maps/zH6dbqKyN8PjdXMb7",
+          "for": "The best meal in Hoi An",
+          "pick": true
+        },
+        {
+          "title": "A Little Kitchen / Nho Oi Cafe",
+          "text": "This place was so good I came back twice! Their lunch and cafe menus are absolutely delicious.",
+          "url": "https://goo.gl/maps/nephew2RuBKyvckM7",
+          "for": "Lunch & coffee"
+        },
+        {
+          "title": "Madam Lau",
+          "text": "A humble homestyle restaurant known for its Cao Lau. This is where I first tried Cao Lau and fell in love with it.",
+          "url": "https://goo.gl/maps/D9uV99pxwF2ZQphNA",
+          "for": "Amazing cao lau"
+        },
+        {
+          "title": "Aimee Cafe",
+          "text": "A busy cafe close to the Japanese Bridge known for it’s vast selection of Vietnamese drinks.",
+          "url": "https://goo.gl/maps/Ko7kiD1NxGj7z6fF6",
+          "for": "Vietnamese drinks"
+        },
+        {
+          "title": "Faifo Coffee",
+          "text": "Such a vibey cafe with a range of delicious beverages and an awesome view from the rooftop!",
+          "url": "https://goo.gl/maps/vUrrMjmHsPXMQHrf8",
+          "for": "Rooftop views"
+        }
+      ]
     },
     {
       "type": "image",
       "src": "/uploads/webflow/66b155124e9368b3f5497633-64bad5431df83c2c83a77df9-cafe-faifo.jpg",
+      "alt": "Faifo Coffee in Hoi An",
       "caption": "Faifo Coffee in Hoi An, Vietnam"
     },
     {
@@ -416,8 +391,28 @@
       "text": "If you want to be right in the heart of the action, definitely stay in the Old Town — ideally, around the Japanese Bridge."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Accomodation in Hoi An</h3>\n\n<p>I stayed at Lacasa Villa, and I had a fantastic time there.</p>\n<p>This place offers comfortable rooms and an incredibly convenient location. Although it's just one street away from the night market, it's far enough from all the noise, providing you with a peaceful abode in the heart of the city.</p>\n\n<a href=\"https://expedia.com/affiliate/U4qN82q\" target=\"blank\" class=\"rich-text-button\">Check Out Lacasa Villa</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/PaRdE73r",
+          "note": "Recommended accommodation in Hoi An",
+          "name": "Lacasa Villa",
+          "text": "I stayed at Lacasa Villa and had a fantastic time. This place offers comfortable rooms and an incredibly convenient location. Although it’s just one street away from the night market, it’s far enough from all the noise, providing you with a peaceful abode in the heart of the city.",
+          "button": "Book Now",
+          "auto": {
+            "for": "https://agoda.tpk.lv/PaRdE73r",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/PaRdE73r",
+            "fetchedAt": "2026-12-20T15:29:05.174Z",
+            "name": "Lacasa Old Town Villa",
+            "type": "Hotel",
+            "city": "Hoi An",
+            "score": "8.8",
+            "text": "At Lacasa Villa, we understand the importance of convenience during your stay. That is why we offer a range of top-notch facilities to ensure that your needs are met effortlessly. With our laundry service, you can bid farewell to the hassle of finding a laundromat or washing your clothes by hand.",
+            "photo": "/uploads/stays/agoda-34134012.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -429,13 +424,57 @@
       "text": "Alternatively, you can consider staying by the Riverside and Beach Areas if you’d like to keep away from the noise of the Old Town."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Recommended Hostels in Hoi An</h3>\n\n<p>There are some hostels in the area such as Mad Monkey and Fuse that are really fun! They're super social hubs that organize fun events and tours.</p>\n\n<p>🐒 <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FMad-Monkey-Hoi-An%2FHoi-An%2F274561\" target=\"blank\">Mad Monkey Hostel</a></p>\n<p>🔌 <a href=\"https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFuse-Beachside-Hoi-An%2FHoi-An%2F316493\" target=\"blank\">FUSE Hostel</a></p>\n\n</div>"
+      "type": "heading",
+      "level": "h4",
+      "text": "Recommended Hostels in Hoi An"
+    },
+    {
+      "type": "paragraph",
+      "text": "There are some hostels in the area such as Mad Monkey and Fuse that are really fun! They’re super social hubs that organize fun events and tours."
+    },
+    {
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FMad-Monkey-Hoi-An%2FHoi-An%2F274561",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FMad-Monkey-Hoi-An%2FHoi-An%2F274561",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FMad-Monkey-Hoi-An%2FHoi-An%2F274561",
+            "fetchedAt": "2026-12-20T15:04:57.508Z",
+            "name": "Mad Monkey Hoi An",
+            "type": "Hostel",
+            "city": "Hoi An",
+            "score": "9.5",
+            "text": "Mad Monkey Hoi An has a way of turning a quick stop into an extended stay. With our free nightly shuttle bus to Hoi An’s Old Town, exploring iconic local spots and meeting new people couldn’t be easier.",
+            "photo": "/uploads/stays/hostelworld-274561.jpg"
+          },
+          "photo": "/uploads/stays/hostelworld-274561-4.jpg",
+          "alt": "Guests having drinks on the terrace at Mad Monkey Hoi An"
+        },
+        {
+          "url": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFuse-Old-Town-Hoi-An%2FHoi-An%2F317286",
+          "photo": "/uploads/stays/hostelworld-317286-7.jpg",
+          "alt": "Bunk beds with privacy curtains in a dorm at FUSE Old Town Hoi An",
+          "auto": {
+            "for": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFuse-Old-Town-Hoi-An%2FHoi-An%2F317286",
+            "source": "Hostelworld",
+            "link": "https://hostelworld.prf.hn/click/camref:1011lFZH5/destination:https%3A%2F%2Fwww.hostelworld.com%2Fpwa%2Fhosteldetails.php%2FFuse-Old-Town-Hoi-An%2FHoi-An%2F317286",
+            "fetchedAt": "2026-12-20T15:24:46.133Z",
+            "name": "Fuse Old Town Hoi An",
+            "type": "Hostel",
+            "city": "Hoi An",
+            "score": "9.3",
+            "text": "FUSE Old Town is your gateway to UNESCO-listed magic - just 100 metres from Ancient Town, where winding alleyways, glowing lanterns, buzzing bars, historic temples, and legendary street food await.",
+            "photo": "/uploads/stays/hostelworld-317286.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
       "level": "h2",
-      "text": "Getting To and Getting Around Hoi An"
+      "text": "Flying To Hoi An"
     },
     {
       "type": "paragraph",
@@ -448,20 +487,29 @@
     },
     {
       "type": "heading",
+      "level": "h2",
+      "text": "Getting Around Hoi An"
+    },
+    {
+      "type": "heading",
       "level": "h3",
       "text": "Ridesharing with Grab"
     },
     {
       "type": "paragraph",
-      "text": "One popular choice is using ride-hailing services like Grab, providing a hassle-free and reliable way to reach Hoi An from the airport. I’ve mentioned Grab a few times in the post already because it’s such a key app in South East Asia. When you arrive in Vietnam, I strongly recommended downloading the Grab app. Grab is your local rideshare alternative in Vietnam, and it’s arguably better than Uber. Rides here are not costly at all in comparison to global standards. Whether you need to travel short distances within the city or cover longer routes, Grab will be your go-to transportation solution."
+      "text": "One popular choice is using ride-hailing services like Grab, providing a hassle-free and reliable way to reach Hoi An from the airport. I’ve mentioned Grab a few times in the post already because it’s such a key app in Southeast Asia. When you arrive in Vietnam, I strongly recommend downloading the Grab app. Grab is your local rideshare alternative in Vietnam, and it’s arguably better than Uber. Rides here are not costly at all in comparison to global standards. Whether you need to travel short distances within the city or cover longer routes, Grab will be your go-to transportation solution."
     },
     {
       "type": "paragraph",
-      "text": "In South East Asia, Grab tends to offer a GrabBike option in which a rider on a scooter comes to pick you and it’s such a thrilling local experience!"
+      "text": "In Southeast Asia, Grab tends to offer a GrabBike option in which a rider on a scooter comes to pick you up, and it’s such a thrilling local experience!"
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Grab: The Everyday Everything App</h3>\n\n<h4>Recommended App</h4>\n\n<p>Your travels in Vietnam will be so convenient once you download this app. Make sure you've downloaded and set up the app before your trip.</p>\n\n<a href=\"http://grab.com/\" target=\"blank\" class=\"rich-text-button\">Download Grab Today</a>\n\n</div>"
+      "type": "highlight",
+      "title": "Grab: The Everyday Everything App",
+      "subtitle": "Recommended App",
+      "text": "Your travels in Vietnam will be so convenient once you download this app. Make sure you've downloaded and set up the app before your trip.",
+      "button": "Download Grab",
+      "url": "http://grab.com/"
     },
     {
       "type": "heading",
@@ -478,7 +526,7 @@
     },
     {
       "type": "paragraph",
-      "text": "It is also smart to get the number of a local taxi driver. I had a deal with a local taxi driver who said he’ll always charge me less than the estimated Grab amount which was super useful."
+      "text": "It is also smart to get the number of a local taxi driver. I had a deal with a local taxi driver who said he’d always charge me less than the estimated Grab amount which was super useful."
     },
     {
       "type": "heading",
@@ -535,7 +583,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hoi An offers a relaxed atmosphere for digital nomads, allowing you to take your time exploring the city. I spent 7 days working remotely from Hoi An and loved every bit of it! 7 days may be too much for traditional travellers, but for a digital nomad, it is a good amount of days to see the whole city as well as get a good amount of work done."
+      "text": "Hoi An offers a relaxed atmosphere for digital nomads, allowing you to take your time exploring the city. I spent 7 days working remotely from Hoi An and loved every bit of it! 7 days may be too much for traditional travellers, but for a digital nomad, it is a good number of days to see the whole city as well as get a good amount of work done."
     },
     {
       "type": "heading",
@@ -644,8 +692,12 @@
       "text": "When applying for an e-visa, it is necessary to specify your designated port of entry. You must enter Vietnam through the port that you indicate during the application process."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight\">\n\n<h3>Apply For Your Vietnam e-Visa</h3>\n\n<p>You can apply for your e-visa online with the link below</p>\n\n<p>🔖 <a href=\"https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home\" target=\"blank\">Vietnam Portal On Immigration</a></p>\n\n</div>"
+      "type": "highlight",
+      "text": "You can apply for your e-visa online with the link below",
+      "subtitle": "Apply For Your Vietnam e-Visa",
+      "title": "Vietnam Visa Portal",
+      "url": "https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home",
+      "button": "Apply Today"
     },
     {
       "type": "paragraph",
@@ -658,7 +710,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Hoi An is undoubtedly one of the cutest and most charming places I've ever visited in the world. You'll be sure to love it when you visit! It's one of those cities that can be enjoyed by all types of travellers - solo travellers, backpackers, digital nomads, vacationers, romantic couples, as well as families."
+      "text": "Hoi An is undoubtedly one of the cutest and most charming places I've ever visited in the world. It's one of those cities that can be enjoyed by all types of travellers - solo travellers, backpackers, digital nomads, vacationers, romantic couples, as well as families."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
@@ -676,5 +731,6 @@
   },
   "cities": [
     "hoi-an"
-  ]
+  ],
+  "signoff": "You'll be sure to love Hoi An!"
 }

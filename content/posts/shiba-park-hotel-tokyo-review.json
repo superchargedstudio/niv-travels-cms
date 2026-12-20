@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2026-12-11T19:41:04.335Z",
   "publishedAt": "2026-12-11T19:41:04.335Z",
-  "updatedAt": "2026-12-13T22:24:50.279Z",
+  "updatedAt": "2026-12-20T14:44:37.388Z",
   "title": "Shiba Park Hotel Tokyo Review: An Art Deco Library Escape",
   "intro": "My honest review of Shiba Park Hotel, a concept library hotel in quiet Minato City, Tokyo. Thousands of books, inspiring design, and a calm rest.",
   "header": "Shiba Park Hotel Tokyo Review: A Library-Themed Designer Hotel",
@@ -50,8 +50,27 @@
       "text": "It's a boutique stay in Minato City, one of the quieter, more polished corners of Tokyo, and the whole concept was curated with Ginza Tsutaya Books, so you can feel the intention behind every shelf."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Book Shiba Park Hotel Today</h3>\n<h4 style=\"margin: 0;\"><i>An Aesthetic Escape For Book Lovers</i></h4>\n\n<p>If you’re looking for a design-forward, literary sanctuary to serve as your quiet home base in Tokyo, book your stay at Shiba Park Hotel and experience its curated library aesthetic firsthand.</p>\n\n<a href=\"https://agoda.tpk.lv/Go6fWylS\" target=\"_blank\" class=\"rich-text-button\">Book A Room</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/Go6fWylS",
+          "note": "An aesthetic escape for book lovers",
+          "text": "If you’re looking for a design-forward, literary sanctuary to serve as your quiet home base in Tokyo, book your stay at Shiba Park Hotel and experience its curated library aesthetic firsthand.",
+          "photo": "/uploads/webflow/6b1c5626e273404e256286a3-shiba-park-hotel-tokyo-ghoul.jpg",
+          "alt": "Reading manga in the library lounge at Shiba Park Hotel",
+          "auto": {
+            "for": "https://agoda.tpk.lv/Go6fWylS",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/Go6fWylS",
+            "fetchedAt": "2026-12-20T14:44:34.752Z",
+            "name": "Shiba Park Hotel",
+            "type": "Hotel",
+            "city": "Tokyo",
+            "score": "9.0",
+            "photo": "/uploads/stays/agoda-3572.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -170,8 +189,27 @@
       "text": "This is not the hotel for party animals. If you want to be in the middle of Tokyo's loudest pockets with unlimited energy, you'd be better served near Shibuya or Shinjuku. But if you want a quiet, tucked corner of Tokyo that still has everything within reach, this is a very good fit."
     },
     {
-      "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Stay At Shiba Park Hotel</h3>\n<h4 style=\"margin: 0;\"><i>Where Books Are the Art</i></h4>\n\n<p>Trade Tokyo’s high-energy rush for two-story bookshelves, calm Japanese design, and effortless subway access. Reserve your room at Shiba Park Hotel for a restorative stay.</p>\n\n<a href=\"https://agoda.tpk.lv/Go6fWylS\" target=\"_blank\" class=\"rich-text-button\">Book A Room</a>\n\n</div>"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/Go6fWylS",
+          "note": "Where books are the art",
+          "text": "Trade Tokyo’s high-energy rush for two-story bookshelves, calm Japanese design, and effortless subway access. Reserve your room at Shiba Park Hotel for a restorative stay.",
+          "photo": "/uploads/webflow/6b1c5479cae1dbfbc9c3cc3f-shiba-park-hotel-staircase.jpg",
+          "alt": "Staircase lined with two-storey bookshelves at Shiba Park Hotel",
+          "auto": {
+            "for": "https://agoda.tpk.lv/Go6fWylS",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/Go6fWylS",
+            "fetchedAt": "2026-12-20T14:44:36.308Z",
+            "name": "Shiba Park Hotel",
+            "type": "Hotel",
+            "city": "Tokyo",
+            "score": "9.0",
+            "photo": "/uploads/stays/agoda-3572.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",

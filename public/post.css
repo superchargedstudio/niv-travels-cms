@@ -526,7 +526,7 @@
 .sw__body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
 .sw__mine { font: 400 21px/1.05 var(--f-serif); color: var(--clay); }
 .sw__name { display: flex; align-items: center; gap: 8px; }
-.sw__score { flex: none; display: grid; place-items: center; width: 28px; height: 28px; background: var(--clay); color: var(--paper); font: 400 16px/1 Tungsten, var(--f-display); letter-spacing: .02em; -webkit-text-stroke: 1px currentColor; paint-order: stroke fill; } /* League Gothic has one weight: a 1px stroke makes it bold */
+.sw__score { flex: none; display: grid; place-items: center; width: 28px; height: 28px; background: var(--clay); color: var(--paper); font: 400 16px/1 var(--f-display); letter-spacing: .02em; }
 .sw__t { font: 400 28px/1 var(--f-display); text-transform: uppercase; color: var(--ink); transition: transform .5s var(--ease); }
 .sw__x { font: 400 15.5px/1.5 var(--f-sans); color: var(--muted); }
 .sw__go { width: 44px; height: 44px; display: grid; place-items: center; border: 1.5px solid var(--clay); border-radius: 50%; color: var(--clay); font-size: 19px; line-height: 1; transition: transform .4s var(--ease), color .3s, background-color .3s; }
@@ -544,7 +544,7 @@
 .sw__card .sw__ph { aspect-ratio: auto; flex: 0 0 45%; min-height: 300px; }
 .sw__card .sw__body { justify-content: center; gap: 10px; padding: clamp(24px, 3.4vw, 44px); }
 .sw__card .sw__mine { font-size: 21px; }
-.sw__card .sw__t { font-size: 24px; transform: none; }
+.sw__card .sw__t { font-size: 28px; transform: none; }
 .sw__card .sw__x { font-size: 17px; line-height: 1.6; color: #1d2624; } /* as the Card Highlight's text */
 .sw__card .sw__btn { margin: 6px 0 0; padding: 12px 20px 10px; font-size: 20px; } /* 16px above (10px gap + 6), same size as every card button */
 @media (max-width: 760px) {

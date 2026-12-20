@@ -61,12 +61,27 @@
       "caption": "Borrowed Scenery By Teppei Ikehila"
     },
     {
-      "type": "highlight",
-      "title": "Book Park Hotel Tokyo",
-      "subtitle": "Sleep Inside A Painting",
-      "text": "If you want to wake up inside an artwork, high above Tokyo, book an Artist Room at Park Hotel Tokyo and pick your favourite painting at check-in.",
-      "button": "Book A Room",
-      "url": "https://agoda.tpk.lv/XiUy8PKD"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/XiUy8PKD",
+          "note": "Sleep inside a painting",
+          "text": "If you want to wake up inside an artwork, high above Tokyo, book an Artist Room at Park Hotel Tokyo and pick your favourite painting at check-in.",
+          "photo": "/uploads/2026/12/park-hotel-tokyo-tokyo-tower-view.avif",
+          "alt": "View of Tokyo Tower and the skyline from a high floor of Park Hotel Tokyo",
+          "auto": {
+            "for": "https://agoda.tpk.lv/XiUy8PKD",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/XiUy8PKD",
+            "fetchedAt": "2026-12-20T14:44:30.388Z",
+            "name": "Park Hotel Tokyo",
+            "type": "Hotel",
+            "city": "Tokyo",
+            "score": "9.0",
+            "photo": "/uploads/stays/agoda-51457.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "heading",
@@ -353,12 +368,27 @@
       "text": "If you love art & design, and want top-class Japanese hospitality, Park Hotel Tokyo is excellent. It's perfect for creatives, couples looking for something memorable, and anyone who wants their hotel to be a highlight of the trip."
     },
     {
-      "type": "highlight",
-      "title": "Stay At Park Hotel Tokyo",
-      "subtitle": "Where The Rooms Are The Art",
-      "text": "Hand-painted Artist Rooms, a gallery on every floor, matcha in the atrium and Tokyo Tower out the window. Reserve your room at Park Hotel Tokyo and choose the painting you want to live in.",
-      "button": "Book A Room",
-      "url": "https://agoda.tpk.lv/XiUy8PKD"
+      "type": "stays",
+      "items": [
+        {
+          "url": "https://agoda.tpk.lv/XiUy8PKD",
+          "note": "Where the rooms are the art",
+          "text": "Hand-painted Artist Rooms, a gallery on every floor, matcha in the atrium and Tokyo Tower out the window. Reserve your room at Park Hotel Tokyo and choose the painting you want to live in.",
+          "photo": "/uploads/2026/12/park-hotel-tokyo-borrowed-scenery-room.avif",
+          "alt": "Borrowed Scenery Artist Room at Park Hotel Tokyo, with a forest mural and a patchwork ceiling of water paintings",
+          "auto": {
+            "for": "https://agoda.tpk.lv/XiUy8PKD",
+            "source": "Agoda",
+            "link": "https://agoda.tpk.lv/XiUy8PKD",
+            "fetchedAt": "2026-12-20T14:44:33.014Z",
+            "name": "Park Hotel Tokyo",
+            "type": "Hotel",
+            "city": "Tokyo",
+            "score": "9.0",
+            "photo": "/uploads/stays/agoda-51457.jpg"
+          }
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -371,6 +401,6 @@
   "disclosure": "**Affiliate Disclosure:** If you book through a link in this post, I may earn a small commission at no extra cost to you. It helps keep this blog running, and all opinions remain my own. Park Hotel hosted my stay, but the words and photos are all mine.",
   "signoff": "Arigatou gozaimasu!",
   "createdAt": "2026-12-19T13:20:28.977Z",
-  "updatedAt": "2026-12-19T13:52:24.376Z",
+  "updatedAt": "2026-12-20T14:44:34.738Z",
   "publishedAt": "2026-12-19T13:44:19.209Z"
 }
