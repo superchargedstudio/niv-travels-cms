@@ -304,7 +304,7 @@
 .rp__k { display: block; margin-bottom: 14px; font-family: var(--f-serif); font-size: 26px; line-height: 1; color: var(--sand); }
 .rp__t { display: block; margin-bottom: 14px; font-family: var(--f-display); font-size: 38px; line-height: .98; text-transform: uppercase; color: var(--paper); }
 .rp__d { display: block; margin-bottom: 24px; font-size: 15px; line-height: 1.55; color: rgba(242,236,226,.72); }
-.article .rp__btn { margin-top: auto; align-self: flex-start; white-space: normal; }
+.article .rp__btn { margin-top: auto; align-self: flex-start; padding: 12px 20px 10px; white-space: normal; } /* same size as the Card Highlight and Tours buttons */
 .article .rp:hover .rp__btn { background: transparent; color: var(--clay); }
 .rp__img { position: relative; min-height: 260px; overflow: hidden; }
 .rp__img img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; transition: transform 1.1s var(--ease); }

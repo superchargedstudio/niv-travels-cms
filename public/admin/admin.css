@@ -262,7 +262,7 @@ input.need { border-color: var(--clay) !important; }
 .cv-rp__k { font-family: var(--f-serif); font-size: 24px; line-height: 1; color: #d6c2a0; }
 .cv-rp__t { font-family: var(--f-display); font-size: 28px; line-height: 1; text-transform: uppercase; }
 .cv-rp__d { font-size: 14px; line-height: 1.5; color: rgba(242,236,226,.72); }
-.cv-rp__btn { align-self: flex-start; padding: 10px 16px 8px; font-family: var(--f-display); font-size: 18px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: #f2ece2; min-width: 80px; }
+.cv-rp__btn { align-self: flex-start; padding: 12px 22px 10px; font-family: var(--f-display); font-size: 20px; line-height: 1; letter-spacing: .05em; text-transform: uppercase; background: var(--clay); color: #f2ece2; min-width: 80px; }
 .cv-rp .ed-t:empty::before { color: rgba(242,236,226,.45); }
 .cv-rp__warn { font-size: 12px; color: #f0b49f; }
 .cv-rp__img { position: relative; min-height: 200px; }
