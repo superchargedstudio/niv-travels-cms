@@ -1621,7 +1621,7 @@
       const f = k => field(P[k], post, k, ctx);
       const flat = k => pairUp(field({ ...P[k], flat: true }, post, k, ctx));
       // Recommended posts sit right under the sign-off, where they show on the page
-      fill(sideBottom, panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), seoExtraPanel(), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
+      fill(sideBottom, panel('Plan your trip', 'Things to do and Fly to, after the FAQs', f('planTrip')), panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), seoExtraPanel(), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
       fill(sideTop, 
         panel('Post', null, pairUp(['name', 'slug', 'category', 'author'].map(f)), f('countries'), f('cities'),
           field({ ...P.city, placeholder: o => autoLocation(o) ? `Automatic: ${autoLocation(o)}` : 'Automatic' }, post, 'city', ctx),

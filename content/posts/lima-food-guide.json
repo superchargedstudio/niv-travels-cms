@@ -123,24 +123,40 @@
       "text": "Here are the tours I'd actually recommend depending on what kind of traveller you are."
     },
     {
-      "type": "paragraph",
-      "text": "🍽️ For first-timers who want a bit of everything: The [Ultimate Peruvian Food Tour in Barranco](https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food) is the one I recommend most. Fourteen tastings, a hands-on ceviche and pisco sour workshop, and a proper walk through Barranco's street art. It's a three-in-one: food, culture, and history."
-    },
-    {
-      "type": "paragraph",
-      "text": "🥑 For market lovers: The [Lima Food Tour through Local Markets & Barranco](https://www.getyourguide.com/lima-l39/lima-food-experience-with-local-markets-barranco-tour-t609759/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food) takes you into Surquillo Market, which is where actual limeños shop. You'll taste fruits you've never heard of and meet vendors who've had their stalls for decades."
-    },
-    {
-      "type": "paragraph",
-      "text": "🏛️ For history buffs: The [Historic Center Street Food Tour](https://www.getyourguide.com/lima-l39/lima-street-food-and-market-tour-in-the-historic-center-t471681/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food) starts in the UNESCO-listed Plaza San Martín and covers pan con chicharrón, anticuchos, picarones, and emoliente. All the classics."
-    },
-    {
-      "type": "paragraph",
-      "text": "🌙 For a night out: The [Gourmet Food Tour in Miraflores and Barranco by Night](https://www.getyourguide.com/lima-l39/gourmet-food-tour-in-lima-by-night-t471664/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food) is a bit more upscale. Pisco sours by the Pacific, dinner at a restaurant overlooking pre-Inca ruins at Huaca Pucllana. Great for a date night or a special occasion."
-    },
-    {
-      "type": "paragraph",
-      "text": "🔥 For serious foodies: The [Secret Peruvian Foods Tour in Bohemian Barranco](https://www.getyourguide.com/lima-l39/lima-taste-peru-in-bohemian-barranco-6-tastings-t210315/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food) skips the tourist trail entirely. Six tastings, native-fruit gelato, and a chef's off-menu dish. This is my personal favourite."
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "title": "Ultimate Peruvian Food Tour in Barranco",
+          "for": "First-timers who want a bit of everything",
+          "text": "The one I recommend most. Fourteen tastings, a hands-on ceviche and pisco sour workshop, and a proper walk through Barranco's street art. It's a three-in-one: food, culture, and history.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food"
+        },
+        {
+          "title": "Lima Food Tour through Local Markets & Barranco",
+          "for": "Market lovers",
+          "text": "Takes you into Surquillo Market, which is where actual limeños shop. You'll taste fruits you've never heard of and meet vendors who've had their stalls for decades.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-food-experience-with-local-markets-barranco-tour-t609759/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food"
+        },
+        {
+          "title": "Historic Center Street Food Tour",
+          "for": "History buffs",
+          "text": "Starts in the UNESCO-listed Plaza San Martín and covers pan con chicharrón, anticuchos, picarones, and emoliente. All the classics.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-street-food-and-market-tour-in-the-historic-center-t471681/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food"
+        },
+        {
+          "title": "Gourmet Food Tour in Miraflores and Barranco by Night",
+          "for": "A night out",
+          "text": "A bit more upscale. Pisco sours by the Pacific, dinner at a restaurant overlooking pre-Inca ruins at Huaca Pucllana. Great for a date night or a special occasion.",
+          "url": "https://www.getyourguide.com/lima-l39/gourmet-food-tour-in-lima-by-night-t471664/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food"
+        },
+        {
+          "title": "Secret Peruvian Foods Tour in Bohemian Barranco",
+          "for": "Serious foodies",
+          "text": "Skips the tourist trail entirely. Six tastings, native-fruit gelato, and a chef's off-menu dish. This is my personal favourite.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-taste-peru-in-bohemian-barranco-6-tastings-t210315/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -240,7 +256,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ceviche"
+      "text": "Ceviche",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -254,7 +271,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Arroz Tapado"
+      "text": "Arroz Tapado",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -263,7 +281,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Sanguches"
+      "text": "Sanguches",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -272,7 +291,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Picarones"
+      "text": "Picarones",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -281,7 +301,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Anticucho"
+      "text": "Anticucho",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -295,7 +316,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Lomo Saltado"
+      "text": "Lomo Saltado",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -309,7 +331,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Ají"
+      "text": "Ají",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -318,7 +341,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Cuy"
+      "text": "Cuy",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -332,7 +356,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Causa"
+      "text": "Causa",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -341,7 +366,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Arroz Con Leche"
+      "text": "Arroz Con Leche",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -350,7 +376,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Alpaca"
+      "text": "Alpaca",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -373,7 +400,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Pisco Sour"
+      "text": "Pisco Sour",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -382,7 +410,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Chilcano"
+      "text": "Chilcano",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -391,7 +420,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Chicha Morada"
+      "text": "Chicha Morada",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -400,7 +430,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Inca Kola"
+      "text": "Inca Kola",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -414,7 +445,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Coca Tea"
+      "text": "Coca Tea",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -439,25 +471,39 @@
       "text": "For the World's 50 Best experience, these are the tables to fight for."
     },
     {
-      "type": "paragraph",
-      "text": "[Central](https://centralrestaurante.com.pe). Chef Virgilio Martínez's tasting-menu odyssey through Peru's ecosystems, from ocean floor to Andes summit. Nearly 20 courses, each tied to a specific altitude and a specific native ingredient. It has held the number one spot on the World's 50 Best list. Book six months out, no exaggeration. In Barranco."
-    },
-    {
-      "type": "paragraph",
-      "text": "[Maido](https://maido.pe). Mitsuharu Tsumura's nikkei masterclass and ranked number five in the World's 50 Best 2024. The 50-hour short rib is unforgettable. The tasting menu rewires how you think about fusion cuisine. In Miraflores."
-    },
-    {
-      "type": "paragraph",
-      "text": "[Mérito](https://meritorestaurante.com). More accessible than Central or Maido but no less inventive. Chef Juan Luis Martínez's Venezuelan-Peruvian tasting menu in a tiny Barranco space. Book two to three months ahead."
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "title": "Central",
+          "url": "https://centralrestaurante.com.pe",
+          "text": "Chef Virgilio Martínez's tasting-menu odyssey through Peru's ecosystems, from ocean floor to Andes summit. Nearly 20 courses, each tied to a specific altitude and a specific native ingredient. It has held the number one spot on the World's 50 Best list. Book six months out, no exaggeration. In Barranco.",
+          "for": "Barranco"
+        },
+        {
+          "title": "Maido",
+          "url": "https://maido.pe",
+          "text": "Mitsuharu Tsumura's nikkei masterclass and ranked number five in the World's 50 Best 2024. The 50-hour short rib is unforgettable. The tasting menu rewires how you think about fusion cuisine. In Miraflores.",
+          "for": "Miraflores"
+        },
+        {
+          "title": "Mérito",
+          "url": "https://meritorestaurante.com",
+          "text": "More accessible than Central or Maido but no less inventive. Chef Juan Luis Martínez's Venezuelan-Peruvian tasting menu in a tiny Barranco space. Book two to three months ahead.",
+          "for": "Barranco"
+        },
+        {
+          "title": "Tomo",
+          "url": "https://tomorestaurante.com",
+          "text": "Nikkei done at a slightly gentler price point than Maido. Beautifully composed. The tuna tartare with ají amarillo is a highlight. In San Isidro.",
+          "for": "San Isidro"
+        }
+      ]
     },
     {
       "type": "image",
       "src": "/uploads/webflow/6a56c961f608ed59e6117343-merito.webp",
       "caption": "Fish at Merito"
-    },
-    {
-      "type": "paragraph",
-      "text": "[Tomo](https://tomorestaurante.com?utm_source=chatgpt.com). Nikkei done at a slightly gentler price point than Maido. Beautifully composed. The tuna tartare with ají amarillo is a highlight. In San Isidro."
     },
     {
       "type": "image",
@@ -474,21 +520,33 @@
       "text": "The everyday spots where locals actually eat. These are my most-recommended."
     },
     {
-      "type": "paragraph",
-      "text": "[Isolina](https://isolina.pe). Old-school criollo in a beautiful Barranco townhouse. The tacu tacu con lomo is enormous and life-changing. Come hungry, come with friends, share everything. No reservations, come early."
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "title": "Isolina",
+          "url": "https://isolina.pe",
+          "text": "Old-school criollo in a beautiful Barranco townhouse. The tacu tacu con lomo is enormous and life-changing. Come hungry, come with friends, share everything. No reservations, come early.",
+          "for": "Barranco"
+        },
+        {
+          "title": "Panchita",
+          "url": "https://panchita.pe",
+          "text": "Gastón Acurio's tribute to Peruvian street food, plated properly. Anticuchos, tamales, seco. Excellent for a first taste of criollo cuisine. In Miraflores.",
+          "for": "Miraflores"
+        },
+        {
+          "title": "Canta Rana",
+          "url": "https://www.instagram.com/cantaranabarranco/",
+          "text": "The Barranco ceviche institution. Bohemian, walls covered in football jerseys, ceviche that consistently beats fancier places. This is where I had the best ceviche of my entire trip.",
+          "for": "Barranco"
+        }
+      ]
     },
     {
       "type": "image",
       "src": "/uploads/webflow/6a56c94888db3381edce6f70-lima-arroz-tapado.webp",
       "caption": "Arroz Tapado at Isolina"
-    },
-    {
-      "type": "paragraph",
-      "text": "[Panchita](https://panchita.pe). Gastón Acurio's tribute to Peruvian street food, plated properly. Anticuchos, tamales, seco. Excellent for a first taste of criollo cuisine. In Miraflores."
-    },
-    {
-      "type": "paragraph",
-      "text": "[Canta Rana](https://www.instagram.com/cantaranabarranco/). The Barranco ceviche institution. Bohemian, walls covered in football jerseys, ceviche that consistently beats fancier places. This is where I had the best ceviche of my entire trip."
     },
     {
       "type": "heading",
@@ -500,21 +558,33 @@
       "text": "Cheap, cheerful, and where you'll get the most flavour per dollar."
     },
     {
-      "type": "paragraph",
-      "text": "[La Lucha Sanguchería](https://lalucha.pe). The definitive pan con chicharrón. There's usually a queue, it's worth it. Multiple locations across Miraflores."
+      "type": "tours",
+      "links": true,
+      "items": [
+        {
+          "title": "La Lucha Sanguchería",
+          "url": "https://lalucha.pe",
+          "text": "The definitive pan con chicharrón. There's usually a queue, it's worth it. Multiple locations across Miraflores.",
+          "for": "Miraflores"
+        },
+        {
+          "title": "La Monstrosa",
+          "url": "https://www.instagram.com/lamonstrosaperu",
+          "text": "Massive, monstrous sandwiches in Miraflores that require both hands and no shame. Chicharrón, chorizo, lomo, all obscenely good.",
+          "for": "Miraflores"
+        },
+        {
+          "title": "El Tío Mario",
+          "url": "https://www.instagram.com/eltiomariobarranco",
+          "text": "Barranco's picarones king. Fried fresh, drenched in chancaca, eat them standing up with sticky fingers. Cash only.",
+          "for": "Barranco"
+        }
+      ]
     },
     {
       "type": "image",
       "src": "/uploads/webflow/6a56c99383757f87840dea5f-lima-la-lucha-pan-con-chicharron.webp",
       "caption": "La Lucha Sanguchería"
-    },
-    {
-      "type": "paragraph",
-      "text": "[La Monstrosa](https://www.instagram.com/lamonstrosaperu). Massive, monstrous sandwiches in Miraflores that require both hands and no shame. Chicharrón, chorizo, lomo, all obscenely good."
-    },
-    {
-      "type": "paragraph",
-      "text": "[El Tío Mario](https://www.instagram.com/eltiomariobarranco). Barranco's picarones king. Fried fresh, drenched in chancaca, eat them standing up with sticky fingers. Cash only."
     },
     {
       "type": "image",
@@ -549,7 +619,7 @@
     }
   },
   "createdAt": "2026-07-14T23:52:23.005Z",
-  "updatedAt": "2026-12-18T01:10:41.023Z",
+  "updatedAt": "2026-12-20T18:38:14.306Z",
   "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
   "cities": [
     "lima"
@@ -579,5 +649,6 @@
       "q": "What should I avoid?",
       "a": "Chain restaurants (skip them, Lima's independents are better), raw seafood from street stalls, and tap water. Stick to bottled and you'll be fine."
     }
-  ]
+  ],
+  "planTrip": true
 }

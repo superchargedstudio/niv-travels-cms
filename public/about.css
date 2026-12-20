@@ -40,8 +40,9 @@
 
 /* ---- boarding pass ---- */
 .ab-pass-wrap { margin-top: clamp(-70px, -5vw, -40px); position: relative; z-index: 4; }
-.ab-pass { display: grid; grid-template-columns: 1fr 260px; max-width: 1100px; margin: 0 auto; background: #fbf8f2; color: var(--ink); box-shadow: 0 40px 80px -36px rgba(11,42,46,.6); rotate: -1deg; }
-.ab-pass__main { padding: 26px 32px 28px; }
+.ab-pass { display: grid; grid-template-columns: 1fr 260px; max-width: 1100px; margin: 0 auto; background: none; color: var(--ink); box-shadow: 0 40px 80px -36px rgba(11,42,46,.6); rotate: -1deg; } /* a plain rectangle: no notches on the tear line */
+.ab-pass__main { padding: 26px 32px 28px; background: #fbf8f2; }
+
 .ab-pass__top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--clay); padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
 .ab-pass__route { display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 20px; padding: 18px 0; }
 .ab-pass__route small, .ab-pass__grid dt, .ab-pass__stub small { display: block; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
@@ -55,9 +56,6 @@
 .ab-pass__stub small { color: rgba(242,236,226,.75); }
 .ab-pass__stub b { font-family: var(--f-serif); font-weight: 400; font-size: 30px; line-height: 1.05; }
 .ab-pass__code { margin-top: auto; height: 64px; background: repeating-linear-gradient(90deg, var(--paper) 0 2px, transparent 2px 5px, var(--paper) 5px 9px, transparent 9px 11px, var(--paper) 11px 12px, transparent 12px 16px); opacity: .9; }
-.ab-pass__stub::before, .ab-pass__stub::after { content: ""; position: absolute; left: -13px; width: 24px; height: 24px; border-radius: 50%; background: var(--paper); }
-.ab-pass__stub::before { top: -12px; }
-.ab-pass__stub::after { bottom: -12px; }
 
 /* ---- story chapters (postcards) ---- */
 .ab-ch { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 100px); align-items: center; padding-top: clamp(70px, 9vw, 130px); max-width: 1240px; margin: 0 auto; }
@@ -114,9 +112,6 @@
   .ab-pass { grid-template-columns: 1fr; rotate: 0deg; }
   .ab-pass__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ab-pass__stub { border-left: 0; border-top: 2px dashed rgba(14,22,21,.35); flex-direction: row; align-items: center; flex-wrap: wrap; }
-  .ab-pass__stub::before, .ab-pass__stub::after { top: -13px; bottom: auto; }
-  .ab-pass__stub::before { left: -12px; }
-  .ab-pass__stub::after { left: auto; right: -12px; }
   .ab-pass__stub small { width: 100%; }
   .ab-pass__stub b { flex: 1; }
   .ab-pass__code { margin-top: 0; width: 120px; height: 44px; }

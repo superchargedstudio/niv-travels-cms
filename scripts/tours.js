@@ -22,11 +22,12 @@ const all = process.argv.includes('--all');
       if (n || m) { fs.writeFileSync(file, JSON.stringify(d, null, 2) + '\n'); files++; blocks += n; stays += m; }
     }
   }
-  // Country pages' "Things to do" (content/countries.json holds every country).
-  const cf = path.join(ROOT, 'content/countries.json');
-  if (fs.existsSync(cf) && fs.readFileSync(cf, 'utf8').includes('"type": "gyg"')) {
+    // Country pages' and city-tagged posts' "Things to do" (content/countries.json and content/cities.json hold every one).
+  for (const [name, kind] of [['countries.json', 'destination'], ['cities.json', 'city']]) {
+    const cf = path.join(ROOT, 'content', name);
+    if (!fs.existsSync(cf) || !fs.readFileSync(cf, 'utf8').includes('"type": "gyg"')) continue;
     const list = JSON.parse(fs.readFileSync(cf, 'utf8')); let n = 0;
-    for (const c of list) n += await fillTours(c, { maxAge: all ? 0 : WEEK });
+    for (const c of list) n += await fillTours(c, { maxAge: all ? 0 : WEEK, cmp: `${kind}-${c.id}` });
     if (n) { fs.writeFileSync(cf, JSON.stringify(list, null, 2) + '\n'); files++; blocks += n; }
   }
   console.log(blocks ? `Refreshed GetYourGuide tours: ${blocks} block(s)` : 'GetYourGuide tours are up to date');

@@ -4,7 +4,147 @@
     "id": "lima",
     "countries": [
       "peru"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Lima",
+        "count": 12,
+        "tours": [
+          {
+            "id": 313598,
+            "title": "Lima: Paracas & Huacachina Premium Day Trip and Sunset Toast",
+            "text": "Explore Paracas and Huacachina by luxury bus on a day trip from Lima with hotel pickup. Enjoy a Ballestas Islands tour, visit a pisco vineyard, ride dune buggies, sandboard, and enjoy a desert sunset.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 3078,
+            "duration": "1 day"
+          },
+          {
+            "id": 796007,
+            "title": "Lima: Paracas and Huacachina Day Tour with Vineyard & Sunset",
+            "text": "Enjoy a day trip from Lima: explore Paracas and the Ballestas Islands, visit a vineyard for a pisco tasting, and experience the thrill of dune buggies and sandboarding on Huacachina’s stunning dunes.",
+            "url": "https://www.getyourguide.com/paracas-l32470/from-lima-paracas-and-huacachina-oasis-full-day-guided-tour-t796007/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/267c17337c701f5b734900be46a4ac3c0613ffd184d1cd73c66b92d39a07ff9c.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 3544,
+            "duration": "18 hours"
+          },
+          {
+            "id": 283287,
+            "title": "From Lima: Palomino Islands, Sea Lions Swim & Yacht Tour",
+            "text": "Journey to the Palomino Islands aboard a comfortable yacht and observe penguins and seabirds on the protected coastline. Jump into the water and swim next to sea lions.",
+            "url": "https://www.getyourguide.com/lima-l39/from-lima-palomino-islands-sea-lions-swim-yacht-tour-t283287/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/d1a63d0d2ff5ebba382ab058ca69272eebbddf46fb9cb3c5196bc5f39bf8d5b6.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 1955,
+            "duration": "3.5 - 6.5 hours"
+          },
+          {
+            "id": 1464596,
+            "title": "Machu Picchu: Official Ticket – Choose Circuit 1, 2 or 3",
+            "text": "Official Machu Picchu entrance ticket with the option to choose Circuit 1, 2 or 3, subject to official availability.",
+            "url": "https://www.getyourguide.com/cusco-l359/shore-excursion-machu-picchu-3d2n-with-train-transfers-t1464596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/264d713a6b425fdd9dd4f4760355d6aba4d194b665119f0ca91d8423ce2e22de.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 16,
+            "duration": "2.5 - 7 hours"
+          },
+          {
+            "id": 1365019,
+            "title": "Lima: Yacht Adventure to Palomino: Swimming with Sea Lions and Complimentary Photos",
+            "text": "We'll visit the Palomino Islands, a nature reserve in Callao. You'll have 15 to 20 minutes to enjoy a swim with the sea lions. This way, we comply with the reserve's conservation regulations.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-yacht-adventure-to-palomino-swimming-with-sea-lions-complimentary-photos-t1365019/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/65bd5fd70df86501281cadac9e0c0cbca8417807e18897f8c70d35cbb5f8a52c.jpeg/146.jpg",
+            "stars": 4.6,
+            "reviews": 95,
+            "duration": "3 hours"
+          },
+          {
+            "id": 1111672,
+            "title": "From Lima: Nazca Lines Flight - Sandboarding Dune Buggy Tour in Huacachina",
+            "text": "Embark on an unforgettable experience flying over the Nazca Lines and exploring the dunes of the Huacachina Oasis in an off-road dune buggy, and take a photo at sunset.",
+            "url": "https://www.getyourguide.com/lima-l39/from-lima-nazca-lines-flight-huacachina-sandboarding-and-dune-buggy-tour-t1111672/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/b6957285bd45fc1abd88c4d04114ef9fa0143dcacbb08a159877c609e23ceb35.jpeg/146.jpg",
+            "stars": 4.4,
+            "reviews": 104,
+            "duration": "17 hours"
+          },
+          {
+            "id": 164478,
+            "title": "Lima: Ultimate Peruvian Food Tour",
+            "text": "Taste a variety of up to 14 Peruvian flavors in one of the most colorful districts of Lima. Take part in interactive workshops and learn how to prepare ceviche, lomo saltado and pisco sour.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/636fd80e6ac5e.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 976,
+            "duration": "4 hours"
+          },
+          {
+            "id": 433353,
+            "title": "Lima: #1 Rated Cooking Class with Best Dishes & Pisco Sour",
+            "text": "Step into a vibrant Lima kitchen and improve your culinary skills with a hands-on cooking class. Uncover the unique history behind Peruvian cuisine and indulge with a delicious lunch that you create.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-1-rated-cooking-class-with-best-dishes-pisco-sour-t433353/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/512a7f315adf484a6b2618a619b047ab35e04d3ca14d292036a8e44ccd5886e8.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 918,
+            "duration": "2.5 hours"
+          },
+          {
+            "id": 410638,
+            "title": "Lima City Tour: Historic Center, Love Park & Catacombs",
+            "text": "Discover Lima’s top sights on a half-day tour with a local guide. Explore historic landmarks and the underground catacombs. Choose from flexible options to match your style and budget.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-city-tour-historic-center-love-park-catacombs-t410638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/dd5b2ad87af71dc3f18fc9094ad6540dfd183880bb8be1c0b788619b54c9762e.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 802,
+            "duration": "2 - 4 hours"
+          },
+          {
+            "id": 498960,
+            "title": "Lima: Powered Paragliding Flight Over Costa Verde",
+            "text": "Experience the thrill of paratriking (powered paragliding) with an expert pilot at the controls.\nSoar over the stunning cliffs of Costa Verde in Lima and receive an unedited FHD video of your flight.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-powered-paragliding-flight-over-costa-verde-t498960/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/ac299f057c79b71940b36c5725a264a734ae9936f9449cbb9caa4149d7566206.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 574,
+            "duration": "12 minutes"
+          },
+          {
+            "id": 875899,
+            "title": "Caral, The Oldest Civilization in America: Trip from Lima",
+            "text": "Enjoy a hassle-free round-trip transfer to the Caral Archaeological Site from Lima. Choose from multiple pickup points in Lima, including the airport, and relax in the comfort of a modern vehicle.",
+            "url": "https://www.getyourguide.com/lima-l39/caral-the-oldest-civilization-in-america-trip-from-lima-t875899/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/1d771e30ada14db5f77956e79ec215bca63fec57b51c346c8f6f652569db12de.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 126,
+            "duration": "12 hours"
+          },
+          {
+            "id": 792271,
+            "title": "Lima: Surf Like a Pro at Makaha Beach in Miraflores!",
+            "text": "Learn to surf at the iconic Makaha Beach with a certified instructor. Perfect for first-timers or intermediates, every class includes full equipment and a beach lesson.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-surf-like-a-pro-at-makaha-beach-in-miraflores-t792271/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/db23c9b1793b2f6bb348c4286f1a0a8490a3892a7dfb2baefda4460500c7aa7c.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 275,
+            "duration": "2 - 6 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Lima&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-lima\",\"q\":\"Lima\"}",
+        "fetchedAt": "2026-12-20T18:29:09.883Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Lima",
+        "code": "LIM"
+      }
+    }
   },
   {
     "name": "Cusco",
@@ -39,7 +179,147 @@
     "id": "tokyo",
     "countries": [
       "japan"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Tokyo",
+        "count": 12,
+        "tours": [
+          {
+            "id": 442195,
+            "title": "From Tokyo: Mt. Fuji & Hakone Tour w/ Return by Bullet Train",
+            "text": "Explore Mt. Fuji and Hakone with a local guide on this day trip from Tokyo. Witness Owakudani volcanic valley, ride the Ropeway, and cruise Lake Ashi. Avoid traffic with a Shinkansen return to Tokyo.",
+            "url": "https://www.getyourguide.com/tokyo-l193/from-tokyo-mt-fuji-hakone-tour-w-return-by-bullet-train-t442195/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/63d8693ec903e.jpeg/146.jpg",
+            "stars": 4.2,
+            "reviews": 1854,
+            "duration": "10 - 11 hours"
+          },
+          {
+            "id": 1226108,
+            "title": "Tokyo Sumo Morning Practice with Guide Ringside",
+            "text": "Observe morning sumo practice at a Tokyo stable and feel the power of wrestlers training up close. Learn about the rituals from your guide, join a Q&A with the wrestlers and take photos with them.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-sumo-morning-practice-with-guide-ringside-t1226108/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/f4e513d2e4e50802272c486cf999ba3c34fdb5038df12d8ea351fa890557b495.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 17,
+            "duration": "2 hours"
+          },
+          {
+            "id": 594578,
+            "title": "Tokyo: Watch sumo! with an English-Speaking Guide",
+            "text": "You will observe an authentic and rigorous sumo session in Tokyo. There will also be an opportunity to take commemorative photos after the viewing.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-traditional-sumo-morning-practice-tour-t594578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/8b5ac983f2f0798ef3f72daf2e98236339854b1896e34cbc8948690cf5ef0646.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 455,
+            "duration": "2 hours"
+          },
+          {
+            "id": 792363,
+            "title": "Tokyo: Mt Fuji & Oishi Park & Lake Kawaguchi & Oshino Hakkai",
+            "text": "Embark on a day trip from Tokyo to Mount Fuji area. Capture the picture-perfect Chureito Pagoda, discover Oshino Hakkai and Saiko Village, unwind with tranquil walks by Lake Kawaguchiko & Oishi Park.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/1d0a215a5b58a450ede839899f705bd166b31fe0dae24254e1e5265a52bc35de.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 7950,
+            "duration": "10 hours"
+          },
+          {
+            "id": 893292,
+            "title": "Imperial Palace & Shogun Walking Tour with a Local Guide",
+            "text": "Walk the grounds of Edo Castle, the shogun’s fortress that became today’s Imperial Palace. With a local guide, see its stone walls and guard towers and hear tales of samurai, shoguns and emperors.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-castle-imperial-palace-historical-walking-tour-t893292/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/4ae6fa23f3dee98fa335b9352d970515a1cffb151f2f3a4c13d4f1e5bbb41219.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 2356,
+            "duration": "2 hours"
+          },
+          {
+            "id": 1413788,
+            "title": "From Tokyo: Mt. Fuji & Hakone Private Customizable Day Tour",
+            "text": "Step into a real‑life adventure tale — towering Mt. Fuji watching over rocky mountain trails, Hakone’s hidden forest nooks, mist‑wreathed crater slopes and sparkling lakes ready to explore.",
+            "url": "https://www.getyourguide.com/tokyo-l193/from-tokyo-mt-fuji-hakone-private-day-trip-with-driver-t1413788/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/26a432af3012b931ff405a3ce7c6c3df892594d7320c1c1be7c645854c20c1ce.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 73,
+            "duration": "10 hours"
+          },
+          {
+            "id": 747898,
+            "title": "Tokyo: Kabuki Show at Kabukiza Theatre Admission Ticket",
+            "text": "Discover the enchanting world of Kabuki in central Tokyo. Enjoy a performance of this traditional and dynamic Japanese art form, complete with English or simplified Chinese captioning (subtitles).",
+            "url": "https://www.getyourguide.com/tokyo-l193/kabukiza-theatre-kabuki-show-admission-ticket-t747898/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/61166ad0c66a062bf083f89402f12428b4d4d985c79241e9cb46288e05863c81.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 323,
+            "duration": "3 hours"
+          },
+          {
+            "id": 695420,
+            "title": "Tokyo: Asakusa and Sensoji Walking Tour",
+            "text": "Step back in time and explore Tokyo’s rich past in Asakusa. Visit Senso-ji Temple, stroll through old streets, and uncover the stories behind Japan’s oldest neighborhood.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-asakusa-and-tokyo-s-oldest-temple-senso-ji-tour-t695420/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/51dc45f2302bf729687b91341e1300207011b6ff68b151b170ceda4253996df2.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 1184,
+            "duration": "2 hours"
+          },
+          {
+            "id": 1122052,
+            "title": "Pretty Guardian Sailor Moon-Shining Theater Shinagawa Tokyo-",
+            "text": "A sparkling show with a completely original story that immerses audiences in the world of “美少女戦士セーラームーン (Pretty Guardian Sailor Moon)” is set for a miraculous long-running performance.",
+            "url": "https://www.getyourguide.com/tokyo-l193/shining-theater-shinagawa-tokyo-show-ticket-t1122052/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/00e3e64aa81dd763bb53c7a4d55b7a3fa7295d65311de8416137c170c91ef6bc.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 264,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 870938,
+            "title": "Tokyo: Shibuya Highlights Walking Tour & Secret View Spot",
+            "text": "Explore every corner of Shibuya with a local guide and learn all about this special part of Tokyo. Discover the world’s busiest crossing, hidden gems, and scenic views beyond the guidebooks.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-shibuya-highlights-walking-tour-secret-backstreets-t870938/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/9e556c17a62b01fd0e1fc4fa1bc6ed3bd38775d9a03ab6635220544f4997289f.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 922,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1176207,
+            "title": "Tokyo/Nagano: Snow Monkeys Private Tour Fully Customizable",
+            "text": "Discover the spiritual heart of Nagano and the natural beauty of the Japanese Alps on a private tour. Visit the Jōyama Zoo, Jigokudani Snow Monkey Park, Nagano Olympic Museum, and more.",
+            "url": "https://www.getyourguide.com/tokyo-l193/nagano-private-tour-with-togakushi-shrine-monkeys-t1176207/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/bb645e5f0ca02b46ac923a69e43a4800b5ab470073df7a1358da35a0ad959602.png/146.jpg",
+            "stars": 5,
+            "reviews": 48,
+            "duration": "11 hours"
+          },
+          {
+            "id": 1558736,
+            "title": "Tokyo: Samurai & Ninja Show with Tokyo Tower Ticket",
+            "text": "Experience a samurai and ninja show at Tokyo Tower. Enjoy a high-energy performance, learn ninja hand gestures, master basic samurai sword techniques, and meet the performers after the show.",
+            "url": "https://www.getyourguide.com/tokyo-l193/tokyo-samurai-and-ninja-show-with-workshops-at-tokyo-tower-t1558736/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+            "photo": "https://cdn.getyourguide.com/img/tour/ccd3bcc61c6c9308490ce650b725e5c59785f750e763c0724816a6e1e33db798.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 10,
+            "duration": "2 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Tokyo&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-tokyo",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-tokyo\",\"q\":\"Tokyo\"}",
+        "fetchedAt": "2026-12-20T18:29:07.608Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Tokyo",
+        "code": "TYOA"
+      }
+    }
   },
   {
     "name": "Medellin",
@@ -362,7 +642,147 @@
     "id": "marrakesh",
     "countries": [
       "morocco"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Marrakesh",
+        "count": 12,
+        "tours": [
+          {
+            "id": 1376394,
+            "title": "Ourika Waterfalls, Atlas Mountains, With Guide & River Lunch",
+            "text": "Journey from Marrakech into the Ourika Valley, where Berber villages, mountain trails and the Setti Fatma waterfalls reveal a greener, more authentic side of the High Atlas.",
+            "url": "https://www.getyourguide.com/africa-l207845/from-marrakech-ourika-valley-sunset-walk-and-dinner-tour-t1376394/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/88cd35d3c9a96fea7c3b7c8d6d25836f811391f963ce589f2aa3f09e16b7fce0.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 771,
+            "duration": "7 hours"
+          },
+          {
+            "id": 557475,
+            "title": "From Marrakesh: Small Group To Essaouira With Optional Activities",
+            "text": "Discover Essaouira on the coast of Morocco on a day trip with roundtrip transportation from Marrakech. See the old medina, shop at local markets, and visit an argan oil co-op led by Berber women.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-small-group-to-essaouira-with-opt-activities-t557475/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/b262cee992111831.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 3566,
+            "duration": "10 hours"
+          },
+          {
+            "id": 1166974,
+            "title": "Marrakech: Paragliding Tour in the Mountains with Video",
+            "text": "Soar above the Haouz plain and Atlas Mountains on a tandem paragliding experience near Marrakech. Enjoy a scenic drive to the launch site and take in panoramic views as you glide through the sky.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-tandem-paragliding-experience-with-pickup-t1166974/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/b6da83522c2e2d2e8da88be0854c0385d1e4c4a8216c9fdcfc9917e5c943a972.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 266,
+            "duration": "2 - 4 hours"
+          },
+          {
+            "id": 60281,
+            "title": "From Marrakech: Atlas Mountain Full-Day Hiking Trip with Camel Ride",
+            "text": "Explore Berber villages and breathtaking landscapes on this full-day High Atlas trek. Ride a camel, hike through Imlil Valley, and enjoy lunch in a traditional Berber restaurant (cost not included).",
+            "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-atlas-mountains-full-day-hiking-trip-w-lunch-t60281/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/aca88e9c8176479e.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 8623,
+            "duration": "9 hours"
+          },
+          {
+            "id": 736747,
+            "title": "Atlas Mountains, Guided Ourika Valley & Waterfalls + Lunch",
+            "text": "Explore the stunning Ourika Valley and captivating Setti Fatma waterfalls on a day trip from Marrakech, discovering ancient Berber villages and refreshing cascades amid the Atlas Mountains.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakesh-atlas-mountains-ourika-berber-villages-lunch-t736747/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/67e24c528e51ff6aaa3a2b4946d6c197c137366e28f1586a4e03a8b77310e3df.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 803,
+            "duration": "7 - 8 hours"
+          },
+          {
+            "id": 509449,
+            "title": "Marrakech Agafay Desert camel quad & buggy Dinner fire show",
+            "text": "Ride a quad or buggy across the Agafay Desert, meet camels at sunset, taste argan at a local cooperative, then dine on a Moroccan feast by the fire show.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-agafay-desert-camel-quad-buggy-dinner-fire-show-t509449/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/46efab48ff33a5bbed86787666d91cffb242a645a91b3ad0017e8c4e076ea884.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1144,
+            "duration": "5 - 6 hours"
+          },
+          {
+            "id": 496340,
+            "title": "Marrakech: Ouzoud Waterfalls, Guided Hike, Boat Ride + Lunch",
+            "text": "Join 14,000+ travelers exploring North Africa's tallest waterfalls with us: hike olive groves, spot Barbary monkeys, boat ride to 110m Ouzoud Falls & Berber lunch. Full-day trip from Marrakech.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-ouzoud-falls-guided-trip-with-boat-ride-t496340/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/21d0480bad89352f.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 14611,
+            "duration": "11 - 12 hours"
+          },
+          {
+            "id": 54315,
+            "title": "From Marrakech to Fes: 3-Day Sahara Desert Adventure",
+            "text": "Experience a breathtaking desert tour from Marrakech to Fes. Ride camels, sleep under stars in a Sahara camp, explore ancient kasbahs, and spot macaques in the cedar forests of the Middle Atlas.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-epic-3-day-desert-expedition-to-fes-t54315/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/e63a7138e492c7002915382a15e7396689295e3b68e9f2e35f69a7993ee95f16.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 2292,
+            "duration": "3 days"
+          },
+          {
+            "id": 1213910,
+            "title": "Marrakech: Balloon Flight, Berber Breakfast & Flight Video",
+            "text": "Float gently above Marrakech in a hot air balloon and take in the changing light. After landing, enjoy a Berber breakfast, an Insta360° flight video, and a flight certificate to remember the moment.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-balloon-flight-berber-breakfast-flight-video-t1213910/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/5b12565a386c7c22823cecaf0cefc9cebeb5fca8c034a9e9b3bb783bd123823f.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 437,
+            "duration": "5 hours"
+          },
+          {
+            "id": 1563816,
+            "title": "Marrakech: 3-Day Merzouga Sahara Tour, Camels & Luxury Camp",
+            "text": "Discover the Sahara on a 3-day tour from Marrakech! Cross the Atlas Mountains, visit Ait Ben Haddou and Todra Gorge, ride camels on Merzouga's golden dunes, and sleep under the stars at a desert camp.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakech-3-day-sahara-tour-camel-ride-desert-camp-t1563816/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/4a2a76de8e27853d97a993a5ec351ebfa61781f9323259b7f0a0201827abc064.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 11,
+            "duration": "3 days"
+          },
+          {
+            "id": 826097,
+            "title": "Marrakech: Day Trip to Ourika Valley with Lunch + Guided Walk",
+            "text": "Day trip to Ourika Valley from Marrakech!\nEnjoy a scenic journey through the Atlas Mountains to discover traditional Berber villages, waterfalls, and lush green landscapes in the heart of the valley.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-day-trip-to-ourika-valley-lunch-guid-walk-t826097/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/1244525340addcf6c93ff3f88be418a0836fe0dfc413caad8d323a5482d18aa3.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 678,
+            "duration": "7.5 - 8 hours"
+          },
+          {
+            "id": 709912,
+            "title": "Marrakech: Agafay Desert Dinner Show, Quad Bike, Camel Ride and Sunset",
+            "text": "Embark on an exhilarating quad biking adventure through the stunning landscapes of the Agafay Desert. Enjoy a traditional Moroccan dinner served under the starlit sky.",
+            "url": "https://www.getyourguide.com/marrakesh-l208/marrakech-agafay-desert-quad-biking-with-dinner-show-t709912/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+            "photo": "https://cdn.getyourguide.com/img/tour/609a75f4dcd602ea0ececdf85fcccec893f56b6bbc9574f83ed7390fc10e3df6.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 4675,
+            "duration": "7 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Marrakesh&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-marrakesh",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-marrakesh\",\"q\":\"Marrakesh\"}",
+        "fetchedAt": "2026-12-20T18:29:09.277Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Marrakesh",
+        "code": "RAK"
+      }
+    }
   },
   {
     "name": "Agafay",
@@ -425,7 +845,147 @@
     "id": "belgrade",
     "countries": [
       "serbia"
-    ]
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Belgrade",
+        "count": 12,
+        "tours": [
+          {
+            "id": 139223,
+            "title": "From Belgrade: Novi Sad & Sremski Karlovci Full-Day Tour",
+            "text": "Explore the highlights of northern Serbia on this full-day tour from Belgrade. Discover the charming town of Sremski Karlovci, the historic city of Novi Sad, the unique taste of Bermet wine, and more.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-full-day-northern-serbia-pannonia-legacy-tour-t139223/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/5e6a5802aa21c.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1449,
+            "duration": "8 hours"
+          },
+          {
+            "id": 209859,
+            "title": "From Belgrade: Gems of Eastern Serbia Tour",
+            "text": "Visit the medieval monastery, Manasija. Take a stroll through an 80-million-year-old Resava Cave and unwind in the pristine natural beauty surrounding Veliki Buk Waterfall and Krupaj Spring.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-gems-of-eastern-serbia-tour-t209859/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/a575233d228a36b6.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 651,
+            "duration": "10 hours"
+          },
+          {
+            "id": 202822,
+            "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
+            "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-golubac-fortress-and-iron-gate-gorge-tour-t202822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/fb393d0d78ef5f27.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 389,
+            "duration": "10 - 12 hours"
+          },
+          {
+            "id": 529906,
+            "title": "Belgrade: Street Food and Drinks Tour with 20+ Tastings",
+            "text": "Delight your senses with local flavors immersed in stories and local people on a guided food tour of Belgrade. Learn how Serbian cuisine blends global flavors with authentic dishes.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 333,
+            "duration": "3.5 hours"
+          },
+          {
+            "id": 619982,
+            "title": "Belgrade: Guided Sightseeing Cruise, Danube and Sava rivers",
+            "text": "Experience the highlights of Belgrade from the Sava and Danube rivers. Enjoy cruising with your family and friends with a guided tour.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-guided-sightseeing-cruise-danube-and-sava-rivers-t619982/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/e4b7a2de925e8974f6a567afb98fbc018bf2f67fa40bfd15969eda6534053379.jpg/146.jpg",
+            "stars": 3.8,
+            "reviews": 740,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1416961,
+            "title": "Belgrade: Legendary Pub Crawl with Free Shots & Club Entry",
+            "text": "From the first shot to the final dance floor, experience Belgrade’s legendary nightlife with lively local bars, karaoke, games, free shots at every stop, and one of the city’s most famous clubs.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-social-pub-crawl-for-travelers-with-club-entry-t1416961/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/b681d7c70aa04af30a9df9ee2e78eed020b180c4af53874a0003eecc5aed7768.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 107,
+            "duration": "4 hours"
+          },
+          {
+            "id": 346951,
+            "title": "Belgrade: Target Shooting",
+            "text": "Practice firearm target shooting with real guns and live ammunition at a shooting range with a professional instructor in Belgrade.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-target-shooting-t346951/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/628539fb69900.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 46,
+            "duration": "1.5 hours"
+          },
+          {
+            "id": 1564157,
+            "title": "Warning Crazy: Belgrade Football Match Tour",
+            "text": "Feel the pre-match atmosphere with guided exploration of the stadium. Experience the pure football madness in the stadium, with tickets secured and the guide alongside you the whole time!",
+            "url": "https://www.getyourguide.com/belgrade-l1688/warning-crazy-belgrade-football-match-tour-t1564157/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/713eed8cf653d026e542978e64bd81d956bbfa8a32b3a19d6a0368519e155502.jpg/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "4 hours"
+          },
+          {
+            "id": 629757,
+            "title": "From Belgrade: 3 Danube Fortresses Guided Day Trip",
+            "text": "Serbia is a country blessed with rich cultural and historical heritage and it can easily be seen in its fortresses and castles.\nTake a journey along the Danube and feel medieval vibes on our tour!",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-3-danube-fortresses-guided-day-trip-t629757/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/5a558cdc68e8a5f86a8dab110fe583877576c8b0c20c17488ccc13bb00b07014.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 56,
+            "duration": "1 day"
+          },
+          {
+            "id": 210579,
+            "title": "From Belgrade: Tara National Park & Drina River Valley Tour",
+            "text": "Delight in the best of Serbia's pristine natural environment and see the \"House on the Rock.\" Experience the magic of Tara National Park and the spectacular Drina River Valley.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-tara-national-park-drina-river-valley-tour-t210579/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/bdc06a5bc01653bd.gif/146.jpg",
+            "stars": 5,
+            "reviews": 147,
+            "duration": "11 hours"
+          },
+          {
+            "id": 361790,
+            "title": "Belgrade: 3-Hour Serbian History Walking Tour",
+            "text": "Discover Belgrade through a 3-hour historic walking tour. This tour combines the perfect balance of local culture, history, and modern-day life in both Belgrade and Serbia.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-3-hour-serbian-history-walking-tour-t361790/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/6d4a0abd0d00abf23b02cfd40c5f1b08d88183de9b23f6d1746b032a8d0c2387.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 408,
+            "duration": "3 hours"
+          },
+          {
+            "id": 1283809,
+            "title": "Belgrade: Award-Winning Sunset Boat Tour",
+            "text": "Award-winning cruise on the Danube and Sava rivers with music, unlimited drinks, sweet and salty snacks, a luxury restroom, and a cozy onboard apartment lounge.",
+            "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-award-winning-two-rivers-boat-tour-t1283809/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+            "photo": "https://cdn.getyourguide.com/img/tour/5df0070c03010b15b6ac4af91343e808855aa89ef3c46d48999f236d94f8b603.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 14,
+            "duration": "2 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Belgrade&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-belgrade",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-belgrade\",\"q\":\"Belgrade\"}",
+        "fetchedAt": "2026-12-20T18:29:08.483Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Belgrade",
+        "code": "BEG"
+      }
+    }
   },
   {
     "name": "Kotor",

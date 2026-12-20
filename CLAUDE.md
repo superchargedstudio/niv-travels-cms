@@ -75,7 +75,12 @@ continue otherwise). Warnings are content to tidy in the editor.
   "Next stop": "Things to do" (sand band, "Experience {Country}", the Tours block's own cards: 6 in a row on wide screens (4:5 photos), 3 + 3 on
   medium (4:3), the Tours sideways scroll on phones; 3 to 5 tours show one row of 3, fewer hide it; "All {Country} tours" link) and "Ready for boarding" (clay band, "Fly to {Country}", the full-width boarding pass, with the Trip menu shown even for a country). Data: `plan.tours` (a `gyg` block,
   default search = the country name, tracked as `cmp=destination-<id>`) and `plan.flights` (a `flights` block: `to`, `code`), set in
-  the editor's "Plan your trip" panel; switching one off removes it. `planSections()` in `lib/pages.js`, styles in `destinations.css`.
+  the editor's "Plan your trip" panel; switching one off removes it. `planSections()` in `lib/render.js`, styles in `post.css`.
+  Posts show the same two sections after the FAQs (before "Recommended for you") when their "Plan your trip" switch is on (`planTrip`),
+  for the place in their Location tag (`planPlace()`: a city from `content/cities.json`, else a country; Worldwide never). Cities carry
+  the same `plan` (tours fetched 12 deep, tracked as `cmp=city-<id>`, flight code from `lib/flights.js`). Tours already in the post's
+  body go to the back, so the section shows others; after FAQs Things to do is paper (`.dx-do--paper`), not sand. Rollout started with
+  5 posts (Park Hotel Tokyo, Belgrade, Georgian food, Marrakesh, Lima food); cities filled so far: Tokyo, Belgrade, Marrakesh, Lima.
   `npm run tours` refreshes `content/countries.json` too. Georgia searches "Tbilisi" (plain "Georgia" returns the US state); Scotland
   flies to Edinburgh (EDI). The Field notes list marks the section being read (`site.js`), like a post's contents list.
 - Country page title: `Explore {Country}: Travel Guides, Facts, & Tips {build year}` ("the" before United Kingdom etc.).
