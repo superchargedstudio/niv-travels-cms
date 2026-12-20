@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-07-26T21:16:44.977Z",
   "publishedAt": "2024-07-26T21:16:44.977Z",
-  "updatedAt": "2026-12-20T19:16:12.284Z",
+  "updatedAt": "2026-12-20T19:57:03.310Z",
   "title": "Marrakesh Solo Travel Guide: Attractions, Safety, And More!",
   "intro": "Explore Marrakesh with this extensive solo travel guide covering top attractions, places to stay, safety tips, nightlife, cuisine, day trips, and more.",
   "header": "The Ultimate Marrakesh Solo Travel Guide: Attractions, Where To Stay, Safety, Nightlife, Day Trips, And More!",
@@ -52,7 +52,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "What Are Things To Do In Marrakesh?"
+      "text": "What Are Things To Do In Marrakesh?",
+      "tocLabel": "Things To Do"
     },
     {
       "type": "paragraph",
@@ -262,7 +263,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "What Are Some Day Trips I Could Take From Marrakesh?"
+      "text": "What Are Some Day Trips I Could Take From Marrakesh?",
+      "tocLabel": "Day Trips"
     },
     {
       "type": "paragraph",
@@ -418,7 +420,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Other Tours & Experiences To Book In Marrakesh"
+      "text": "Other Tours & Experiences To Book In Marrakesh",
+      "tocLabel": "Tours & Experiences"
     },
     {
       "type": "paragraph",
@@ -504,7 +507,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "What Is Nightlife & Partying Like In Marrakesh?"
+      "text": "What Is Nightlife & Partying Like In Marrakesh?",
+      "tocLabel": "Nightlife & Partying"
     },
     {
       "type": "paragraph",
@@ -530,7 +534,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "What Is The Cuisine Like In Marrakesh?"
+      "text": "What Is The Cuisine Like In Marrakesh?",
+      "tocLabel": "Cuisine"
     },
     {
       "type": "paragraph",
@@ -543,7 +548,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Where Should I Stay In Marrakesh As A Solo Traveller?"
+      "text": "Where Should I Stay In Marrakesh As A Solo Traveller?",
+      "tocLabel": "Where Should I Stay"
     },
     {
       "type": "paragraph",
@@ -694,7 +700,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Is Marrakesh Good For Digital Nomads?"
+      "text": "Is Marrakesh Good For Digital Nomads?",
+      "tocLabel": "Is Marrakesh Good For Digital Nomads?"
     },
     {
       "type": "paragraph",
@@ -720,7 +727,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "How Do I Get To Marrakesh By Flight?"
+      "text": "How Do I Get To Marrakesh By Flight?",
+      "tocLabel": "Fly To Marrakesh"
     },
     {
       "type": "paragraph",
@@ -738,7 +746,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "How Do I Get Around In Marrakesh?"
+      "text": "How Do I Get Around In Marrakesh?",
+      "tocLabel": "Getting Around"
     },
     {
       "type": "paragraph",
@@ -755,7 +764,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Getting A SIM Card In Marrakesh"
+      "text": "Getting A SIM Card In Marrakesh",
+      "tocLabel": "SIM Card"
     },
     {
       "type": "paragraph",
@@ -768,7 +778,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Is Marrakesh Safe To Travel?"
+      "text": "Is Marrakesh Safe To Travel?",
+      "tocLabel": "Is Marrakesh Safe?"
     },
     {
       "type": "paragraph",
@@ -818,7 +829,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Local Scams In Marrakesh"
+      "text": "Local Scams In Marrakesh",
+      "tocLabel": "Local Scams"
     },
     {
       "type": "paragraph",
