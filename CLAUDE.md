@@ -255,7 +255,8 @@ continue otherwise). Warnings are content to tidy in the editor.
 
 ## Footer
 - The big "NIV TRAVELS" in the footer is one link per letter (`footer()` in `lib/render.js`, styles in `styles.css`, behaviour in `site.js`).
-  Hovering a letter shows a photo of a country or city that starts with it. Data: `footerLetters` in `content/settings.json` (`letter`, `name`,
+  Hovering a letter shows a photo of a country or city that starts with it; on touch screens
+  the first tap shows it and a second tap on the same letter opens the link. Data: `footerLetters` in `content/settings.json` (`letter`, `name`,
   `url`, `img`, `focus` = object-position), photos about 1000px in `content/uploads/footer/`. Links go to the place's own post, else its country page.
   R is Ribeira (a district of Porto) until there is a photo for a city or country starting with R.
 

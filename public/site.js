@@ -330,7 +330,8 @@
 }
 
 // Footer name: a wave of photos when it first shows, then each letter's photo on hover (CSS), with the place's name above.
-// Touch screens can't hover, so there one letter at a time keeps changing while the name is on screen. With reduced motion, hover only.
+// Touch screens can't hover, so there one letter at a time keeps changing while the name is on screen, until a letter is tapped:
+// the first tap shows its photo and place, a second tap on the same letter opens the link. With reduced motion, no wave or cycling.
 (function () {
   const word = document.querySelector('.foot__mark'), say = document.querySelector('.foot__say');
   if (!word || !say || !word.children.length || !('IntersectionObserver' in window)) return;
@@ -339,18 +340,32 @@
   const name = a => { say.textContent = a ? a.dataset.name : idle; };
   letters.forEach(a => ['mouseenter', 'focus'].forEach(e => a.addEventListener(e, () => name(a))));
   word.addEventListener('mouseleave', () => name());
-  word.addEventListener('focusout', () => name());
+  word.addEventListener('focusout', () => name(open));
+
+  let open = null, tapped = false, timer;
+  const show = a => { if (open) open.classList.remove('open'); open = a; if (a) a.classList.add('open'); name(a); };
+  if (touch) {
+    word.addEventListener('click', e => {
+      const a = e.target.closest('a');
+      if (!a || a === open || e.detail === 0) return; // second tap, or Enter on a keyboard: follow the link
+      e.preventDefault();
+      tapped = true; clearInterval(timer);
+      letters.forEach(l => l.classList.remove('on'));
+      show(a);
+    });
+    document.addEventListener('click', e => { if (open && !word.contains(e.target)) show(null); });
+  }
 
   // Fetch the photos a little before the name arrives; the wave waits for them.
-  let ready, timer, i = 0, waved = false;
+  let ready, i = 0, waved = false;
   const load = () => ready = ready || Promise.all(letters.map(a => { const img = a.querySelector('img'); img.loading = 'eager'; return img.decode().catch(() => {}); }));
   new IntersectionObserver(([e], io) => { if (e.isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '800px' }).observe(word);
   if (still) return;
-  const flash = (a, ms) => { a.classList.add('on'); setTimeout(() => a.classList.remove('on'), ms); };
+  const flash = (a, ms) => { if (tapped) return; a.classList.add('on'); setTimeout(() => a.classList.remove('on'), ms); };
   new IntersectionObserver(([e]) => {
     clearInterval(timer);
     if (!e.isIntersecting) return;
     if (!waved) { waved = true; load().then(() => letters.forEach((a, k) => setTimeout(() => flash(a, 420), k * 90))); }
-    if (touch) timer = setInterval(() => { const a = letters[(i = (i + 3) % letters.length)]; flash(a, 1300); name(a); }, 1500);
+    if (touch && !tapped) timer = setInterval(() => { const a = letters[(i = (i + 3) % letters.length)]; flash(a, 1300); name(a); }, 1500);
   }, { threshold: .6 }).observe(word);
 })();
