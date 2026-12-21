@@ -4,10 +4,10 @@
   "status": "published",
   "createdAt": "2023-03-24T22:27:57.702Z",
   "publishedAt": "2023-03-24T22:27:57.702Z",
-  "updatedAt": "2026-12-21T23:36:37.688Z",
-  "title": "Essaouira Travel Guide: A Raw & Honest Travel Blog",
+  "updatedAt": "2026-12-21T23:44:18.620Z",
+  "title": "Essaouira Travel Guide: A Wanderlust-Fueled Travel Blog",
   "intro": "Discover Essaouira, Morocco's hidden gem, with this guide featuring things to do, top attractions, restaurants, horse riding, digital nomad tips, and more.",
-  "header": "Explore Essaouira: A Raw & Honest Travel Guide To Morocco’s Coastal Paradise",
+  "header": "Explore Essaouira: A Wanderlust-Fueled Travel Guide To Morocco’s Coastal Paradise",
   "hero": {
     "src": "/uploads/webflow/641e30dd915522f5337455b3-essaouira-harbour.jpg"
   },
@@ -133,7 +133,7 @@
     },
     {
       "type": "paragraph",
-      "text": "As you navigate through the streets of the medina (historic old town), be sure to carve out some time to visit Essaouira’s harbour. This bustling old fishing port, the salty sea breeze mingles with the distinct scent of freshly caught seafood."
+      "text": "As you navigate through the streets of the medina (historic old town), be sure to carve out some time to visit Essaouira’s harbour. At this bustling old fishing port, the salty sea breeze mingles with the distinct scent of freshly caught seafood."
     },
     {
       "type": "image",
@@ -161,7 +161,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Out of the 6 cities I visited in Morocco, Essaouira is the best place to buy local art and handicrafts. The creativity and artistic quality here were far superior to that the busy Medinas in other Moroccan cities."
+      "text": "Out of the 6 cities I visited in Morocco, Essaouira is the best place to buy local art and handicrafts. The creativity and artistic quality here were far superior to those in the busy Medinas in other Moroccan cities."
     },
     {
       "type": "image",
@@ -337,10 +337,6 @@
       "url": "https://goo.gl/maps/YnVZV4mb1wuupmkz5"
     },
     {
-      "type": "paragraph",
-      "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds satisfied. Moroccan food has tons of dishes that are extremely rich in flavour!"
-    },
-    {
       "type": "recommended",
       "post": "moroccan-food-for-travellers",
       "button": "Read More"
@@ -386,7 +382,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Like many Moroccan cities, Essaouira offers numerous cafes and restaurants with good wifi. So, you can set up shop pretty much anywhere and get stuff done while enjoying the local scene. As a nomad, I’d say I could comfortably spend anywhere between 1 to 2 weeks in Essaouira amidst it’s horseriding and surfing experiences to keep me busy."
+      "text": "Like many Moroccan cities, Essaouira offers numerous cafes and restaurants with good wifi. So, you can set up shop pretty much anywhere and get stuff done while enjoying the local scene. As a nomad, I’d say I could comfortably spend 1 to 2 weeks in Essaouira, with horse riding and surfing to keep me busy."
     },
     {
       "type": "recommended",
@@ -527,7 +523,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far away from home, especially when experiencing activities like horse riding and surfing. To stay protected on my travels, I have chosen Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
+      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far away from home, especially when experiencing activities like horse riding and surfing. To stay protected on my travels, I have chosen Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful for me. If you’re interested, you can check your price below and sign up for Genki with my link."
     },
     {
       "type": "embed",
@@ -558,7 +554,7 @@
     },
     {
       "type": "paragraph",
-      "text": "What a lot of people don't know is that Essaouira has it's own small little airport with direct flights from France, England, Belgium, Spain, and Canary Islands. Check out some of your flights options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
+      "text": "What many people don't know is that Essaouira has its own small airport with direct flights from France, England, Belgium, Spain, and the Canary Islands. Check out some of your flights options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
     },
     {
       "type": "flights",
