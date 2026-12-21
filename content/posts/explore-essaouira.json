@@ -4,10 +4,10 @@
   "status": "published",
   "createdAt": "2023-03-24T22:27:57.702Z",
   "publishedAt": "2023-03-24T22:27:57.702Z",
-  "updatedAt": "2026-12-20T19:09:18.553Z",
-  "title": "The Essential Travel Guide To Exploring Essaouira",
+  "updatedAt": "2026-12-21T23:36:37.688Z",
+  "title": "Essaouira Travel Guide: A Raw & Honest Travel Blog",
   "intro": "Discover Essaouira, Morocco's hidden gem, with this guide featuring things to do, top attractions, restaurants, horse riding, digital nomad tips, and more.",
-  "header": "Explore Essaouira: The Essential Travel Guide To Morocco’s Coastal Paradise",
+  "header": "Explore Essaouira: A Raw & Honest Travel Guide To Morocco’s Coastal Paradise",
   "hero": {
     "src": "/uploads/webflow/641e30dd915522f5337455b3-essaouira-harbour.jpg"
   },
@@ -52,7 +52,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Horse Riding On The Beach"
+      "text": "Horse Riding On The Beach",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -72,17 +73,49 @@
       "text": "Even if you're a complete novice like I was, you'll find yourself in good hands with the friendly staff, who ensure the best possible ride. Despite my lack of prior horse-riding experience, I had the time of my life."
     },
     {
-      "type": "highlight",
-      "title": "Sunset Horseback Ride With Ocean Ranch",
-      "subtitle": "Recommended Activity",
-      "button": "Book Your Experience Today",
-      "url": "https://www.oceanranch-essaouira.com/?source=nivtravels",
-      "text": "Whether you're an experienced rider or a complete novice, these horse riding tours offer an unforgettable way to explore the sandy shores and watch the sun dip below the horizon in a blaze of colours."
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/essaouira-l877/from-essaouira-scenic-diabat-horseback-ride-with-transfer-t424786/?ranking_uuid=1b176ea0-fd73-4b9e-a646-7dc8cf9154f6&q=Horse+riding%2C+Essaouira&adults=1\nhttps://www.getyourguide.com/essaouira-l877/essaouira-horseback-ride-along-the-atlantic-ocean-t1228877/?ranking_uuid=1b176ea0-fd73-4b9e-a646-7dc8cf9154f6&q=Horse+riding%2C+Essaouira&adults=1\nhttps://www.getyourguide.com/essaouira-l877/essaouira-experience-2-day-horseback-riding-tour-t1129211/?ranking_uuid=1b176ea0-fd73-4b9e-a646-7dc8cf9154f6&q=Horse+riding%2C+Essaouira&adults=1",
+      "count": 3,
+      "tours": [
+        {
+          "id": 424786,
+          "title": "From Essaouira: Scenic Diabat Horseback Ride with Transfer",
+          "text": "Explore the incredibly diverse landscapes around Diabat on a horseback tour with pickup from your hotel in Essaouira. Ride through wide quiet beaches, stunning sand dunes, and the lush forest.",
+          "url": "https://www.getyourguide.com/essaouira-l877/from-essaouira-scenic-diabat-horseback-ride-with-transfer-t424786/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=explore-essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/62be0bd18a3ed.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 74,
+          "duration": "2 hours"
+        },
+        {
+          "id": 1228877,
+          "title": "Essaouira: Horseback Ride Along the Atlantic Ocean",
+          "text": "Enjoy a relaxing horseback ride along the beautiful beach of Essaouira. Take in the stunning views of the Atlantic Ocean and the fine sand as you ride along the beach.",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-horseback-ride-along-the-atlantic-ocean-t1228877/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=explore-essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/ad9a51381d2f4469af53357b239d822af4e9be78afc4e8041b051e5c0edb33c2.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 37,
+          "duration": "1 - 6 hours"
+        },
+        {
+          "id": 1129211,
+          "title": "Essaouira: Experience a 2-Day Horseback Riding Tour",
+          "text": "Explore the beaches and dunes of Essaouira on a 2-day horseback riding tour. Discover the wild landscapes of the Atlantic coast and enjoy a feeling of total freedom.",
+          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-experience-2-day-horseback-riding-tour-t1129211/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=explore-essaouira",
+          "photo": "https://cdn.getyourguide.com/img/tour/0e7838dc61496ff21cf680a9bbc5f91a360fa52019dd3624fef8cf691108f706.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 4,
+          "duration": "1 hour - 3 days"
+        }
+      ],
+      "fetchedAt": "2026-12-21T23:33:53.226Z",
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"explore-essaouira\",\"tour_ids\":\"424786,1228877,1129211\"}"
     },
     {
       "type": "heading",
       "level": "h3",
-      "text": "Camel Rides On The Beach"
+      "text": "Camel Rides On The Beach",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -95,7 +128,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "The Beautiful Blue Harbour"
+      "text": "The Beautiful Blue Harbour",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -113,7 +147,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Explore The Local Art Scene"
+      "text": "Explore The Local Art Scene",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -136,7 +171,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Surf On The Moroccan Coast"
+      "text": "Surf On The Moroccan Coast",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -169,7 +205,8 @@
     {
       "type": "heading",
       "level": "h3",
-      "text": "Treat Yourself To A Hammam"
+      "text": "Treat Yourself To A Hammam",
+      "numbered": true
     },
     {
       "type": "paragraph",
@@ -273,7 +310,7 @@
     },
     {
       "type": "paragraph",
-      "text": "In Essaouira, this culinary journey takes on a quirky twist as traditional Moroccan cuisine meets the bounty of the sea. Imagine fresh succulent seafood infused with the essence of Moroccan spices providing you dishes such as calamari tajine, seafood pastilla, and fish tajine."
+      "text": "In Essaouira, this culinary journey takes on a quirky twist as traditional Moroccan cuisine meets the bounty of the sea. Imagine fresh, succulent seafood infused with the essence of Moroccan spices, providing you with dishes such as calamari tajine, seafood pastilla, and fish tajine."
     },
     {
       "type": "image",
@@ -301,7 +338,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds fulfilled. Moroccan food has tons of dishes that are extremely rich in flavour!"
+      "text": "Moroccan cuisine is an absolute gem, often overlooked by many. Its rich flavours, aromatic spices, and vibrant colours will leave your taste buds satisfied. Moroccan food has tons of dishes that are extremely rich in flavour!"
     },
     {
       "type": "recommended",
@@ -315,7 +352,7 @@
     },
     {
       "type": "paragraph",
-      "text": "As the sun sets behind Essaouira, the city undergoes a transformation, with beautiful lights beaming up the medina’s ancient walls. Walking through the median at night, you'll discover a whole new side to Essaouira's charm."
+      "text": "As the sun sets behind Essaouira, the city undergoes a transformation, with beautiful lights beaming up the medina’s ancient walls. Walking through the medina at night, you'll discover a whole new side to Essaouira's charm."
     },
     {
       "type": "image",
@@ -324,11 +361,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Though when it comes to nightlife, there’s honestly not much to do beyond 10:30 PM. However, for those seeking a more lively time after horus, there's one hotspot that that's buzzing with energy: [Taros Rooftop Bar](https://goo.gl/maps/gdUv9VXFj76kqDUU9)."
+      "text": "Though when it comes to nightlife, there’s honestly not much to do beyond 10:30 PM. However, for those seeking a more lively time after hours, there's one hotspot that's buzzing with energy: [Taros Rooftop Bar](https://goo.gl/maps/gdUv9VXFj76kqDUU9)."
     },
     {
       "type": "paragraph",
-      "text": "Its Bohemian-inspired décor sets the stage for an unforgettable evening, where conversations blend in with the tunes of live bands or the beats of DJs spinning groovy tracks. Once there, you'll find yourself mingling and dancing the night away alongside both locals and fellow travellers alike. It's the only happening place and it surely is a great one where all the night owls gather for a good time!"
+      "text": "Its Bohemian-inspired décor sets the stage for an unforgettable evening, where conversations blend in with the tunes of live bands or the beats of DJs spinning groovy tracks. Once there, you'll find yourself mingling and dancing the night away alongside both locals and fellow travellers alike. It's the only happening place, and it surely is a great one where all the night owls gather for a good time!"
     },
     {
       "type": "heading",
@@ -337,7 +374,7 @@
     },
     {
       "type": "paragraph",
-      "text": "If you're a digital nomad, Essaouira is a great spot if you're looking for quaint and hippie experience. Morocco's internet is pretty solid overall, so you won't have many hiccups when you're working remotely. During my time in Essaouira, I found the internet to be consistently strong. If things got a bit slow, I just switched to 4G using my local SIM card, and that sorted everything out without a hitch."
+      "text": "If you're a digital nomad, Essaouira is a great spot if you're looking for a quaint and hippie experience. Morocco's internet is pretty solid overall, so you won't have many hiccups when you're working remotely. During my time in Essaouira, I found the internet to be consistently strong. If things got a bit slow, I just switched to 4G using my local SIM card, and that sorted everything out without a hitch."
     },
     {
       "type": "image",
@@ -490,7 +527,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home — especially partaking in activities like horse riding and surfing. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
+      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far away from home, especially when experiencing activities like horse riding and surfing. To stay protected on my travels, I have chosen Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
     },
     {
       "type": "embed",
