@@ -4,10 +4,10 @@
   "status": "published",
   "createdAt": "2023-03-24T22:27:57.702Z",
   "publishedAt": "2023-03-24T22:27:57.702Z",
-  "updatedAt": "2026-12-21T23:44:18.620Z",
-  "title": "Essaouira Travel Guide: A Wanderlust-Fueled Travel Blog",
-  "intro": "Discover Essaouira, Morocco's hidden gem, with this guide featuring things to do, top attractions, restaurants, horse riding, digital nomad tips, and more.",
-  "header": "Explore Essaouira: A Wanderlust-Fueled Travel Guide To Morocco’s Coastal Paradise",
+  "updatedAt": "2026-12-21T23:49:56.730Z",
+  "title": "Essaouira Travel Guide: Why It's My Favourite Coastal Town",
+  "intro": "Discover Essaouira with this travel blog featuring things to do, top attractions, restaurants, horse riding, digital nomad tips, and more.",
+  "header": "Explore Essaouira: A Travel Guide To My Favourite Coastal Town",
   "hero": {
     "src": "/uploads/webflow/641e30dd915522f5337455b3-essaouira-harbour.jpg"
   },
@@ -28,6 +28,10 @@
       "text": "Essaouira is Morocco's perfect little bohemian seaside haven, straight out of a fever dream. The city is filled with lively markets, cafes, spice-scented lanes, and art galleries, and its harbour is famously lined with colourful fishing boats. It's truly a hidden gem, a North African harbour just waiting to be discovered."
     },
     {
+      "type": "quote",
+      "text": "Essaouira holds a special place in my heart as one of my favourite places in the world."
+    },
+    {
       "type": "paragraph",
       "text": "To truly grasp Essaouira's unique vibe, it is important to first get a taste of the contrasting hustle and bustle of mainstream Morocco. Only then can you fully appreciate the laid-back coastal culture that Essaouira embodies. The contrast between the hectic pace of cities like Marrakech or Fez and the relaxed atmosphere of Essaouira is striking."
     },
@@ -38,10 +42,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Essaouira holds a special place in my heart as one of my favourite cities in the world. My time exploring Essaouira remains one of the most memorable experiences in all of my travels. Ideally I’d recommend spending 2 nights in Essaouira, but if you are tight on time, you could make a day trip out of it from Marrakesh."
+      "text": "My time exploring Essaouira remains one of the most memorable experiences in all of my travels. Ideally I’d recommend spending 2 nights in Essaouira, but if you are tight on time, you could make a day trip out of it from Marrakesh."
     },
     {
-      "type": "paragraph",
+      "type": "quote",
       "text": "Very few places have made me feel the way Essaouira did, and I hope it brings out the same sense of wonder and joy when you set foot here."
     },
     {
@@ -554,7 +558,7 @@
     },
     {
       "type": "paragraph",
-      "text": "What many people don't know is that Essaouira has its own small airport with direct flights from France, England, Belgium, Spain, and the Canary Islands. Check out some of your flights options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
+      "text": "What many people don't know is that Essaouira has its own small airport with direct flights from France, England, Belgium, Spain, and the Canary Islands. Check out some of your flight options below with [Skyscanner](https://skyscanner.pxf.io/niv)."
     },
     {
       "type": "flights",
