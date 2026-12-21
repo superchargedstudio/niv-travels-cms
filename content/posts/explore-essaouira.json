@@ -490,11 +490,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home — especially partaking in activities like horse riding and surfing. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below."
+      "text": "Though Essaouira is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home — especially partaking in activities like horse riding and surfing. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment. Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
     },
     {
       "type": "embed",
-      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

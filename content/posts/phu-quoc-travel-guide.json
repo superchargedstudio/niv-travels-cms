@@ -786,9 +786,8 @@
       "text": "I never travel without insurance, and I've chosen Genki for full coverage on the road. They cover everything from scooter accidents (essential in Vietnam, where the roads are chaotic) to scuba diving injuries. Knowing I'm covered while exploring remote beaches or diving in An Thoi makes life a little less stressful."
     },
     {
-      "type": "link",
-      "text": "Sign Up For Genki Travel Insurance",
-      "url": "http://www.genki.world/with/niv"
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

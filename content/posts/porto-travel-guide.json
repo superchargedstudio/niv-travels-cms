@@ -593,11 +593,20 @@
       "text": "Portugal stands as one of the safest global destinations, with one of the lowest crime rates in the world. Portugal consistently makes it in the rankings as one of the safest countries in the world. Violent crime is pretty much non-existent in the country. Day or night, You’re sure to feel safe in Porto when you visit."
     },
     {
-      "type": "highlight",
-      "title": "Sign Up For Genki Travel Insurance Today",
-      "button": "Get Insured With Genki",
-      "url": "http://www.genki.world/with/niv",
-      "text": "Though Portugal is super safe, I’ll never take a chance with my health. Especially since I’m travelling solo and trying out new physical activities like surfing which could cause injuries.\n\nTo stay protected, I make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below."
+      "type": "paragraph",
+      "text": "Though Portugal is super safe, I’ll never take a chance with my health. Especially since I’m travelling solo and trying out new physical activities like surfing which could cause injuries."
+    },
+    {
+      "type": "paragraph",
+      "text": "To stay protected, I make sure I’m covered by insurance at all times across the globe. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally dedicated to world travellers. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
+    },
+    {
+      "type": "paragraph",
+      "text": "Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

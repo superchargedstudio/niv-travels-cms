@@ -118,17 +118,16 @@
       "text": "Remember, taking these precautions doesn’t mean you’re being overly cautious; it means you’re being smart and responsible, ensuring that your solo travels remain enjoyable and safe."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
-      "link": "http://www.genki.world/with/niv"
+      "type": "paragraph",
+      "text": "When you’re travelling solo, you don’t want to take any chances with your wellbeing. Knowing that Genki has me covered makes life a little less stressful or me."
     },
     {
-      "type": "highlight",
-      "title": "Sign Up For Genki Travel Insurance Today",
-      "subtitle": "Worldwide Health Insurance For Backpackers, Solo Travellers, and Digital Nomads",
-      "button": "Sign Up For Genki",
-      "url": "http://www.genki.world/with/niv",
-      "text": "When you’re travelling solo, you don’t want to take any chances with your wellbeing. Knowing that Genki has me covered makes life a little less stressful or me.\n\nGenki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads alike. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
+      "type": "paragraph",
+      "text": "Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads alike. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

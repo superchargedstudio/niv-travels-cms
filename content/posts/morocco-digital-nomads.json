@@ -528,13 +528,16 @@
       "html": "<div class=\"linkhighlight\">\n\n<h3>Is Morocco Safe for Female Travelers?</h3>\n<h4 style=\"margin: 0;\"><i>Recommended Blog</i></h4>\n\n<p>If you'd like to get a woman's perspective on safety in Morocco, check out this blog post by The Blonde Abroad. In the article she talks about how Morocco is a safe country to visit for female travelers and how to remain vigilant as a woman.\n</p>\n\n<a href=\"https://www.theblondeabroad.com/what-its-like-traveling-as-a-woman-in-morocco/?source=nivtravels\" target=\"_blank\" class=\"rich-text-button\" data-gyg-scraped=\"1713913261458\">Read More</a>\n\n</div>"
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
-      "link": "http://www.genki.world/with/niv"
+      "type": "paragraph",
+      "text": "While travelling in Morocco, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel & health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment."
+    },
+    {
+      "type": "paragraph",
+      "text": "Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
     },
     {
       "type": "embed",
-      "html": "<div class=\"linkhighlight no-top-margin\">\n\n<h3>Sign Up For Genki Travel Insurance Today</h3>\n\n<p>While travelling in Morocco, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel &amp; health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment.</p>\n\n<p>Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below.</p>\n\n<a href=\"http://www.genki.world/with/niv\" target=\"_blank\" class=\"rich-text-button\">Get Insured With Genki</a>\n\n</div>"
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

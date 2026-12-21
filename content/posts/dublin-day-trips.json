@@ -311,18 +311,12 @@
       "text": "For my last couple of travels, I’ve been using [Genki](http://www.genki.world/with/niv) for my insurance. [Genki](http://www.genki.world/with/niv) is an insurance company specifically designed for long multi-country trips, making it perfect for Backpackers and Digital Nomads. They provide coverage for every country with a flexible month-to-month plan and no long-term commitment."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
-      "link": "http://www.genki.world/with/niv"
-    },
-    {
       "type": "paragraph",
-      "text": "Knowing that Genki has me covered makes life a little less stressful for me. If you’re interested, you can use my link and sign up for Genki below."
+      "text": "Knowing that Genki has me covered makes life a little less stressful for me. If you’re interested, you can check your price below and sign up for Genki with my link."
     },
     {
-      "type": "link",
-      "text": "Worldwide Travel Health Insurance For Backpackers, Solo Travellers, and Digital Nomads",
-      "url": "http://www.genki.world/with/niv"
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

@@ -555,16 +555,16 @@
       "text": "However, I acknowledge that traveling solo as a man differs significantly from traveling solo as a woman. So if you’re a planning to travel solo as a woman, I recommended reading Is [Medellin Safe For Solo Female Travelers by Claire’s Itchy Feet](https://clairesitchyfeet.com/is-medellin-safe/?source=nivtravels). Claire's insights echo my sentiment that Medellin is generally safe, provided you remain vigilant about petty crime and have your wits about you like you would in other touristy cities."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
-      "link": "http://www.genki.world/with/niv"
+      "type": "paragraph",
+      "text": "Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
     },
     {
-      "type": "highlight",
-      "title": "Sign Up For Genki Travel Insurance Today",
-      "button": "Get Insured With Genki",
-      "url": "http://www.genki.world/with/niv",
-      "text": "Though Medellin is a safe touristy spot, I’ll never take a chance with my health travelling solo far way from home. To stay protected on my travels, I have chosen as Genki as my travel insurer. Genki is an insurance company that is literally dedicated to world travellers, backpackers, and digital nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can sign up for Genki with my link below."
+      "type": "paragraph",
+      "text": "Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

@@ -690,17 +690,12 @@
       "text": "On the lines of travel safety – I always make sure I’m covered by insurance to stay protected. For my last couple of travels, I’ve been using Genki for my insurance. Genki is an insurance company that is literally built Digital Nomads. They’ll have you covered for every country with a flexible month-to-month plan and no long-term commitment."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/67198bf84e663920223f5a11-66f9a69e319410829f07988e-66f9a5fac50a28b58fc3a49c-genki-banner-2.png",
-      "link": "http://www.genki.world/with/niv"
-    },
-    {
       "type": "paragraph",
       "text": "Your digital nomad journey deserves the added security that Genki provides, so that you can fully immerse yourself in the wonders of Albania. Genki has your back across all sorts of activities like hiking in Shköder to swimming in the sea in Sarandë."
     },
     {
       "type": "embed",
-      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",

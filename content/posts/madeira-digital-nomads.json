@@ -626,17 +626,12 @@
       "text": "During my time in Madeira, I was hiking a lot of different trails and that always comes with a risk of injury. However, knowing that Genki had me covered in a flexible month-to-month plan made me feel secure. For my last couple of travels, I’ve been using Genki, a digital nomad insurance company."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66fa169475aa3eaca58c0258-66fa140f3aceafcded99fc1b-genki-banner-3.png",
-      "link": "https://genki.world/products/explorer?with=niv"
-    },
-    {
       "type": "paragraph",
       "text": "Your digital nomad journey deserves the added security that Genki provides so that you can fully immerse yourself in the wonders of Madeira. Genki has your back across Madeira’s wide range of activities from surfing to hiking to kayaking. Knowing that Genki has me covered makes life a little less stressful for me."
     },
     {
       "type": "embed",
-      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "signoff"

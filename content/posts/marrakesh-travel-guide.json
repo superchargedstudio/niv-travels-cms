@@ -827,16 +827,16 @@
       "text": "If you'd like to get a woman's perspective on safety in Morocco, check out this blog post by The Blonde Abroad. In the article she talks about how Morocco is a safe country to visit for female travelers and how to remain vigilant as a woman."
     },
     {
-      "type": "image",
-      "src": "/uploads/webflow/66a548dcf2a7150c882305ff-646fec06e4e99c79c609598b-genki-banner.png",
-      "link": "http://www.genki.world/with/niv"
+      "type": "paragraph",
+      "text": "While travelling in Morocco solo, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel & health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment."
     },
     {
-      "type": "highlight",
-      "title": "Sign Up For Genki Travel Insurance Today",
-      "button": "Get Insured With Genki",
-      "url": "http://www.genki.world/with/niv",
-      "text": "While travelling in Morocco solo, I engaged in plenty of activities like horse riding, ATV races, and surfing in the ocean that come with a degree of risk. To stay protected, I made sure I was covered by Genki as my travel & health insurance companion. Genki is an insurance company that is literally dedicated to backpackers and digital nomads with a flexible month-to-month plan and no long-term commitment.\n\nKnowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can use my link and sign up for Genki with my link below."
+      "type": "paragraph",
+      "text": "Knowing that Genki has me covered makes life a little less stressful or me. If you’re interested, you can check your price below and sign up for Genki with my link."
+    },
+    {
+      "type": "embed",
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",
