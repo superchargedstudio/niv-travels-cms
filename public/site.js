@@ -328,3 +328,29 @@
     mark();
   }
 }
+
+// Footer name: a wave of photos when it first shows, then each letter's photo on hover (CSS), with the place's name above.
+// Touch screens can't hover, so there one letter at a time keeps changing while the name is on screen. With reduced motion, hover only.
+(function () {
+  const word = document.querySelector('.foot__mark'), say = document.querySelector('.foot__say');
+  if (!word || !say || !word.children.length || !('IntersectionObserver' in window)) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(hover: none)').matches;
+  const letters = [...word.children], idle = say.textContent;
+  const name = a => { say.textContent = a ? a.dataset.name : idle; };
+  letters.forEach(a => ['mouseenter', 'focus'].forEach(e => a.addEventListener(e, () => name(a))));
+  word.addEventListener('mouseleave', () => name());
+  word.addEventListener('focusout', () => name());
+
+  // Fetch the photos a little before the name arrives; the wave waits for them.
+  let ready, timer, i = 0, waved = false;
+  const load = () => ready = ready || Promise.all(letters.map(a => { const img = a.querySelector('img'); img.loading = 'eager'; return img.decode().catch(() => {}); }));
+  new IntersectionObserver(([e], io) => { if (e.isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '800px' }).observe(word);
+  if (still) return;
+  const flash = (a, ms) => { a.classList.add('on'); setTimeout(() => a.classList.remove('on'), ms); };
+  new IntersectionObserver(([e]) => {
+    clearInterval(timer);
+    if (!e.isIntersecting) return;
+    if (!waved) { waved = true; load().then(() => letters.forEach((a, k) => setTimeout(() => flash(a, 420), k * 90))); }
+    if (touch) timer = setInterval(() => { const a = letters[(i = (i + 3) % letters.length)]; flash(a, 1300); name(a); }, 1500);
+  }, { threshold: .6 }).observe(word);
+})();

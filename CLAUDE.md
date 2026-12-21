@@ -253,6 +253,12 @@ continue otherwise). Warnings are content to tidy in the editor.
   template must return its HTML through it. Links to niv.travel itself stay in the same tab.
 - Affiliate links also carry `rel="sponsored"`.
 
+## Footer
+- The big "NIV TRAVELS" in the footer is one link per letter (`footer()` in `lib/render.js`, styles in `styles.css`, behaviour in `site.js`).
+  Hovering a letter shows a photo of a country or city that starts with it. Data: `footerLetters` in `content/settings.json` (`letter`, `name`,
+  `url`, `img`, `focus` = object-position), photos about 1000px in `content/uploads/footer/`. Links go to the place's own post, else its country page.
+  R is Ribeira (a district of Porto) until there is a photo for a city or country starting with R.
+
 ## Content rules carried over from Webflow
 - Images live in `content/uploads/` and are published with the site. Never link to Webflow's image hosts
   (`*.website-files.com`, `*.webflow.com`): they stop working when the site leaves Webflow. Every save runs

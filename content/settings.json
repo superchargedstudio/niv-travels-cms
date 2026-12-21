@@ -34,5 +34,17 @@
     "googleSiteVerification": "7DlaA5G354TAAKQ-rmD1wfydYHD8lonBr5LUlvCPaXw",
     "googleAnalyticsId": "G-LRR2M5D5LQ",
     "blockIndexing": false
-  }
+  },
+  "footerLetters": [
+    {"letter": "N", "name": "Nusa Penida", "url": "/posts/nusa-penida-day-trip-from-bali", "img": "/uploads/footer/nusa-penida.jpg", "focus": "45% 50%"},
+    {"letter": "I", "name": "Ireland", "url": "/destinations/ireland", "img": "/uploads/footer/ireland.jpg", "focus": "50% 50%"},
+    {"letter": "V", "name": "Vietnam", "url": "/destinations/vietnam", "img": "/uploads/footer/vietnam.jpg", "focus": "50% 50%"},
+    {"letter": "T", "name": "Tokyo", "url": "/destinations/japan", "img": "/uploads/footer/tokyo.jpg", "focus": "50% 60%"},
+    {"letter": "R", "name": "Ribeira, Porto", "url": "/posts/porto-travel-guide", "img": "/uploads/footer/ribeira.jpg", "focus": "50% 50%"},
+    {"letter": "A", "name": "Almaty", "url": "/posts/almaty-kazakhstan-travel-guide", "img": "/uploads/footer/almaty.jpg", "focus": "50% 50%"},
+    {"letter": "V", "name": "Vietnam", "url": "/destinations/vietnam", "img": "/uploads/footer/vietnam-ninh-binh.jpg", "focus": "50% 50%"},
+    {"letter": "E", "name": "Essaouira", "url": "/posts/explore-essaouira", "img": "/uploads/footer/essaouira.jpg", "focus": "50% 50%"},
+    {"letter": "L", "name": "Lisbon", "url": "/posts/things-to-do-in-lisbon", "img": "/uploads/footer/lisbon.jpg", "focus": "58% 50%"},
+    {"letter": "S", "name": "Siargao", "url": "/posts/siargao-philippines-photo-journal", "img": "/uploads/footer/siargao.jpg", "focus": "80% 50%"}
+  ]
 }
