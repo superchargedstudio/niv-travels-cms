@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-12-25T23:44:26.594Z",
   "publishedAt": "2024-12-25T23:44:26.594Z",
-  "updatedAt": "2025-04-18T22:41:15.028Z",
+  "updatedAt": "2026-12-22T00:21:29.994Z",
   "title": "Lima For Digital Nomads: All You Need To Know!",
   "intro": "This digital nomad guide to Lima, Peru has you covered from things to do, coworking spaces, cuisine, nightlife, safe neighbourhoods, and more.",
   "header": "All You Need To Know About The Digital Nomad Life In Lima, Peru: A Travel Guide",
@@ -298,6 +298,11 @@
       "text": "Lima’s restaurant scene is arguably the best in the world with [Central](https://centralrestaurante.com.pe/en/default.html), [Maido](https://maido.pe/), and [Merito](https://www.meritorestaurante.com/) consistently ranked as the best high-end restaurants in the world. For something more mid-budget, [Isolina](https://isolina.pe/), [Panchita](https://www.panchita.pe/), [Canta Rana](https://cantarana.pe/), and [Tomo](https://tomococinanikkei.meitre.com/?) are guaranteed to keep your tastebuds satiated. And for the typical street eats you have to try [La Lucha](https://lalucha.com.pe/), [Sandwiches Monstruos](https://sandmonstruos.com/), and [El Tio Mario](https://anticucheriatiomario.com/index/)."
     },
     {
+      "type": "recommended",
+      "post": "lima-food-guide",
+      "button": "Explore Lima Food"
+    },
+    {
       "type": "paragraph",
       "text": "Peruvian food can be healthy if you’d like to be! Being so close to see, Lima opens up a fresh healthy variety of seafood dishes like ceviche. Plus there are tons of health-focused restaurants in Lima. A lot of nomads care about eating clean and staying fit while they travel, so it’s important to find ways to maintain a healthy diet while enjoying all of Peru’s delicious dishes. You can check out my tips on [how to eat clean and stay fit on the fly as a nomad](https://www.niv.travel/posts/health-and-wellness-for-digital-nomads) for ideas on keeping healthy habits during your travels."
     },
@@ -443,11 +448,15 @@
     {
       "type": "paragraph",
       "text": "Thanks for taking the time to read through this whole guide. I hope you have a wonderful experience living the digital nomad life in Lima -- it's truly a great cities for nomads to explore for blend of western metropolitan life blended with rich Latin American culture. Bon voyage!"
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
     "peru-digital-nomads",
-    "hidden-gems-for-digital-nomads"
+    "lima-food-guide",
+    "swimming-with-sea-lions-callao-lima-peru"
   ],
   "legacy": {
     "webflowId": "676c98da8d6d7f73da9599a8",

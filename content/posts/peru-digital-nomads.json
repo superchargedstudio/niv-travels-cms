@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2024-09-29T19:05:17.922Z",
   "publishedAt": "2024-09-29T19:05:17.922Z",
-  "updatedAt": "2026-12-20T19:58:28.381Z",
+  "updatedAt": "2026-12-22T00:26:57.955Z",
   "title": "What Are The Best Cities In Peru For Digital Nomads?",
   "intro": "Discover what it's like to travel and work remotely as a digital nomad in Peru across cities like Lima, Cusco, Arequipa, Puno, and Huacachina.",
   "header": "Explore The Digital Nomad Dream In Peru: What Are The Best Cities For The 'Llamas & Laptops' Life?",
@@ -789,10 +789,6 @@
       "type": "signoff"
     }
   ],
-  "related": [
-    "spain-digital-nomad-cities",
-    "morocco-digital-nomads"
-  ],
   "legacy": {
     "webflowId": "66f9a4ed9b4261bdf92f5043",
     "webflowDates": {
@@ -834,5 +830,9 @@
       "q": "Is WiFi in Peru good?",
       "a": "WiFi in Peru varies, but in major cities like Lima, Cusco, and Arequipa, it's generally reliable and fast enough for most remote work tasks, including video calls. However, in more remote areas like Puno, the connection can be spotty. It’s always a good idea to check reviews of your accommodations to confirm the WiFi quality before you book."
     }
+  ],
+  "related": [
+    "lima-digital-nomads",
+    "swimming-with-sea-lions-callao-lima-peru"
   ]
 }

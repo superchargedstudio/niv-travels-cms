@@ -68,7 +68,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   was only one link (emoji in front and → after dropped) was converted to it (2026-12-21).
 - Recommended post (`recommended` block: `post` slug, optional `kicker` ("Recommended read") and `button` ("Read the guide");
   `recommendedCard()` in `lib/render.js`, styles in `post.css` under "Recommended post") is a deep green card: handwritten kicker,
-  the picked post's title, its meta description in full (`seo.description`, else `intro`), a clay button, and its card photo on the
+  the picked post's title, its meta description in full (`seo.description`, else `intro`), a clay button, and its header photo on the
   right (on top on phones), with the Card Highlight's shadow. Filled from the post at render time (`renderBlocks(..., { ctx })`), so it
   never goes stale; a missing or unpublished post shows nothing. The whole card is one internal link. The editor picks the post from a
   list and previews the card (`/api/posts` summaries carry `desc` for it). All 17 Webflow "Recommended Blog Post" embeds were
@@ -209,7 +209,7 @@ continue otherwise). Warnings are content to tidy in the editor.
   and `/latest-posts`. A post whose canonical points elsewhere is left out. Never list drafts, `/admin` or `/api`.
   When a new public page type is added, add it to `seo.sitemapXml()`.
 - `/posts/rss.xml` (Webflow's feed address, `seo.rssXml()`) lists every published post like Webflow's feed did: full
-  SEO title, link, guid, description, publish date, card image as `media:content` / `media:thumbnail`. Every page links
+  SEO title, link, guid, description, publish date, header image as `media:content` / `media:thumbnail`. Every page links
   to it and to the icons in `public/root/` (served from the site root: `favicon.ico` 16/32/48, `icon.svg`,
   `apple-touch-icon.png` 180, `icon-192/512.png`, maskable `icon-mask.png`, `manifest.webmanifest`). The icon is "NIV" in
   League Gothic, paper on clay orange with a deep green bar, letters as outlines so it needs no font. These head links come from `seo.headTags()` like everything else.

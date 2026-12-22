@@ -1,4 +1,4 @@
-// Writes 800px JPEG copies of every published post's card photo (see lib/thumbs.js). Uses macOS `sips`;
+// Writes 800px JPEG copies of every published post's header photo (see lib/thumbs.js). Uses macOS `sips`;
 // elsewhere it does nothing and pages fall back to the full-size photos.
 const fs = require('fs');
 const path = require('path');
@@ -11,7 +11,7 @@ fs.mkdirSync(out, { recursive: true });
 let made = 0;
 for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
   const p = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
-  for (const src of [p.cardImage, p.hero && p.hero.src]) {
+  for (const src of [p.hero && p.hero.src]) {
     if (!isLocalUpload(src)) continue;
     const from = path.join(UPLOADS, decodeURIComponent(src).replace(/^\/uploads\//, ''));
     const to = path.join(out, thumbName(src));

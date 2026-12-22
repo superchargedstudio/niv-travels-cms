@@ -294,23 +294,37 @@
     return wrap;
   }
 
-  // Recommended posts show as the cards readers will see: photo, location and type, title and intro.
-  const INTROS = {};
-  function postCard(p, controls) {
-    const intro = h('p', { class: 'rc__intro' }, INTROS[p.slug] ?? '');
-    if (INTROS[p.slug] === undefined) api('GET', '/api/posts/' + encodeURIComponent(p.slug)).then(full => { INTROS[p.slug] = full.intro || ''; intro.textContent = INTROS[p.slug]; }).catch(() => {});
-    const cat = COLS.categories?.find(c => c.id === p.category)?.name || '';
-    return h('div', { class: 'rc' },
-      h('a', { class: 'rc__img', href: '#/posts/' + encodeURIComponent(p.slug), title: 'Open this post' }, p.image ? h('img', { src: p.image, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' }),
-        p.status !== 'published' ? h('span', { class: 'pill draft', title: "Drafts don't show as recommendations until they're published" }, 'draft') : null),
-      h('div', { class: 'rc__body' },
-        h('small', { class: 'rc__meta' }, [p.city || autoLocation(p), cat].filter(Boolean).join('  ·  ')),
-        h('b', { class: 'rc__title' }, p.title || p.name || p.slug), intro),
-      h('div', { class: 'rc__ctl' }, controls));
+  // Recommended posts: one compact row each, dragged (or moved with the arrow) into order. The page shows the first 4 published ones.
+  const REC_MAX = 4;
+  let dragRow = null; // { box, i } while a row is being dragged
+  function postRow(slug, i, arr, box, commit, controls) {
+    const p = POSTS.find(x => x.slug === slug), live = x => POSTS.find(y => y.slug === x)?.status === 'published';
+    const note = !p ? 'This post no longer exists' : p.status !== 'published' ? "Draft: hidden until it's published"
+      : arr.slice(0, i).filter(live).length >= REC_MAX ? `Not shown: the page fits ${REC_MAX}` : '';
+    const cat = p && COLS.categories?.find(c => c.id === p.category)?.name;
+    const off = () => el.classList.remove('is-over');
+    const el = h('div', { class: 'rr' + (note ? ' rr--off' : ''), draggable: 'true',
+      ondragstart: e => { dragRow = { box, i }; e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', slug); el.classList.add('is-drag'); },
+      ondragend: () => { dragRow = null; el.classList.remove('is-drag'); },
+      ondragover: e => { if (dragRow?.box !== box) return; e.preventDefault(); if (dragRow.i !== i) el.classList.add('is-over'); },
+      ondragleave: off,
+      ondrop: e => {
+        off(); if (dragRow?.box !== box) return;
+        e.preventDefault(); e.stopPropagation();
+        const from = dragRow.i; dragRow = null;
+        if (from !== i) { const n = [...arr]; n.splice(i, 0, ...n.splice(from, 1)); commit(n); }
+      } },
+      h('span', { class: 'rr__grip', title: 'Drag to reorder', 'aria-hidden': 'true' }, '⠿'),
+      p?.image ? h('img', { class: 'rr__img', src: p.image, alt: '', loading: 'lazy', draggable: 'false' }) : h('span', { class: 'rr__img' }),
+      h('div', { class: 'rr__txt' },
+        p ? h('a', { href: '#/posts/' + encodeURIComponent(slug), title: 'Open this post', draggable: 'false' }, p.title || p.name || slug) : h('b', {}, slug),
+        h('small', {}, note || [p.city || autoLocation(p), cat].filter(Boolean).join(' · '))),
+      h('div', { class: 'rr__ctl' }, controls));
+    return el;
   }
 
   function refsField(def, obj, key, ctx) {
-    const wrap = h('div', { class: 'f' }, h('span', { class: 'lab' }, def.label));
+    const wrap = h('div', { class: 'f' }, def.label ? h('span', { class: 'lab' }, def.label) : null);
     const opts = () => def.collection === 'posts'
       ? POSTS.filter(p => p.slug !== ctx.self).map(p => [p.slug, (p.name || p.title) + (p.status !== 'published' ? ' (draft)' : '')])
       : (COLS[def.collection] || []).map(i => [i.id, i.name])
@@ -328,11 +342,11 @@
       };
       const isPosts = def.collection === 'posts';
       const ctl = (id, i) => [
-        i > 0 ? h('button', { type: 'button', class: isPosts ? 'icon' : null, title: 'Move earlier', onclick: () => { const n = [...arr]; [n[i - 1], n[i]] = [n[i], n[i - 1]]; commit(n); } }, '←') : null,
+        i > 0 ? h('button', { type: 'button', class: isPosts ? 'icon' : null, title: 'Move earlier', 'aria-label': 'Move earlier', onclick: () => { const n = [...arr]; [n[i - 1], n[i]] = [n[i], n[i - 1]]; commit(n); } }, '←') : null,
         h('button', { type: 'button', class: isPosts ? 'icon danger' : null, title: 'Remove', onclick: () => commit(arr.filter(x => x !== id)) }, '✕')];
       const cityHint = id => (COLS.cities || []).find(x => x.id === id)?.countries?.map(c => COLS.countries.find(x => x.id === c)?.name || c).join(', ');
       const picker = searchPick({
-        placeholder: isPosts ? '+ Add a post (type to search)' : `+ Add ${def.collection === 'cities' ? 'a city' : def.collection === 'countries' ? 'a country' : ''}`.trim(),
+        placeholder: isPosts ? '+ Add a post' : arr.length ? '+ Add' : `+ Add ${def.collection === 'cities' ? 'a city' : def.collection === 'countries' ? 'a country' : ''}`.trim(),
         cls: isPosts ? 'pick--wide' : '',
         options: () => isPosts
           ? POSTS.filter(p => p.slug !== ctx.self && !arr.includes(p.slug)).map(p => ({ value: p.slug, label: p.name || p.title, hint: [p.status !== 'published' ? 'Draft' : null, p.city || autoLocation(p)].filter(Boolean).join(' · '), img: p.image || '' }))
@@ -341,10 +355,7 @@
         newLabel: NEW_LABEL[def.collection],
         onNew: NEW_LABEL[def.collection] ? q => createItem(def.collection, { name: q, countries: def.collection === 'cities' ? obj.countries : undefined }).then(item => item && commit([...(obj[key] || []), item.id])) : null
       });
-      if (isPosts) fill(box, arr.length ? h('div', { class: 'rcards' }, arr.map((slug, i) => {
-          const p = POSTS.find(x => x.slug === slug);
-          return p ? postCard(p, ctl(slug, i)) : h('div', { class: 'rc rc--missing' }, h('div', { class: 'rc__body' }, h('b', { class: 'rc__title' }, slug), h('small', {}, 'This post no longer exists')), h('div', { class: 'rc__ctl' }, ctl(slug, i)));
-        })) : null, picker);
+      if (isPosts) fill(box, arr.map((slug, i) => postRow(slug, i, arr, box, commit, ctl(slug, i))), picker);
       else fill(box, arr.map((id, i) => h('span', { class: 'chip' }, name(id), ctl(id, i))), picker);
     };
     draw();
@@ -553,7 +564,7 @@
 
     const P = K.P, BL = SCHEMA.blocks;
     let mode = 'edit', device = localStorage.getItem('cms.device') || 'desktop', errors = null;
-    let flow, islands = new Map(), bodyEls = [], plusAt = null, syncT, tocSig = '';
+    let flow, islands = new Map(), bodyEls = [], plusAt = null, syncT;
     // Undo/redo (Cmd+Z, Cmd+Shift+Z) for the body: snapshots taken before every block change and at the start of each burst of typing.
     let undoStack = [], redoStack = [], lastType = 0;
     // The selected photo: a single photo island, one side of a pair, or a whole pair (side null).
@@ -1108,8 +1119,7 @@
       flow.querySelectorAll('[style]').forEach(n => { if (!n.closest('.isl')) n.removeAttribute('style'); });
       post[K.bodyKey] = readFlow();
       numberDishes();
-      const sig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
-      if (sig !== tocSig) { tocSig = sig; drawToc?.(); }
+      drawToc();
       changed();
     }
     // Same rule as the site (numberItems in lib/render.js): titles sit one level below the heading above them,
@@ -1456,10 +1466,37 @@
     document.addEventListener('mousedown', onDown, true);
     addEventListener('keydown', onKey);
     cvwrap.addEventListener('scroll', () => { if (TB.classList.contains('link')) return; drawTB(); });
-    cleanup = () => { document.removeEventListener('selectionchange', onSel); document.removeEventListener('paste', onPaste); document.removeEventListener('mousedown', onDown, true); removeEventListener('keydown', onKey); TB.remove(); document.querySelector('.menu')?.remove(); };
+    cleanup = () => { document.removeEventListener('selectionchange', onSel); document.removeEventListener('paste', onPaste); document.removeEventListener('mousedown', onDown, true); removeEventListener('keydown', onKey); tocRO.disconnect(); TB.remove(); document.querySelector('.menu')?.remove(); };
 
+    // Short label for "In this guide", edited right under each H2. The fields sit in a layer over the text, never inside it, so
+    // they can't end up in the post; each H2 leaves room for its field (padding in admin.css). Redrawn on every sync and resize.
+    const tocLayer = h('div', { class: 'cv-tocs' }), tocRows = new Map();
+    const tocRO = new ResizeObserver(() => drawToc());
+    function drawToc() {
+      if (!flow?.isConnected) return;
+      const hs = [...flow.children].filter(n => n.tagName === 'H2' && n.textContent.trim());
+      for (const [el, row] of tocRows) if (!hs.includes(el)) { row.remove(); tocRows.delete(el); }
+      hs.forEach(el => {
+        let row = tocRows.get(el);
+        if (!row) {
+          let noted = false;
+          const input = h('input', { type: 'text', 'aria-label': 'Short label for In this guide', placeholder: 'Same as the heading', onfocus: () => { noted = false; },
+            onkeydown: e => { if (e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); e.target.blur(); } },
+            oninput: e => { if (!noted) { remember(); noted = true; } const v = e.target.value.trim(); if (v) el.dataset.toc = v; else delete el.dataset.toc; sync(); } });
+          row = h('label', { class: 'cv-toc' }, h('span', {}, 'In this guide'), input);
+          tocRows.set(el, row);
+        }
+        const input = row.querySelector('input');
+        if (document.activeElement !== input && input.value !== (el.dataset.toc || '')) input.value = el.dataset.toc || '';
+        row.style.top = (el.offsetTop + el.offsetHeight - 30) + 'px';
+      });
+      // keep the Tab order the same as the page, without taking the cursor out of a field being typed in
+      const rows = hs.map(el => tocRows.get(el));
+      if (rows.some((row, i) => tocLayer.children[i] !== row) && !tocLayer.contains(document.activeElement)) tocLayer.replaceChildren(...rows);
+      else rows.forEach(row => { if (!row.isConnected) tocLayer.append(row); });
+    }
     function drawCanvas() {
-      hooks.length = 0; tocSig = '';
+      hooks.length = 0;
       const flowEl = buildFlow();
       const addEnd = h('button', { class: 'cv-addblock', type: 'button', onclick: e => { const p = emptyP(); flow.append(p); openInsert(e.currentTarget, p); } }, '+ Add a block');
       fill(canvasHost, h('article', { class: 'cv' },
@@ -1469,25 +1506,36 @@
             const btn = e.currentTarget;
             const go = () => draft('content', btn, r => { flush(); post.content = r.content; drawCanvas(); changed(); toast(`Write-up drafted (${r.content.length} blocks). Read it through, edit, then Save.`); });
             (flush(), (post.content || []).length) ? confirmReplace('write-up', go) : go();
-          } }, '✦ Generate from my posts')) : null, flowEl, PLUS, addEnd),
+          } }, '✦ Generate from my posts')) : null, flowEl, tocLayer, PLUS, addEnd),
         isC ? null : faqBox(),
         h('p', { class: 'cv-help' }, 'Select text to format it. Shift+Enter adds a line break. On an empty line, press + to add a photo, video, HTML embed or any other block. Drop or paste photos anywhere in the body (two at once make a pair). Paste a YouTube or Instagram link on an empty line to add a video, or Skyscanner widget code to add a Flights card, or GetYourGuide widget code to add Tours. Move a photo onto the one next to it to pair them. Click a photo to select it: ⌘C, ⌘X, ⌘V and Delete work on it. ⌘Z undoes, ⌘⇧Z redoes.')));
-      tocSig = [...flow.children].filter(n => n.tagName === 'H2').map(n => n.textContent).join('|');
+      tocRows.clear(); tocLayer.replaceChildren(); tocRO.disconnect(); tocRO.observe(flow); drawToc();
       numberDishes();
     }
 
     // ----- settings panel (always open) -----
     const panel = (title, note, ...kids) => h('section', { class: 'pn' }, h('h3', {}, title, note ? h('small', {}, note) : null), h('div', { class: 'pn__body' }, kids));
-    let drawToc = null;
 
+    // The label is the heading: one field, one line.
     function seoPanel() {
-      const count = (n, max) => h('span', { class: 'count' + (n > max ? ' over' : '') }, `${n} / ${max}`);
-      const t = h('input', { id: 'seo-t', type: 'text', value: post.title || '', oninput: e => { const v = e.target.value; if (v.trim()) post.title = v; else delete post.title; changed(); } });
-      const tl = h('label', { for: 'seo-t' });
-      const upd = () => { const title = post.title || ''; fill(tl, 'Title (SEO title)', h('em', {}, ' *'), count(title.length, 70)); };
+      const count = h('span', { class: 'count' });
+      const t = h('input', { id: 'seo-t', type: 'text', value: post.title || '', placeholder: 'The title people see on Google', oninput: e => { const v = e.target.value; if (v.trim()) post.title = v; else delete post.title; changed(); } });
+      const upd = () => { const n = (post.title || '').length; count.textContent = `${n} / 70`; count.classList.toggle('over', n > 70); };
       upd(); sideHooks.push(upd);
-      return panel('SEO', 'Search and sharing',
-        h('div', { class: 'f' }, tl, t, h('span', { class: 'hint' }, 'Shown in search results as "<title> | Niv Travels", like Webflow.')));
+      return h('section', { class: 'pn' }, h('h3', {}, h('label', { for: 'seo-t' }, 'SEO title', h('em', {}, ' *')), count), h('div', { class: 'f' }, t));
+    }
+    // Things to do and Fly to: one switch. On is the default, so only "off" is stored.
+    function planTripPanel() {
+      const note = h('small', {});
+      const known = tag => [...(COLS.cities || []), ...(COLS.countries || [])].some(x => String(x.name || '').toLowerCase() === tag.toLowerCase()); // same as planPlace() in lib/render.js
+      const upd = () => {
+        const tag = post.city || autoLocation(post);
+        note.textContent = post.planTrip === false ? 'Hidden on this post' : tag === 'Worldwide' ? 'Not shown on Worldwide posts' : !known(tag) ? `Not shown: "${tag}" isn't in Cities or Countries` : `Things to do and flights for ${tag}, after the FAQs`;
+      };
+      upd(); sideHooks.push(upd);
+      return h('section', { class: 'pn pn--row' }, h('h3', {}, 'Plan your trip', note),
+        h('label', { class: 'cv-switch' }, h('input', { type: 'checkbox', role: 'switch', 'aria-label': 'Show Plan your trip', checked: post.planTrip !== false,
+          onchange: e => { if (e.target.checked) delete post.planTrip; else post.planTrip = false; changed(); } }), h('span', { class: 'cv-switch__ui' })));
     }
     // Everything in post.seo is optional and falls back like Webflow's post template (lib/seo.js), so it sits below the post.
     // Country pages: "Things to do" (GetYourGuide, fetched on Save; transfers and airport services left out) and "Book a flight"
@@ -1520,19 +1568,13 @@
       return panel('Plan your trip', 'Things to do and Book a flight, after the stories', box);
     }
 
-    const seoExtraPanel = () => panel('More SEO', 'Optional. Meta description, canonical, sharing and indexing', field({ ...P.seo, flat: true }, post, 'seo', ctx));
-    function tocPanel() {
-      const box = h('div', { class: 'pn__body' });
-      drawToc = () => {
-        if (box.contains(document.activeElement)) return;
-        const hs = [...flow.children].filter(n => n.tagName === 'H2');
-        fill(box, ...(hs.length ? hs.map(el => h('div', { class: 'f' }, h('label', {}, clean(el.textContent) || 'Empty heading'),
-          h('input', { type: 'text', value: el.dataset.toc || '', placeholder: 'Same as the heading', oninput: e => { const v = e.target.value.trim(); if (v) el.dataset.toc = v; else delete el.dataset.toc; sync(); } })))
-          : [h('p', { class: 'hint' }, 'Make a line an H2 in the body and it shows up here.')]));
-      };
-      drawToc();
-      return h('section', { class: 'pn' }, h('h3', {}, 'Contents list', h('small', {}, 'Short labels for "In this guide"')), box);
-    }
+    // Two columns: the text fields on the left, the share image and the indexing switch on the right
+    const seoExtraPanel = () => {
+      const els = [field({ ...P.seo, flat: true }, post, 'seo', ctx)].flat(Infinity).filter(Boolean);
+      const right = els.filter(el => el.querySelector('.ph') || el.classList.contains('f--check'));
+      return panel('More SEO', 'Optional. Meta description, canonical, sharing and indexing',
+        h('div', { class: 'seo2' }, h('div', {}, els.filter(el => !right.includes(el))), h('div', {}, right)));
+    };
     // ----- country: every post tagged with it. Link, unlink (after confirming) and star up to 3 as top picks -----
     function postsPanel() {
       const box = h('div', { class: 'pn__body' });
@@ -1649,21 +1691,26 @@
     function drawCountrySettings() {
       const idDef = { type: 'slug', label: 'ID', hint: orig ? 'The page address: /destinations/<id>. Changing it updates every post tagged with this country.' : 'The page address: /destinations/<id>. Fills in from the name.' };
       fill(sideTop, panel('Country', 'Search title and description are made from the name', pairUp([field(idDef, post, 'id', ctx)])), postsPanel(), citiesPanel(), planPanel());
-      fill(sideBottom, tocPanel(), panel('Migration', 'Webflow ID', pairUp(field({ ...K.P.legacy, flat: true }, post, 'legacy', ctx))));
+      fill(sideBottom, panel('Migration', 'Webflow ID', pairUp(field({ ...K.P.legacy, flat: true }, post, 'legacy', ctx))));
     }
     function drawSettings() {
       uid = 0; sideHooks.length = 0;
       if (isC) return drawCountrySettings();
       const f = k => field(P[k], post, k, ctx);
       const flat = k => pairUp(field({ ...P[k], flat: true }, post, k, ctx));
-      // Recommended posts sit right under the sign-off, where they show on the page
-      fill(sideBottom, panel('Plan your trip', 'Things to do and Fly to, after the FAQs', f('planTrip')), panel('Recommended blog posts', 'The "Keep reading" cards', f('related')), seoExtraPanel(), tocPanel(), panel('Card image', 'Optional', f('cardImage')), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
+      fill(sideBottom, seoExtraPanel(), panel('Migration', 'Webflow ID and old URLs', flat('legacy')));
+      // Hints sit behind a "?" so the fields stay on two lines
+      const fTip = (k, label, tip) => field({ ...P[k], label, hint: null, tip }, post, k, ctx);
+      // read-only: set by the CMS (or carried over from Webflow)
+      const dates = h('small', { class: 'dates' }, [['Created', post.createdAt], ['Published', post.publishedAt], ['Modified', post.updatedAt]].map(([k, v]) => h('span', {}, k, ' ', h('b', {}, v ? fmtDay(v) : 'not yet'))));
       fill(sideTop, 
-        panel('Post', null, pairUp(['name', 'slug', 'category', 'author'].map(f)), f('countries'), f('cities'),
-          field({ ...P.city, placeholder: o => autoLocation(o) ? `Automatic: ${autoLocation(o)}` : 'Automatic' }, post, 'city', ctx),
-          // read-only: set by the CMS (or carried over from Webflow)
-          h('p', { class: 'dates' }, [['Created', post.createdAt], ['Published', post.publishedAt], ['Modified', post.updatedAt]].map(([k, v]) => h('span', {}, h('b', {}, k), ' ', v ? fmtDay(v) : 'not yet')))),
-        seoPanel());
+        h('section', { class: 'pn' }, h('h3', {}, 'Post', dates),
+          h('div', { class: 'ps' },
+            h('div', { class: 'ps__a' }, fTip('name', 'Name', 'Internal name. Not shown on the site.'), fTip('slug', 'Slug', 'The address of the post: niv.travel/posts/<slug>'), f('category'), f('author')),
+            h('div', { class: 'ps__b' }, f('countries'), f('cities'),
+              field({ ...P.city, placeholder: o => autoLocation(o) ? `Automatic: ${autoLocation(o)}` : 'Automatic' }, post, 'city', ctx)))),
+        seoPanel(), planTripPanel(),
+        h('section', { class: 'pn pn--rec' }, h('h3', {}, 'Recommended posts', h('small', {}, `Up to ${REC_MAX} "Keep reading" cards. Drag to reorder.`)), field({ ...P.related, label: '' }, post, 'related', ctx)));
     }
     ctx.onRefs = k => { if (!isC && (k === 'cities' || k === 'countries')) drawSettings(); };
     ctx.onInput = (k, v) => {

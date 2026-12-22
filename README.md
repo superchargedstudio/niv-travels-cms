@@ -92,7 +92,6 @@ The post fields mirror the Webflow "Posts" collection. **A field is required her
 | | `status`, `publishedAt` | | Draft or published |
 | | `disclosure` | | Affiliate note. New posts start with the default text from `settings.json`; edit or clear it per post |
 | | `signoff` | | Handwritten line at the end of the post, edited at the bottom of the canvas |
-| | `cardImage` | | Falls back to the header image |
 | (page SEO settings) | `seo` | | Meta description, canonical, share title/description/image, and "Hide from search engines" (Webflow's sitemap-indexing toggle). All optional with Webflow's fallbacks; see CLAUDE.md |
 
 Reading time and the "In this guide" contents list are worked out from the body, so they never go stale.
@@ -131,7 +130,7 @@ The post editor is the post itself. Click the header (H1), the handwritten intro
 - On an empty line, press **+** to add a photo, video, HTML embed or any other block. HTML embeds show a live preview in a sandbox.
 - Drop or paste photos anywhere in the body, or click Upload on any photo. Uploads go to `content/uploads/` (JPG, PNG, WebP, GIF, AVIF, up to 15 MB).
 - Pasting from Google Docs or Word keeps headings, paragraphs, lists, quotes, bold, italic and links, and drops the rest.
-- Settings sit in the same column, always open: post details and SEO (with Google and share previews) above the post; recommended posts, contents labels, card image and migration below it.
+- Settings sit in the same column, always open: post details, SEO, plan your trip and recommended posts above the post; more SEO and migration below it. The short label for "In this guide" is a field under each H2 in the body.
 
 ## Safety nets
 
