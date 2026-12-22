@@ -3,9 +3,9 @@
   "slug": "lima-food-guide",
   "status": "published",
   "publishedAt": "2026-07-14T23:52:23.005Z",
-  "title": "Lima Food Guide: Best Dishes, Restaurants & Tours",
-  "intro": "A foodie's guide on the food scene in Lima. Explore Chifa, Nikkei, and Incan cuisines from street eats to high end restaurants like Maido and Central.",
-  "header": "The Best Lima Food Guide: Local Dishes, Delicacies, Cuisines & Restaurants",
+  "title": "Lima Food Guide: Everything I'd Fly Back To Eat",
+  "intro": "A Lima food blog on everything I'd fly back to eat: ceviche, anticuchos, picarones, my favourite restaurants and the food tour to book first.",
+  "header": "The Best Lima Food Guide: Everything I'd Fly Back To Peru To Eat",
   "hero": {
     "src": "/uploads/webflow/6a56c94888db3381edce6f70-lima-arroz-tapado.webp"
   },
@@ -477,13 +477,13 @@
         {
           "title": "Central",
           "url": "https://centralrestaurante.com.pe",
-          "text": "Chef Virgilio Martínez's tasting-menu odyssey through Peru's ecosystems, from ocean floor to Andes summit. Nearly 20 courses, each tied to a specific altitude and a specific native ingredient. It has held the number one spot on the World's 50 Best list. Book six months out, no exaggeration. In Barranco.",
+          "text": "Chef Virgilio Martínez's tasting-menu odyssey through Peru's ecosystems, from ocean floor to Andes summit. Nearly 20 courses, each tied to a specific altitude and a specific native ingredient. It has held the number one spot on the World's 50 Best list. Book six months out, no exaggeration.",
           "for": "Barranco"
         },
         {
           "title": "Maido",
           "url": "https://maido.pe",
-          "text": "Mitsuharu Tsumura's nikkei masterclass and ranked number five in the World's 50 Best 2024. The 50-hour short rib is unforgettable. The tasting menu rewires how you think about fusion cuisine. In Miraflores.",
+          "text": "Mitsuharu Tsumura's Nikkei masterclass is ranked in the World's 50 Best. The 50-hour short rib is unforgettable. The tasting menu rewires how you think about fusion cuisine.",
           "for": "Miraflores"
         },
         {
@@ -495,7 +495,7 @@
         {
           "title": "Tomo",
           "url": "https://tomorestaurante.com",
-          "text": "Nikkei done at a slightly gentler price point than Maido. Beautifully composed. The tuna tartare with ají amarillo is a highlight. In San Isidro.",
+          "text": "Nikkei done at a slightly gentler price point than Maido. Beautifully composed. The tuna tartare with ají amarillo is a highlight.",
           "for": "San Isidro"
         }
       ]
@@ -619,7 +619,7 @@
     }
   },
   "createdAt": "2026-07-14T23:52:23.005Z",
-  "updatedAt": "2026-12-20T18:38:14.306Z",
+  "updatedAt": "2026-12-22T00:05:12.942Z",
   "signoff": "Happy travelling, and if you find a ceviche better than Canta Rana's, please tell me. I need to know.",
   "cities": [
     "lima"
