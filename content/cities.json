@@ -3825,5 +3825,446 @@
         "code": "DPS"
       }
     }
+  },
+  {
+    "name": "Da Nang",
+    "id": "da-nang",
+    "countries": [
+      "vietnam"
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Da Nang",
+        "count": 12,
+        "tours": [
+          {
+            "id": 466388,
+            "title": "From Da Nang/Hoi An: Golden Bridge Ba Na Hills Full-Day Tour",
+            "text": "Ride Asia's longest cable car to Ba Na Hills & the iconic Golden Bridge. Enjoy 90+ activities at Fantasy Park with unique late pickups: 8:45AM Hoi An, 9:30AM Da Nang - relaxed, full experience.",
+            "url": "https://www.getyourguide.com/da-nang-l939/ba-na-hills-golden-bridge-small-group-tour-t466388/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/c5e8e0ca36931254.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 5139,
+            "duration": "7 - 10 hours"
+          },
+          {
+            "id": 1367528,
+            "title": "Da Nang: Ba Na Hills Cable Car & Golden Bridge Ticket",
+            "text": "Ride a cable car to the summit of Ba Na Hills with this ticket from Da Nang. Explore themed gardens, French-inspired architecture, and the Golden Bridge.",
+            "url": "https://www.getyourguide.com/da-nang-l939/da-nang-ba-na-hills-cable-car-golden-bridge-ticket-t1367528/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/b271067e9040dd91bc98d245b963ec6c019ba298b70a78f037dbc0a39dffb245.jpg/146.jpg",
+            "stars": 4.5,
+            "reviews": 209,
+            "duration": ""
+          },
+          {
+            "id": 444959,
+            "title": "Hoi An/Da Nang/Hue: Hai Van Pass Easy Riders Motorbike Tour",
+            "text": "Ride the legendary Hai Van Pass by motorbike! Wherever you wanna go, we can accommodate it all:\nRoutes:\n1/Hue to Hoi An/Da Nang\n2/Hoi An/Da Nang to Hue\n3/Round trip back to your hotel\n4/Self-ride",
+            "url": "https://www.getyourguide.com/da-nang-l939/hueda-nanghoi-an-easy-rider-motorbike-via-hai-van-pass-t444959/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/ee6b9c6e74f7977d5fe25ef858113e8b651fad05ec690314cac0ff3612c91a2a.jpeg/146.jpg",
+            "stars": 5,
+            "reviews": 980,
+            "duration": "8 hours"
+          },
+          {
+            "id": 389105,
+            "title": "Da Nang/Hoi An: Lady Buddha, Marble Mountains & Am Phu Cave",
+            "text": "Join a small group tour from Da Nang or Hoi An. Explore the Marble Mountains, Am Phu Cave, and Lady Buddha with expert guidance and panoramic coastal views.",
+            "url": "https://www.getyourguide.com/da-nang-l939/da-nanghoi-an-lady-buddha-marble-mountains-am-phu-cave-t389105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/d19f7e87f5c7f65e.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 7082,
+            "duration": "4.5 - 11.5 hours"
+          },
+          {
+            "id": 514776,
+            "title": "Hoi An: My Son Sanctuary Early Morning/Sunset w. Champa Food",
+            "text": "Take either the early morning trip to beat the crowds and heat, enjoy coffee and Champa breakfast or the afternoon trip with Champa performance, Banhmi and boat trip on Thu Bon River (specific option)",
+            "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-my-son-sanctuary-early-morning-visit-with-breakfast-t514776/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/7848920e9bcf08df752825e91f273ef8fd1987e721a0f36c7d65fecf2f78d6e1.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 3866,
+            "duration": "4 - 5 hours"
+          },
+          {
+            "id": 532798,
+            "title": "From Da Nang or Hoi An: Ba Na Hills Golden Bridge Tour",
+            "text": "Ride Asia's longest cable car on a visit to Ba Na Hills and Golden Bridge from Da Nang. Admire the panoramic views of the forest, enjoy Fantasy Park's 90+ activities, and upgrade to include lunch.",
+            "url": "https://www.getyourguide.com/da-nang-l939/from-da-nang-or-hoi-an-ba-na-hills-golden-bridge-tour-t532798/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/062a0ef0aa41446a.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 1348,
+            "duration": "8 - 10 hours"
+          },
+          {
+            "id": 1006849,
+            "title": "Easy Rider Motorbike Tour via Hai Van Pass: DaNang/HoiAn/Hue",
+            "text": "Ride safely along the legendary Hai Van Pass with professional Easy Riders.\nRoute options:\n• Round trip: Hoi An/Da Nang/Hue\n• One way: Da Nang/Hoi An → Hue\n• One way: Hue → Da Nang/Hoi An",
+            "url": "https://www.getyourguide.com/hue-vietnam-l833/easy-rider-motorbike-tour-via-hai-van-pass-hoi-anda-nangh-t1006849/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/666d000a1b09ef51e2bbff1299b400615f0075e76b8f859a07b8bfffdbe9d6d4.png/146.jpg",
+            "stars": 5,
+            "reviews": 1248,
+            "duration": "8 hours"
+          },
+          {
+            "id": 639882,
+            "title": "Da Nang: Hue Imperial Day Trip, Hai Van Pass Train, & Lunch",
+            "text": "Discover stunning views of the coast as you take a scenic train through the Hai Van Pass to the Hue Imperial City on this day trip from Da Nang. Explore the city and savor a local lunch.",
+            "url": "https://www.getyourguide.com/da-nang-l939/da-nang-hue-imperial-day-trip-hai-van-pass-train-lunch-t639882/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/ab201777a953ffd9e6dfc3d2bf1a1f8bf215ddbe4ce1f6f09e5824a80c239957.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 3323,
+            "duration": "12.5 hours"
+          },
+          {
+            "id": 389093,
+            "title": "My Son Sanctuary Tour by Van & Boat from Hoi An/Da Nang",
+            "text": "Join a group-guided My Son Sanctuary tour from Da Nang or Hoi An. Explore Cham temples, learn their history, and enjoy comfortable travel by boat and van with easy, flexible pickup and drop-off.",
+            "url": "https://www.getyourguide.com/da-nang-l939/from-da-nang-private-day-tour-to-my-son-and-hoi-an-t389093/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/641009725e0d2d0871bab6d9a22b63a409cde9c1549b12e2cd3a7ef412ba0e98.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 957,
+            "duration": "5.5 - 7 hours"
+          },
+          {
+            "id": 465406,
+            "title": "Da Nang/Hoi An: Hue Imperial Day Trip, Hai Van Pass & Lunch",
+            "text": "Hue day trip from Da Nang or Hoi An via Hai Van Pass. Explore Hue Imperial City, Khai Dinh Tomb and Thien Mu Pagoda, enjoy local lunch with round-trip service. Premium small group options available.",
+            "url": "https://www.getyourguide.com/hoi-an-l831/hue-imperial-citadel-small-group-tour-from-dananghoian-t465406/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/eacc82f7a7505375d90dbac96b23bbd58a0284ebf6013e165e83b9f932e08e29.png/146.jpg",
+            "stars": 4.9,
+            "reviews": 1245,
+            "duration": "10.5 - 12 hours"
+          },
+          {
+            "id": 1132130,
+            "title": "Da Nang Group Surf Lesson (Beginner) by Shaka VN",
+            "text": "Ready to ride your first wave? Join our beginner group surf lesson in Da Nang. We’re a family team sharing our love of the ocean through fun, focused coaching. Perfect for beginners.",
+            "url": "https://www.getyourguide.com/da-nang-l939/danang-surf-lesson-by-shaka-vn-t1132130/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/cc0fb8f655c537b7065c95a295608f2b2ff2bbad3461f0317491abb829e9eb1a.png/146.jpg",
+            "stars": 5,
+            "reviews": 111,
+            "duration": "1.5 - 2 hours"
+          },
+          {
+            "id": 848481,
+            "title": "Da Nang/Hoi An: ATV Quad Bike Adventure and BBQ Feast",
+            "text": "Embark on an ATV adventure through the lush jungle of Hoi An. Ride along winding forest trails, tackle rugged terrain, and explore wild nature. Enjoy a BBQ feast after your adventure.",
+            "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-atv-quad-bike-adventure-and-bbq-feast-t848481/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+            "photo": "https://cdn.getyourguide.com/img/tour/e09f0fc5885007820a7d918caaa43f93326f2a3958d7ff230d6a31c70e527720.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 236,
+            "duration": "5 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Da%20Nang&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-da-nang",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-da-nang\",\"q\":\"Da Nang\"}",
+        "fetchedAt": "2026-12-23T22:11:40.901Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Da Nang",
+        "code": "DAD"
+      }
+    }
+  },
+  {
+    "name": "Mexico City",
+    "id": "mexico-city",
+    "countries": [
+      "mexico"
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Mexico City",
+        "count": 12,
+        "tours": [
+          {
+            "id": 1465855,
+            "title": "Mexico City: Frida Kahlo Casa Azul Ticket + Walking Tour",
+            "text": "Your official timed-entry ticket to Frida Kahlo's Casa Azul, which often sells out days ahead, plus a guided Historic Center walking tour. Reach both points on your own.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-museum-official-entry-ticket-t1465855/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/82a92eab1c5d20c6537cf2e72de0b1814e843139b027f897b4b2ed8a9bdc1b50.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 188,
+            "duration": "1 hour"
+          },
+          {
+            "id": 1519091,
+            "title": "Mexico City: Frida Kahlo’s Casa Azul Ticket & Audio Guide",
+            "text": "Beyond the blue walls, meet Frida through the home she lived in. Explore Casa Azul with museum admission and an audio guide that brings her story closer, at your own pace.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-s-casa-azul-ticket-audio-guide-t1519091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/6ba299b4a9f380a40f197e6de2005c368640500e52db9c33268ed94836d65fa4.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 5,
+            "duration": "2 hours"
+          },
+          {
+            "id": 425721,
+            "title": "Mexico City: Frida Kahlo Museum or Casa Kahlo Entry Ticket",
+            "text": "Visit Frida Kahlo’s legendary Blue House with a ticket, or explore her family story at the brand-new Casa Kahlo Museum (Red House) in Coyoacán.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-museum-ticket-with-digital-guide-t425721/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/107920612add0f4430e60eb105e693e325ad4300843aed5499804a030d4e4b36.jpg/146.jpg",
+            "stars": 4.3,
+            "reviews": 1632,
+            "duration": "1 hour"
+          },
+          {
+            "id": 1609717,
+            "title": "Mexico City: Valle de Bravo & Monarch Butterfly Private Tour",
+            "text": "Escape Mexico City on a private day tour to lakeside Valle de Bravo and a monarch butterfly sanctuary, where millions of butterflies spend the winter, with your own driver/guide.",
+            "url": "https://www.getyourguide.com/valle-de-bravo-l95795/mexico-city-valle-de-bravo-monarch-butterfly-private-tour-t1609717/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/a2b5b2daf1ab749972da71308940ff0f07b880257d8b5bf4022b3114e6d37150.jpg/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "10 hours"
+          },
+          {
+            "id": 1035572,
+            "title": "Frida Kahlo: Blue House Museum Entry Ticket",
+            "text": "Skip the lines and explore the Frida Kahlo Museum (Blue House) in Mexico City. Explore her world, admire her artwork, and discover her legacy!",
+            "url": "https://www.getyourguide.com/mexico-city-l194/frida-kahlo-blue-house-museum-entry-ticket-t1035572/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/b135b939f751881d1609d1a5a1002f4e95c96ef92c9365eb1dc8a2a56d3ddadf.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 259,
+            "duration": "1 hour"
+          },
+          {
+            "id": 1392500,
+            "title": "Mexico City: Anthropology Museum Tour with an Archaeologist",
+            "text": "Explore Mexico's most important museum with a certified archaeologist in a small group of up to 10. Uncover Teotihuacan, Maya, and Mexica treasures — plus lesser-known gems. French tour available.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-anthropology-museum-tour-with-archaeologist-t1392500/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/726eb199547ffd71130456dc7ce131c83dc907864ec2dae71108ac040936f21c.jpeg/146.jpg",
+            "stars": 4.9,
+            "reviews": 239,
+            "duration": "2.5 hours"
+          },
+          {
+            "id": 37708,
+            "title": "Mexico City: Teotihuacan Sunrise Hot Air Balloon & Pyramids",
+            "text": "Fly over the Teotihuacan pyramids in a hot air balloon at sunrise. Pick flight only, flight with breakfast and transfer from Mexico City, or add a guided pyramids tour.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-teotihuacan-basilica-tlatelolco-by-van-t37708/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/45861e9b278e828bd4816c6d356f597911e3f59388e69f9ed5ac1900ed3731b9.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 3392,
+            "duration": "3 - 8 hours"
+          },
+          {
+            "id": 1540171,
+            "title": "Pyramids of Teotihuacan & Pre-Hispanic Cave (Small Groups)",
+            "text": "Visit the Pyramids of the Sun and the Moon in a small group, with pickup from your hotel. Walk the Avenue of the Dead, enter a pre-Hispanic cave, and taste Mexican spirits.",
+            "url": "https://www.getyourguide.com/san-juan-teotihuacan-l165488/from-cdmx-pyramids-of-teotihuacan-and-cave-in-a-small-group-t1540171/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/c377b65a588c4f8fa22b83073950ae59c951689435001f701ccf1a76bcefb81c.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 63,
+            "duration": "6 hours"
+          },
+          {
+            "id": 980570,
+            "title": "Mexico City: Frida Kahlo Museum Tour",
+            "text": "Discover Frida Kahlo’s vibrant world at the Casa Azul in Coyoacán—a powerful journey through her life, art, and legacy in the iconic home where her creativity and spirit came to life.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-frida-kahlo-museum-tour-t980570/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/b391768e0d01a8a6f9822bad6e136e0c9bbc2f1938352a0860913751055f028f.jpeg/146.jpg",
+            "stars": 4.8,
+            "reviews": 332,
+            "duration": "2 - 5 hours"
+          },
+          {
+            "id": 28868,
+            "title": "Mexico City: Teotihuacan & Guadalupe Shrine Tour with Lunch",
+            "text": "Discover Mexico City by visiting its top landmarks: Teotihuacan, Tlatelolco, and the Guadalupe Shrine. Visit an authentic Mexican restaurant, or enjoy a traditional Mexican barbacoa experience.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-teotihuacan-guadalupe-shrine-tour-with-lunch-t28868/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/a2ee5307124481d1a7dcb71f0dfeecced0135e499064691757cbd4ba6329959e.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 5908,
+            "duration": "9 hours"
+          },
+          {
+            "id": 1438196,
+            "title": "Mexico City: Anthropology Museum Ticket & Digital Guide",
+            "text": "Discover Mexico City’s National Museum of Anthropology with an entry ticket and digital guide. Explore the museum’s collections and learn about Chapultepec Park’s history and points of interest.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/mexico-city-anthropology-museum-ticket-digital-guide-t1438196/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/9537e895f6983220086ae5d242ef1777b3fabbd4ef5f069eb1473cd904fd7079.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 37,
+            "duration": ""
+          },
+          {
+            "id": 696822,
+            "title": "Teotihuacan: Hot Air Balloon, Breakfast & Pyramids from CDMX",
+            "text": "Sunrise hot air balloon over Teotihuacan, then walk the pyramids with a guide. Full Experience includes breakfast, round-trip transport from Mexico City, entry and a tequila tasting.",
+            "url": "https://www.getyourguide.com/mexico-city-l194/cdmx-teotihuacan-balloon-flight-with-optional-pyramids-tour-t696822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+            "photo": "https://cdn.getyourguide.com/img/tour/40e877d1c71b6daf77ad53a89b11bfb7a6a4c90469a32386803f9ab04c7a2a06.jpg/146.jpg",
+            "stars": 4.6,
+            "reviews": 1378,
+            "duration": "4.5 - 9 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Mexico%20City&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-mexico-city",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-mexico-city\",\"q\":\"Mexico City\"}",
+        "fetchedAt": "2026-12-23T22:11:41.946Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Mexico City",
+        "code": "MEXA"
+      }
+    }
+  },
+  {
+    "name": "Osaka",
+    "id": "osaka",
+    "countries": [
+      "japan"
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Osaka",
+        "count": 12,
+        "tours": [
+          {
+            "id": 436365,
+            "title": "Japan: 7, 14 or 21-Day Japan Rail Pass",
+            "text": "Discover the whole of Japan by rail with unlimited freedom thanks to the Japan Rail Pass. Choose from a 7, 14, or 21-day pass to suit your needs and potentially upgrade to first class.",
+            "url": "https://www.getyourguide.com/tokyo-l193/japan-rail-pass-7-14-or-21-days-t436365/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/07a4f8cb572ec5928c6f61a84b9085da6d1ad7f4ad1e2c31e8b929a20f34ae2d.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 666,
+            "duration": "7 - 21 days"
+          },
+          {
+            "id": 1158289,
+            "title": "Kyoto/Osaka: Nara, Arashiyama, Fushimi Inari Taisha Day Tour",
+            "text": "Discover Nara & Kyoto, Japan’s cultural heart in one day: feed and wander among deer, walk into Fushimi Inari's red torii gates, explore Arashiyama’s Bamboo Forest, Shrines, and Togetsukyo Bridge.",
+            "url": "https://www.getyourguide.com/osaka-l1204/osakakyoto-nara-sanjusangen-do-temple-sanzenin-day-tour-t1158289/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/6690b56df4dc62054601d629a45d5c3a4810e14725ee8fd0b4a6f604fc18f9c8.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 1455,
+            "duration": "9 - 10 hours"
+          },
+          {
+            "id": 1258402,
+            "title": "Kyoto/Osaka: Amanohashidate & Ine Funaya & Miyama Day Tour",
+            "text": "Explore Ine Funaya, Amanohashidate sandbar, and Miyama's rustic thatched roofs. Cruise with seagulls, visit wisdom temples, and wander peaceful shores. A journey into serene, timeless Japan.",
+            "url": "https://www.getyourguide.com/osaka-l1204/osakakyoto-lake-biwa-hikone-castle-omihachiman-day-tour-t1258402/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/026146a6d16b27975b2acfaa1d3c69704769103442ad116a95c85578d5552020.png/146.jpg",
+            "stars": 4.8,
+            "reviews": 1577,
+            "duration": "10 hours - 1 day"
+          },
+          {
+            "id": 1564881,
+            "title": "Osaka: Amanohashidate, Ine Funaya & Seaside Train Tour",
+            "text": "Start with a 44-minute coastal train ride over the Yura River bridge, then 2 h 20 m at Amanohashidate and 2 full hours in Ine village, home to 230 boathouses. Cable car and bay cruise optional.",
+            "url": "https://www.getyourguide.com/miyazu-l157683/osaka-amanohashidate-ine-funaya-seaside-train-tour-t1564881/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/d327f01c7c83f5dfab199ba1ccf88fdcc3da84ecf11e05e3a7eaad7f7a1f5737.png/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "10 hours"
+          },
+          {
+            "id": 1054760,
+            "title": "Osaka: Dotonbori River Cruise with Glico Sign & Neon Views",
+            "text": "The ultimate way to explore Osaka! A relaxing cruise along the Dotonbori River. Hop on a 20-minute cruise and enjoy iconic views of Osaka’s Minami area from the water—including the famous Glico sign.",
+            "url": "https://www.getyourguide.com/osaka-l1204/osaka-dotonbori-river-cruise-with-glico-sign-neon-views-t1054760/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/433f20abe6f7c26f1fa5884f8cf23a7887a97a4bacac14a17742b10638dc5200.jpeg/146.jpg",
+            "stars": 4.5,
+            "reviews": 2942,
+            "duration": "20 minutes"
+          },
+          {
+            "id": 918736,
+            "title": "Osaka: Roll and Authentic Sushi Making Class in Dotonbori",
+            "text": "Make sushi and create memories in the heart of Osaka. Learn to make two types of sushi with friendly, English-speaking staff. You will leave full of food, smiles, and unforgettable memories in Japan",
+            "url": "https://www.getyourguide.com/osaka-l1204/osaka-roll-and-authentic-sushi-making-class-in-dotonbori-t918736/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/c16e48eafd1b789ffa8eeae388ef2bdb9c9c3dd9bbdfa9b48fd3fa6e85ad9563.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 527,
+            "duration": "100 minutes"
+          },
+          {
+            "id": 1018603,
+            "title": "Osaka Dotonbori: GIRAFFE Nightclub Ticket with Drink/VIP Plan",
+            "text": "GIRAFFE JAPAN in Osaka’s Dotonbori reopened this year, featuring top DJs and epic shows by EBIKEN. A must-visit nightlife hotspot for locals and global travelers alike!",
+            "url": "https://www.getyourguide.com/osaka-l1204/osaka-dotonborigiraffe-nightclub-ticket-vip-for-foreign-t1018603/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/34aa6b09d0f1a7eaa196e3f9886cd1eaad9b4011a19e9a9f993246069bb135ed.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 43,
+            "duration": ""
+          },
+          {
+            "id": 1571450,
+            "title": "Kyoto/Osaka: Nara, Arashiyama, Fushimi Inari Taisha Day Trip",
+            "text": "Discover Kyoto and Nara in one day: feed sacred deer in Nara Park, walk through Fushimi Inari's iconic red torii gates, and explore Arashiyama's enchanting Bamboo Forest and scenic Togetsukyo Bridge.",
+            "url": "https://www.getyourguide.com/nara-l1707/from-osaka-kyoto-nara-day-tour-with-hindi-support-t1571450/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/d8085f9e3544bdb3f4d85e4e5a25061d5b6d6ca7386a96d35e45ce344d811e99.png/146.jpg",
+            "stars": 5,
+            "reviews": 1,
+            "duration": "10 hours"
+          },
+          {
+            "id": 851858,
+            "title": "Kyoto/Osaka: Nara, Fushimi Inari Taisha, Arashiyama Bus Tour",
+            "text": "Join a tour from Osaka or Kyoto. See Nara’s tame deer, step into Fushimi Inari’s mystical Senbon Torii, stroll through the whispering bamboo of Arashiyama, visit Togetsukyō Bridge and Nonomiya Shrine.",
+            "url": "https://www.getyourguide.com/kyoto-l96826/kyotoosaka-nara-fushimi-inari-taisha-arashiyama-bus-tour-t851858/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/e6e27de5218e8e68691bfceeccdbd5315b57d0229aa565d3ab52ed1a415cae62.jpg/146.jpg",
+            "stars": 4.8,
+            "reviews": 4417,
+            "duration": "9 - 10 hours"
+          },
+          {
+            "id": 1484440,
+            "title": "Kyoto & Nara Private Day Tour with Hotel Pickup & Drop-off",
+            "text": "Discover Kyoto and Nara’s most iconic sights, from Nara Park and Fushimi Inari to Arashiyama and Kinkaku-ji, on a customizable 10-hour private tour with hotel pickup and drop-off in Osaka or Kyoto.",
+            "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-nara-private-day-tour-with-hotel-pickup-drop-off-t1484440/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/00603442ddf6f7a95e18ca5875138b97ba52c60473a1f2d8933b76186f08629d.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 11,
+            "duration": "10 hours"
+          },
+          {
+            "id": 1419091,
+            "title": "From Osaka or Kyoto: Okuibuki Ski Day Trip with Lift & Sled",
+            "text": "Kansai's largest ski resort, about two hours from Osaka or Kyoto. Round-trip coach, lift ticket, snow play park and sled. Add a ski gear set. Osaka 08:00 or Kyoto 09:20.",
+            "url": "https://www.getyourguide.com/hikone-l152460/osakakyoto-kansai-s-biggest-powder-snow-resort-day-tour-t1419091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/e934e914d6855ccd8c6b759e2b80826377b73d5349f2f5d64d85d674e2aa1137.jpg/146.jpg",
+            "stars": 0,
+            "reviews": 0,
+            "duration": "10 hours"
+          },
+          {
+            "id": 1025571,
+            "title": "Kyoto: Private Customizable Day Tour with Guide and Vehicle",
+            "text": "Discover Kyoto comfortably with your own private guide and vehicle. Avoid crowded buses and confusing train routes while exploring Kyoto’s most iconic temples, hidden streets, and cultural highlights.",
+            "url": "https://www.getyourguide.com/kyoto-l96826/kyoto-private-customizable-day-tour-with-guide-and-vehicle-t1025571/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+            "photo": "https://cdn.getyourguide.com/img/tour/989b68c8e37b98a136c91488c2878abdb8045712bbaa0b686f7637c73151b174.jpg/146.jpg",
+            "stars": 4.9,
+            "reviews": 839,
+            "duration": "1 day"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Osaka&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-osaka",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-osaka\",\"q\":\"Osaka\"}",
+        "fetchedAt": "2026-12-23T22:11:43.092Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Osaka",
+        "code": "OSAA"
+      }
+    }
   }
 ]
