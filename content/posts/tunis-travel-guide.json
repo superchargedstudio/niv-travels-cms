@@ -249,7 +249,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Tours & Experiences In Tunis"
+      "text": "Tours & Experiences In Tunis",
+      "tocLabel": "Tours & Experiences"
     },
     {
       "type": "paragraph",
@@ -366,16 +367,12 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Where To Stay In Tunis"
+      "text": "Where To Stay In Tunis",
+      "tocLabel": "Where To Stay"
     },
     {
       "type": "paragraph",
       "text": "**La Marsa** is where I stayed, and I’d pick it again. My Airbnb was minutes from the sea, and Sidi Bou Said is about 10 minutes away by cab. It’s the best choice if you want a slower trip with beach walks and good cafes."
-    },
-    {
-      "type": "link",
-      "text": "Find a place to stay in La Marsa",
-      "url": "https://booking.tpk.lv/o9U2xt5f"
     },
     {
       "type": "paragraph",
@@ -446,7 +443,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "What To Eat & Drink In Tunis"
+      "text": "What To Eat & Drink In Tunis",
+      "tocLabel": "What To Eat & Drink"
     },
     {
       "type": "paragraph",
@@ -555,7 +553,8 @@
     {
       "type": "heading",
       "level": "h2",
-      "text": "Day Trips & Places To Visit From Tunis"
+      "text": "Day Trips & Places To Visit From Tunis",
+      "tocLabel": "Day Trips & More Places To Visit"
     },
     {
       "type": "paragraph",
@@ -748,7 +747,7 @@
     }
   ],
   "createdAt": "2026-12-24T18:07:00.314Z",
-  "updatedAt": "2026-12-24T19:40:29.167Z",
+  "updatedAt": "2026-12-24T19:42:13.216Z",
   "seo": {
     "ogImage": "/uploads/2026/12/tunis-travel-guide-share-8dc83b.jpg"
   },
