@@ -6051,5 +6051,189 @@
         "code": "PH"
       }
     }
+  },
+  {
+    "id": "tunisia",
+    "name": "Tunisia",
+    "subheading": "Blue and white villages, ancient ruins, and mint tea in a North African gem",
+    "image": {
+      "src": "/uploads/2026/12/monastir-89f129.avif",
+      "alt": "Cobbled street with blue shutters and pink bougainvillea in Sidi Bou Said, Tunisia"
+    },
+    "facts": [
+      {
+        "label": "Capital",
+        "value": "Tunis"
+      },
+      {
+        "label": "Say hello",
+        "value": "Aslema"
+      },
+      {
+        "label": "Currency",
+        "value": "Tunisian dinar"
+      },
+      {
+        "label": "Must eat",
+        "value": "Lablebi"
+      },
+      {
+        "label": "Must drink",
+        "value": "Pine nut tea"
+      },
+      {
+        "label": "Languages",
+        "value": "Arabic & French"
+      },
+      {
+        "label": "Drive on the",
+        "value": "Right"
+      },
+      {
+        "label": "Time zone",
+        "value": "UTC +1"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "It took me three years to get to Tunisia. I had a trip booked once before and had to cancel it when the visa rules changed a week before my flight. I finally made it in late November and stayed for three weeks: two in Tunis and one in Sousse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tunisia felt like the lo-fi remix version of Morocco. It has the medinas, the mosques, and the mint tea, and everything moves at a calmer pace."
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Tunis And The Blue & White Village"
+      },
+      {
+        "type": "paragraph",
+        "text": "I flew to Tunisia for Sidi Bou Said, a blue and white village by the sea that’s covered in flowers. I based myself nearby in La Marsa, where my days were long walks by the water with a makloub in hand. My [Tunis travel guide](/posts/tunis-travel-guide) covers each neighbourhood, from the ruins of Carthage to the Medina."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/sidi-bou-said-rooftop-sunset.avif",
+        "alt": "Rooftop cafe table with a blue railing at sunset in Sidi Bou Said",
+        "caption": "Sunset from a rooftop in Sidi Bou Said"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "Sousse And Monastir By The Coast"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sousse is a sunny, breezy city around two hours from Tunis. Explore its colourful Medina, then climb the tower of the Ribat, the city’s old fort, for a view over everything. Monastir is about 30 minutes further by train, and it’s a lovely day trip for brik by the marina and sunset on the beach."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/niv-sousse-ribat-view.avif",
+        "alt": "Niv on a tower above the rooftops of Sousse at sunset",
+        "caption": "The view over Sousse"
+      },
+      {
+        "type": "heading",
+        "level": "h2",
+        "text": "The Food And The People"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tunisian food is one of the most underrated cuisines in the world. Start with a makloub, then try lablebi, a spiced chickpea stew, and a glass of tea with pine nuts or almonds."
+      },
+      {
+        "type": "image",
+        "src": "/uploads/2026/12/37-img-9919-4d7a5b.avif",
+        "alt": "Fish Couscous"
+      },
+      {
+        "type": "paragraph",
+        "text": "The locals were friendly and curious. People messaged me with tips, then took me to their favourite cafes and restaurants. Say yes when they offer!"
+      }
+    ],
+    "topPosts": [
+      "tunis-travel-guide"
+    ],
+    "plan": {
+      "tours": {
+        "type": "gyg",
+        "src": "Tunisia",
+        "count": 6,
+        "tours": [
+          {
+            "id": 1493285,
+            "title": "From La Goulette Port: Carthage, Sidi Bou Said & Tunis Tour",
+            "text": "Discover Tunisia from La Goulette Port on a memorable shore excursion to Tunis, panoramic Carthage, and the charming blue-and-white village of Sidi Bou Said.",
+            "url": "https://www.getyourguide.com/carthage-l112702/from-la-goulette-port-carthage-sidi-bou-said-tunis-tour-t1493285/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/fadc11ac1f364a3886d2047c015acccc0a439e1a985f30851bd519b59c8bbfa0.jpeg/146.jpg",
+            "stars": 4.2,
+            "reviews": 129,
+            "duration": "5 hours"
+          },
+          {
+            "id": 580179,
+            "title": "Hammamet: Carthage, Sidi Bou Said & Tunis Medina with Lunch",
+            "text": "Discover the 3 most visited sites in Tunisia in one day.\n3 UNESCO classified sites.\nDiscover imperial Carthage, the white-and-blue village of Sidi Bou Said, and the magic of the East in the Medina.",
+            "url": "https://www.getyourguide.com/hammamet-l303/carthage-sidi-bousaid-medina-tunis-with-tunisian-lunch-t580179/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/7688227d83f43352d6f3dadc819a9787846b7abaa7e5ea9d6f167bc57baec242.jpeg/146.jpg",
+            "stars": 4.3,
+            "reviews": 1884,
+            "duration": "8 hours"
+          },
+          {
+            "id": 1473783,
+            "title": "Tunisia: 2-Day Sahara Escape with Desert Camp & Oasis",
+            "text": "Discover southern Tunisia in 2 days from Tunis or the coast. See El Jem, explore Matmata, sleep in an authentic Sahara camp, cross Chott El Jerid and visit the mountain oasis of Chebika.",
+            "url": "https://www.getyourguide.com/el-jem-l2214/tunisia-2-day-sahara-escape-with-desert-camp-oasis-t1473783/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/4f61040a3da4e2e4af5c454124162ddd6174fb146ac730f425156ea6d69ab5da.png/146.jpg",
+            "stars": 4.7,
+            "reviews": 195,
+            "duration": "2 days"
+          },
+          {
+            "id": 261072,
+            "title": "From Tunis, Hammamet & Sousse: 2-Day Sahara Express Tour",
+            "text": "Travel from the north of Tunisia to visit the desert highlights of the south. Over the course of 2 days, discover the mountain oases of Tozeur, the dunes of Douz, and El Jem amphitheater.",
+            "url": "https://www.getyourguide.com/tunis-l304/from-tunis-hammamet-sousse-2-day-sahara-express-tour-t261072/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/61ae833d77eb6aeca87db99f40acbb45da3c4c5503acedc908b45d0278d03528.jpg/146.jpg",
+            "stars": 4.7,
+            "reviews": 1489,
+            "duration": "1.5 - 2 days"
+          },
+          {
+            "id": 1435014,
+            "title": "From Hammamet or Nabeul: Half-Day Trip to Sidi Bou Saïd and Carthage",
+            "text": "Discover the gems of Tunisia on a private tour with your dedicated driver. Admire Carthage and the charming blue village of Sidi Bou Said.",
+            "url": "https://www.getyourguide.com/nabeul-l113397/from-hammamet-or-nabeul-half-day-tour-to-sidi-bou-said-carthage-and-the-medina-t1435014/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/d6072d0f2292d92b0304b8d1b90348fe639460e38079e0d77b8913318d5176ac.png/146.jpg",
+            "stars": 4.3,
+            "reviews": 492,
+            "duration": "5 hours"
+          },
+          {
+            "id": 1595841,
+            "title": "Private Day Trip to Dougga UNESCO Site, Bulla Regia & Testour",
+            "text": "Discover Tunisia's rich history on a private day trip from Tunis. Visit the UNESCO-listed site of Dougga, explore the underground villas of Bulla Regia, and wander the streets of Testour.",
+            "url": "https://www.getyourguide.com/testour-l187402/dougga-unesco-bulla-regia-testour-private-day-trip-t1595841/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+            "photo": "https://cdn.getyourguide.com/img/tour/504851a91ed8dd38cba4e6d2e522c216c03a15e69cd77704163f9c12380f1027.jpeg/146.jpg",
+            "stars": 5,
+            "reviews": 5,
+            "duration": "10 hours"
+          }
+        ],
+        "more": {
+          "href": "https://www.getyourguide.com/s/?q=Tunisia&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=destination-tunisia",
+          "label": "All tours"
+        },
+        "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"destination-tunisia\",\"q\":\"Tunisia\"}",
+        "fetchedAt": "2026-12-24T19:20:43.281Z"
+      },
+      "flights": {
+        "type": "flights",
+        "to": "Tunisia",
+        "code": "TN"
+      }
+    }
   }
 ]
