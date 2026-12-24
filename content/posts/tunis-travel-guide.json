@@ -1,7 +1,7 @@
 {
   "name": "Tunis Travel Guide",
   "slug": "tunis-travel-guide",
-  "status": "draft",
+  "status": "published",
   "title": "Tunis Travel Guide: Things To Do, Stays, Cuisine & Nightlife",
   "header": "The Complete Tunis Travel Guide: Things To Do, Neighbourhoods, Cuisine, Nightlife, And More",
   "intro": "Plan your trip to Tunis with this blog: the best things to do by neighbourhood, where to stay, what to eat, and easy day trips, from my 2 weeks there.",
@@ -748,7 +748,7 @@
     }
   ],
   "createdAt": "2026-12-24T18:07:00.314Z",
-  "updatedAt": "2026-12-24T19:33:32.542Z",
+  "updatedAt": "2026-12-24T19:37:49.330Z",
   "seo": {
     "ogImage": "/uploads/2026/12/tunis-travel-guide-share-8dc83b.jpg"
   },
@@ -757,5 +757,6 @@
   ],
   "cities": [
     "tunis"
-  ]
+  ],
+  "publishedAt": "2026-12-24T19:37:49.330Z"
 }
