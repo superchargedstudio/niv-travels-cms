@@ -2,8 +2,8 @@
   "name": "Tunis Travel Guide",
   "slug": "tunis-travel-guide",
   "status": "published",
-  "title": "Tunis Travel Guide: Things To Do, Stays, Cuisine & Nightlife",
-  "header": "The Complete Tunis Travel Guide: Things To Do, Neighbourhoods, Cuisine, Nightlife, And More",
+  "title": "Tunis Travel Guide: Things To Do, Stays, Cuisine, Day Trips",
+  "header": "The Complete Tunis Travel Guide: Things To Do, Neighbourhoods, Cuisine, Day Trips, And More",
   "intro": "The best things to do in Tunis: Sidi Bou Said, Carthage, the Medina, and La Marsa, plus where to stay, what to eat, nightlife, and how to get around.",
   "hero": {
     "src": "/uploads/2026/12/5-img-0798-d7eb5e.avif",
@@ -747,7 +747,7 @@
     }
   ],
   "createdAt": "2026-12-24T18:07:00.314Z",
-  "updatedAt": "2026-12-24T19:42:13.216Z",
+  "updatedAt": "2026-12-24T19:50:55.388Z",
   "seo": {
     "ogImage": "/uploads/2026/12/tunis-travel-guide-share-8dc83b.jpg"
   },
