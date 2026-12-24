@@ -130,7 +130,7 @@
 @media (max-width: 900px) {
   .dx-card__grid, .dx-card__grid--n3, .dx-card__grid--n5, .dx-card__grid--n6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dx-cover__grid { grid-template-columns: 1fr; }
-  .dx-print { order: -1; max-width: 420px; justify-self: center; rotate: 2deg; }
+  .dx-print { max-width: 420px; justify-self: center; rotate: 2deg; }
   .dx-stamp { left: auto; right: -18px; bottom: -34px; }
   .dx-picks--n2, .dx-picks--n3, .dx-picks--n1 .dx-pick__in { grid-template-columns: 1fr; }
   .dx-picks--n3 .dx-pick:first-child { grid-row: auto; }
