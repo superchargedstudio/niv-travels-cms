@@ -31,8 +31,8 @@ served free by Cloudflare.
    push and rebuilds the site in a minute or two. Nothing is pushed if the check finds an error.
 
 `npm run build` writes the site to `dist/` (not in Git): every published post as `posts/<slug>.html`, `index.html`,
-`latest-posts.html`, `404.html`, `sitemap.xml`, `robots.txt`, `_redirects` (all 301s, including old URLs saved on
-posts) and `_headers`. Drafts are never built.
+`latest-posts.html`, `404.html`, `sitemap.xml`, `robots.txt`, `_redirects` (the 301s listed in
+`lib/redirects.js`) and `_headers`. Drafts are never built.
 
 ### Cloudflare settings (Workers, static assets)
 
@@ -62,6 +62,7 @@ lib/schema.js    The content model: post fields, block types, shared collections
 lib/store.js     Reads and writes content/ (swap for a database later, same functions)
 lib/render.js    Post data -> finished page (the post-4 design), and /latest-posts
 lib/home.js      The homepage (the home-4 design), rendered on the server; data in content/home.json
+lib/redirects.js Old addresses that 301 to a real page (live site and local server)
 lib/seo.js       Every <head> tag, canonical URLs, JSON-LD, sitemap.xml, robots.txt
 server.js        Routes, canonical-domain and trailing-slash redirects, old-URL redirects
 scripts/         seo-check.js (SEO rules), build.js (static site to dist/), publish.js (check, build, commit, push)
@@ -78,7 +79,7 @@ The post fields mirror the Webflow "Posts" collection. **A field is required her
 | Webflow field | CMS field | Required | Notes |
 | --- | --- | --- | --- |
 | Name | `name` | yes | Internal name, not shown on the site |
-| Slug | `slug` | yes | URL is `/posts/<slug>`. Fills in from the name on new posts until you edit it, like Webflow. Renaming a saved post redirects the old URL |
+| Slug | `slug` | yes | URL is `/posts/<slug>`. Fills in from the name on new posts until you edit it, like Webflow. Renaming a saved post breaks the old URL unless you add it to `lib/redirects.js` |
 | Title | `title` | yes | The SEO title (`<title>`, share title) |
 | Intro Text | `intro` | yes | The handwritten intro under the header, the meta description, and the text on post cards |
 | Header | `header` | yes | The H1 |
@@ -89,7 +90,7 @@ The post fields mirror the Webflow "Posts" collection. **A field is required her
 | Countries | `countries` | | Multi-reference |
 | Recommended Blog Posts | `related` | | Multi-reference. Shown as "Keep reading" |
 | Post Content | `body` | yes | Blocks (below) |
-| (item ID, old URLs) | `legacy` | | Webflow item ID and old URLs that 301 redirect here |
+| (item ID, old URLs) | `legacy` | | Webflow item ID and old URLs, for reference only (redirects are in `lib/redirects.js`) |
 | | `status`, `publishedAt` | | Draft or published |
 | | `disclosure` | | Affiliate note. New posts start with the default text from `settings.json`; edit or clear it per post |
 | | `signoff` | | Handwritten line at the end of the post, edited at the bottom of the canvas |

@@ -37,6 +37,7 @@ const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${nam
 const { renderHome } = require('./lib/home');
 const { renderMediaKit } = require('./lib/media-kit');
 const seo = require('./lib/seo');
+const { REDIRECTS } = require('./lib/redirects');
 
 const PORT = +process.env.PORT || 4400;
 const HOST = process.env.HOST || '127.0.0.1';
@@ -63,6 +64,12 @@ const send = (res, status, body, type = 'text/html; charset=utf-8', extra = {}) 
 };
 const json = (res, status, data) => send(res, status, JSON.stringify(data), 'application/json; charset=utf-8', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' });
 const redirect = (res, to, status = 301) => send(res, status, '', 'text/plain', { Location: to });
+// Nothing at this address: an old address goes to its new page (lib/redirects.js, same list as the live site), the rest get the 404 page.
+function notFound(res, url) {
+  if (!Object.hasOwn(REDIRECTS, url.pathname)) return send(res, 404, renderNotFound(context()));
+  const [to, hash] = REDIRECTS[url.pathname].split('#');
+  return redirect(res, to + url.search + (hash ? '#' + hash : ''));
+}
 
 // One hop to the canonical URL: the apex domain and plain http go to https://www.niv.travel, and a trailing
 // slash is dropped (Webflow's URLs have none). Other hosts (localhost, a staging copy) only get the slash rule.
@@ -323,10 +330,10 @@ const server = http.createServer(async (req, res) => {
       let post = null;
       try { post = store.getPost(parts[2]); } catch (e) { if (e.status !== 404 && e.status !== 400) throw e; }
       if (post && (post.status === 'published' || preview)) return send(res, 200, renderPost(post, context(preview)), 'text/html; charset=utf-8', preview ? { 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' } : {});
-      return send(res, 404, renderNotFound(context()));
+      return notFound(res, url);
     }
 
-    send(res, 404, renderNotFound(context()));
+    notFound(res, url);
   } catch (e) {
     const status = e.status || 500;
     if (status === 500) console.error(e);

@@ -11,8 +11,10 @@ See README.md for how the pieces fit together.
   A new public route or header goes in both, or the live site will not have it.
 - Pages must render from content alone, with no request data (no cookies, query strings or per-visitor output):
   the live site is pre-built files.
-- There is no redirects file (the owner decided against one): slugs match Webflow exactly instead. Headers come
-  from `dist/_headers`, written by build.js.
+- Redirects are one short, hand-kept list in `lib/redirects.js` (the owner approved it on 2026-12-28): old and
+  commonly guessed addresses only. build.js writes it to `dist/_redirects` and `server.js` reads the same list, so
+  add new ones there and nowhere else. A real page always wins over a redirect. Never redirect unknown URLs to the
+  homepage, and leave bot guesses as 404s. Headers come from `dist/_headers`, written by build.js.
 - Never ship the editor: build.js copies only `public/*.css` and `public/*.js`, never `public/admin/`.
 
 ## SEO rules (do not break these)
@@ -76,9 +78,9 @@ continue otherwise). Warnings are content to tidy in the editor.
   Blog", "Featured Blog"); the two that point to other sites stay Card Highlights. So were the 6 Link UI lines to our own posts, and the 7 photos
   sitting right above a card that linked to the same post were deleted (the card shows that post's photo).
 - Every page loads GetYourGuide's widget script (with partner ID S2DTQS4) as the last tag in `<head>`, via
-  `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: there are no redirects, so the old address would 404.
+  `head()` in `lib/render.js`. Never add it again inside a post or template. Do not change a path: redirects are not automatic, so the old address would 404.
 - A post's slug is its Webflow slug (checked against Webflow by `legacy.webflowId`). Renaming one breaks its old
-  address, since there are no redirects. `legacy.oldUrls` is kept for reference only.
+  address unless you add it to `lib/redirects.js` (nothing is automatic). `legacy.oldUrls` is kept for reference only.
 - A post tagged with more than 3 countries shows "Worldwide" instead (`countryLabel()` in `lib/render.js`). Use it
   wherever country tags are shown.
 - Posts have Countries and Cities (the `cities` collection; a city can belong to several countries, e.g. Belfast).

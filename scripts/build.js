@@ -17,6 +17,7 @@ const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${nam
 const { renderHome } = require('../lib/home');
 const { renderMediaKit } = require('../lib/media-kit');
 const seo = require('../lib/seo');
+const { redirectsFile } = require('../lib/redirects');
 
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'dist');
@@ -82,11 +83,17 @@ write('_headers', [
   '/*\n  X-Content-Type-Options: nosniff'
 ].filter(Boolean).join('\n') + '\n');
 
+// ---------- _redirects (lib/redirects.js) ----------
+const hasPage = p => [p.slice(1), p.slice(1) + '.html'].some(f => fs.statSync(path.join(OUT, f), { throwIfNoEntry: false })?.isFile());
+const redirects = redirectsFile(hasPage);
+write('_redirects', redirects.text);
+if (redirects.skipped.length) console.warn('Redirects left out:', redirects.skipped.join(', '));
+
 // ---------- self-check: every URL in the sitemap has a page ----------
 const missing = [...seo.sitemapXml(all, dests).matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map(m => m[1].slice(seo.SITE_URL.length) || '/')
   .filter(u => !fs.existsSync(path.join(OUT, u === '/' ? 'index.html' : u.slice(1) + '.html')));
 if (missing.length) { console.error('Sitemap URLs with no page:', missing.join(', ')); process.exit(1); }
 
-console.log(`Built ${published.length} posts, ${dests.length} destination pages, the homepage, /latest-posts and 404 into dist/ for ${seo.SITE_URL}` +
+console.log(`Built ${published.length} posts, ${dests.length} destination pages, the homepage, /latest-posts, 404 and ${redirects.count} redirects into dist/ for ${seo.SITE_URL}` +
   `${seo.BLOCK_INDEXING ? ' (BLOCK_INDEXING: hidden from search engines)' : ''}.`);
