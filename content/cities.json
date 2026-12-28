@@ -18,7 +18,7 @@
             "url": "https://www.getyourguide.com/lima-l39/lima-paracas-huacachina-premium-day-trip-and-sunset-toast-t313598/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/09ff00b5cd66a50d04ee46d23fd3ded5a88005713d94d2cebde2788ba2b3f414.png/146.jpg",
             "stars": 4.8,
-            "reviews": 3078,
+            "reviews": 3105,
             "duration": "1 day"
           },
           {
@@ -28,7 +28,7 @@
             "url": "https://www.getyourguide.com/paracas-l32470/from-lima-paracas-and-huacachina-oasis-full-day-guided-tour-t796007/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/267c17337c701f5b734900be46a4ac3c0613ffd184d1cd73c66b92d39a07ff9c.png/146.jpg",
             "stars": 4.7,
-            "reviews": 3544,
+            "reviews": 3557,
             "duration": "18 hours"
           },
           {
@@ -38,7 +38,7 @@
             "url": "https://www.getyourguide.com/lima-l39/from-lima-palomino-islands-sea-lions-swim-yacht-tour-t283287/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/d1a63d0d2ff5ebba382ab058ca69272eebbddf46fb9cb3c5196bc5f39bf8d5b6.jpeg/146.jpg",
             "stars": 4.8,
-            "reviews": 1955,
+            "reviews": 1966,
             "duration": "3.5 - 6.5 hours"
           },
           {
@@ -48,28 +48,8 @@
             "url": "https://www.getyourguide.com/cusco-l359/shore-excursion-machu-picchu-3d2n-with-train-transfers-t1464596/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/264d713a6b425fdd9dd4f4760355d6aba4d194b665119f0ca91d8423ce2e22de.png/146.jpg",
             "stars": 4.9,
-            "reviews": 16,
+            "reviews": 18,
             "duration": "2.5 - 7 hours"
-          },
-          {
-            "id": 1365019,
-            "title": "Lima: Yacht Adventure to Palomino: Swimming with Sea Lions and Complimentary Photos",
-            "text": "We'll visit the Palomino Islands, a nature reserve in Callao. You'll have 15 to 20 minutes to enjoy a swim with the sea lions. This way, we comply with the reserve's conservation regulations.",
-            "url": "https://www.getyourguide.com/lima-l39/lima-yacht-adventure-to-palomino-swimming-with-sea-lions-complimentary-photos-t1365019/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
-            "photo": "https://cdn.getyourguide.com/img/tour/65bd5fd70df86501281cadac9e0c0cbca8417807e18897f8c70d35cbb5f8a52c.jpeg/146.jpg",
-            "stars": 4.6,
-            "reviews": 95,
-            "duration": "3 hours"
-          },
-          {
-            "id": 1111672,
-            "title": "From Lima: Nazca Lines Flight - Sandboarding Dune Buggy Tour in Huacachina",
-            "text": "Embark on an unforgettable experience flying over the Nazca Lines and exploring the dunes of the Huacachina Oasis in an off-road dune buggy, and take a photo at sunset.",
-            "url": "https://www.getyourguide.com/lima-l39/from-lima-nazca-lines-flight-huacachina-sandboarding-and-dune-buggy-tour-t1111672/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
-            "photo": "https://cdn.getyourguide.com/img/tour/b6957285bd45fc1abd88c4d04114ef9fa0143dcacbb08a159877c609e23ceb35.jpeg/146.jpg",
-            "stars": 4.4,
-            "reviews": 104,
-            "duration": "17 hours"
           },
           {
             "id": 164478,
@@ -78,8 +58,28 @@
             "url": "https://www.getyourguide.com/lima-l39/lima-ultimate-peruvian-food-tour-t164478/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/636fd80e6ac5e.jpeg/146.jpg",
             "stars": 4.9,
-            "reviews": 976,
+            "reviews": 978,
             "duration": "4 hours"
+          },
+          {
+            "id": 560555,
+            "title": "From Lima: Day trip to Paracas, Ica and Huacachina Oasis",
+            "text": "Embark on this thrilling journey, exploring Paracas and the iconic Huacachina Oasis in a day trip from Lima. An unforgettable experience awaits you, with natural wonders and exciting adventures.",
+            "url": "https://www.getyourguide.com/lima-l39/from-lima-day-trip-to-paracas-ica-and-oasis-huacachina-t560555/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/67659ff4c077690942b0983759a658c787b4e883d49c61fe6eed7791664e3cc1.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 903,
+            "duration": "17.5 hours"
+          },
+          {
+            "id": 767287,
+            "title": "One-Way Bus from Lima (Miraflores) to Huacachina",
+            "text": "Travel by tourist bus from Lima to Huacachina with a stop in Paracas and door-to-door hotel pickup.",
+            "url": "https://www.getyourguide.com/lima-l39/bus-lima-to-huacachina-from-miraflores-t767287/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/928fbefb95d49e61c03478f00cf36a4027273bf9b0b7852e654981dff226aac5.png/146.jpg",
+            "stars": 3.8,
+            "reviews": 81,
+            "duration": "8 hours"
           },
           {
             "id": 433353,
@@ -88,8 +88,38 @@
             "url": "https://www.getyourguide.com/lima-l39/lima-1-rated-cooking-class-with-best-dishes-pisco-sour-t433353/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/512a7f315adf484a6b2618a619b047ab35e04d3ca14d292036a8e44ccd5886e8.png/146.jpg",
             "stars": 4.9,
-            "reviews": 918,
+            "reviews": 929,
             "duration": "2.5 hours"
+          },
+          {
+            "id": 380749,
+            "title": "From Lima: Nazca Lines and Ica Desert Day Trip",
+            "text": "Experience the magic of the mysterious Nazca Lines with an exciting flyover from Lima. Embark on an adventure in the Huacachina dunes on a full-day of exploration and adrenaline.",
+            "url": "https://www.getyourguide.com/lima-l39/from-lima-nazca-lines-and-ica-desert-day-trip-t380749/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/5e59a564465e9.jpeg/146.jpg",
+            "stars": 4.7,
+            "reviews": 92,
+            "duration": "18 hours"
+          },
+          {
+            "id": 768314,
+            "title": "Sandboard/Sandski, Buggy, Campfire in Huacachina from Lima",
+            "text": "Pro sandboarding/sand skiing, sunset, buggy and campfire in Huacachina from Lima.",
+            "url": "https://www.getyourguide.com/lima-l39/pro-sanboarding-or-skiing-in-huacachina-from-lima-day-trip-t768314/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/0449f2f1385d22a7a546c7bff73cc1c08e1cedd5e3d28adfe44912ff9545a7dc.jpg/146.jpg",
+            "stars": 4.4,
+            "reviews": 22,
+            "duration": "17 hours"
+          },
+          {
+            "id": 1026364,
+            "title": "Lima: Paragliding Experience over Costa Verde with HD Video",
+            "text": "Soar over the coast of Lima on a thrilling paragliding flight. Take in stunning views of the coastline and the city below and enjoy a bird's-eye view of the city's most famous landmarks.",
+            "url": "https://www.getyourguide.com/lima-l39/lima-paragliding-experience-with-hd-video-costa-verde-t1026364/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
+            "photo": "https://cdn.getyourguide.com/img/tour/09cab4056b98c4ab2869efed333430bae11995778b80c2c7a8361550759fd404.png/146.jpg",
+            "stars": 4.6,
+            "reviews": 190,
+            "duration": "15 minutes"
           },
           {
             "id": 410638,
@@ -98,38 +128,8 @@
             "url": "https://www.getyourguide.com/lima-l39/lima-city-tour-historic-center-love-park-catacombs-t410638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
             "photo": "https://cdn.getyourguide.com/img/tour/dd5b2ad87af71dc3f18fc9094ad6540dfd183880bb8be1c0b788619b54c9762e.jpg/146.jpg",
             "stars": 4.7,
-            "reviews": 802,
+            "reviews": 814,
             "duration": "2 - 4 hours"
-          },
-          {
-            "id": 498960,
-            "title": "Lima: Powered Paragliding Flight Over Costa Verde",
-            "text": "Experience the thrill of paratriking (powered paragliding) with an expert pilot at the controls.\nSoar over the stunning cliffs of Costa Verde in Lima and receive an unedited FHD video of your flight.",
-            "url": "https://www.getyourguide.com/lima-l39/lima-powered-paragliding-flight-over-costa-verde-t498960/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
-            "photo": "https://cdn.getyourguide.com/img/tour/ac299f057c79b71940b36c5725a264a734ae9936f9449cbb9caa4149d7566206.jpg/146.jpg",
-            "stars": 4.9,
-            "reviews": 574,
-            "duration": "12 minutes"
-          },
-          {
-            "id": 875899,
-            "title": "Caral, The Oldest Civilization in America: Trip from Lima",
-            "text": "Enjoy a hassle-free round-trip transfer to the Caral Archaeological Site from Lima. Choose from multiple pickup points in Lima, including the airport, and relax in the comfort of a modern vehicle.",
-            "url": "https://www.getyourguide.com/lima-l39/caral-the-oldest-civilization-in-america-trip-from-lima-t875899/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
-            "photo": "https://cdn.getyourguide.com/img/tour/1d771e30ada14db5f77956e79ec215bca63fec57b51c346c8f6f652569db12de.jpg/146.jpg",
-            "stars": 4.8,
-            "reviews": 126,
-            "duration": "12 hours"
-          },
-          {
-            "id": 792271,
-            "title": "Lima: Surf Like a Pro at Makaha Beach in Miraflores!",
-            "text": "Learn to surf at the iconic Makaha Beach with a certified instructor. Perfect for first-timers or intermediates, every class includes full equipment and a beach lesson.",
-            "url": "https://www.getyourguide.com/lima-l39/lima-surf-like-a-pro-at-makaha-beach-in-miraflores-t792271/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=city-lima",
-            "photo": "https://cdn.getyourguide.com/img/tour/db23c9b1793b2f6bb348c4286f1a0a8490a3892a7dfb2baefda4460500c7aa7c.jpeg/146.jpg",
-            "stars": 4.9,
-            "reviews": 275,
-            "duration": "2 - 6 hours"
           }
         ],
         "more": {
@@ -137,7 +137,7 @@
           "label": "All tours"
         },
         "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"12\",\"cmp\":\"city-lima\",\"q\":\"Lima\"}",
-        "fetchedAt": "2026-12-20T18:29:09.883Z"
+        "fetchedAt": "2026-12-28T11:18:39.299Z"
       },
       "flights": {
         "type": "flights",

@@ -164,7 +164,7 @@
           "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 1483,
+          "reviews": 1495,
           "duration": "3 days"
         },
         {
@@ -174,7 +174,7 @@
           "url": "https://www.getyourguide.com/surabaya-l348/from-yogyakarta-or-bali-bromo-ijen-3d2n-with-bali-drop-off-t448158/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/63ff2be8211dd.jpeg/146.jpg",
           "stars": 4.5,
-          "reviews": 1102,
+          "reviews": 1113,
           "duration": "3 - 4 days"
         },
         {
@@ -193,7 +193,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"85375\"}",
-      "fetchedAt": "2026-12-19T20:04:11.010Z"
+      "fetchedAt": "2026-12-28T11:18:00.285Z"
     },
     {
       "type": "heading",
@@ -316,7 +316,7 @@
           "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 1483,
+          "reviews": 1495,
           "duration": "3 days"
         },
         {
@@ -326,7 +326,7 @@
           "url": "https://www.getyourguide.com/yogyakarta-l349/yogyakarta-surabaya-or-malang-tumpak-sewu-bromo-ijen-tour-t451088/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/64109219171ce.jpeg/146.jpg",
           "stars": 4.6,
-          "reviews": 529,
+          "reviews": 540,
           "duration": "3 - 5 days"
         },
         {
@@ -336,7 +336,7 @@
           "url": "https://www.getyourguide.com/bali-l347/bali-ubud-gorilla-face-atv-ayung-river-rafting-with-lunch-t489945/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/2afe7caf59feeb0d.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 7862,
+          "reviews": 7879,
           "duration": "3 - 8 hours"
         }
       ],
@@ -345,7 +345,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"32246\"}",
-      "fetchedAt": "2026-12-19T20:04:11.310Z"
+      "fetchedAt": "2026-12-28T11:18:00.778Z"
     },
     {
       "type": "heading",
@@ -439,24 +439,24 @@
       "count": 3,
       "tours": [
         {
-          "id": 1088422,
-          "title": "Bali: Uluwatu Temple Kecak & Fire Dance Show Ticket",
-          "text": "Watch the iconic Kecak & Fire Dance at Uluwatu Temple, a stunning Balinese cultural performance set against the backdrop of a dramatic sunset by the Indian Ocean.",
-          "url": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
-          "photo": "https://cdn.getyourguide.com/img/tour/f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg/146.jpg",
-          "stars": 4.2,
-          "reviews": 2159,
-          "duration": "1 hour"
-        },
-        {
           "id": 448158,
           "title": "From Yogyakarta or Bali: Bromo & Ijen 3D2N w/ Multi Drop-Off",
           "text": "Join a 3D2N adventure to Mount Bromo and Ijen Crater from Yogyakarta or Bali. Enjoy sunrise views, volcanic hikes, and multiple drop-off options based on your selected booking",
           "url": "https://www.getyourguide.com/surabaya-l348/from-yogyakarta-or-bali-bromo-ijen-3d2n-with-bali-drop-off-t448158/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/63ff2be8211dd.jpeg/146.jpg",
           "stars": 4.5,
-          "reviews": 1102,
+          "reviews": 1113,
           "duration": "3 - 4 days"
+        },
+        {
+          "id": 1088422,
+          "title": "Bali: Uluwatu Temple Kecak & Fire Dance Show Ticket",
+          "text": "Watch the iconic Kecak & Fire Dance at Uluwatu Temple, a stunning Balinese cultural performance set against the backdrop of a dramatic sunset by the Indian Ocean.",
+          "url": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+          "photo": "https://cdn.getyourguide.com/img/tour/f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg/146.jpg",
+          "stars": 4.2,
+          "reviews": 2181,
+          "duration": "1 hour"
         },
         {
           "id": 857112,
@@ -465,16 +465,16 @@
           "url": "https://www.getyourguide.com/uluwatu-l105742/uluwatu-mud-atv-quad-bike-adventure-guided-tour-t857112/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
           "photo": "https://cdn.getyourguide.com/img/tour/71fe1e6696e00abd8bd5724214e7f7d0522763d75909a6288f0985c92770f505.png/146.jpg",
           "stars": 4.7,
-          "reviews": 576,
+          "reviews": 577,
           "duration": "2 hours"
         }
       ],
       "more": {
-        "href": "https://www.getyourguide.com/bali-l347/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
+        "href": "https://www.getyourguide.com/surabaya-l348/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Bali_Base",
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Bali_Base\",\"location_id\":\"105742\"}",
-      "fetchedAt": "2026-12-19T20:04:11.725Z"
+      "fetchedAt": "2026-12-28T11:18:01.201Z"
     },
     {
       "type": "heading",

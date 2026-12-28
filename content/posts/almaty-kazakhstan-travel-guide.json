@@ -92,19 +92,9 @@
           "text": "Discover four iconic destinations in one day: Big Almaty Lake, Shymbulak Mountain Resort, Kok Tobe, and the natural hot springs of Alma-Arasan.",
           "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-and-legendary-almaty-apple-orchard-t950118/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
           "photo": "https://cdn.getyourguide.com/img/tour/2a3792aaa0459e85bc11fca6061dc9610e20d3a534bf5503329c9a2cf5b14750.jpeg/146.jpg",
-          "stars": 4.5,
-          "reviews": 528,
-          "duration": "12 hours"
-        },
-        {
-          "id": 703808,
-          "title": "Big Almaty Lake & Alma-Arasan Hot Springs by Car - No Hiking",
-          "text": "Choose a comfortable scenic drive to Big Almaty Lake and Alma-Arasan Thermal Springs. For a more active adventure, you can choose a mountain hike to Big Almaty Lake without visiting Alma-Arasan Gorge.",
-          "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-choose-adventure-on-foot-or-by-car-t703808/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
-          "photo": "https://cdn.getyourguide.com/img/tour/28dd72e4ef109d61634434c7b0692f56a12f9a4644a23dd045db12c710c9a668.jpeg/146.jpg",
-          "stars": 4.8,
-          "reviews": 275,
-          "duration": "5 - 8 hours"
+          "stars": 4.6,
+          "reviews": 534,
+          "duration": "5 - 12 hours"
         },
         {
           "id": 549228,
@@ -115,6 +105,16 @@
           "stars": 4.2,
           "reviews": 341,
           "duration": "5 - 7 hours"
+        },
+        {
+          "id": 703808,
+          "title": "Big Almaty Lake & Alma-Arasan Hot Springs by Car - No Hiking",
+          "text": "Choose a comfortable scenic drive to Big Almaty Lake and Alma-Arasan Thermal Springs. For a more active adventure, you can choose a mountain hike to Big Almaty Lake without visiting Alma-Arasan Gorge.",
+          "url": "https://www.getyourguide.com/almaty-city-l1414/big-almaty-lake-choose-adventure-on-foot-or-by-car-t703808/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
+          "photo": "https://cdn.getyourguide.com/img/tour/28dd72e4ef109d61634434c7b0692f56a12f9a4644a23dd045db12c710c9a668.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 275,
+          "duration": "5 - 8 hours"
         }
       ],
       "more": {
@@ -122,7 +122,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Almaty\",\"q\":\"Big%20Almaty%20Lake\"}",
-      "fetchedAt": "2026-12-19T20:04:10.461Z"
+      "fetchedAt": "2026-12-28T11:17:59.574Z"
     },
     {
       "type": "heading",
@@ -353,7 +353,7 @@
           "url": "https://www.getyourguide.com/almaty-city-l1414/almaty-charyn-canyon-kolsay-and-kaindy-lakes-day-trip-t565634/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Almaty",
           "photo": "https://cdn.getyourguide.com/img/tour/4e085a0e775a54b6e298d315d3a2210098a024fd1d984018b39f761cb86a5eed.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 2575,
+          "reviews": 2596,
           "duration": "17 hours"
         },
         {
@@ -372,7 +372,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Almaty\",\"q\":\"Charyn%20Canyon\"}",
-      "fetchedAt": "2026-12-19T20:04:10.773Z"
+      "fetchedAt": "2026-12-28T11:17:59.958Z"
     },
     {
       "type": "heading",

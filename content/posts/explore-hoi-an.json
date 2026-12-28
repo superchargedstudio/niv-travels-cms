@@ -153,16 +153,6 @@
       "count": 3,
       "tours": [
         {
-          "id": 583607,
-          "title": "Hoi an Coconut Boat&Ancient Town Tour-Option Marble Mountain",
-          "text": "Glide gracefully through the enchanting Coconut Forest on a traditional bamboo boat. Witness the Old Town of Hoi An come alive under the starry night sky, a UNESCO-listed marvel.",
-          "url": "https://www.getyourguide.com/hoi-an-l831/hoi-an-coconut-boat-hoi-an-acient-town-optional-t583607/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
-          "photo": "https://cdn.getyourguide.com/img/tour/59ab01d5bbe075d6a3a908ab4e92802411327fea30708544ee7eb0aac5fc7cb0.jpeg/146.jpg",
-          "stars": 4,
-          "reviews": 6,
-          "duration": "1 - 4 hours"
-        },
-        {
           "id": 224391,
           "title": "Hoi An: Basket Boat Riding at Bay Mau Coconut Village",
           "text": "Hoi An coconut basket boat is a fun experience and a must do activity in Hoi An City. Bay Mau Coconut Forest is a relic of the film revolutionary base during the war between US army and local",
@@ -181,6 +171,16 @@
           "stars": 5,
           "reviews": 4,
           "duration": "45 minutes"
+        },
+        {
+          "id": 1121936,
+          "title": "Da Nang/Hoi An: Coconut Forest Boat Ride & Optional Massage",
+          "text": "Discover Hoi An’s charm as you row a basket boat through Bay Mau Coconut Forest, relax with a soothing massage, and explore the Ancient Town at your own pace or with a guide.",
+          "url": "https://www.getyourguide.com/hoi-an-l831/da-nanghoi-an-coconut-forest-boat-ride-optional-massage-t1121936/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HoiAn",
+          "photo": "https://cdn.getyourguide.com/img/tour/5b8aab308649ae6f854e52b0ef3dbfc857ed601f47a3f2b1c0d7807deffbd549.jpg/146.jpg",
+          "stars": 4.9,
+          "reviews": 24,
+          "duration": "50 minutes - 6.5 hours"
         }
       ],
       "more": {
@@ -188,7 +188,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"HoiAn\",\"q\":\"coconut%20boat%20hoi%20an\"}",
-      "fetchedAt": "2026-12-19T20:04:18.675Z"
+      "fetchedAt": "2026-12-28T11:18:09.961Z"
     },
     {
       "type": "heading",

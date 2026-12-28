@@ -227,11 +227,11 @@
           "photo": "https://cdn.getyourguide.com/img/tour/6317fd3b1d104.jpeg/146.jpg",
           "stars": 4.6,
           "reviews": 435,
-          "duration": "6 hours"
+          "duration": "6 hours - 1 day"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"316517\"}",
-      "fetchedAt": "2026-12-19T20:04:18.888Z"
+      "fetchedAt": "2026-12-28T11:18:10.182Z"
     },
     {
       "type": "paragraph",
@@ -302,7 +302,7 @@
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"394680\"}",
-      "fetchedAt": "2026-12-19T20:04:19.163Z"
+      "fetchedAt": "2026-12-28T11:18:10.392Z"
     },
     {
       "type": "heading",
@@ -366,7 +366,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Hanoi\",\"q\":\"ha%20giang%20loop\"}",
-      "fetchedAt": "2026-12-19T20:04:19.476Z"
+      "fetchedAt": "2026-12-28T11:18:10.716Z"
     },
     {
       "type": "heading",

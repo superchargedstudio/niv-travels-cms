@@ -160,12 +160,12 @@
           "url": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
           "photo": "https://cdn.getyourguide.com/img/tour/120f27891e2a8a40.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 6346,
+          "reviews": 6359,
           "duration": "1 hour"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"264477\"}",
-      "fetchedAt": "2026-12-20T22:05:16.042Z"
+      "fetchedAt": "2026-12-28T11:18:02.009Z"
     },
     {
       "type": "heading",
@@ -220,12 +220,12 @@
           "url": "https://www.getyourguide.com/belfast-l442/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
           "photo": "https://cdn.getyourguide.com/img/tour/6464abb38cf50.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 8969,
+          "reviews": 8985,
           "duration": ""
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"61578\"}",
-      "fetchedAt": "2026-12-20T22:05:16.251Z"
+      "fetchedAt": "2026-12-28T11:18:02.218Z"
     },
     {
       "type": "heading",
@@ -267,12 +267,12 @@
           "url": "https://www.getyourguide.com/belfast-l442/from-belfast-giant-s-causeway-and-game-of-thrones-day-tour-t23368/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
           "photo": "https://cdn.getyourguide.com/img/tour/5b73d99a66909.jpeg/146.jpg",
           "stars": 4.4,
-          "reviews": 7874,
+          "reviews": 7887,
           "duration": "8.5 hours"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Belfast\",\"tour_ids\":\"23368\"}",
-      "fetchedAt": "2026-12-20T22:05:16.447Z"
+      "fetchedAt": "2026-12-28T11:18:02.424Z"
     },
     {
       "type": "heading",
@@ -352,23 +352,23 @@
       "count": 6,
       "tours": [
         {
-          "id": 877,
-          "title": "From Dublin: 6-Day All of Ireland Rail Tour",
-          "text": "Finally a tour covering all our highlights – offering two nights in Killarney, two nights in Galway and two nights in Dublin.",
-          "url": "https://www.getyourguide.com/dublin-l31/from-dublin-6-day-all-of-ireland-rail-tour-t877/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-          "photo": "https://cdn.getyourguide.com/img/tour/5dd2bdc7864ec.jpeg/146.jpg",
-          "stars": 4.4,
-          "reviews": 15,
-          "duration": "6 days"
+          "id": 61578,
+          "title": "Belfast: The Titanic Experience with SS Nomadic Visit",
+          "text": "Learn the story of the legendary ocean liner and her fateful journey across the Atlantic at the Belfast Titanic Experience, the world’s largest exhibit dedicated to the Titanic. Journey through 10 galleries at the site of the ship’s construction.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-the-titanic-experience-with-ss-nomadic-visit-t61578/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/6464abb38cf50.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 8985,
+          "duration": ""
         },
         {
-          "id": 801462,
-          "title": "Belfast: Luxury Pink Hen Party Bike Tour (BYOB)",
-          "text": "Surely no Belfast Hen Party is complete without a tour of our fair city on a bright pink 16 seater Party Bike, right? Pedal the streets and scope out the coolest bars & attractions together.",
-          "url": "https://www.getyourguide.com/belfast-l442/luxury-pink-hen-party-bike-tour-of-belfast-t801462/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-          "photo": "https://cdn.getyourguide.com/img/tour/259ad3d219b101bb87d464bfc59742b4711aea799a7515840216fd9667ddddcc.jpeg/146.jpg",
-          "stars": 4,
-          "reviews": 45,
+          "id": 264477,
+          "title": "Belfast: Political Taxi Tour",
+          "text": "Enjoy a guided tour with a Belfast taxi driver showcasing the history of Belfast and the Troubles. Visit murals and hear accounts from both sides of the conflict in the Falls and Shankill.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-black-taxi-history-tour-t264477/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/120f27891e2a8a40.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 6359,
           "duration": "1 hour"
         },
         {
@@ -378,46 +378,46 @@
           "url": "https://www.getyourguide.com/belfast-l442/giant-s-causeway-day-tour-by-luxury-coach-t43263/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
           "photo": "https://cdn.getyourguide.com/img/tour/36e96c585aea1bce22993310b7400e88c2cb74816d41aaa160ccf9603be374d8.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 8060,
+          "reviews": 8079,
           "duration": "9.5 hours"
         },
         {
-          "id": 993573,
-          "title": "Official World Famous Belfast Taxi Tour™",
-          "text": "Explore Belfast's troubled history on a taxi tour. Visit the Shankill Road and Falls Road, see the murals and Peace Wall, and learn about the Troubles from your guide.",
-          "url": "https://www.getyourguide.com/belfast-l442/official-world-famous-belfast-taxi-tour-t993573/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-          "photo": "https://cdn.getyourguide.com/img/tour/022dfb9657d258af256c54f29ed58ac3703bf5e03b2bc954b9dc177b0f06a7c5.jpg/146.jpg",
-          "stars": 4.9,
-          "reviews": 182,
-          "duration": "2 hours"
+          "id": 913284,
+          "title": "Morning Giant’s Causeway Half-Day Tour from Belfast",
+          "text": "Embark on a morning adventure through some of Northern Ireland’s most stunning landscapes.",
+          "url": "https://www.getyourguide.com/belfast-l442/morning-giant-s-causeway-half-day-tour-from-belfast-t913284/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/54728ab726dff49a3bce9256a5039384f220b1a13d29c95e88de0503ad2a541e.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 814,
+          "duration": "5 hours"
         },
         {
-          "id": 1366251,
-          "title": "Rory McIlroy Club & Trophy Experience Tour",
-          "text": "Explore Holywood Golf Club, where Rory McIlroy began his journey to stardom. Learn about his early years, see memorabilia, and enjoy a complimentary drink and souvenir gift.",
-          "url": "https://www.getyourguide.com/belfast-l442/from-belfast-rory-mcilroy-club-trophy-experince-tour-t1366251/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-          "photo": "https://cdn.getyourguide.com/img/tour/542737619382f7d92db54655807e96f425948b7fd34fcf0ace8edb40053b21ea.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 1,
-          "duration": "1 - 3 hours"
+          "id": 1535852,
+          "title": "Belfast: Guided Afternoon Tea Bus Tour with Live Commentary",
+          "text": "Enjoy afternoon tea aboard the Belfast Tea Bus with sandwiches, scones, cakes & tea. Discover iconic Belfast landmarks with panoramic city views and entertaining live commentary.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-guided-afternoon-tea-bus-tour-with-live-commentary-t1535852/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/901c99192483229fb372a11a26ce8902a87e2043683755d2521dff4e6532d35a.jpg/146.jpg",
+          "stars": 4.5,
+          "reviews": 4,
+          "duration": "1.5 hours"
         },
         {
-          "id": 595735,
-          "title": "Banbridge: Game of Thrones Studio Entry & Tea with Transfers",
-          "text": "Visit the official Game of Thrones Studio Tour in Banbridge. Explore TV sets, costumes, and props—then enjoy a beautifully themed afternoon tea in the Studio Restaurant.",
-          "url": "https://www.getyourguide.com/dublin-l31/game-of-thrones-studio-entry-afternoon-tea-with-transfers-t595735/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
-          "photo": "https://cdn.getyourguide.com/img/tour/998e74dbbffe1396b61f6beae319d07ebbe0654df57a98aa44723ed18ea2521e.jpg/146.jpg",
+          "id": 407412,
+          "title": "Belfast: Murals Taxi Tour",
+          "text": "Explore the Falls and Shankill Roads on this taxi tour of Belfast. See iconic murals and learn about the city's political history from your experienced local guide.",
+          "url": "https://www.getyourguide.com/belfast-l442/belfast-private-murals-taxi-tour-t407412/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+          "photo": "https://cdn.getyourguide.com/img/tour/61937918837d3.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 80,
-          "duration": ""
+          "reviews": 2698,
+          "duration": "1.5 hours"
         }
       ],
       "more": {
-        "href": "https://www.getyourguide.com/dublin-l31/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
+        "href": "https://www.getyourguide.com/belfast-l442/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belfast",
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belfast\",\"location_id\":\"442\"}",
-      "fetchedAt": "2026-12-20T17:43:20.525Z"
+      "fetchedAt": "2026-12-28T11:18:02.745Z"
     },
     {
       "type": "heading",

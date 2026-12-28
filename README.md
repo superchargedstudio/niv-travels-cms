@@ -9,6 +9,7 @@ node server.js
 Then open:
 
 - `http://localhost:4400/admin` for the editor
+- `http://localhost:4400/admin#/analytics` for visitor numbers from Google Analytics (`lib/analytics.js`; needs the key at `~/.config/niv-travels-analytics/key.json`)
 - `http://localhost:4400/` for the site: the homepage, `/latest-posts` (all posts) and `/posts/<slug>` (each post), the same URLs as Webflow
 - `/sitemap.xml` and `/robots.txt`, built from the published posts
 

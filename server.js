@@ -31,6 +31,7 @@ const { POST, BLOCKS, COLLECTIONS } = require('./lib/schema');
 const { renderPost, renderIndex, renderNotFound, readingTime, searchIndex } = require('./lib/render');
 const { renderAbout, renderAffiliates, renderSearch, renderLinkInBio, renderDestination, renderDestinations, destinationPages } = require('./lib/pages');
 const { generate } = require('./lib/generate');
+const analytics = require('./lib/analytics');
 const { renderDesignSystem, DESIGN_PATH } = require('./lib/design');
 const pageData = name => JSON.parse(fs.readFileSync(path.join(store.ROOT, `${name}.json`), 'utf8'));
 const { renderHome } = require('./lib/home');
@@ -231,6 +232,12 @@ async function api(req, res, parts) {
     const { message } = await readBody(req);
     publishing = true;
     try { return json(res, 200, await runPublish(message)); } finally { publishing = false; }
+  }
+
+  // The editor's Analytics page: Google Analytics numbers for the last 7, 28 or 90 days, by device and post (lib/analytics.js).
+  if (resource === 'analytics' && m === 'GET') {
+    const q = new URL(req.url, 'http://x').searchParams;
+    return json(res, 200, await analytics.dashboard({ days: +q.get('days') || 7, device: q.get('device') || '', post: q.get('post') || '', fresh: q.has('fresh') }));
   }
 
   // Country editor "Generate" buttons: Claude drafts the write-up or the fun facts from the country's published posts (lib/generate.js).

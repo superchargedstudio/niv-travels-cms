@@ -141,7 +141,7 @@
           "url": "https://www.getyourguide.com/cancun-l150/chichen-itza-plus-tour-with-cenote-and-lunch-t97542/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/1f0d407eebd3e64b87fa30fcdb3c85ff440e758e8f9da3baebcee8c650935a63.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 9297,
+          "reviews": 9386,
           "duration": "12 hours"
         },
         {
@@ -151,18 +151,8 @@
           "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-chichen-itza-valladolid-cenote-buffet-t958304/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/5127574fa1dcbaf0c0c4dd7a3be59d17d793a4f4bf11e88a24e3144f3d2b8ef2.jpg/146.jpg",
           "stars": 4.5,
-          "reviews": 1100,
+          "reviews": 1111,
           "duration": "12 hours"
-        },
-        {
-          "id": 404868,
-          "title": "Playa del Carmen: Coco Bongo Nightclub Experience",
-          "text": "Experience one of the most famous nightclubs in Latin America, Coco Bongo. Choose from a variety of entry ticket options for a personalized visit.",
-          "url": "https://www.getyourguide.com/playa-del-carmen-l308/playa-del-carmen-coco-bongo-nightclub-experience-t404868/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/6131e687975da.jpeg/146.jpg",
-          "stars": 4.3,
-          "reviews": 241,
-          "duration": ""
         },
         {
           "id": 1326226,
@@ -170,9 +160,19 @@
           "text": "Explore Sian Ka'an by boat: observe dolphins, turtles, crocodiles, and birds. Enjoy a swim in crystal-clear waters, then savor a typical meal in the traditional village of Punta Allen.",
           "url": "https://www.getyourguide.com/quintana-roo-l963/sian-ka-an-day-trip-dolphins-turtles-t1326226/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/5b55e003789282716e0289c33a7558cd9bd6678fb371fe2a91c825a4eb29ddb8.jpg/146.jpg",
-          "stars": 4.9,
-          "reviews": 121,
+          "stars": 4.8,
+          "reviews": 128,
           "duration": "10 hours"
+        },
+        {
+          "id": 426021,
+          "title": "Cancun: Jungle ATV Tour, Ziplining, and Cenote Swim",
+          "text": "Enjoy a convenient transfer from your hotel and head into the tropical jungle of Riviera Maya for an exciting adventure. Drive through extreme ATV trails, ride a zipline course and swim in a cenote.",
+          "url": "https://www.getyourguide.com/riviera-maya-l1099/cancun-jungle-atv-tour-ziplining-and-cenote-swim-t426021/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/d02a0f093cf818733c71498fe3caf815f04d8d5d89df9fb882579209bbf0f314.jpg/146.jpg",
+          "stars": 4.2,
+          "reviews": 1364,
+          "duration": "6 hours"
         }
       ],
       "more": {
@@ -180,7 +180,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"308\"}",
-      "fetchedAt": "2026-12-20T18:46:56.620Z"
+      "fetchedAt": "2026-12-28T11:18:03.978Z"
     },
     {
       "type": "heading",
@@ -225,43 +225,43 @@
       "tours": [
         {
           "id": 943028,
-          "title": "Saranda: Lekursi Castle, Blue Eye, Gjirokaster & More Tour",
-          "text": "Join a daily six-places tour from Saranda to Lekuresi Castle, the Blue Eye, Mesopotam Monastery, the Ottoman Bridge and Bunkers, and UNESCO-listed Gjirokaster. Enjoy a traditional lunch at extra cost.",
+          "title": "Saranda: Lekuresi Castle, Blue Eye, Gjirokaster & More Tour",
+          "text": "Join a daily six-place tour from Saranda to Lekuresi Castle, the Blue Eye, Mesopotam Monastery, the Ottoman Bridge and Bunkers, and UNESCO-listed Gjirokaster. Enjoy a traditional lunch at extra cost.",
           "url": "https://www.getyourguide.com/sarande-l122815/daily-tour-blue-eye-gjirokaster-ottoman-bridge-lekursi-t943028/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/a141e523d4e5c035778b05b7c9a243c42fda22e66805c74afe9ef21f06bb7c41.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 1979,
+          "reviews": 1983,
           "duration": "9 hours"
         },
         {
-          "id": 953553,
-          "title": "Tirana/Durres/Vlora: Saranda, Ksamil, Blue Eye Day Trip",
-          "text": "Discover the breathtaking beauty of Albania on this unforgettable adventure to Ksamil Islands, Saranda, and the Blue Eye. Swim in crystal-clear waters. See the turquoise spring of the Blue Eye.",
-          "url": "https://www.getyourguide.com/tirana-l2468/tiranadurresvlora-saranda-ksamil-blue-eye-trip-boat-t953553/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/05cf0f43f598fb9d582495fd2aec4aaaa7ee10760aae77907f594721ed2ebf5e.jpg/146.jpg",
-          "stars": 4.7,
-          "reviews": 4038,
-          "duration": "12.5 - 17 hours"
+          "id": 1265805,
+          "title": "Saranda ATV Quad 700 - Blue Eye, River Crossing & Secret Trails",
+          "text": "Experience the ultimate adventure in Saranda with our tour. Ride an ATV through rugged trails, then cool off with a refreshing dip in the river, surrounded by stunning natural scenery.",
+          "url": "https://www.getyourguide.com/sarande-l122815/saranda-700cc-quad-bike-and-kayak-adventure-tour-t1265805/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/a602ce45e448dc6ba7e4808f2c94e97da0e8d19d6d20cbb56f610a5f10471540.png/146.jpg",
+          "stars": 5,
+          "reviews": 959,
+          "duration": "1.5 - 3 hours"
         },
         {
-          "id": 756174,
-          "title": "Boat Tours to 6 Hidden Beaches and Caves with Free Drink and Umbrella",
-          "text": "Explore Saranda’s hidden gems with our group tour! Explore 6 stunning locations aboard the best boats in Saranda. Enjoy a day of fun, sun & relaxation whilst creating unforgettable memories. Book now!",
-          "url": "https://www.getyourguide.com/sarande-l122815/group-tour-7-stops-saranda-to-krorez-free-drink-and-umbrella-t756174/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/61910dc154b9bec98664f1941c6199ccc9964474bfd3d7cae6906f18b094460b.jpeg/146.jpg",
+          "id": 1172982,
+          "title": "Tirana/Durres/Golem: Saranda, Ksamil, Blue Eye, Vjosa & Boat",
+          "text": "Experience the best of southern Albania in one day from Tirana/Durrës/Golem. Visit the Vjosa River, crystal-clear Blue Eye, Ksamil’s turquoise beaches, vibrant Saranda & enjoy an optional boat tour",
+          "url": "https://www.getyourguide.com/tirana-l2468/tiranadurres-saranda-ksamil-blue-eye-vjosa-river-tour-t1172982/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/5add5e028d050b0ebfddf4433f72bc75fb58b4a1d369a2b18f9b552bcb915536.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 2156,
-          "duration": "5 hours"
+          "reviews": 1830,
+          "duration": "15 hours - 1 day"
         },
         {
-          "id": 1008011,
-          "title": "Himara: Albanian Riviera Boat Tour with Swimming Stops",
-          "text": "Explore the Albanian Riviera on a 3-hour boat tour from Himara. Swim in crystal-clear waters, discover hidden caves, and enjoy stunning views of the coastline.",
-          "url": "https://www.getyourguide.com/himare-l123165/himara-albanian-riviera-boat-tour-with-swimming-stops-t1008011/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/a9415d7a5efc6d31f22277831bc4c9ac0b6274b49e82df2568ae0864d63efcc8.jpeg/146.jpg",
-          "stars": 4.9,
-          "reviews": 1075,
-          "duration": "3 hours"
+          "id": 635514,
+          "title": "Best of Saranda: Blue Eye, Butrint, Ksamil & Lekuresi Castle",
+          "text": "Discover the natural and historic wonders of the Saranda region on a full-day tour. Visit the ancient city of Butrint, the Blue Eye Spring, the Ksamili Islands, and the Lekuresi Castle.",
+          "url": "https://www.getyourguide.com/sarande-l122815/best-of-saranda-blue-eye-butrint-ksamil-lekuresi-castle-t635514/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/b4445383dc55bca60ebfab435f6f684210a5c2a8faf91bf45cbaf0d74dc7f687.jpg/146.jpg",
+          "stars": 4.2,
+          "reviews": 569,
+          "duration": "6 hours"
         }
       ],
       "more": {
@@ -269,7 +269,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"122815\"}",
-      "fetchedAt": "2026-12-19T20:04:13.936Z"
+      "fetchedAt": "2026-12-28T11:18:04.346Z"
     },
     {
       "type": "heading",
@@ -323,17 +323,7 @@
           "url": "https://www.getyourguide.com/essaouira-l877/essaouira-guided-quad-biking-tour-on-the-beach-and-dunes-t1455551/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/4ceb862e4cb1416eecf148882499c165d643ce57c108539043b080a87caa8eac.jpeg/146.jpg",
           "stars": 5,
-          "reviews": 75,
-          "duration": "2 hours"
-        },
-        {
-          "id": 687850,
-          "title": "Essaouira: Surf Lessons",
-          "text": "You want to discover surfing and stand up on the board for the first time\nOr you want to improve your surfing technique\nJoin us for a friendly moment\n2-hour group surf lesson\n1 instructor for 4 people",
-          "url": "https://www.getyourguide.com/essaouira-l877/essaouira-surf-lessons-t687850/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/a2af416bdff30ff2c7f48667d935d72925b944e6a6a7f585e49377139920669c.jpeg/146.jpg",
-          "stars": 4.9,
-          "reviews": 698,
+          "reviews": 79,
           "duration": "2 hours"
         },
         {
@@ -343,7 +333,7 @@
           "url": "https://www.getyourguide.com/essaouira-l877/essaouira-horseback-ride-with-scenic-tea-break-t1203214/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/254444c4e3e10dadaa4c0ce70ad2e2e2662bceb6cb94087f3f211881f2e9980b.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 82,
+          "reviews": 90,
           "duration": "3 hours"
         },
         {
@@ -353,8 +343,18 @@
           "url": "https://www.getyourguide.com/marrakesh-l208/from-marrakesh-essaouira-coastal-day-tour-with-lunch-t642091/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/f39974048dfd9df123442a2f38f0c3c072c6b0c1d8f8ceff1044f86c01fbe375.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 15434,
+          "reviews": 15664,
           "duration": "11.5 hours"
+        },
+        {
+          "id": 1043368,
+          "title": "Marrakech: Essaouira Surf Lesson & Lunch Day Trip",
+          "text": "Escape Marrakech for an unforgettable day in Essaouira! Learn to surf with an instructor, enjoy a delicious Moroccan lunch, explore the historic medina, and relax on the beautiful Atlantic coast.",
+          "url": "https://www.getyourguide.com/marrakesh-l208/surf-training-and-lunch-on-essaouira-day-trip-from-marrakech-t1043368/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/8b60372a0574041dfba5ab49e3a9ebb1207b1025295419e63d952d7875026d60.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 182,
+          "duration": "12 hours"
         }
       ],
       "more": {
@@ -362,7 +362,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"877\"}",
-      "fetchedAt": "2026-12-20T17:43:21.806Z"
+      "fetchedAt": "2026-12-28T11:18:04.697Z"
     },
     {
       "type": "heading",
@@ -417,28 +417,18 @@
           "url": "https://www.getyourguide.com/malang-l153180/surabaya-or-malang-3d2n-tumpak-sewu-bromo-ijen-t651913/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/5b436a66aa3fe7dcd541fd70258ba21dd4b2fc6c814b95182d299179e6ff69f4.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 1483,
+          "reviews": 1495,
           "duration": "3 days"
         },
         {
-          "id": 451088,
-          "title": "Bali, Yogyakarta, Surabaya or Malang: Tumpak Sewu, Bromo Ijen Tour",
-          "text": "Discover the Tumpak Sewu Waterfall, see the sunrise at Mount Bromo, and hike at Ijen in search of its blue flames on a multiday adventure trip from Yogyakarta, Bali, Surabaya or Malang.",
-          "url": "https://www.getyourguide.com/yogyakarta-l349/yogyakarta-surabaya-or-malang-tumpak-sewu-bromo-ijen-tour-t451088/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/64109219171ce.jpeg/146.jpg",
-          "stars": 4.6,
-          "reviews": 529,
-          "duration": "3 - 5 days"
-        },
-        {
-          "id": 97437,
-          "title": "Bali: Sunrise Mount Batur Guided Hike with Breakfast",
-          "text": "Hike to the summit of Mount Batur on a guided early-morning trek and watch the sunrise over Bali’s volcanic landscape. Enjoy a light breakfast at the top before descending with your guide.",
-          "url": "https://www.getyourguide.com/bali-l347/bali-sunrise-mount-batur-hike-with-breakfast-t97437/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/3a59e3fbcf6c148c.jpeg/146.jpg",
-          "stars": 4.8,
-          "reviews": 11775,
-          "duration": "5 - 10 hours"
+          "id": 448158,
+          "title": "From Yogyakarta or Bali: Bromo & Ijen 3D2N w/ Multi Drop-Off",
+          "text": "Join a 3D2N adventure to Mount Bromo and Ijen Crater from Yogyakarta or Bali. Enjoy sunrise views, volcanic hikes, and multiple drop-off options based on your selected booking",
+          "url": "https://www.getyourguide.com/surabaya-l348/from-yogyakarta-or-bali-bromo-ijen-3d2n-with-bali-drop-off-t448158/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/63ff2be8211dd.jpeg/146.jpg",
+          "stars": 4.5,
+          "reviews": 1113,
+          "duration": "3 - 4 days"
         },
         {
           "id": 1088422,
@@ -447,8 +437,18 @@
           "url": "https://www.getyourguide.com/bali-l347/bali-uluwatu-temple-kecak-fire-dance-show-ticket-t1088422/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/f2f3bfcfc639c40d9c6ab97ee0133f3a331e2625736971b434329ae5ea7bb565.jpg/146.jpg",
           "stars": 4.2,
-          "reviews": 2159,
+          "reviews": 2181,
           "duration": "1 hour"
+        },
+        {
+          "id": 451088,
+          "title": "Bali, Yogyakarta, Surabaya or Malang: Tumpak Sewu, Bromo Ijen Tour",
+          "text": "Discover the Tumpak Sewu Waterfall, see the sunrise at Mount Bromo, and hike at Ijen in search of its blue flames on a multiday adventure trip from Yogyakarta, Bali, Surabaya or Malang.",
+          "url": "https://www.getyourguide.com/yogyakarta-l349/yogyakarta-surabaya-or-malang-tumpak-sewu-bromo-ijen-tour-t451088/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/64109219171ce.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 540,
+          "duration": "3 - 5 days"
         }
       ],
       "more": {
@@ -456,7 +456,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"347\",\"excluded_tour_ids\":\"100206\"}",
-      "fetchedAt": "2026-12-19T20:04:14.665Z"
+      "fetchedAt": "2026-12-28T11:18:05.208Z"
     },
     {
       "type": "heading",
@@ -496,24 +496,24 @@
       "count": 4,
       "tours": [
         {
+          "id": 431461,
+          "title": "Phuket: Maya, Phi Phi, and Bamboo Island with Buffet Lunch",
+          "text": "Experience the beauty of the Phi Phi Islands on a speedboat cruise from Phuket. Discover Maya Bay, view the Viking Cave, enjoy a delicious buffet lunch, and snorkel on the heart-shaped Bamboo Island.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-phi-phi-and-bamboo-island-trip-with-buffet-lunch-t431461/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/491d72cdb7be1ca21e15cdcd8cab743810f39592f5f42a342abeb7ec0b8ab7cb.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 23488,
+          "duration": "8 hours"
+        },
+        {
           "id": 176829,
           "title": "Similan Islands Early-Bird Tour From Phuket and Khao Lak!",
           "text": "Embark on an early-bird speedboat tour of the Similan Islands from Phuket and Khao Lak hotels. Discover white-sand beaches and snorkel in crystal-clear waters at 3 locations!",
           "url": "https://www.getyourguide.com/phuket-l32123/from-phuketkhaolak-similan-islands-early-bird-day-trip-t176829/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/f3aa92cebb1ae3bf.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 4894,
+          "reviews": 4982,
           "duration": "10 - 13 hours"
-        },
-        {
-          "id": 863629,
-          "title": "Phuket: Khao Sok 3-Day, 2-Night Adventure Escape with 7 Meals",
-          "text": "Embark on a 3-day adventure in Khao Sok National Park. Explore the Cheow Lan Lake on a longtail boat, and spend the night on a floating raft.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-khao-sok-3-day-2-night-adventure-escape-with-7-meal-t863629/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/19cdb8f3addb25faa4b8400f707741a156e0fcd6146eadc9537701dfcc83ce22.jpg/146.jpg",
-          "stars": 4.6,
-          "reviews": 16,
-          "duration": "3 days"
         },
         {
           "id": 1272417,
@@ -522,18 +522,18 @@
           "url": "https://www.getyourguide.com/ko-panyi-l144953/james-bond-phang-nga-bay-and-hong-island-tour-from-phuket-t1272417/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
           "photo": "https://cdn.getyourguide.com/img/tour/83c742018e76ee200629c7c46a309d8c8b0dd5b3b363dbb148797d3f47bdf632.png/146.jpg",
           "stars": 4.7,
-          "reviews": 1539,
+          "reviews": 1691,
           "duration": "8 - 9 hours"
         },
         {
-          "id": 849918,
-          "title": "Phuket: Racha and Coral Islands Speedboat Trip with Lunch",
-          "text": "Escape to the pristine shores of Racha Island and Coral Islands with a thrilling day of adventure. Hop on a speedboat and cruise through crystal-clear waters to reach this stunning tropical paradise.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-racha-and-coral-islands-speedboat-trip-with-lunch-t849918/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/3f7137c2f4e6624d25d24db08c64e918ab43ec06177940a5e61158e45809617d.png/146.jpg",
+          "id": 922191,
+          "title": "Phuket: Similan Islands Tour by Premium Speed Catamaran",
+          "text": "Embark on a day trip to the Similan Islands from Phuket. Discover the pristine islands, relax on the white sandy beaches, and snorkel in the crystal-clear waters.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-similan-islands-tour-by-premium-speed-catamaran-t922191/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/3df1cef6da6ce562fc8a2d16dccf26d181ecf3ce7071a9aa433a3ba15f962e64.jpeg/146.jpg",
           "stars": 4.6,
-          "reviews": 139,
-          "duration": "7.5 hours"
+          "reviews": 207,
+          "duration": ""
         }
       ],
       "more": {
@@ -541,7 +541,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"32123\"}",
-      "fetchedAt": "2026-12-20T17:43:22.186Z"
+      "fetchedAt": "2026-12-28T11:18:05.514Z"
     },
     {
       "type": "heading",
@@ -585,44 +585,44 @@
       "count": 4,
       "tours": [
         {
-          "id": 496704,
-          "title": "Barcelona: FC Barcelona Match Tickets at Spotify Camp Nou",
-          "text": "Experience the thrill of FC Barcelona's matches in person with a variety of ticket options. Witness the excitement live from the stadium with tribune seating options.",
-          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-fc-barcelona-match-tickets-t496704/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/941f79c05df809778f18704f602fc246c113bc015a2041bfac5c6b4098448016.jpg/146.jpg",
-          "stars": 4.8,
-          "reviews": 152,
-          "duration": "135 minutes"
-        },
-        {
-          "id": 1589715,
-          "title": "Barcelona: Private Montserrat, Cable Car & Cogwheel Train",
-          "text": "Discover Montserrat on a private guided tour from Barcelona. Explore the monastery and enjoy spectacular mountain views aboard both the cable car and the cogwheel railway.",
-          "url": "https://www.getyourguide.com/barcelona-l45/from-barcelona-montserrat-guided-tour-cable-car-train-t1589715/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/7d6b3752445ad150428da5238f6f7b748a6ffbdce1447a90b01b53b92e19e695.png/146.jpg",
-          "stars": 0,
-          "reviews": 0,
-          "duration": "4.5 hours"
-        },
-        {
-          "id": 1499101,
-          "title": "Barcelona: Dalí Boulevard Cybernetic Entry Ticket",
-          "text": "Discover Dalí’s visionary world in Barcelona: a 1,200 m² immersive experience blending art, science, design and fashion, with interactive rooms, iconic pieces and virtual reality. Book now!",
-          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-dali-boulevard-cybernetic-entry-ticket-t1499101/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/3da79401992782fdddf7096d0ea04a056671af169879f27a1bf7962495257e74.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 1,
+          "id": 50027,
+          "title": "Barcelona: Sagrada Familia Entry Ticket with Audio Guide",
+          "text": "Gain access to Gaudi's unfinished masterpiece, the Sagrada Familia, and explore Barcelona's most-visited landmark at your own pace with an informative audio guide.",
+          "url": "https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-ticket-t50027/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/14741ef037920f92740fe26b75333da037a99aad64f3b253723f3fb8da70121c.jpg/146.jpg",
+          "stars": 4.6,
+          "reviews": 124402,
           "duration": ""
         },
         {
-          "id": 1531546,
-          "title": "Barcelona FC: Spotify Camp Nou Guided Visit & Museum",
-          "text": "Visit Spotify Camp Nou during its transformation: a short guided visit to the stadium's first tier with panoramic views, followed by flexible museum entry with an audio guide.",
-          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-spotify-camp-nou-guided-visit-museum-t1531546/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
-          "photo": "https://cdn.getyourguide.com/img/tour/c80c3cb437bd1a4c368f3a6cf3c9cd4830924b7c04925530d0bb72be1c587b12.jpg/146.jpg",
-          "stars": 3.7,
-          "reviews": 30,
-          "duration": "1.5 hours"
+          "id": 53791,
+          "title": "Barcelona: Park Güell Admission Ticket",
+          "text": "Visit Park Güell, one of Gaudí’s major works in Barcelona. Take in spectacular views of Barcelona and explore this stunning green space that’s surrounded by modernist architecture.",
+          "url": "https://www.getyourguide.com/barcelona-l45/skip-the-line-park-guell-entrance-ticket-t53791/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/93473fd2896a1e0e.jpeg/146.jpg",
+          "stars": 4.4,
+          "reviews": 93351,
+          "duration": ""
+        },
+        {
+          "id": 398519,
+          "title": "Barcelona: Casa Batlló Entry with Self-Audioguide Tour",
+          "text": "Discover Casa Batlló, a UNESCO World Heritage Site, in an immersive experience. Explore one of Gaudí’s masterpieces while learning about him.",
+          "url": "https://www.getyourguide.com/barcelona-l45/barcelona-casa-batllo-10d-experience-t398519/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/aa3ab6c4aaa9cc0c.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 34211,
+          "duration": ""
+        },
+        {
+          "id": 497900,
+          "title": "Barcelona: Sagrada Familia Guided Tour with Express Entry",
+          "text": "Make the most of your encounter with Gaudí's masterpiece, the Sagrada Familia, with express entry and a guided tour. Explore the rich history and intricate symbolism of Barcelona's iconic basilica.",
+          "url": "https://www.getyourguide.com/barcelona-l45/sagrada-familia-revealed-express-entry-guided-tour-t497900/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Coastal%20Digital%20Nomad",
+          "photo": "https://cdn.getyourguide.com/img/tour/4763502b257f0f8c.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 2346,
+          "duration": "75 minutes"
         }
       ],
       "more": {
@@ -630,7 +630,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Coastal Digital Nomad\",\"location_id\":\"45\"}",
-      "fetchedAt": "2026-12-19T20:04:15.383Z"
+      "fetchedAt": "2026-12-28T11:18:05.919Z"
     },
     {
       "type": "heading",

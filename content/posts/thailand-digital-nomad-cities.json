@@ -103,12 +103,22 @@
         {
           "id": 505196,
           "title": "Bangkok: Muay Thai Boxing Tickets at Rajadamnern Stadium",
-          "text": "The World's First Muay Thai Stadium Presents the First-Ever Immersive Muay Thai Experience",
+          "text": "The world's first Muay Thai stadium presents the first-ever immersive Muay Thai experience",
           "url": "https://www.getyourguide.com/bangkok-l169/bangkok-muay-thai-boxing-tickets-at-rajadamnern-stadium-t505196/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/efe3b0d1ac169529e392d0a037252f6ba13133b99d736aee3ac613ab946522f0.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 18014,
+          "reviews": 18295,
           "duration": "3 - 4 hours"
+        },
+        {
+          "id": 1629548,
+          "title": "Bangkok: New Year’s Eve Fireworks Cruise with DJ & Drinks",
+          "text": "Celebrate New Year’s Eve. Enjoy one of the largest open-air fireworks viewing spaces on the Chao Phraya River. Even from the lower deck, you’ll have a clear view of the spectacular fireworks",
+          "url": "https://www.getyourguide.com/bangkok-l169/bangkok-new-year-s-eve-fireworks-cruise-with-dj-drinks-t1629548/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/1c27f9e9d6f9bb5e4bd799f035f4b9fdf64bcb9e7599e48360dc4d35a8c5d5c5.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "3 hours"
         },
         {
           "id": 960991,
@@ -117,7 +127,7 @@
           "url": "https://www.getyourguide.com/bangkok-l169/bangkok-the-newest-luxury-5-star-bangkok-chao-phraya-cruise-t960991/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/9fe08db7b14f7f104e5198d523ae6f02c3f4b092d5820094a963a7e6cbabedbe.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 6073,
+          "reviews": 6251,
           "duration": "2 - 3.5 hours"
         },
         {
@@ -127,18 +137,8 @@
           "url": "https://www.getyourguide.com/pattaya-l182/bangkok-floating-market-and-train-market-experience-t1027531/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/85484e2260f9a47e72d6bf37611ce808a7e74f1439b266bed5fd3db9e76276cf.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 14951,
+          "reviews": 15391,
           "duration": "8.5 hours"
-        },
-        {
-          "id": 1265462,
-          "title": "Bangkok: Canal Long-Tail Boat Tour: Wat Paknam & Local Life",
-          "text": "Cruise Bangkok’s historic canals by longtail boat, discover local riverside life, see the towering Big Buddha at Wat Paknam, and finish beside iconic Wat Arun on the Chao Phraya River.",
-          "url": "https://www.getyourguide.com/bangkok-l169/bangkok-canal-tour-river-local-life-wat-arun-guide-visit-t1265462/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/1309a82a571d3d7433230dceb1a09ea742fbb614be5181c53dc6955eecddd53b.png/146.jpg",
-          "stars": 4.5,
-          "reviews": 1277,
-          "duration": "2 hours"
         }
       ],
       "more": {
@@ -146,7 +146,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"169\"}",
-      "fetchedAt": "2026-12-20T17:43:26.398Z"
+      "fetchedAt": "2026-12-28T11:18:27.530Z"
     },
     {
       "type": "heading",
@@ -196,7 +196,7 @@
           "url": "https://www.getyourguide.com/chiang-mai-l271/grand-canyon-water-park-ticket-t161331/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/4a88b2f75428862c0de61bf9002b14df3d35e884a087fef6ef54e52d5b5bf926.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 2757,
+          "reviews": 2783,
           "duration": ""
         },
         {
@@ -206,7 +206,7 @@
           "url": "https://www.getyourguide.com/chiang-mai-l271/chiang-mai-elephant-sanctuary-feeding-program-half-day-tour-t911878/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/2cd8912396cb85f6600b69e68b4653bbd8f5a8498a0ebea44a9574b950d45bbc.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 8070,
+          "reviews": 8223,
           "duration": "5.5 hours"
         },
         {
@@ -216,18 +216,18 @@
           "url": "https://www.getyourguide.com/chiang-mai-l271/chiang-mai-kingkong-smile-zipline-with-lunch-and-transfers-t908260/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/78908117d8d3165b5660616afb7428b29bfc58aaeaef91f4298bfe76686268b0.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 2603,
+          "reviews": 2649,
           "duration": "6 hours"
         },
         {
-          "id": 846675,
-          "title": "Chiang Mai: Chiang Rai White, Blue and Red Temples and Karen Tribe",
-          "text": "Embark on an unforgettable journey from Chiang Mai to the enchanting city of Chiang Rai. Discover the iconic White Blue and Red Temple, the soothing Mae Kachan Hot Springs, & the Long Neck Hill Tribe.",
-          "url": "https://www.getyourguide.com/chiang-mai-l271/chiang-mai-chiang-rai-temples-day-trip-with-hot-springs-t846675/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/fe9165e2095112cfb90abdd27761af4cdb34fa3b59f695992172198162849650.jpg/146.jpg",
-          "stars": 4.8,
-          "reviews": 10886,
-          "duration": "12 - 13.5 hours"
+          "id": 826521,
+          "title": "Chiang Mai: Elephant Sanctuary, Waterfall & Bamboo Rafting",
+          "text": "Experience a full-day adventure at a sustainable sanctuary for over 36 rescued elephants (2 Camp)featuring activities such as playing in a waterfall and bamboo rafting amidst stunning natural scenery.",
+          "url": "https://www.getyourguide.com/chiang-mai-l271/chiang-mai-elephant-sanctuary-waterfall-bamboo-rafting-t826521/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/16166f083b7ed8a1661da36ec4d153c1eb96d673a9365e982a4efe8f258aaab0.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 13171,
+          "duration": "1 day"
         }
       ],
       "more": {
@@ -235,7 +235,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"271\"}",
-      "fetchedAt": "2026-12-19T20:04:33.873Z"
+      "fetchedAt": "2026-12-28T11:18:27.867Z"
     },
     {
       "type": "heading",
@@ -285,18 +285,8 @@
           "url": "https://www.getyourguide.com/phuket-l32123/phuket-phi-phi-and-bamboo-island-trip-with-buffet-lunch-t431461/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/491d72cdb7be1ca21e15cdcd8cab743810f39592f5f42a342abeb7ec0b8ab7cb.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 23268,
+          "reviews": 23488,
           "duration": "8 hours"
-        },
-        {
-          "id": 1272417,
-          "title": "James Bond, Phang Nga Bay and Hong Island Tour from Phuket",
-          "text": "Explore James Bond Island from Phuket on a Phang Nga Bay tour. Canoe through Panak and Hong Island caves and lagoons, enjoy scenic limestone views, hotel transfers, and tasty lunch included on board.",
-          "url": "https://www.getyourguide.com/ko-panyi-l144953/james-bond-phang-nga-bay-and-hong-island-tour-from-phuket-t1272417/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/83c742018e76ee200629c7c46a309d8c8b0dd5b3b363dbb148797d3f47bdf632.png/146.jpg",
-          "stars": 4.7,
-          "reviews": 1539,
-          "duration": "8 - 9 hours"
         },
         {
           "id": 176829,
@@ -305,18 +295,28 @@
           "url": "https://www.getyourguide.com/phuket-l32123/from-phuketkhaolak-similan-islands-early-bird-day-trip-t176829/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/f3aa92cebb1ae3bf.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 4894,
+          "reviews": 4982,
           "duration": "10 - 13 hours"
         },
         {
-          "id": 1568790,
-          "title": "Phuket: VIP Top-Speed Jet Ski Safari to 7 Islands with Lunch",
-          "text": "Explore Phuket’s stunning Andaman Sea on private 4-hour jet skies Safari. Visit 7 beautiful islands, discover hidden spots, crystal-clear waters, and an unforgettable island-hopping at your own pace.",
-          "url": "https://www.getyourguide.com/phuket-l32123/phuket-private-luxury-jet-ski-7-islands-tour-4-hours-t1568790/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/50dc401e8eeb90f67ee2f9fb8bdf3e2c41b3d4159337c28e8ce7416c764ed7aa.jpeg/146.jpg",
+          "id": 1272417,
+          "title": "James Bond, Phang Nga Bay and Hong Island Tour from Phuket",
+          "text": "Explore James Bond Island from Phuket on a Phang Nga Bay tour. Canoe through Panak and Hong Island caves and lagoons, enjoy scenic limestone views, hotel transfers, and tasty lunch included on board.",
+          "url": "https://www.getyourguide.com/ko-panyi-l144953/james-bond-phang-nga-bay-and-hong-island-tour-from-phuket-t1272417/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/83c742018e76ee200629c7c46a309d8c8b0dd5b3b363dbb148797d3f47bdf632.png/146.jpg",
           "stars": 4.7,
-          "reviews": 45,
-          "duration": "5 hours"
+          "reviews": 1691,
+          "duration": "8 - 9 hours"
+        },
+        {
+          "id": 922191,
+          "title": "Phuket: Similan Islands Tour by Premium Speed Catamaran",
+          "text": "Embark on a day trip to the Similan Islands from Phuket. Discover the pristine islands, relax on the white sandy beaches, and snorkel in the crystal-clear waters.",
+          "url": "https://www.getyourguide.com/phuket-l32123/phuket-similan-islands-tour-by-premium-speed-catamaran-t922191/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/3df1cef6da6ce562fc8a2d16dccf26d181ecf3ce7071a9aa433a3ba15f962e64.jpeg/146.jpg",
+          "stars": 4.6,
+          "reviews": 207,
+          "duration": ""
         }
       ],
       "more": {
@@ -324,7 +324,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"32123\"}",
-      "fetchedAt": "2026-12-20T17:43:26.812Z"
+      "fetchedAt": "2026-12-28T11:18:28.173Z"
     },
     {
       "type": "heading",
@@ -375,7 +375,7 @@
           "url": "https://www.getyourguide.com/pattaya-l182/pattaya-exclusive-3-island-catamaran-tour-with-buffet-lunch-t966065/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/b2b3655cde19a018ad6e854595c59e151b3e44b48f30cc4a2b47507a8447b9c5.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 995,
+          "reviews": 1023,
           "duration": "7.5 hours"
         },
         {
@@ -385,7 +385,7 @@
           "url": "https://www.getyourguide.com/pattaya-l182/bangkok-floating-market-and-train-market-experience-t1027531/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/85484e2260f9a47e72d6bf37611ce808a7e74f1439b266bed5fd3db9e76276cf.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 14951,
+          "reviews": 15391,
           "duration": "8.5 hours"
         },
         {
@@ -395,18 +395,18 @@
           "url": "https://www.getyourguide.com/pattaya-l182/pattaya-jet-ski-3-island-4h-ultimate-thrill-with-snorkeling-t1019718/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/3dc70b6e1e4adeb5227866058440ac5182194f18d6b5c9d5fe488700a39a14a5.png/146.jpg",
           "stars": 4.9,
-          "reviews": 52,
+          "reviews": 56,
           "duration": "5 hours"
         },
         {
-          "id": 168095,
-          "title": "Pattaya: Half-Day Rescued Elephant Sanctuary with Lunch",
-          "text": "Spend time with a small herd of rescued elephants. Walk along jungle trails, observe natural behaviors, and learn how your visit supports ethical elephant care with no riding, shows, or bullhooks.",
-          "url": "https://www.getyourguide.com/pattaya-l182/pattaya-s-ethical-choice-elephant-sanctuary-visit-t168095/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/fde8b05bc42a71bade6428da64c58a173c980fd0d6502016ee09ad9ef667daf3.png/146.jpg",
-          "stars": 4.8,
-          "reviews": 359,
-          "duration": "375 minutes"
+          "id": 238882,
+          "title": "Pattaya: Half-Day Guided Enduro Tour with Meal",
+          "text": "Set off on an unsurpassed adrenaline-fueled enduro adventure. Sprint through various dirt roads, deep sandy trails, and jungle single-tracks. Climb rocky hillsides, and cross streams.",
+          "url": "https://www.getyourguide.com/pattaya-l182/pattaya-3-hour-guided-enduro-tour-with-meal-t238882/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/5cc6a3ea1131e.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 110,
+          "duration": "3 hours"
         }
       ],
       "more": {
@@ -414,7 +414,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"182\"}",
-      "fetchedAt": "2026-12-20T17:43:27.175Z"
+      "fetchedAt": "2026-12-28T11:18:28.449Z"
     },
     {
       "type": "heading",
@@ -464,7 +464,7 @@
           "url": "https://www.getyourguide.com/ko-samui-l898/koh-samui-day-tour-to-ang-thong-with-kayak-snorkel-lunch-t520519/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/ceab50765cc99665c760ccf5e429eaa6ab734b8ce580a7e2f3af766fa6f14723.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 2208,
+          "reviews": 2238,
           "duration": "7.5 - 8.5 hours"
         },
         {
@@ -474,28 +474,28 @@
           "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-pha-ngan-day-tour-ang-thong-with-kayak-snorkel-lunch-t519403/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/6b1d18796f20d8891e3d354f8ac8efffb9bb014a2ba0c441fc712a606a3e834b.jpg/146.jpg",
           "stars": 4.5,
-          "reviews": 1091,
+          "reviews": 1098,
           "duration": "7.5 - 9 hours"
+        },
+        {
+          "id": 1257811,
+          "title": "Koh Samui: Full Moon Party Transfer by Speedboat",
+          "text": "Join the famous Full Moon Party in Koh Phangan with a fast and safe speedboat transfer from Koh Samui. Skip the ferry and enjoy flexible return times.",
+          "url": "https://www.getyourguide.com/ko-samui-l898/koh-samui-full-moon-party-transfer-by-speedboat-t1257811/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/4b1f5d4876e6c23c0c4a5201ec11fddad652704e1d861b05abef007b845f16c3.jpeg/146.jpg",
+          "stars": 4,
+          "reviews": 93,
+          "duration": "7 hours"
         },
         {
           "id": 520541,
-          "title": "Koh Phangan: Koh Tao & Nang Yuan Day Tour w/ Snorkel & Lunch",
+          "title": "Koh Phangan: Koh Tao & Nang Yuan Day Tour w/ Snorkel + Lunch",
           "text": "Explore Koh Tao & Koh Nang Yuan by speedboat from Koh Phangan with optional transfers. Snorkel two top reefs, savor a rare buffet lunch right on Koh Nang Yuan & hike to the famous viewpoint.",
           "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-pha-ngan-koh-tao-nang-yuan-tour-with-snorkel-lunch-t520541/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/8904cb4cc10068d44efd5434bea1eeeb4a45b741048af32ac8dba8aea0782e2b.jpg/146.jpg",
-          "stars": 4.4,
-          "reviews": 575,
+          "stars": 4.5,
+          "reviews": 582,
           "duration": "7.5 - 9 hours"
-        },
-        {
-          "id": 937594,
-          "title": "Koh Phangan: Halfmoon Festival (Party Tickets)",
-          "text": "Dance the night away at the Halfmoon Festival in Koh Phangan. Enjoy a beachfront celebration at Harmony Beach Club and party in the jungle at Magical Forest.",
-          "url": "https://www.getyourguide.com/ko-phangan-l5038/koh-phangan-halfmoon-party-festival-day-pass-tickets-t937594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/a2dd699e38a0a6cdd6dd3e741546151c0d64872373f4d351db6ecaf2345ad7db.jpg/146.jpg",
-          "stars": 3.9,
-          "reviews": 141,
-          "duration": "9 hours"
         }
       ],
       "more": {
@@ -503,7 +503,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"5038\"}",
-      "fetchedAt": "2026-12-19T20:04:34.580Z"
+      "fetchedAt": "2026-12-28T11:18:28.841Z"
     },
     {
       "type": "heading",
@@ -554,8 +554,28 @@
           "url": "https://www.getyourguide.com/ko-samui-l898/from-koh-samui-tree-bridge-zipline-and-cafe-t539381/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/770d51f214e98c75.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 3338,
+          "reviews": 3372,
           "duration": "2 hours"
+        },
+        {
+          "id": 1186824,
+          "title": "Koh Samui: VIP Jet Ski Tour Pig Island, Koh Tan & Five Islands",
+          "text": "Explore Pig Island, Koh Tan, and the Five Islands on a jet ski tour from Koh Samui. Enjoy a VIP experience with a maximum of 5 jet skis per group, a safety briefing, gear and hotel transfers.",
+          "url": "https://www.getyourguide.com/ko-madsum-l118145/koh-samui-vip-jetski-tour-pig-island-koh-tan-five-island-t1186824/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/19559363f02748bc6cddb916a21548576569756f32833d2efdae49d1a913e697.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 220,
+          "duration": "2.5 - 4 hours"
+        },
+        {
+          "id": 990106,
+          "title": "Koh Samui: Jet Ski Safari, Snorkeling, Pig & Virgin Islands",
+          "text": "Experience the thrill of riding a jet ski on the open sea with professional guides. Visit the famous Pig Island, Hidden lagoon and snorkel at Koh Tan on this jet ski safari from Koh Samui.",
+          "url": "https://www.getyourguide.com/ko-samui-l898/koh-samui-jetski-safari-snorkeling-to-pig-virgin-islands-t990106/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/db039d1c3e0fe589b10d9284cc239ea12705b7c4240a62a4cc19287fc67d02dc.jpeg/146.jpg",
+          "stars": 4.7,
+          "reviews": 931,
+          "duration": "2.5 hours"
         },
         {
           "id": 967807,
@@ -564,28 +584,8 @@
           "url": "https://www.getyourguide.com/surat-thani-province-l897/samui-zipline-fly-fun-tree-bridge-jungle-cafe-waterfall-t967807/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/f3953e1f652cead1992eefee9ae307dd73f5a28cac882afb493a029b87bc9801.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 1684,
+          "reviews": 1712,
           "duration": "3 hours"
-        },
-        {
-          "id": 1214743,
-          "title": "Koh Samui: Pig Island & Koh Tan Snorkeling w/Viewpoint Hike",
-          "text": "Embark on a longtail boat trip from Koh Samui to Pig Island, snorkel Koh Tan’s reefs, and opt for a scenic viewpoint hike. Choose a morning or afternoon tour for your perfect half-day adventure.",
-          "url": "https://www.getyourguide.com/ko-samui-l898/koh-samui-pig-island-koh-tan-snorkeling-wviewpoint-hike-t1214743/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/4c813cd71d16799d184bf1954fb51378c70b1dfcf37977d66634055099533b67.jpg/146.jpg",
-          "stars": 4.4,
-          "reviews": 1038,
-          "duration": "6 hours"
-        },
-        {
-          "id": 520519,
-          "title": "Koh Samui: Ang Thong Day Tour with Kayak, Snorkel & Lunch",
-          "text": "Discover Ang Thong Marine Park by speedboat from Koh Samui. Enjoy snorkeling, sea kayaking, a delicious beachside buffet lunch, a visit to the Blue Lagoon, and a hike to the famous viewpoint.",
-          "url": "https://www.getyourguide.com/ko-samui-l898/koh-samui-day-tour-to-ang-thong-with-kayak-snorkel-lunch-t520519/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/ceab50765cc99665c760ccf5e429eaa6ab734b8ce580a7e2f3af766fa6f14723.jpeg/146.jpg",
-          "stars": 4.7,
-          "reviews": 2208,
-          "duration": "7.5 - 8.5 hours"
         }
       ],
       "more": {
@@ -593,7 +593,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"898\"}",
-      "fetchedAt": "2026-12-19T20:04:34.890Z"
+      "fetchedAt": "2026-12-28T11:18:29.101Z"
     },
     {
       "type": "heading",
@@ -644,18 +644,8 @@
           "url": "https://www.getyourguide.com/ko-tao-l1563/5-island-day-trip-around-koh-tao-koh-nangyuan-by-sangthong-t448735/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/e108eda365642c23.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 5170,
+          "reviews": 5205,
           "duration": "7 hours"
-        },
-        {
-          "id": 1212338,
-          "title": "Koh Tao in a Day: Turtles, Hidden Reefs & Nangyuan Viewpoint",
-          "text": "Discover the underwater world of Koh Tao on a snorkeling boat tour by Oxygen Koh Tao (Official Store). Swim with blacktip reef sharks, explore coral gardens, and enjoy a lunch buffet on board.",
-          "url": "https://www.getyourguide.com/ko-nang-yuan-l89264/koh-tao-nangyuan-hidden-beaches-snorkeling-trip-w-pickup-t1212338/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
-          "photo": "https://cdn.getyourguide.com/img/tour/c4ccc9f83873d1cee7ccd6cd5cb5438ea2dd2d087c3a5024289fcb3cbf7330bc.jpg/146.jpg",
-          "stars": 4.8,
-          "reviews": 265,
-          "duration": "8 hours"
         },
         {
           "id": 243267,
@@ -664,8 +654,18 @@
           "url": "https://www.getyourguide.com/ko-tao-l1563/ko-tao-try-scuba-diving-1-day-experience-t243267/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/675c0684cc2445ef4589724582832f52bcbe0b748160050f090e94468ab9234e.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 826,
+          "reviews": 836,
           "duration": "1 day"
+        },
+        {
+          "id": 1212338,
+          "title": "Koh Tao in a Day: Turtles, Hidden Reefs & Nangyuan Viewpoint",
+          "text": "Discover the underwater world of Koh Tao on a snorkeling boat tour by Oxygen Koh Tao (Official Store). Swim with blacktip reef sharks, explore coral gardens, and enjoy a lunch buffet on board.",
+          "url": "https://www.getyourguide.com/ko-nang-yuan-l89264/koh-tao-nangyuan-hidden-beaches-snorkeling-trip-w-pickup-t1212338/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
+          "photo": "https://cdn.getyourguide.com/img/tour/c4ccc9f83873d1cee7ccd6cd5cb5438ea2dd2d087c3a5024289fcb3cbf7330bc.jpg/146.jpg",
+          "stars": 4.8,
+          "reviews": 278,
+          "duration": "8 hours"
         },
         {
           "id": 1225409,
@@ -674,7 +674,7 @@
           "url": "https://www.getyourguide.com/ko-nang-yuan-l89264/koh-tao-snorkeling-tour-small-group-with-lunch-transfer-t1225409/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Thailand_Cities",
           "photo": "https://cdn.getyourguide.com/img/tour/c7ee3c45314630a7ef308f36e79eb2da8d3c209bdb2a164ab276039b7de467f7.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 1359,
+          "reviews": 1378,
           "duration": "6 hours"
         }
       ],
@@ -683,7 +683,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"4\",\"cmp\":\"Thailand_Cities\",\"location_id\":\"1563\"}",
-      "fetchedAt": "2026-12-19T20:04:35.093Z"
+      "fetchedAt": "2026-12-28T11:18:29.370Z"
     },
     {
       "type": "heading",

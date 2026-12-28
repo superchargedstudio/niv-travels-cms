@@ -2012,6 +2012,157 @@
     draw();
   }
 
+  // ---------- analytics ----------
+  // Google Analytics, read through /api/analytics (lib/analytics.js). Everything recorded, nothing filtered out.
+  let statDays = 7, statDevice = '', statPost = '';
+  const statShow = { sessions: true, engaged: true, compare: true };
+  async function analyticsView() {
+    markNav('analytics');
+    let alive = true, data = null, drawn = 0, asked = 0;
+    cleanup = () => { alive = false; sizes.disconnect(); };
+    const num = n => n.toLocaleString('en-GB'), LABEL = { sessions: 'Sessions', engaged: 'Engaged sessions' };
+    const dm = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+    const change = (now, prev) => !prev ? (now ? 'none before' : 'same as before') : now === prev ? `same as before` : `was ${num(prev)} (${now > prev ? '+' : '−'}${Math.round(Math.abs(now - prev) / prev * 100)}%)`;
+    const share = (n, of) => of ? Math.round(n / of * 100) + '%' : '0%';
+    const body = h('div', { class: 'an' }), when = h('p', {});
+    const chart = h('div', { class: 'an__chart' });
+    const choice = (label, options, get, set) => {
+      const mark = () => [...el.children].forEach((b, i) => { const on = options[i][0] === get(); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+      const el = h('div', { class: 'tabs', role: 'group', 'aria-label': label }, options.map(([v, text]) => h('button', { type: 'button', onclick: () => { set(v); mark(); load(); } }, text)));
+      mark(); return el;
+    };
+    const dayTabs = choice('Period', [7, 28, 90].map(d => [d, `${d} days`]), () => statDays, v => { statDays = v; });
+    const deviceTabs = choice('Device', [['', 'All devices'], ['desktop', 'Desktop'], ['mobile', 'Mobile']], () => statDevice, v => { statDevice = v; });
+    const picked = h('div', { class: 'an__picked', 'aria-live': 'polite' });
+    const pickPost = slug => { statPost = slug; load(); app.scrollTo({ top: 0, behavior: 'smooth' }); };
+    const drawPicked = () => fill(picked, statPost ? [h('span', {}, 'Post: ', h('b', {}, postOf(statPost)?.name || statPost)), h('button', { type: 'button', onclick: () => pickPost('') }, 'Show all posts ✕')] : null);
+    const refresh = h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => load(true) }, 'Refresh');
+
+    const S = (tag, attrs, ...kids) => { const el = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...kids); return el; };
+    function drawChart() {
+      drawn = chart.clientWidth;
+      const keys = ['sessions', 'engaged'].filter(k => statShow[k]), when = statShow.compare ? ['prev', 'now'] : ['now'];
+      const rows = data.daily, W = Math.max(chart.clientWidth, 280), H = 230, L = 38, R = 10, T = 12, B = 28;
+      const top = Math.max(4, ...rows.flatMap(r => when.flatMap(w => keys.map(k => r[w][k]))));
+      const pow = 10 ** Math.floor(Math.log10(top / 4)), step = Math.max(1, [1, 2, 5, 10].map(k => k * pow).find(s => s * 4 >= top)), max = Math.ceil(top / step) * step;
+      const x = i => L + (W - L - R) * i / (rows.length - 1), y = v => T + (H - T - B) * (1 - v / max);
+      const line = (w, k) => rows.map((r, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${y(r[w][k]).toFixed(1)}`).join('');
+      const svg = S('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': `${keys.map(k => LABEL[k]).join(' and ')} per day, last ${data.days} days${statShow.compare ? ` against the ${data.days} days before` : ''}. The numbers are in the table below.` });
+      for (let v = 0; v <= max; v += step) svg.append(S('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), class: 'an__grid' }), S('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, num(v)));
+      const every = Math.ceil(rows.length / Math.max(2, Math.min(7, Math.floor((W - L) / 70))));
+      rows.forEach((r, i) => { if (i % every === 0) svg.append(S('text', { x: x(i), y: H - 6, 'text-anchor': !i ? 'start' : i === rows.length - 1 ? 'end' : 'middle' }, dm(r.now.date))); });
+      const cross = S('line', { y1: T, y2: H - B, class: 'an__cross', visibility: 'hidden' }), dots = keys.map(k => S('circle', { r: 4.5, class: `an__dot is-${k}`, visibility: 'hidden' }));
+      svg.append(cross, ...when.flatMap(w => keys.map(k => S('path', { d: line(w, k), class: `an__line is-${k}${w === 'prev' ? ' an__line--prev' : ''}` }))), ...dots);
+      const tip = h('div', { class: 'an__tip', hidden: true });
+      const hide = () => { tip.hidden = true; [cross, ...dots].forEach(el => el.setAttribute('visibility', 'hidden')); };
+      svg.addEventListener('pointermove', e => {
+        const px = e.clientX - svg.getBoundingClientRect().left, i = Math.max(0, Math.min(rows.length - 1, Math.round((px - L) / (W - L - R) * (rows.length - 1)))), r = rows[i];
+        cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); dots.forEach((d, n) => { d.setAttribute('cx', x(i)); d.setAttribute('cy', y(r.now[keys[n]])); });
+        [cross, ...dots].forEach(el => el.setAttribute('visibility', 'visible'));
+        fill(tip, h('b', {}, dm(r.now.date)), keys.map(k => h('span', {}, h('i', { class: `is-${k}` }), `${num(r.now[k])} ${LABEL[k].toLowerCase()}`)),
+          statShow.compare ? [h('b', {}, `Before: ${dm(r.prev.date)}`), keys.map(k => h('span', {}, h('i', { class: `is-${k} prev` }), `${num(r.prev[k])} ${LABEL[k].toLowerCase()}`))] : null);
+        tip.hidden = false; tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, x(i) + (x(i) > W / 2 ? -tip.offsetWidth - 12 : 12))) + 'px';
+      });
+      svg.addEventListener('pointerleave', hide);
+      fill(chart, svg, tip);
+    }
+    const sizes = new ResizeObserver(() => { if (data && chart.isConnected && chart.clientWidth !== drawn) drawChart(); });
+    sizes.observe(chart);
+
+    const panel = (title, note, ...kids) => h('section', { class: 'an__panel' }, h('h2', {}, title), note ? h('p', { class: 'an__note' }, note) : null, kids);
+    const bar = (n, max, k = 'sessions') => h('span', { class: `an__bar is-${k}`, 'aria-hidden': 'true' }, n ? h('i', { style: `width:${n / max * 100}%` }) : null);
+    const key = () => h('div', { class: 'an__legend' }, ['sessions', 'engaged'].map(k => h('span', {}, h('i', { class: `box is-${k}` }), LABEL[k])));
+    // One row of a ranked list: sessions and engaged sessions as two bars on the same scale.
+    const ranked = (s, max, total, hint) => h('div', { class: 'an__src' },
+      h('div', { class: 'an__srctop' }, h('b', {}, s.name, hint ? h('em', {}, hint) : null), h('span', {}, `${num(s.now)} · ${share(s.now, total)}`)),
+      bar(s.now, max), bar(s.engaged, max, 'engaged'),
+      h('small', {}, `${num(s.engaged)} engaged (${share(s.engaged, s.now)}) · ${change(s.now, s.prev)}`));
+    const rankedList = (list, total, hint) => {
+      let all = false; const box = h('div', {});
+      const show = () => fill(box, list.length ? [key(), (all ? list.slice(0, 50) : list.slice(0, 8)).map(s => ranked(s, list[0].now, total, hint?.(s))),
+        list.length > 8 ? h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => { all = !all; show(); } }, all ? 'Show top 8' : `Show ${list.length > 50 ? 'top 50' : 'all ' + list.length}`) : null] : h('div', { class: 'empty' }, 'No sessions in this period.'));
+      show(); return box;
+    };
+    const postOf = slug => POSTS.find(p => p.slug === slug);
+    const pageName = p => p.startsWith('/posts/') ? (postOf(p.slice(7))?.name || p) : p === '/' ? 'Homepage' : p;
+
+    function draw() {
+      const { now, prev } = data.totals, af = data.affiliate, first = data.daily[0].now.date, last = data.daily[data.daily.length - 1].now.date;
+      when.textContent = `${dm(first)} to ${dm(last)}, against the ${data.days} days before.`;
+      drawPicked();
+      const checks = h('div', { class: 'an__checks', role: 'group', 'aria-label': 'Show on the graph' });
+      const drawChecks = () => fill(checks, [['sessions', 'Sessions'], ['engaged', 'Engaged sessions'], ['compare', `Compare with the ${data.days} days before`]].map(([k, text]) => {
+        const only = k !== 'compare' && statShow[k] && !statShow[k === 'sessions' ? 'engaged' : 'sessions']; // one line always stays on
+        return h('label', { title: only ? 'At least one line stays on' : null }, h('input', { type: 'checkbox', checked: statShow[k], disabled: only, onchange: e => { statShow[k] = e.target.checked; drawChecks(); drawChart(); checks.querySelector(`[data-k=${k}]`).focus(); }, 'data-k': k }), h('i', { class: k === 'compare' ? 'prev' : `is-${k}` }), text);
+      }));
+      drawChecks();
+      const tile = (label, n, was, extra) => h('div', { class: 'an__tile' }, h('span', {}, label), h('b', {}, num(n)), h('small', {}, change(n, was)), extra ? h('small', {}, extra) : null);
+      const top = Math.max(1, ...data.sources.map(s => s.now));
+      let all = false;
+      const list = h('div', { class: 'an__posts' });
+      const drawPosts = () => {
+        const shown = all ? data.posts : data.posts.filter((p, i) => i < 10 || p.slug === data.post);
+        fill(list, shown.length ? h('div', { class: 'an__scroll' }, h('table', {},
+          h('thead', {}, h('tr', {}, h('th', {}, 'Post'), h('th', { class: 'n' }, 'Visitors'), h('th', { class: 'n' }, 'Views'), h('th', {}, 'Sessions came from'), h('th', { class: 'n' }, 'Affiliate clicks'), h('th', {}, ''))),
+          h('tbody', {}, shown.map(p => {
+            const post = postOf(p.slug);
+            return h('tr', { class: p.slug === data.post ? 'on' : '', onclick: e => { if (!e.target.closest('a, button')) pickPost(p.slug === data.post ? '' : p.slug); } },
+              h('td', {}, h('div', { class: 'an__post' }, post?.image ? h('img', { src: post.image, alt: '', loading: 'lazy' }) : h('span', { class: 'noimg' }), h('div', {}, h('button', { type: 'button', class: 'an__pick', 'aria-pressed': String(p.slug === data.post), onclick: () => pickPost(p.slug === data.post ? '' : p.slug) }, post?.name || p.slug), h('small', {}, post ? `/posts/${p.slug}` : 'Not in the CMS (old or mistyped address)')))),
+              h('td', { class: 'n' }, num(p.visitors), h('small', {}, change(p.visitors, p.prev))),
+              h('td', { class: 'n' }, num(p.views)),
+              h('td', { class: 'an__from' }, p.from.map(([g, n]) => `${g} ${num(n)}`).join(' · ') || '—'),
+              h('td', { class: 'n' }, p.clicks ? num(p.clicks) : '—'),
+              h('td', {}, post ? h('a', { class: 'an__edit', href: '#/posts/' + p.slug, 'aria-label': `Edit ${post.name || p.slug}` }, 'Edit') : null));
+          })))) : h('div', { class: 'empty' }, 'No post visits in this period.'),
+          data.posts.length > 10 ? h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => { all = !all; drawPosts(); } }, all ? 'Show top 10' : `Show all ${data.posts.length}`) : null);
+      };
+      drawPosts();
+      fill(body,
+        h('div', { class: 'an__tiles' },
+          tile('Visitors', now.visitors, prev.visitors), tile('Sessions', now.sessions, prev.sessions),
+          tile('Engaged sessions', now.engaged, prev.engaged, `${share(now.engaged, now.sessions)} of sessions`),
+          tile('Page views', now.views, prev.views), tile('Affiliate clicks', af.now, af.prev)),
+        panel('Sessions per day', null,
+          checks, chart,
+          h('details', {}, h('summary', {}, 'Show the numbers'), h('div', { class: 'an__scroll' }, h('table', {},
+            h('thead', {}, h('tr', {}, h('th', {}, 'Day'), h('th', { class: 'n' }, 'Sessions'), h('th', { class: 'n' }, 'Engaged'), h('th', { class: 'n' }, 'Visitors'), h('th', {}, 'Day compared'), h('th', { class: 'n' }, 'Sessions'), h('th', { class: 'n' }, 'Engaged'))),
+            h('tbody', {}, data.daily.map(r => h('tr', {}, h('td', {}, dm(r.now.date)), h('td', { class: 'n' }, num(r.now.sessions)), h('td', { class: 'n' }, num(r.now.engaged)), h('td', { class: 'n' }, num(r.now.visitors)), h('td', {}, dm(r.prev.date)), h('td', { class: 'n' }, num(r.prev.sessions)), h('td', { class: 'n' }, num(r.prev.engaged))))))))),
+        h('div', { class: 'an__two' },
+          panel('Where sessions came from', 'Direct means Analytics could not tell. Threads and Facebook clicks count as Social here, so these totals differ from Analytics.',
+            data.sources.length ? key() : null,
+            data.sources.length ? data.sources.map(s => h('div', {}, ranked(s, top, now.sessions),
+              s.name !== 'Direct' && s.parts.length ? h('small', {}, s.parts.slice(0, 6).map(([n, c]) => `${n} ${num(c)}`).join(' · ') + (s.parts.length > 6 ? ` · ${s.parts.length - 6} more` : '')) : null)) : h('div', { class: 'empty' }, 'No sessions in this period.')),
+          panel('Affiliate clicks', 'Clicks on your partner links. Clicks inside embedded GetYourGuide and Viator widgets are not recorded by Analytics.',
+            af.now ? [af.partners.map(([n, c]) => h('div', { class: 'an__src' }, h('div', { class: 'an__srctop' }, h('b', {}, n), h('span', {}, num(c))), bar(c, af.partners[0][1]))),
+              data.post ? null : h('h3', {}, 'By page'), data.post ? null : af.pages.map(p => h('div', { class: 'an__click' }, h('span', {}, pageName(p.path), h('small', {}, p.partners.map(([n, c]) => `${n} ${num(c)}`).join(' · '))), h('b', {}, num(p.clicks))))]
+              : h('div', { class: 'empty' }, `No affiliate clicks in these ${data.days} days.`))),
+        h('div', { class: 'an__two' },
+          panel('Top countries', null, rankedList(data.countries, now.sessions)),
+          panel('Top cities', 'Unknown means Analytics could not place the visit.', rankedList(data.cities, now.sessions, c => c.country))),
+        panel('Top posts', data.post ? 'The selected post is highlighted. Click it again to go back to all posts, or click another one.' : 'Click a post to filter the whole dashboard by it.', list),
+        h('p', { class: 'an__note' }, `${data.post ? 'With a post selected, sessions and visitors count everyone who saw that post, wherever they started. ' : ''}Mobile includes tablets. Everything Google Analytics recorded, including bots and your own visits. The last day or two can still change. Fetched ${fmt(data.fetchedAt)}.`));
+      drawChart();
+    }
+    async function load(fresh) {
+      const want = ++asked, q = new URLSearchParams({ days: statDays });
+      if (statDevice) q.set('device', statDevice);
+      if (statPost) q.set('post', statPost);
+      if (fresh) q.set('fresh', '1');
+      refresh.disabled = true; body.classList.add('is-loading');
+      if (!data) fill(body, h('div', { class: 'empty' }, 'Loading from Google Analytics…'));
+      try {
+        const [d, posts] = await Promise.all([api('GET', `/api/analytics?${q}`), POSTS.length ? POSTS : api('GET', '/api/posts')]);
+        if (!alive || want !== asked) return;
+        if (!d.countries) throw new Error('The CMS needs a restart to show the new dashboard.');
+        POSTS = posts; data = d; draw();
+      } catch (e) { if (alive && want === asked) { data = null; when.textContent = ''; drawPicked(); fill(body, errorsBox(e)); } }
+      if (alive && want === asked) { refresh.disabled = false; body.classList.remove('is-loading'); }
+    }
+    fill(app, h('div', { class: 'page' },
+      h('div', { class: 'head' }, h('div', {}, h('h1', {}, 'Analytics'), when), refresh), h('div', { class: 'an__tools' }, dayTabs, deviceTabs, picked), body));
+    await load();
+  }
+
   // ---------- Cmd+K search ----------
   // Cmd+K (Ctrl+K) anywhere opens one search box for posts, countries, cities and the CMS pages. Arrows move, Enter opens,
   // Esc closes. In post text with words selected (or the caret in a link), Cmd+K still adds a link instead.
@@ -2033,7 +2184,7 @@
     const close = () => { box.remove(); if (back?.isConnected) back.focus({ preventScroll: true }); };
     const go = r => { box.remove(); if (r.q !== undefined) cityQuery = r.q; if (location.hash === r.href && r.q !== undefined) route(); else location.hash = r.href; };
     const cname = id => (COLS.countries || []).find(c => c.id === id)?.name || id;
-    const pages = [['Posts', '#/posts'], ['New post', '#/posts/new'], ['Travel tools', '#/collections/tools'], ['Post types', '#/collections/categories'], ['Countries', '#/countries'], ['Cities', '#/collections/cities'], ['Authors', '#/collections/authors']];
+    const pages = [['Posts', '#/posts'], ['Analytics', '#/analytics'], ['New post', '#/posts/new'], ['Travel tools', '#/collections/tools'], ['Post types', '#/collections/categories'], ['Countries', '#/countries'], ['Cities', '#/collections/cities'], ['Authors', '#/collections/authors']];
     const all = () => [
       ...POSTS.map(p => ({ kind: 'Post', label: p.name || p.title, hint: [p.status !== 'published' ? 'Draft' : null, p.city || autoLocation(p), '/posts/' + p.slug].filter(Boolean).join(' · '), find: [p.name, p.title, p.header, p.slug, p.city || autoLocation(p)].join(' '), img: p.image || '', href: '#/posts/' + p.slug, at: p.updatedAt || '' })),
       ...(COLS.countries || []).filter(c => c.id !== 'worldwide').map(c => ({ kind: 'Country', label: c.name, hint: 'Country page', find: c.name + ' ' + c.id, href: '#/countries/' + encodeURIComponent(c.id) })),
@@ -2104,6 +2255,7 @@
       else if (view === 'countries' || (view === 'collections' && id === 'countries')) await countriesView();
       else if (view === 'collections' && id === 'cities') await citiesView();
       else if (view === 'collections' && id) await collectionView(id);
+      else if (view === 'analytics') await analyticsView();
       else await listView();
     } catch (e) { fill(app, h('div', { class: 'page' }, errorsBox(e))); }
   }

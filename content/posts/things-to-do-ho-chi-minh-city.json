@@ -112,12 +112,12 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 25828,
+          "reviews": 25983,
           "duration": "7 hours"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"HCMC_Blog\",\"tour_ids\":\"60689\"}",
-      "fetchedAt": "2026-12-19T20:04:35.287Z"
+      "fetchedAt": "2026-12-28T11:18:29.585Z"
     },
     {
       "type": "heading",
@@ -200,34 +200,34 @@
       "count": 3,
       "tours": [
         {
-          "id": 522865,
-          "title": "Ho Chi Minh City: Mekong River Delta Day Trip with Boat Trip",
-          "text": "Discover southern Vietnam with a friendly guide on a full-day Mekong River Delta tour. Visit Vinh Trang Pagoda, Tan Phong Island, and more as you immerse yourself in local life.",
-          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/hcmc-mekong-river-delta-tan-phong-island-and-more-t522865/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
-          "photo": "https://cdn.getyourguide.com/img/tour/1bc133cae689d3c1.jpeg/146.jpg",
-          "stars": 4.3,
-          "reviews": 23,
-          "duration": "10 hours"
+          "id": 1620083,
+          "title": "Victoria: Shared Luxury Butchart Gardens Tour from Vancouver",
+          "text": "Join a shared small-group luxury day trip from Vancouver to Victoria and Butchart Gardens by luxury SUV, with hotel pickup, round-trip ferry and attraction tickets included.",
+          "url": "https://www.getyourguide.com/victoria-british-columbia-l551/victoria-shared-luxury-butchart-gardens-tour-from-vancouver-t1620083/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/c1055cc7caebd51c8ecfd3a46ef286e4658420af179f7acd81d820900fac4e0e.jpg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "12 hours"
         },
         {
-          "id": 554941,
-          "title": "HCM: Full-Day Tour of the Mekong Delta",
-          "text": "Explore the beauty of the Mekong Delta in a comfortable air-conditioned car, then board a motorboat for a ride among the islands on the Tien River. Visit Vinh Trang Pagoda and enjoy a local lunch",
-          "url": "https://www.getyourguide.com/my-tho-l1227/hcm-full-day-tour-of-the-mekong-delta-t554941/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
-          "photo": "https://cdn.getyourguide.com/img/tour/f7b0518a26ddf341.jpeg/146.jpg",
-          "stars": 4.4,
-          "reviews": 9,
-          "duration": "1 day"
+          "id": 7033,
+          "title": "From Victoria: Whale Watching Tour by Zodiac Boat",
+          "text": "Feel the thrill of an adventurous ride in a zodiac-style boat with this tour from Victoria. Look for whales and wildlife while admiring the wild beauty of the Salish Sea and the Pacific Northwest.",
+          "url": "https://www.getyourguide.com/victoria-british-columbia-l551/from-victoria-whale-watching-tour-by-zodiac-boat-t7033/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/946d211d1d577d69.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 342,
+          "duration": "3 hours"
         },
         {
-          "id": 26968,
-          "title": "Ho Chi Minh City: Mekong Delta Full-Day Speedboat Tour",
-          "text": "Enjoy a fast scenic speedboat trip through the Mekong Delta. Departing from HCMC’s central pier, you will explore areas of the Mekong Delta that few get to experience. Key cultural stops include a Cao Dai temple, workshops and Pagoda.",
-          "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/mekong-delta-vip-speedboat-tour-from-ho-chi-minh-city-t26968/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
-          "photo": "https://cdn.getyourguide.com/img/tour/5aef86b595043.jpeg/146.jpg",
+          "id": 477651,
+          "title": "Victoria to Vancouver Ferry with Bus Transfer",
+          "text": "Experience a relaxing and convenient bus transfer from the city of Victoria to Vancouver with inclusive ferry travel. Enjoy the option of multiple departure times and locations.",
+          "url": "https://www.getyourguide.com/victoria-british-columbia-l551/victoria-ferry-to-vancouver-with-bus-transfer-t477651/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
+          "photo": "https://cdn.getyourguide.com/img/tour/649070927f8f1.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 400,
-          "duration": "8 hours"
+          "reviews": 393,
+          "duration": "4 - 4.5 hours"
         }
       ],
       "more": {
@@ -235,7 +235,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"HCMC_Blog\",\"q\":\"mekong delta\"}",
-      "fetchedAt": "2026-12-19T20:04:35.590Z"
+      "fetchedAt": "2026-12-28T11:18:29.899Z"
     },
     {
       "type": "heading",
@@ -372,7 +372,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-morning-or-afternoon-tour-t60689/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/aa23edf27a4f2b7ba4c72b6af0831af58ea2ff80166d46871850d8a94d0e3f54.jpg/146.jpg",
           "stars": 4.7,
-          "reviews": 25854,
+          "reviews": 25983,
           "duration": "7 hours"
         },
         {
@@ -382,7 +382,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-full-day-cu-chi-tunnels-mekong-delta-t121656/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/a53be1d39de681d5.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 15406,
+          "reviews": 15522,
           "duration": "10 - 11 hours"
         },
         {
@@ -392,7 +392,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/hcmc-cu-chi-tunnels-tour-to-ben-duoc-non-touristy-tunnel-t125645/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/e5647fc3a079092feb25b675a72ee4a956c8a0ba85cb8b0e27683c650d3d82b6.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 920,
+          "reviews": 975,
           "duration": "7 - 7.5 hours"
         },
         {
@@ -402,7 +402,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/mekong-delta-small-group-tour-my-tho-ben-tre-t199345/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/5e09f89f526b2.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 6079,
+          "reviews": 6208,
           "duration": "9 hours"
         },
         {
@@ -412,7 +412,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/saigon-food-tasting-sightseeing-by-motorbike-safe-fun-t388435/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/aabb8670bde2a651dd04e2561eb71f15b2e20d2f82de95bc0fff6556bb13599b.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 6408,
+          "reviews": 6476,
           "duration": "3 - 4 hours"
         },
         {
@@ -422,7 +422,7 @@
           "url": "https://www.getyourguide.com/ho-chi-minh-city-l272/ho-chi-minh-city-cu-chi-tunnels-luxury-group-tour-ampm-t195248/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=HCMC_Blog",
           "photo": "https://cdn.getyourguide.com/img/tour/bf9db3718ec482aa84de7bd343197ada4bea70cdc52b0aff7961a432571cb4ba.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 8487,
+          "reviews": 8542,
           "duration": "7 hours"
         }
       ],
@@ -431,7 +431,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"HCMC_Blog\",\"location_id\":\"272\"}",
-      "fetchedAt": "2026-12-20T17:43:27.574Z"
+      "fetchedAt": "2026-12-28T11:18:30.296Z"
     },
     {
       "type": "signoff"

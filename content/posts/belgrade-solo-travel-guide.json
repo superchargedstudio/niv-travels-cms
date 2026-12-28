@@ -291,7 +291,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Belgrade\",\"q\":\"Belgrade Novi Sad Day Trip\"}",
-      "fetchedAt": "2026-12-19T20:04:12.877Z"
+      "fetchedAt": "2026-12-28T11:18:03.063Z"
     },
     {
       "type": "heading",
@@ -333,7 +333,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"2\",\"cmp\":\"Belgrade\",\"q\":\"Uvac Belgrade\"}",
-      "fetchedAt": "2026-12-19T20:04:13.111Z"
+      "fetchedAt": "2026-12-28T11:18:03.364Z"
     },
     {
       "type": "heading",
@@ -356,7 +356,7 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-full-day-northern-serbia-pannonia-legacy-tour-t139223/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/5e6a5802aa21c.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 1449,
+          "reviews": 1458,
           "duration": "8 hours"
         },
         {
@@ -366,18 +366,8 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-gems-of-eastern-serbia-tour-t209859/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/a575233d228a36b6.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 651,
+          "reviews": 653,
           "duration": "10 hours"
-        },
-        {
-          "id": 202822,
-          "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
-          "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
-          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-golubac-fortress-and-iron-gate-gorge-tour-t202822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
-          "photo": "https://cdn.getyourguide.com/img/tour/fb393d0d78ef5f27.jpeg/146.jpg",
-          "stars": 4.7,
-          "reviews": 389,
-          "duration": "10 - 12 hours"
         },
         {
           "id": 529906,
@@ -386,18 +376,18 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-street-food-and-drinks-tour-with-20tastings-t529906/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/ed5e900a69719307.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 333,
+          "reviews": 335,
           "duration": "3.5 hours"
         },
         {
-          "id": 619982,
-          "title": "Belgrade: Guided Sightseeing Cruise, Danube and Sava rivers",
-          "text": "Experience the highlights of Belgrade from the Sava and Danube rivers. Enjoy cruising with your family and friends with a guided tour.",
-          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-guided-sightseeing-cruise-danube-and-sava-rivers-t619982/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
-          "photo": "https://cdn.getyourguide.com/img/tour/e4b7a2de925e8974f6a567afb98fbc018bf2f67fa40bfd15969eda6534053379.jpg/146.jpg",
-          "stars": 3.8,
-          "reviews": 740,
-          "duration": "1.5 hours"
+          "id": 202822,
+          "title": "From Belgrade: Golubac Fortress and Iron Gate Gorge Tour",
+          "text": "Travel along the Danube from Belgrade to Iron Gates on a guided tour in an air-conditioned vehicle. Step back in time as you visit the famous Golubac Fortress, followed by a boat ride.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/from-belgrade-golubac-fortress-and-iron-gate-gorge-tour-t202822/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/fb393d0d78ef5f27.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 391,
+          "duration": "11 - 12 hours"
         },
         {
           "id": 1416961,
@@ -406,8 +396,18 @@
           "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-social-pub-crawl-for-travelers-with-club-entry-t1416961/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
           "photo": "https://cdn.getyourguide.com/img/tour/b681d7c70aa04af30a9df9ee2e78eed020b180c4af53874a0003eecc5aed7768.png/146.jpg",
           "stars": 4.6,
-          "reviews": 107,
+          "reviews": 108,
           "duration": "4 hours"
+        },
+        {
+          "id": 346951,
+          "title": "Belgrade: Target Shooting",
+          "text": "Practice firearm target shooting with real guns and live ammunition at a shooting range with a professional instructor in Belgrade.",
+          "url": "https://www.getyourguide.com/belgrade-l1688/belgrade-target-shooting-t346951/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Belgrade",
+          "photo": "https://cdn.getyourguide.com/img/tour/628539fb69900.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 46,
+          "duration": "1.5 hours"
         }
       ],
       "more": {
@@ -415,7 +415,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Belgrade\",\"location_id\":\"1688\"}",
-      "fetchedAt": "2026-12-20T17:43:20.889Z"
+      "fetchedAt": "2026-12-28T11:18:03.672Z"
     },
     {
       "type": "heading",

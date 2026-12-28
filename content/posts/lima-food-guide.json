@@ -178,18 +178,8 @@
           "url": "https://www.getyourguide.com/lima-l39/lima-historic-center-street-food-experience-t164493/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
           "photo": "https://cdn.getyourguide.com/img/tour/75763b760eb1bb848722c7835cb7ffa989b6c9d7af04e64a1d5a734d42cd379c.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 410,
+          "reviews": 413,
           "duration": "4 hours"
-        },
-        {
-          "id": 658378,
-          "title": "Lima: Food Tour at a Local Market",
-          "text": "Experience nine of Peru's most beloved snacks, crafted by local vendors. Our Lima Food Tour is tailored to introduce visitors to the authentic flavors of Lima, offering a genuine taste of the city.",
-          "url": "https://www.getyourguide.com/lima-l39/lima-food-tour-on-local-market-t658378/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
-          "photo": "https://cdn.getyourguide.com/img/tour/1e1d5b2a11a55b6e4cb6b7de4feee94f3392d316a0c6044bc1cb60a5fc69608c.jpg/146.jpg",
-          "stars": 5,
-          "reviews": 8,
-          "duration": "3 hours"
         },
         {
           "id": 1570615,
@@ -218,7 +208,7 @@
           "url": "https://www.getyourguide.com/lima-l39/lima-best-street-food-tour-with-a-local-guide-t671575/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
           "photo": "https://cdn.getyourguide.com/img/tour/d0b09f4363eeea6b4aaf1f7f39d21e25399acef44a6c0af8a6765a13304fefeb.jpg/146.jpg",
           "stars": 5,
-          "reviews": 2,
+          "reviews": 3,
           "duration": "3 hours"
         },
         {
@@ -230,6 +220,16 @@
           "stars": 5,
           "reviews": 2,
           "duration": "4 hours"
+        },
+        {
+          "id": 1186237,
+          "title": "Lima: Guided Food Tour - 3 Regions",
+          "text": "Discover the flavors of Peru on a guided food tour in Lima. Taste authentic Peruvian cuisine from the Amazon, Andes, and Pacific coast, and enjoy native spirits and gourmet tastings.",
+          "url": "https://www.getyourguide.com/lima-l39/lima-guided-food-tour-3-regions-t1186237/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Lima_Food",
+          "photo": "https://cdn.getyourguide.com/img/tour/bf5b079677bdb36da167879d2f5716482484346f536ddf033cea52ee34a68c8e.png/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "5 hours"
         }
       ],
       "more": {
@@ -237,7 +237,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Lima_Food\",\"q\":\"Lima Food\"}",
-      "fetchedAt": "2026-12-19T20:04:20.077Z"
+      "fetchedAt": "2026-12-28T11:18:11.362Z"
     },
     {
       "type": "heading",

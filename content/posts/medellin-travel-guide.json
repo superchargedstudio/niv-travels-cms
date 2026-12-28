@@ -170,12 +170,12 @@
           "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-tour-lunch-cruise-piedra-del-penol-t151262/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/206e7a6f70395d13aa59d54e0f24f0778f1e2c47d39e9acb0956a70a8221e9df.jpg/146.jpg",
           "stars": 4.8,
-          "reviews": 2669,
+          "reviews": 2674,
           "duration": "11 hours"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Medellin\",\"tour_ids\":\"151262\"}",
-      "fetchedAt": "2026-12-20T22:05:16.897Z"
+      "fetchedAt": "2026-12-28T11:18:13.687Z"
     },
     {
       "type": "paragraph",
@@ -193,18 +193,8 @@
           "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
           "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 15938,
+          "reviews": 16021,
           "duration": "10.5 hours"
-        },
-        {
-          "id": 868384,
-          "title": "Guatape: Tuk Tuk Tour",
-          "text": "Experience the historical center and the charming streets of Guatapé in a delightful way on this tuk-tuk tour through this beautiful Colombian town!",
-          "url": "https://www.getyourguide.com/guatape-l114702/guatape-tuk-tuk-tour-t868384/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
-          "photo": "https://cdn.getyourguide.com/img/tour/756ec41771607a7fd66095d2db31d161653f8fce26e4cb940729154913e8fdc2.jpg/146.jpg",
-          "stars": 0,
-          "reviews": 0,
-          "duration": "20 minutes"
         },
         {
           "id": 472151,
@@ -213,11 +203,21 @@
           "url": "https://www.getyourguide.com/medellin-l1215/guatape-sky-high-views-waterside-vibes-tickets-included-t472151/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
           "photo": "https://cdn.getyourguide.com/img/tour/676cf15a2a3bad942b79e7f65fd86897657baedbf6155b70b8681dc9cde0ee4a.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 877,
+          "reviews": 880,
           "duration": "10 hours"
+        },
+        {
+          "id": 422152,
+          "title": "Medellin: Private Guatape Tour, El Peñol, Coffee Farm and Fruit Tasting",
+          "text": "Explore Guatape, El Peñol, and Marinilla on a private trip in Antioquia. Climb the 700 steps of El Peñol, taste local fruits, and tour a coffee farm to learn about Colombia's favorite drink.",
+          "url": "https://www.getyourguide.com/el-penol-l145060/medellin-guatape-el-penol-coffee-farm-private-tour-fruit-t422152/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
+          "photo": "https://cdn.getyourguide.com/img/tour/62c263c33519a.jpeg/146.jpg",
+          "stars": 5,
+          "reviews": 52,
+          "duration": "8 hours"
         }
       ],
-      "fetchedAt": "2026-12-20T22:14:45.114Z",
+      "fetchedAt": "2026-12-28T11:18:14.113Z",
       "more": {
         "href": "https://www.getyourguide.com/s/?q=Guatape&partner_id=S2DTQS4&utm_medium=online_publisher&cmp=medellin-travel-guide",
         "label": "All tours"
@@ -265,24 +265,24 @@
       "count": 6,
       "tours": [
         {
-          "id": 420286,
-          "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
-          "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
-          "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
-          "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
-          "stars": 4.8,
-          "reviews": 11604,
-          "duration": "4 hours"
-        },
-        {
           "id": 162638,
           "title": "Medellin: Guatape Tour with Boat, Breakfast, Lunch & Llamas",
           "text": "Join a tour from Medellin and explore Guatapé in style with premium transport, an expert guide, a boat tour, and local cuisine. Visit a llama farm and the Piedra del Peñol, and so much more.",
           "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
           "stars": 4.9,
-          "reviews": 15931,
+          "reviews": 16021,
           "duration": "10.5 hours"
+        },
+        {
+          "id": 420286,
+          "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
+          "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
+          "stars": 4.8,
+          "reviews": 11659,
+          "duration": "4 hours"
         },
         {
           "id": 443366,
@@ -291,7 +291,7 @@
           "url": "https://www.getyourguide.com/medellin-l1215/medellincomuna-13-graffitistreet-food-cable-carpanoramic-t443366/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/2dae0e445cd442eeffe7259e68f0dc9b459875825ad8bb0954f9a3541c2b94a9.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 7403,
+          "reviews": 7488,
           "duration": "4 hours"
         },
         {
@@ -301,7 +301,7 @@
           "url": "https://www.getyourguide.com/guatape-l114702/guatape-from-medellin-piedra-del-penol-boat-ride-giant-christ-and-lunch-t1441720/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/fc4317e75d3a89065f576445eca57c7d9a2588638c707c4e72028d5cda930077.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 538,
+          "reviews": 572,
           "duration": "10.5 hours"
         },
         {
@@ -311,7 +311,7 @@
           "url": "https://www.getyourguide.com/guatape-l114702/guatape-all-inclusive-from-medellin-rock-boat-lunch-beer-t1440869/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/eeae6133e22a1954ad3d7a5cdb9c5c72025870c0007ba587ebf37be9de7d34c1.png/146.jpg",
           "stars": 4.8,
-          "reviews": 637,
+          "reviews": 660,
           "duration": "10.5 hours"
         },
         {
@@ -321,7 +321,7 @@
           "url": "https://www.getyourguide.com/medellin-l1215/medellin-pablo-escobar-tour-with-museum-beer-t1063716/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/99847f01b3713c0c3676a23d6fd0d0c68ac493dd590972f9b043629fc24189ee.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 1630,
+          "reviews": 1662,
           "duration": "4 hours"
         }
       ],
@@ -330,7 +330,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"Medellin\",\"location_id\":\"1215\"}",
-      "fetchedAt": "2026-12-19T20:04:22.365Z"
+      "fetchedAt": "2026-12-28T11:18:14.368Z"
     },
     {
       "type": "heading",
@@ -436,7 +436,7 @@
           "url": "https://www.getyourguide.com/medellin-l1215/medellin-new-2025-vip-rooftops-secret-bars-local-gems-t469245/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
           "photo": "https://cdn.getyourguide.com/img/tour/6fcdc9415bd49b3297a67d8d2764c840b87adcc45f4946c5e2f8ebcafed783c5.jpg/146.jpg",
           "stars": 4.9,
-          "reviews": 504,
+          "reviews": 511,
           "duration": "4.5 hours"
         },
         {
@@ -450,18 +450,18 @@
           "duration": "4 hours"
         },
         {
-          "id": 420286,
-          "title": "Medellin: Comuna 13 Graffiti Tour, Cable Car & Street Food",
-          "text": "Take a trip to Comuna 13, once Colombia's most dangerous neighborhood and now a bustling art district. Ride the cable car, see graffiti art, admire the view, and savor a Colombian street food snack.",
-          "url": "https://www.getyourguide.com/medellin-l1215/medellin-comuna-13-graffiti-tour-street-food-and-cable-car-t420286/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
-          "photo": "https://cdn.getyourguide.com/img/tour/6d580223cfa03c99.jpeg/146.jpg",
-          "stars": 4.8,
-          "reviews": 11604,
-          "duration": "4 hours"
+          "id": 162638,
+          "title": "Medellin: Guatape Tour with Boat, Breakfast, Lunch & Llamas",
+          "text": "Join a tour from Medellin and explore Guatapé in style with premium transport, an expert guide, a boat tour, and local cuisine. Visit a llama farm and the Piedra del Peñol, and so much more.",
+          "url": "https://www.getyourguide.com/medellin-l1215/medellin-guatape-el-penol-boat-breakfast-lunch-llamas-t162638/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=Medellin",
+          "photo": "https://cdn.getyourguide.com/img/tour/fd506e23fd6fb66d.jpeg/146.jpg",
+          "stars": 4.9,
+          "reviews": 16021,
+          "duration": "10.5 hours"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Medellin\",\"tour_ids\":\"523918,469245,432838\"}",
-      "fetchedAt": "2026-12-19T20:04:22.652Z"
+      "fetchedAt": "2026-12-28T11:18:14.720Z"
     },
     {
       "type": "heading",

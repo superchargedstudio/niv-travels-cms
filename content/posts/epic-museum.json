@@ -186,11 +186,11 @@
           "url": "https://www.getyourguide.com/dublin-l31/dublin-epic-museum-entrance-ticket-t75378/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=epic-museum",
           "photo": "https://cdn.getyourguide.com/img/tour/8230f1dba99cdc27aef6f4aa6a7dcee94b586e1ce6e3f5aaf833b88caeef020d.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 1184,
+          "reviews": 1187,
           "duration": ""
         }
       ],
-      "fetchedAt": "2026-12-19T20:30:08.737Z",
+      "fetchedAt": "2026-12-28T11:18:06.873Z",
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"epic-museum\",\"tour_ids\":\"75378\"}"
     },
     {
@@ -239,7 +239,7 @@
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"41863\"}",
-      "fetchedAt": "2026-12-19T20:04:16.433Z"
+      "fetchedAt": "2026-12-28T11:18:07.074Z"
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"50032\"}",
-      "fetchedAt": "2026-12-19T20:04:16.627Z"
+      "fetchedAt": "2026-12-28T11:18:07.291Z"
     },
     {
       "type": "heading",
@@ -304,7 +304,7 @@
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"EPIC\",\"tour_ids\":\"1279794\"}",
-      "fetchedAt": "2026-12-19T20:04:16.822Z"
+      "fetchedAt": "2026-12-28T11:18:07.501Z"
     },
     {
       "type": "paragraph",
@@ -325,24 +325,24 @@
       "count": 6,
       "tours": [
         {
-          "id": 45105,
-          "title": "Dublin: Guinness Storehouse Experience",
-          "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
-          "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
-          "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
-          "stars": 4.7,
-          "reviews": 27693,
-          "duration": ""
-        },
-        {
           "id": 91047,
           "title": "From Dublin: Cliffs of Moher, Burren & Galway City Day Tour",
           "text": "Explore Ireland’s west on a day trip from Dublin, visiting the Cliffs of Moher, the Burren, and Galway City. Enjoy stunning Wild Atlantic Way views as you discover some of Ireland's highlights.",
           "url": "https://www.getyourguide.com/dublin-l31/from-dublin-cliffs-of-moher-burren-galway-city-day-tour-t91047/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/36352060dd984ce7.jpeg/146.jpg",
           "stars": 4.8,
-          "reviews": 28699,
+          "reviews": 28730,
           "duration": "13 hours"
+        },
+        {
+          "id": 45105,
+          "title": "Dublin: Guinness Storehouse Experience",
+          "text": "Step inside the Home of Guinness and discover over 260 years of brewing heritage,\nimmersive storytelling and spectacular panoramic views across Dublin.",
+          "url": "https://www.getyourguide.com/dublin-l31/guinness-storehouse-self-guided-tour-with-free-pint-t45105/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/24af04431669de7dc0a86ce67c783078de23a958f9d78ec1613a2b3305451187.jpg/146.jpg",
+          "stars": 4.7,
+          "reviews": 27780,
+          "duration": ""
         },
         {
           "id": 427062,
@@ -351,7 +351,7 @@
           "url": "https://www.getyourguide.com/dublin-l31/dublin-cliffs-of-moher-bunratty-castle-burren-and-ennis-t427062/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/a2e3f900d22251993111aed72358b981684c5b3b9cbee19b19a24dd734a14437.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 2908,
+          "reviews": 2965,
           "duration": "13 hours"
         },
         {
@@ -361,18 +361,8 @@
           "url": "https://www.getyourguide.com/dublin-l31/guided-tour-and-tastings-at-the-jameson-whisky-distillery-t96594/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/5de8ee1e4ed09.jpeg/146.jpg",
           "stars": 4.7,
-          "reviews": 8103,
+          "reviews": 8121,
           "duration": "45 minutes"
-        },
-        {
-          "id": 1254147,
-          "title": "Experience Glasnevin Cemetery Guided Irish History Tour",
-          "text": "Learn of the stories of the figures involved in Irish history's key events.\nFrom humanitarians and revolutionaries, to poets and singers.\nExplore the 1.6 million stories of those buried here.",
-          "url": "https://www.getyourguide.com/dublin-l31/experience-glasnevin-cemetery-guided-tours-t1254147/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
-          "photo": "https://cdn.getyourguide.com/img/tour/42807bfe51a94c90215638133bfb36213447a322e4d568c7a195dc4d9586de41.jpg/146.jpg",
-          "stars": 4.8,
-          "reviews": 189,
-          "duration": "2 hours"
         },
         {
           "id": 138878,
@@ -381,7 +371,17 @@
           "url": "https://www.getyourguide.com/dublin-l31/dublin-teeling-whiskey-distillery-tour-tasting-t138878/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
           "photo": "https://cdn.getyourguide.com/img/tour/502b0b0b706f71f4533ebdd2b980ff4be63d70e9e7a3b19f3d3a27e88534fe3e.jpg/146.jpg",
           "stars": 4.6,
-          "reviews": 1349,
+          "reviews": 1350,
+          "duration": "1 hour"
+        },
+        {
+          "id": 341426,
+          "title": "Dublin: Jameson Distillery Whiskey Cocktail-Making Class",
+          "text": "Join a whiskey cocktail-making class in Dublin taught by an award-winning Jameson Irish whiskey mixologist. Create and indulge in three Jameson cocktails from start to finish.",
+          "url": "https://www.getyourguide.com/dublin-l31/dublin-jameson-distillery-whiskey-cocktail-making-class-t341426/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=EPIC",
+          "photo": "https://cdn.getyourguide.com/img/tour/73cf192d96a982ba60a3dc2823b12a09bcddc59de4a3667994e507533afb4167.png/146.jpg",
+          "stars": 4.9,
+          "reviews": 185,
           "duration": "1 hour"
         }
       ],
@@ -390,7 +390,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"6\",\"cmp\":\"EPIC\",\"location_id\":\"31\"}",
-      "fetchedAt": "2026-12-20T17:43:22.579Z"
+      "fetchedAt": "2026-12-28T11:18:07.768Z"
     },
     {
       "type": "signoff"
