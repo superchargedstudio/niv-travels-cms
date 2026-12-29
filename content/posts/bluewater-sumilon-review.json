@@ -1,7 +1,7 @@
 {
   "name": "Bluewater Sumilon Review",
   "slug": "bluewater-sumilon-review",
-  "status": "draft",
+  "status": "published",
   "title": "Bluewater Sumilon: The Best Kept Secret In The Philippines?",
   "header": "Bluewater Sumilon: The Best Kept Secret In The Philippines?",
   "intro": "Stay on Sumilon Island, where there are no roads, no shops and only one resort. My weekend review of the villa, the food, the sandbar and the staff.",
@@ -338,6 +338,60 @@
     {
       "type": "heading",
       "level": "h2",
+      "text": "Visiting Sumilon On A Day Trip",
+      "tocLabel": "Sumilon Day Trip"
+    },
+    {
+      "type": "paragraph",
+      "text": "No time to stay the night? You can still visit Sumilon with a day pass from Cebu or Oslob. I stayed for the weekend, so I haven't done the day trip myself, but I saw plenty of day visitors on the sandbar and they looked like they were having a great time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Day use usually runs from 8 am to 3 pm. The pass below includes:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "text": "**The boat** to and from the island, on the scheduled transfers"
+        },
+        {
+          "text": "**The sandbar**, the private beach and the Pulo pool"
+        },
+        {
+          "text": "**The infinity pool**, from 8:30 am to 12 noon"
+        },
+        {
+          "text": "**Mask and snorkelling gear**, plus a beach towel"
+        },
+        {
+          "text": "**Island activities**, on a first come, first served basis"
+        }
+      ]
+    },
+    {
+      "type": "gyg",
+      "src": "https://www.getyourguide.com/oslob-l104271/bluewater-sumilon-island-resort-entry-ticket-t1362616/",
+      "count": 1,
+      "heading": "Short on time?",
+      "tours": [
+        {
+          "id": 1362616,
+          "title": "Bluewater Sumilon Island Resort Entry Ticket",
+          "text": "Relax at a private island resort on Sumilon Island, Oslob with this entry ticket. Enjoy a luxury island stay, explore a protected marine sanctuary, and admire the shifting white sandbar.",
+          "url": "https://www.getyourguide.com/oslob-l104271/bluewater-sumilon-island-resort-entry-ticket-t1362616/?partner_id=S2DTQS4&utm_medium=online_publisher&cmp=bluewater-sumilon-review",
+          "photo": "https://cdn.getyourguide.com/img/tour/77da552528bc9fd2693f04ecf23e3ae48dd93a12e39b9db54621a2a4dc5ed84c.jpeg/146.jpg",
+          "stars": 0,
+          "reviews": 0,
+          "duration": "7 hours"
+        }
+      ],
+      "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"bluewater-sumilon-review\",\"tour_ids\":\"1362616\"}",
+      "fetchedAt": "2026-12-29T12:33:26.222Z"
+    },
+    {
+      "type": "heading",
+      "level": "h2",
       "text": "The Goodbye I Still Think About",
       "tocLabel": "The Goodbye"
     },
@@ -392,5 +446,6 @@
     "ogImage": "/uploads/2026/12/bluewater-sumilon-share.jpg"
   },
   "createdAt": "2026-12-29T11:35:38.185Z",
-  "updatedAt": "2026-12-29T11:47:34.129Z"
+  "updatedAt": "2026-12-29T12:56:10.953Z",
+  "publishedAt": "2026-12-29T12:31:34.468Z"
 }
