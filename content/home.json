@@ -190,16 +190,16 @@
           "url": "/posts/explore-dublin"
         },
         {
-          "city": "Hanoi",
+          "city": "Hoi An",
           "country": "Vietnam",
-          "img": "/uploads/webflow/6470ab1929b92d48d45dc406-train-street-in-hanoi.jpg",
-          "url": "/posts/hanoi-travel-guide"
+          "img": "/uploads/webflow/64bad17495f68d205551a3ed-hoi-an-for-solo-travellers-and-digital-nomads.jpg",
+          "url": "/posts/explore-hoi-an"
         },
         {
-          "city": "Porto",
-          "country": "Portugal",
-          "img": "/uploads/webflow/64ea7b8c3feded5cf7bf18f7-luis-ponte-i-bridge-porto-ribiera-portugal.jpg",
-          "url": "/posts/porto-travel-guide"
+          "city": "Siargao",
+          "country": "Philippines",
+          "img": "/uploads/footer/siargao.jpg",
+          "url": "/posts/siargao-philippines-photo-journal"
         }
       ]
     },
@@ -226,10 +226,10 @@
           "url": "/posts/tbilisi-travel-guide"
         },
         {
-          "city": "Lisbon",
-          "country": "Portugal",
-          "img": "/uploads/webflow/640cf28eaa58d3758b4e8baa-alfama-in-lisbon.jpg",
-          "url": "/posts/things-to-do-in-lisbon"
+          "city": "Bangkok",
+          "country": "Thailand",
+          "img": "/uploads/2026/12/bangkok-wat-pho.avif",
+          "url": "/posts/thailand-digital-nomad-cities"
         }
       ]
     },
