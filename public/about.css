@@ -65,6 +65,7 @@
 .pol--ch.pol--r { rotate: 3deg; }
 .ab-ch h2 { margin: 0 0 20px; font-size: clamp(56px, 6.4vw, 100px); color: var(--ink); }
 .ab-ch p { margin: 0 0 16px; font-size: 18.5px; line-height: 1.7; color: #1d2624; max-width: 58ch; }
+.ab-ch a.inl { color: var(--clay); text-decoration: underline; text-decoration-color: var(--clay); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 /* ---- rules (sticky notes on a sunset) ---- */
 .ab-rules { position: relative; margin-top: clamp(80px, 10vw, 150px); background: var(--ink); color: var(--paper); overflow: hidden; }
