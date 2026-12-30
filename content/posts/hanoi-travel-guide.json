@@ -4,7 +4,7 @@
   "status": "published",
   "createdAt": "2023-05-24T08:17:56.840Z",
   "publishedAt": "2023-05-24T08:17:56.840Z",
-  "updatedAt": "2025-04-18T22:41:08.391Z",
+  "updatedAt": "2026-12-30T08:54:48.825Z",
   "title": "Hanoi Solo Travel Guide: Day Trips, Things To Do, Where To Stay",
   "intro": "Discover the bustling charm, top attractions, and natural beauty of Hanoi, a city perfect for solo travellers, backpackers, and digital nomads.",
   "header": "The Ultimate Hanoi Solo Travel Guide: Day Trips, Things To Do, Where To Stay",
@@ -611,11 +611,15 @@
     {
       "type": "paragraph",
       "text": "Hanoi’s a great city for solo travellers, digital nomads, backpackers, budget travellers, young couples, and nature lovers. You’re bound to have a good time here! With this travel guide in hand, you can confidently navigate the ins and outs of Hanoi, making the most of your visit and creating new memories in this captivating city."
+    },
+    {
+      "type": "signoff"
     }
   ],
   "related": [
     "explore-hoi-an",
-    "things-to-do-ho-chi-minh-city"
+    "things-to-do-ho-chi-minh-city",
+    "phu-quoc-travel-guide"
   ],
   "legacy": {
     "webflowId": "64b60942f1d0dad9d00fb58a",

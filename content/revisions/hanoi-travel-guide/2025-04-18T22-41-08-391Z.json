@@ -166,8 +166,9 @@
       "text": "For more bars, check out Lifestyle Asia’s blog post on top cocktail bars in Hanoi 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🍸 [Visit These 7 Cocktail Bars In Hanoi For A Good Tippling Good Time →](https://www.lifestyleasia.com/bk/travel/visit-these-7-cocktail-bars-in-hanoi-for-a-tippling-good-time/)"
+      "type": "link",
+      "text": "Visit These 7 Cocktail Bars In Hanoi For A Good Tippling Good Time",
+      "url": "https://www.lifestyleasia.com/bk/travel/visit-these-7-cocktail-bars-in-hanoi-for-a-tippling-good-time/"
     },
     {
       "type": "heading",
@@ -226,11 +227,11 @@
           "photo": "https://cdn.getyourguide.com/img/tour/6317fd3b1d104.jpeg/146.jpg",
           "stars": 4.6,
           "reviews": 435,
-          "duration": "6 hours"
+          "duration": "6 hours - 1 day"
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"316517\"}",
-      "fetchedAt": "2026-12-19T20:04:18.888Z"
+      "fetchedAt": "2026-12-28T11:18:10.182Z"
     },
     {
       "type": "paragraph",
@@ -301,7 +302,7 @@
         }
       ],
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"1\",\"cmp\":\"Hanoi\",\"tour_ids\":\"394680\"}",
-      "fetchedAt": "2026-12-19T20:04:19.163Z"
+      "fetchedAt": "2026-12-28T11:18:10.392Z"
     },
     {
       "type": "heading",
@@ -365,7 +366,7 @@
         "label": "All tours"
       },
       "key": "{\"locale_code\":\"en-US\",\"currency\":\"USD\",\"number_of_items\":\"3\",\"cmp\":\"Hanoi\",\"q\":\"ha%20giang%20loop\"}",
-      "fetchedAt": "2026-12-19T20:04:19.476Z"
+      "fetchedAt": "2026-12-28T11:18:10.716Z"
     },
     {
       "type": "heading",
@@ -385,8 +386,9 @@
       "text": "Hanoi has a thriving community of digital nomads. You'll come across numerous fellow nomads scattered across cafes throughout the city. It's a common sight to see them working, creating a vibrant community of remote workers. To top it all off, Hanoi has no shortage of coworking spaces and it has a growing startup scene. For a list of coworking spaces in Hanoi, I suggest you check out XYZ Labs’ article 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🔗 [Top 23 Coworking Spaces in Hanoi →](https://www.xyzlab.com/post/coworking-spaces-in-hanoi)"
+      "type": "link",
+      "text": "Top 23 Coworking Spaces in Hanoi",
+      "url": "https://www.xyzlab.com/post/coworking-spaces-in-hanoi"
     },
     {
       "type": "paragraph",
@@ -411,24 +413,29 @@
       "text": "Here is a list of awesome, trendy cafes I visited from throughout my stay in Hanoi. All these cafes had a respectful crowd and good wifi and I recommend them as hangout spots as well as remote working spots:"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [The Note Coffee](https://goo.gl/maps/JtsvPnW2oAvzDmjV9)"
+      "type": "link",
+      "text": "The Note Coffee",
+      "url": "https://goo.gl/maps/JtsvPnW2oAvzDmjV9"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Salt Mate](https://goo.gl/maps/WRiVWreMMGZGtQP29)"
+      "type": "link",
+      "text": "Salt Mate",
+      "url": "https://goo.gl/maps/WRiVWreMMGZGtQP29"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [All Day Coffee](https://goo.gl/maps/5q1kZFf2q5LDwFRC6)"
+      "type": "link",
+      "text": "All Day Coffee",
+      "url": "https://goo.gl/maps/5q1kZFf2q5LDwFRC6"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Wiselands](https://goo.gl/maps/N8fkFhJ1kXgB1XUL7)"
+      "type": "link",
+      "text": "Wiselands",
+      "url": "https://goo.gl/maps/N8fkFhJ1kXgB1XUL7"
     },
     {
-      "type": "paragraph",
-      "text": "☕️ [Nosan Coffee](https://goo.gl/maps/gT5nRbswcYNhCeyf8)"
+      "type": "link",
+      "text": "Nosan Coffee",
+      "url": "https://goo.gl/maps/gT5nRbswcYNhCeyf8"
     },
     {
       "type": "paragraph",
@@ -486,8 +493,9 @@
       "text": "When applying for an e-visa, it is necessary to specify your designated port of entry. You must enter Vietnam through the port that you indicate during the application process. You can apply for your e-visa here online 👇"
     },
     {
-      "type": "paragraph",
-      "text": "🇻🇳 [Vietnam Portal On Immigration →](https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home)"
+      "type": "link",
+      "text": "Vietnam Portal On Immigration",
+      "url": "https://evisa.xuatnhapcanh.gov.vn/en_US/web/guest/home"
     },
     {
       "type": "paragraph",
@@ -507,8 +515,9 @@
       "text": "In South East Asia, Grab tends to offer a GrabBike option in which a rider on a scooter comes to pick you and it’s such a thrilling local experience!"
     },
     {
-      "type": "paragraph",
-      "text": "🚕 [Grab: The Everyday Everything App →](http://grab.com/)"
+      "type": "link",
+      "text": "Grab: The Everyday Everything App",
+      "url": "http://grab.com/"
     },
     {
       "type": "heading",
@@ -529,8 +538,9 @@
       "text": "Alternatively, I highly recommend checking out [Airalo](https://airalo.pxf.io/R5vNmv) for an eSIM while travelling in Vietnam. I've used it multiple times on my trips around the world, and it's been a lifesaver. It’ll save you the hassle of hunting SIM cards at airports and local markets – you can purchase it easily on your phone and you're good to go!"
     },
     {
-      "type": "paragraph",
-      "text": "📱 [Get An Airalo eSIM Today →](https://airalo.pxf.io/R5vNmv)"
+      "type": "link",
+      "text": "Get An Airalo eSIM Today",
+      "url": "https://airalo.pxf.io/R5vNmv"
     },
     {
       "type": "heading",
@@ -591,7 +601,7 @@
     },
     {
       "type": "embed",
-      "html": "<iframe class=\"responsive-iframe\" width=\"100%\" height=\"320px\" loading=\"lazy\" style=\"background: transparent; border: none; font-family: Raleway, sans-serif;\" sandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\" src=\"https://widgets.genki.world/calculator?hue=212&amp;saturation=46&amp;with=niv\"></iframe>\n\n<style>\n@media only screen and (max-width: 743px) {\n    .responsive-iframe {\n        height: 640px;\n    }\n}\n</style>"
+      "html": "<iframe class=\"genki-calc\" width=\"100%\" height=\"320\" title=\"Genki Calculator\" loading=\"lazy\"\n\tstyle=\"background: transparent; border: none;\"\n\tsandbox=\"allow-popups allow-popups-to-escape-sandbox allow-scripts\"\n\tsrc=\"https://widgets.genki.world/calculator?hue=30&amp;saturation=100&amp;theme=light&amp;with=niv\"></iframe>"
     },
     {
       "type": "heading",
@@ -601,32 +611,6 @@
     {
       "type": "paragraph",
       "text": "Hanoi’s a great city for solo travellers, digital nomads, backpackers, budget travellers, young couples, and nature lovers. You’re bound to have a good time here! With this travel guide in hand, you can confidently navigate the ins and outs of Hanoi, making the most of your visit and creating new memories in this captivating city."
-    },
-    {
-      "type": "heading",
-      "level": "h2",
-      "text": "Frequently Asked Questions About Hanoi"
-    },
-    {
-      "type": "faq",
-      "items": [
-        {
-          "q": "Is Hanoi good for solo travel?",
-          "a": "Absolutely! Hanoi is a fantastic choice for solo travellers. With a vibrant atmosphere, friendly locals, and a wide range of activities, the city caters to diverse preferences. The Old Quarter, Hoan Kiem Lake, and unique spots like Train Street provide plenty of opportunities to immerse oneself in the city's charm. Whether exploring trendy cafes, joining group tours, or meeting fellow travellers, solo adventurers can make the most of Hanoi's rich cultural experience."
-        },
-        {
-          "q": "Is Hanoi good for digital nomads?",
-          "a": "I had a wonderful time as a digital nomad in Hanoi doing some of my best work in the beautiful accommodations and cafes Hanoi has to offer. For digital nomads, Hanoi offers a relaxed atmosphere with fast and reliable wifi, affordable living costs, and a growing startup scene. The city boasts numerous trendy cafes and coworking spaces, creating a conducive environment for remote work. Hanoi's social scene and the presence of fellow nomads further enhance the experience for those working while exploring the city."
-        },
-        {
-          "q": "What to avoid in Hanoi?",
-          "a": "While Hanoi is generally safe and welcoming, it's advisable to exercise caution in certain areas. Places like Beer Street, known for its touristy and noisy scene, might not appeal to everyone (though I loved the hustle & bustle!). When visiting popular spots like Train Street, be aware of guards, and follow any specific entry procedures to ensure a smooth experience."
-        },
-        {
-          "q": "Should I go to Ho Chi Minh City or Hanoi?",
-          "a": "Personally, I recommend visiting both cities to truly experience the cultural differences between the north and south of Vietnam. Though choosing between Ho Chi Minh City and Hanoi depends on personal preferences. Hanoi offers a more laid-back and cultural experience, with its historic Old Quarter and scenic locations. On the other hand, Ho Chi Minh City has a faster pace, a modern vibe, and a bustling urban atmosphere. Whether you prefer the charm of Hanoi or the dynamic energy of Ho Chi Minh City, it ultimately comes down to the type of atmosphere and experiences you seek in your Vietnam adventure."
-        }
-      ]
     }
   ],
   "related": [
@@ -644,5 +628,23 @@
   },
   "cities": [
     "hanoi"
+  ],
+  "faqs": [
+    {
+      "q": "Is Hanoi good for solo travel?",
+      "a": "Absolutely! Hanoi is a fantastic choice for solo travellers. With a vibrant atmosphere, friendly locals, and a wide range of activities, the city caters to diverse preferences. The Old Quarter, Hoan Kiem Lake, and unique spots like Train Street provide plenty of opportunities to immerse oneself in the city's charm. Whether exploring trendy cafes, joining group tours, or meeting fellow travellers, solo adventurers can make the most of Hanoi's rich cultural experience."
+    },
+    {
+      "q": "Is Hanoi good for digital nomads?",
+      "a": "I had a wonderful time as a digital nomad in Hanoi doing some of my best work in the beautiful accommodations and cafes Hanoi has to offer. For digital nomads, Hanoi offers a relaxed atmosphere with fast and reliable wifi, affordable living costs, and a growing startup scene. The city boasts numerous trendy cafes and coworking spaces, creating a conducive environment for remote work. Hanoi's social scene and the presence of fellow nomads further enhance the experience for those working while exploring the city."
+    },
+    {
+      "q": "What to avoid in Hanoi?",
+      "a": "While Hanoi is generally safe and welcoming, it's advisable to exercise caution in certain areas. Places like Beer Street, known for its touristy and noisy scene, might not appeal to everyone (though I loved the hustle & bustle!). When visiting popular spots like Train Street, be aware of guards, and follow any specific entry procedures to ensure a smooth experience."
+    },
+    {
+      "q": "Should I go to Ho Chi Minh City or Hanoi?",
+      "a": "Personally, I recommend visiting both cities to truly experience the cultural differences between the north and south of Vietnam. Though choosing between Ho Chi Minh City and Hanoi depends on personal preferences. Hanoi offers a more laid-back and cultural experience, with its historic Old Quarter and scenic locations. On the other hand, Ho Chi Minh City has a faster pace, a modern vibe, and a bustling urban atmosphere. Whether you prefer the charm of Hanoi or the dynamic energy of Ho Chi Minh City, it ultimately comes down to the type of atmosphere and experiences you seek in your Vietnam adventure."
+    }
   ]
 }
