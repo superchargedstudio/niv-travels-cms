@@ -38,8 +38,8 @@
       {
         "layer": "front",
         "style": "--w:18vw;--x:-8vw;--r:2deg;--ar:4/5",
-        "src": "/uploads/webflow/6632a449583a2c49fbc1229b-instagram-4.jpg",
-        "alt": "Coconut boat in Hoi An"
+        "src": "/uploads/webflow/66f9b3751eebf91c370833ec-66f9b2fb90ac5e26bedda168-machu-picchu.jpg",
+        "alt": "Standing by a stone wall at Machu Picchu, Peru, with the ruins and mountains behind"
       },
       {
         "layer": "back",
@@ -145,8 +145,8 @@
   ],
   "highlight": {
     "country": "Vietnam",
-    "hero": "/uploads/webflow/6632a449583a2c49fbc1229b-instagram-4.jpg",
-    "heroAlt": "Niv in a coconut boat, Hoi An",
+    "hero": "/uploads/webflow/69f7f4cf443663fbd306da07-12-img-3564.jpg",
+    "heroAlt": "Palm trees on a sandy beach at sunset in Phu Quoc, Vietnam",
     "postmark": "HOI AN<br>VIETNAM<br>★",
     "greeting": "Greetings from Vietnam!",
     "text": "Vietnam is a stunning nation with scenic nature, amazing food, a rich culture, and hospitable people. I spent about a month exploring the country and loved every moment of it.",
